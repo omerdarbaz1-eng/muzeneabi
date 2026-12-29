@@ -416,15 +416,19 @@
     "name": "British Dental Association Museum",
     "area": "",
     "district": "Westminster",
-    "price": "-",
-    "hours": "x",
+    "price": "Normal giriş ücretsiz; geçici kapanış nedeniyle ziyaret yok.",
+    "hours": "İkinci duyuruya kadar kapalı.",
     "about": "Britanya Diş Hekimleri Birliği koleksiyonu",
     "source": "https://www.bda.org/learning/museum/",
     "other": "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
     "detail": "Tarihî dişçi koltukları, aletler ve yapay dişler üzerinden tedavinin gündelik yönünü kayda alan koleksiyonun eski salonu kapalı.\n\nDişçilik aletleri, protezler ve tarihî tedavi ekipmanları koleksiyonun temelini oluşturur; eski sergi salonunun kapalı olduğu kaydı korunmalıdır.",
     "addr": "W1G 8YS",
     "id": "british-dental-association-museum",
-    "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur."
+    "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur.",
+    "researchSources": [
+      "https://www.bda.org/learning/museum/",
+      "https://www.artfund.org/explore/museums-and-galleries/bda-dental-museum"
+    ]
   },
   {
     "name": "British Library",
@@ -1870,14 +1874,17 @@
     "name": "Institute of Archaeology Collections",
     "area": "Bloomsbury",
     "district": "Camden",
-    "price": "-",
-    "hours": "A",
+    "price": "Araştırma ziyareti ücreti yayımlanmamış.",
+    "hours": "Araştırma ziyareti önceden randevuyla.",
     "about": "UCL’nin arkeoloji eğitim koleksiyonları",
     "source": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
     "detail": "UCL’in araştırma koleksiyonları kazılardan gelen malzemelerle öğrencilerin taş, seramik ve metal nesneleri tanımlama çalışmalarını destekliyor.\n\nArkeolojik öğretim koleksiyonları farklı bölgelerden seramik ve taş nesneleri içerir; araştırma erişimi ayrı düzenlenir.",
     "addr": "WC1H 0PY",
     "id": "institute-of-archaeology-collections",
-    "building": "UCL Institute of Archaeology 1937’de kuruldu."
+    "building": "UCL Institute of Archaeology 1937’de kuruldu.",
+    "researchSources": [
+      "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/our-facilities-and-archaeology-collections"
+    ]
   },
   {
     "name": "Institute of Contemporary Arts",
@@ -3406,13 +3413,16 @@
     "area": "Wapping",
     "district": "Tower Hamlets",
     "addr": "E1W 1AW",
-    "price": "-",
-    "hours": "A",
+    "price": "Genel giriş ücretsiz; rehberli tur kişi başı £10.",
+    "hours": "Güncel saatler henüz doğrulanmadı.",
     "about": "Eczacılık tarihi ve ilaç ambalajları",
     "source": "https://www.rpharms.com/",
     "detail": "Eski ilaç şişeleri, havanlar ve eczane kayıtları, ilaçların tek tek hazırlandığı dönemden seri üretime geçişi belgeliyor.",
     "id": "royal-pharmaceutical-society-museum",
-    "building": "1841’de kurulan meslek örgütünün koleksiyonu eczacılık tarihini korur."
+    "building": "1841’de kurulan meslek örgütünün koleksiyonu eczacılık tarihini korur.",
+    "researchSources": [
+      "https://dev-membership.rcpharm.org/about-us/museum/visit-us"
+    ]
   },
   {
     "name": "Saatchi Gallery",
@@ -4446,14 +4456,18 @@
     "name": "Migration Museum",
     "area": "Lewisham",
     "district": "Lewisham",
-    "price": "-",
-    "hours": "Lewisham binası kapalı. Gezici etkinlikler sürüyor",
+    "price": "Şu anda müze giriş bileti yok; dış etkinlikler ayrı ücretlendirilebilir.",
+    "hours": "Lewisham kapalı; yeni merkez 2028 ilkbaharında planlanıyor.",
     "about": "Göçün Britanya’da yaşamı nasıl şekillendirdiğine dair kişisel anlatılar",
     "source": "https://www.migrationmuseum.org/page/335/",
     "detail": "Müze, Britanya’ya gelenlerin ve ülkeden ayrılanların hikâyelerini aile fotoğrafları ve sözlü tarih kayıtlarıyla topluyor. City of London’daki yeni merkezinin 2028’de açılması planlanıyor.",
     "addr": "Sabit ziyaret alanı yok",
     "id": "migration-museum",
-    "building": "2013’te kurulan girişim farklı geçici mekânlarda sergiler düzenledi; yeni merkez planı güncel olarak teyit edilmelidir."
+    "building": "2013’te kurulan girişim farklı geçici mekânlarda sergiler düzenledi; yeni merkez planı güncel olarak teyit edilmelidir.",
+    "researchSources": [
+      "https://www.migrationmuseum.org/our-closing-date-in-lewisham/",
+      "https://www.migrationmuseum.org/takepart/"
+    ]
   },
   {
     "name": "British Vintage Wireless and Television Museum",
