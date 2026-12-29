@@ -1224,8 +1224,9 @@
     "about": "Hampstead’de tarihî klavyeli çalgılar ve porselenler",
     "source": "https://www.nationaltrust.org.uk/visit/london/fenton-house-and-garden",
     "other": "https://www.visitlondon.com/things-to-do/place/175321-national-trust-fenton-house",
-    "detail": "Hampstead’deki evde tarihî klavyeli çalgılar, işlemeler ve seramikler bulunuyor. Duvarlarla çevrili bahçede de bir elma bahçesi var.",
-    "id": "fenton-house"
+    "detail": "Hampstead’deki evde tarihî klavyeli çalgılar, işlemeler ve seramikler bulunuyor. Duvarlarla çevrili bahçede de bir elma bahçesi var.\n\nBenton Fletcher klavyeli çalgılar koleksiyonu ve tarihî porselenler öne çıkar.",
+    "id": "fenton-house",
+    "building": "17. yüzyıl sonlarında inşa edilen Hampstead tüccar evi National Trust tarafından korunur."
   },
   {
     "name": "Alexander Fleming Laboratory Museum",
@@ -1237,9 +1238,10 @@
     "about": "Fleming’in penisilini keşfettiği laboratuvar",
     "source": "https://www.imperial.nhs.uk/about-us/what-we-do/fleming-museum",
     "other": "https://www.ianvisits.co.uk/articles/alexander-fleming-museum-scraps-its-admission-charges-62625/",
-    "detail": "St Mary’s Hastanesi’ndeki laboratuvar, Fleming’in 1928’de bir küfün bakterilerin büyümesini engellediğini fark ettiği döneme göre düzenlenmiş.",
+    "detail": "St Mary’s Hastanesi’ndeki laboratuvar, Fleming’in 1928’de bir küfün bakterilerin büyümesini engellediğini fark ettiği döneme göre düzenlenmiş.\n\nLaboratuvar düzeni ve mikrobiyoloji araçları antibiyotik araştırmalarının bağlamını gösterir.",
     "addr": "W2 1NY",
-    "id": "alexander-fleming-laboratory-museum"
+    "id": "alexander-fleming-laboratory-museum",
+    "building": "St Mary’s Hastanesi’nin tarihî laboratuvarı Fleming’in penisilin keşfine ayrılmıştır."
   },
   {
     "name": "Florence Nightingale Museum",
@@ -1253,8 +1255,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/92090-florence-nightingale-museum",
     "pass": "Girişte %50 indirim",
     "slug": "florence-nightingale-museum",
-    "detail": "Kırım Savaşı yıllarından kalan eşyaların yanında Nightingale’in hastanelerde ölüm nedenlerini görselleştirmek için kullandığı istatistikler de anlatılıyor.",
-    "id": "florence-nightingale-museum"
+    "detail": "Kırım Savaşı yıllarından kalan eşyaların yanında Nightingale’in hastanelerde ölüm nedenlerini görselleştirmek için kullandığı istatistikler de anlatılıyor.\n\nNightingale’in lambasıyla ilişkilendirilen tarihî fener ve evcil baykuşu Athena koleksiyonun tanınmış parçalarıdır.",
+    "id": "florence-nightingale-museum",
+    "building": "St Thomas’ Hospital yerleşkesindeki müze 1989’da açıldı."
   },
   {
     "name": "Forty Hall Museum",
@@ -1266,8 +1269,9 @@
     "about": "17. yüzyılda Enfield’da malikâne hayatı",
     "source": "https://fortyhallestate.co.uk/plan-your-visit/getting-here",
     "other": "https://www.artfund.org/explore/museums-and-galleries/forty-hall-museum",
-    "detail": "Londralı tüccar Nicholas Rainton’ın yaptırdığı ev, şehrin dışındaki bir kır malikânesinin nasıl işlediğini gösteriyor.",
-    "id": "forty-hall-museum"
+    "detail": "Londralı tüccar Nicholas Rainton’ın yaptırdığı ev, şehrin dışındaki bir kır malikânesinin nasıl işlediğini gösteriyor.\n\nBüyük salon, tarihî odalar ve çevresindeki park erken modern kır yaşamını anlatır.",
+    "id": "forty-hall-museum",
+    "building": "1629–1632 arasında Sir Nicholas Rainton için yaptırılan Jakoben malikânesidir."
   },
   {
     "name": "Foundling Museum",
@@ -1294,9 +1298,10 @@
     "hours": "R",
     "about": "Belarusça kitaplar ve göçmen toplulukların arşivleri",
     "source": "https://skaryna.org/contact/",
-    "detail": "Sürgündeki Belarus topluluğunun topladığı nadir kitaplar, haritalar ve süreli yayınlar Britanya’daki Belarus tarihini araştırmak için bir araya getirildi.",
+    "detail": "Sürgündeki Belarus topluluğunun topladığı nadir kitaplar, haritalar ve süreli yayınlar Britanya’daki Belarus tarihini araştırmak için bir araya getirildi.\n\nNadir yayınlar ve tarihî haritalar araştırma koleksiyonunun temelini oluşturur; erişim önceden teyit edilmelidir.",
     "addr": "Holden Avenue, N12 8HY",
-    "id": "francis-skaryna-belarusian-library-and-museum"
+    "id": "francis-skaryna-belarusian-library-and-museum",
+    "building": "1971’de açılan uzmanlık kütüphanesi Belarus diasporasının kültürel mirasını korur."
   },
   {
     "name": "Freud Museum",
@@ -1328,8 +1333,9 @@
     "source": "https://www.fulhampalace.org/visit/opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/97359-museum-of-fulham-palace",
     "winter": 20270120,
-    "detail": "Yüzyıllarca Londra piskoposlarının kullandığı yazlık sarayda, farklı dönemlere ait avlular ve botanik çalışmalarıyla tanınan bir bahçe var.",
-    "id": "fulham-palace"
+    "detail": "Yüzyıllarca Londra piskoposlarının kullandığı yazlık sarayda, farklı dönemlere ait avlular ve botanik çalışmalarıyla tanınan bir bahçe var.\n\nTudor salonu, şapel ve duvarlı bahçe farklı dönemleri temsil eder.",
+    "id": "fulham-palace",
+    "building": "Tudor avlusu ve daha sonraki ekleriyle eski piskoposluk konutudur."
   },
   {
     "name": "Fusiliers Museum",
@@ -1340,8 +1346,9 @@
     "hours": "Kule takvimine bağlı",
     "about": "Royal Fusiliers alayının üniformaları ve madalyaları",
     "source": "https://www.fusiliermuseumlondon.org/visit-us",
-    "detail": "Londra Kulesi içindeki müze, birliğin askerî seferlerini askerlerin mektupları, madalyaları ve kişisel eşyalarıyla anlatıyor.",
-    "id": "fusiliers-museum"
+    "detail": "Londra Kulesi içindeki müze, birliğin askerî seferlerini askerlerin mektupları, madalyaları ve kişisel eşyalarıyla anlatıyor.\n\nAlay tarihini madalyalar, portreler ve kişisel belgeler üzerinden incelemek mümkündür.",
+    "id": "fusiliers-museum",
+    "building": "Tower of London içindeki tarihî subay binasında yer alır."
   },
   {
     "name": "Galton Collection",
@@ -1351,9 +1358,10 @@
     "hours": "A",
     "about": "Francis Galton’ın ölçüm araçları ve öjeni araştırmalarının tarihi",
     "source": "https://find.london/museums/galton-collection/",
-    "detail": "Francis Galton’ın ölçüm araçları ve belgeleri, öjeninin üniversite araştırmalarında nasıl kurumsallaştığını eleştirel biçimde incelemek için kullanılıyor.",
+    "detail": "Francis Galton’ın ölçüm araçları ve belgeleri, öjeninin üniversite araştırmalarında nasıl kurumsallaştığını eleştirel biçimde incelemek için kullanılıyor.\n\nÖlçüm cihazları öjeni tarihinin eleştirel incelenmesine hizmet eder; halka açık sürekli teşhir varsayılmamalıdır.",
     "addr": "WC1E 6BT",
-    "id": "galton-collection"
+    "id": "galton-collection",
+    "building": "UCL bünyesindeki bilim tarihi araştırma koleksiyonudur."
   },
   {
     "name": "Garden Museum",
@@ -1380,9 +1388,10 @@
     "about": "David Garrick’in Shakespeare anısına yaptırdığı yapı",
     "source": "https://garrickstemple.org.uk/",
     "other": "https://londonist.com/london/architecture/how-to-visit-garrick-s-temple-to-shakespeare",
-    "detail": "Oyuncu David Garrick, Shakespeare’e duyduğu hayranlığı Thames kıyısındaki bu küçük tapınakla ifade etti. Yapı 1756’da tamamlandı.",
+    "detail": "Oyuncu David Garrick, Shakespeare’e duyduğu hayranlığı Thames kıyısındaki bu küçük tapınakla ifade etti. Yapı 1756’da tamamlandı.\n\nShakespeare anısına oluşturulan mekân ve nehir kıyısındaki konumu önemlidir.",
     "addr": "TW12 2EN",
-    "id": "garrick-s-temple-to-shakespeare"
+    "id": "garrick-s-temple-to-shakespeare",
+    "building": "1756 tarihli klasik üsluptaki küçük tapınak David Garrick’in girişimidir."
   },
   {
     "name": "Gasworks Gallery",
@@ -1393,8 +1402,9 @@
     "hours": "Sergi döneminde çarşamba–pazar 12.00–18.00",
     "about": "Uluslararası sanatçıların atölyeleri ve güncel sanat",
     "source": "https://www.gasworks.org.uk/",
-    "detail": "Uluslararası sanatçıların Londra’da çalıştığı konuk sanatçı programı, açık atölye günlerinde devam eden projeleri görme fırsatı veriyor.",
-    "id": "gasworks-gallery"
+    "detail": "Uluslararası sanatçıların Londra’da çalıştığı konuk sanatçı programı, açık atölye günlerinde devam eden projeleri görme fırsatı veriyor.\n\nGeçici sergiler ve uluslararası sanatçı rezidansları kalıcı koleksiyondan daha önemlidir.",
+    "id": "gasworks-gallery",
+    "building": "1994’te kurulan bağımsız sanat kurumu Vauxhall’da yer alır."
   },
   {
     "name": "Goldsmiths' Centre",
@@ -1406,9 +1416,10 @@
     "source": "https://www.goldsmiths-centre.org/about-us/plan-your-visit/",
     "other": "https://www.ianvisits.co.uk/venues/the-goldsmiths-centre/",
     "winter": 20270101,
-    "detail": "Clerkenwell’deki eski okul binasında kuyumculuk eğitimiyle sergiler bir arada. Tasarım eskizinden bitmiş takıya uzanan süreci izleyebilirsin.",
+    "detail": "Clerkenwell’deki eski okul binasında kuyumculuk eğitimiyle sergiler bir arada. Tasarım eskizinden bitmiş takıya uzanan süreci izleyebilirsin.\n\nKuyumculuk, metal işçiliği ve çağdaş takı tasarımı programın temelidir.",
     "addr": "EC1M 5AD",
-    "id": "goldsmiths-centre"
+    "id": "goldsmiths-centre",
+    "building": "2012’de açılan merkez tarihî okul yapısını çağdaş eğitim alanlarıyla birleştirir."
   },
   {
     "name": "Golden Hinde",
@@ -1422,8 +1433,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/442443-the-golden-hinde",
     "pass": "Girişte %50 indirim",
     "slug": "the-golden-hinde",
-    "detail": "Francis Drake’in dünyayı dolaştığı geminin tam ölçekli yeniden yapımı. Alçak güverteler, mürettebatın ne kadar dar bir alanda yaşadığını gösteriyor.",
-    "id": "golden-hinde"
+    "detail": "Francis Drake’in dünyayı dolaştığı geminin tam ölçekli yeniden yapımı. Alçak güverteler, mürettebatın ne kadar dar bir alanda yaşadığını gösteriyor.\n\nGüverteler ve denizcilik donanımı tarihî gemi yaşamını yorumlar; özgün gemi değildir.",
+    "id": "golden-hinde",
+    "building": "1973’te denize indirilen gemi Drake’in 16. yüzyıl gemisinin yeniden yapımıdır."
   },
   {
     "name": "Gordon Museum of Pathology",
@@ -1434,9 +1446,10 @@
     "about": "Tıp eğitiminde kullanılan patoloji örnekleri",
     "source": "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum/visiting-the-gordon-museum",
     "other": "https://en.wikipedia.org/wiki/Gordon_Museum_of_Pathology",
-    "detail": "Guy’s Hastanesi yerleşkesindeki patoloji örnekleri tıp eğitimi için korunuyor. Erişim mesleki ve akademik koşullara bağlı.",
+    "detail": "Guy’s Hastanesi yerleşkesindeki patoloji örnekleri tıp eğitimi için korunuyor. Erişim mesleki ve akademik koşullara bağlı.\n\nPatoloji örnekleri ve tarihî tıp modelleri eğitim amaçlıdır; genel turistik erişim varsayılmamalıdır.",
     "addr": "SE1 1UL",
-    "id": "gordon-museum-of-pathology"
+    "id": "gordon-museum-of-pathology",
+    "building": "King’s College London bünyesindeki uzmanlık öğretim koleksiyonudur."
   },
   {
     "name": "Grant Museum of Zoology and Comparative Anatomy",
@@ -1446,9 +1459,10 @@
     "hours": "Salı–cumartesi 13.00–17.00",
     "about": "UCL’nin hayvan iskeletleri ve karşılaştırmalı anatomi koleksiyonu",
     "source": "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology",
-    "detail": "Öğretim koleksiyonunda soyu tükenmiş türlerin kalıntıları da bulunuyor. Micrarium bölümünde küçük canlılar arkadan aydınlatılan lamlar üzerinde görülebiliyor.",
+    "detail": "Öğretim koleksiyonunda soyu tükenmiş türlerin kalıntıları da bulunuyor. Micrarium bölümünde küçük canlılar arkadan aydınlatılan lamlar üzerinde görülebiliyor.\n\nQuagga iskeleti ve Tazmanya kaplanı örnekleri nesli tükenmiş türlerin tarihini anlatır.",
     "addr": "WC1E 6DE",
-    "id": "grant-museum-of-zoology-and-comparative-anatomy"
+    "id": "grant-museum-of-zoology-and-comparative-anatomy",
+    "building": "Robert Edmond Grant tarafından 1828’de kurulan UCL öğretim koleksiyonudur."
   },
   {
     "name": "Discover Greenwich",
@@ -1461,8 +1475,9 @@
     "about": "Greenwich’in denizcilik mirası ve kraliyet yapıları",
     "source": "https://www.enjoyroyalgreenwich.org.uk/information/product-catch-all/discover-greenwich-at-the-visitor-centre-p2008041",
     "other": "https://www.museumslondon.org/museum/208/discover-greenwich-visitor-centre",
-    "detail": "Old Royal Naval College’ın ziyaretçi merkezi, Greenwich’in eski kraliyet sarayından denizcilik kurumlarına dönüşümünü kazılarda bulunan nesnelerle anlatıyor.",
-    "id": "discover-greenwich"
+    "detail": "Old Royal Naval College’ın ziyaretçi merkezi, Greenwich’in eski kraliyet sarayından denizcilik kurumlarına dönüşümünü kazılarda bulunan nesnelerle anlatıyor.\n\nArkeolojik buluntular ve mimari modeller Greenwich’in saray ve denizcilik tarihini açıklar.",
+    "id": "discover-greenwich",
+    "building": "Old Royal Naval College kompleksindeki Pepys Building ziyaretçi merkezine ev sahipliği yapar."
   },
   {
     "name": "Guards Museum",
@@ -1474,8 +1489,9 @@
     "about": "Kraliyet muhafızlarının tören kıyafetleri ve askerî tarihi",
     "source": "https://theguardsmuseum.com/your-visit/opening-hours-pricing/?attractionId=2033&month=2232-05-01",
     "other": "https://www.visitlondon.com/things-to-do/place/285549-guards-museum-and-guards-toy-soldier-centre",
-    "detail": "Beş muhafız piyade alayının üniformalarındaki düğme grupları ve başlık süsleri, törenlerde hangi birliği gördüğünü anlamana yardımcı oluyor.",
-    "id": "guards-museum"
+    "detail": "Beş muhafız piyade alayının üniformalarındaki düğme grupları ve başlık süsleri, törenlerde hangi birliği gördüğünü anlamana yardımcı oluyor.\n\nÜniformalar, madalyalar ve tören geleneğine ilişkin nesneler öne çıkar.",
+    "id": "guards-museum",
+    "building": "Wellington Barracks yerleşkesindeki müze muhafız piyade alaylarına ayrılmıştır."
   },
   {
     "name": "Guildhall Art Gallery",
@@ -1487,9 +1503,10 @@
     "source": "https://guildhall-art-gallery.myshopify.com/pages/ticketing",
     "pass": "Sergilerde %50 indirim",
     "slug": "guildhall-art-gallery-and-londons-roman-amphitheatre",
-    "detail": "Galerinin alt katında, 1988’deki kazılarda ortaya çıkarılan Roma amfitiyatrosunun giriş kalıntıları korunuyor.",
+    "detail": "Galerinin alt katında, 1988’deki kazılarda ortaya çıkarılan Roma amfitiyatrosunun giriş kalıntıları korunuyor.\n\nViktorya dönemi resimleri ve Roma amfitiyatrosu kalıntıları iki farklı tarihsel katman sunar.",
     "addr": "EC2V 5AE",
-    "id": "guildhall-art-gallery"
+    "id": "guildhall-art-gallery",
+    "building": "Mevcut galeri binası 1999’da açıldı."
   },
   {
     "name": "Gunnersbury Park Museum",
@@ -1502,8 +1519,9 @@
     "source": "https://www.visitgunnersbury.org/plan-your-visit",
     "pass": "Mağazada %10 indirim",
     "slug": "gunnersbury-park-museum",
-    "detail": "Rothschild ailesinin eski malikânesinde Ealing ve Hounslow’un geçmişi, mutfaklardan yerel ulaşım araçlarına uzanan bir koleksiyonla anlatılıyor.",
-    "id": "gunnersbury-park-museum"
+    "detail": "Rothschild ailesinin eski malikânesinde Ealing ve Hounslow’un geçmişi, mutfaklardan yerel ulaşım araçlarına uzanan bir koleksiyonla anlatılıyor.\n\nTarihî mutfaklar ve yerel tarih koleksiyonları öne çıkar.",
+    "id": "gunnersbury-park-museum",
+    "building": "19. yüzyıl malikânesi Rothschild ailesinin mülkiyetindeydi; müze 1929’da açıldı."
   },
   {
     "name": "Hackney Museum",
@@ -1515,8 +1533,9 @@
     "about": "Hackney’ye göç eden toplulukların yaşam öyküleri",
     "source": "https://hackney-museum.hackney.gov.uk/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/hackney-museum",
-    "detail": "Göçmenlerin beraberlerinde getirdikleri kişisel eşyalar ve kaydedilmiş anılar, Hackney’nin nüfusunun yüzyıllar içinde nasıl değiştiğini gösteriyor.",
-    "id": "hackney-museum"
+    "detail": "Göçmenlerin beraberlerinde getirdikleri kişisel eşyalar ve kaydedilmiş anılar, Hackney’nin nüfusunun yüzyıllar içinde nasıl değiştiğini gösteriyor.\n\nGöç hikâyeleri, yerel sanat ve gündelik yaşam nesneleri koleksiyonun merkezindedir.",
+    "id": "hackney-museum",
+    "building": "Hackney’nin yerel tarih müzesi Technology and Learning Centre içinde yer alır."
   },
   {
     "name": "Hall Place",
@@ -1530,8 +1549,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/155800-hall-place-and-gardens",
     "pass": "Girişte %50 indirim",
     "slug": "hall-place",
-    "detail": "Tudor döneminin taş ve çakmak taşı duvarlarına sonradan kırmızı tuğlalı bir kanat eklenmiş. Bahçedeki hayvan biçimli çitler de evin simgelerinden.",
-    "id": "hall-place"
+    "detail": "Tudor döneminin taş ve çakmak taşı duvarlarına sonradan kırmızı tuğlalı bir kanat eklenmiş. Bahçedeki hayvan biçimli çitler de evin simgelerinden.\n\nBüyük salon, tarihî bahçeler ve mimari bezemeler görülmeye değerdir.",
+    "id": "hall-place",
+    "building": "1537 dolaylarında başlayan Tudor yapısına 17. yüzyılda yeni kanat eklendi."
   },
   {
     "name": "Ham House",
@@ -1543,8 +1563,9 @@
     "about": "Stuart dönemi iç mekânları ve mobilyaları",
     "source": "https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden?origin=search",
     "other": "https://www.visitlondon.com/things-to-do/place/155628-national-trust-ham-house-gardens",
-    "detail": "Thames kıyısındaki ev, 17. yüzyıldan kalan mobilyaları ve dönemin koku anlayışını yansıtan küçük özel odalarıyla tanınıyor.",
-    "id": "ham-house"
+    "detail": "Thames kıyısındaki ev, 17. yüzyıldan kalan mobilyaları ve dönemin koku anlayışını yansıtan küçük özel odalarıyla tanınıyor.\n\nDönem mobilyaları, tekstiller ve tarihî bahçe Stuart dönemi yaşamını yansıtır.",
+    "id": "ham-house",
+    "building": "1610’da inşa edilen konut 17. yüzyılda Lauderdale ailesince genişletildi."
   },
   {
     "name": "Hampton Court Palace",
@@ -1554,9 +1575,10 @@
     "hours": "Gün ve sezona göre değişir",
     "about": "VIII. Henry’nin mutfakları ve Barok kraliyet daireleri",
     "source": "https://www.hrp.org.uk/hampton-court-palace/visit/opening-and-closing-times/",
-    "detail": "VIII. Henry’nin büyük mutfaklarından William ve Mary için tasarlanan barok dairelere geçerken sarayın iki ayrı dönemini görebilirsin.",
+    "detail": "VIII. Henry’nin büyük mutfaklarından William ve Mary için tasarlanan barok dairelere geçerken sarayın iki ayrı dönemini görebilirsin.\n\nTudor mutfakları, Büyük Salon ve barok devlet daireleri başlıca duraklardır.",
     "addr": "KT8 9AU",
-    "id": "hampton-court-palace"
+    "id": "hampton-court-palace",
+    "building": "Kardinal Wolsey’nin 16. yüzyıldaki sarayı daha sonra VIII. Henry’ye geçti."
   },
   {
     "name": "Handel Hendrix House",
@@ -1568,8 +1590,9 @@
     "about": "Besteci Händel ile gitarist Jimi Hendrix’in komşu evleri",
     "source": "https://handelhendrix.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house",
-    "detail": "Handel’in beste yaptığı ev ile Jimi Hendrix’in 1960’larda oturduğu daire yan yana. İki müzisyenin Londra’sını aynı merdivenlerden keşfedebilirsin.",
-    "id": "handel-hendrix-house"
+    "detail": "Handel’in beste yaptığı ev ile Jimi Hendrix’in 1960’larda oturduğu daire yan yana. İki müzisyenin Londra’sını aynı merdivenlerden keşfedebilirsin.\n\nHandel’in bestecilik ortamı ve Hendrix’in yeniden düzenlenen dairesi karşılaştırılabilir.",
+    "id": "handel-hendrix-house",
+    "building": "Brook Street’teki komşu tarihî evler iki müzisyenin yaşamına ayrılmıştır."
   },
   {
     "name": "Headstone Manor & Museum",
@@ -1580,9 +1603,10 @@
     "hours": "B",
     "about": "Headstone Manor’da Orta Çağ’dan günümüze Harrow",
     "source": "https://headstonemanor.org/",
-    "detail": "Hendekle çevrili malikâne ve çevresindeki çiftlik yapıları, Harrow’un tarım arazilerinden banliyöye dönüşümünü anlatıyor.",
+    "detail": "Hendekle çevrili malikâne ve çevresindeki çiftlik yapıları, Harrow’un tarım arazilerinden banliyöye dönüşümünü anlatıyor.\n\nGreat Barn ve yerel arkeoloji koleksiyonları Harrow’un geçmişini anlatır.",
     "addr": "HA2 6PX",
-    "id": "headstone-manor-museum"
+    "id": "headstone-manor-museum",
+    "building": "14. yüzyıl kökenli hendekli malikâne tarihî çiftlik yapılarıyla çevrilidir."
   },
   {
     "name": "Havering Museum",
@@ -1592,9 +1616,10 @@
     "hours": "Çarşamba–cuma 11.00–16.30",
     "about": "Romford’daki eski bira fabrikasında Havering tarihi",
     "source": "https://www.haveringmuseum.org.uk/visit-us/",
-    "detail": "Romford’daki eski bira fabrikasının bir bölümünü kullanan müze, pazar hayatı ve yerel sanayiden hatıralar topluyor.",
+    "detail": "Romford’daki eski bira fabrikasının bir bölümünü kullanan müze, pazar hayatı ve yerel sanayiden hatıralar topluyor.\n\nBira üretimi, yerel ticaret ve mahalle yaşamına ilişkin nesneler öne çıkar.",
     "addr": "RM1 1JU",
-    "id": "havering-museum"
+    "id": "havering-museum",
+    "building": "2010’da eski Romford Brewery kompleksinde açıldı."
   },
   {
     "name": "Hayward Gallery",
@@ -1607,8 +1632,9 @@
     "source": "https://www.southbankcentre.co.uk/venues/hayward-gallery/",
     "pass": "Sergilerde %25 indirim",
     "slug": "hayward-gallery",
-    "detail": "Southbank Centre’ın beton terasları arasında yer alan galerinin piramit biçimli çatı pencereleri üst katlara gün ışığı taşıyor.",
-    "id": "hayward-gallery"
+    "detail": "Southbank Centre’ın beton terasları arasında yer alan galerinin piramit biçimli çatı pencereleri üst katlara gün ışığı taşıyor.\n\nBüyük ölçekli geçici çağdaş sanat sergileri sunar; sabit eser listesi yoktur.",
+    "id": "hayward-gallery",
+    "building": "1968’de açılan Brutalist galeri Southbank Centre’ın parçasıdır."
   },
   {
     "name": "Heath Robinson Museum",
@@ -1620,9 +1646,10 @@
     "source": "https://www.heathrobinsonmuseum.org/plan-your-visit-2/",
     "other": "https://www.visitlondon.com/things-to-do/place/44715892-heath-robinson-museum",
     "jan": true,
-    "detail": "Çizer William Heath Robinson, basit işleri yapmak için akıl almaz derecede karmaşık makineler hayal ediyordu. Çizimlerinde ipleri ve makaraları baştan sona takip edebilirsin.",
+    "detail": "Çizer William Heath Robinson, basit işleri yapmak için akıl almaz derecede karmaşık makineler hayal ediyordu. Çizimlerinde ipleri ve makaraları baştan sona takip edebilirsin.\n\nRobinson’ın mizahi makineleri, kitap illüstrasyonları ve özgün çizimleri öne çıkar.",
     "addr": "HA5 1AE",
-    "id": "heath-robinson-museum"
+    "id": "heath-robinson-museum",
+    "building": "2016’da Pinner Memorial Park’ta açıldı."
   },
   {
     "name": "HMS Belfast",
@@ -1635,9 +1662,10 @@
     "other": "https://www.visitlondon.com/things-to-do/place/282255-hms-belfast",
     "pass": "Girişte %50 indirim",
     "slug": "hms-belfast",
-    "detail": "İkinci Dünya Savaşı’nda görev yapan geminin güverteleri arasında ilerlerken makine dairelerinden mürettebatın uyuduğu alanlara geçiliyor.",
+    "detail": "İkinci Dünya Savaşı’nda görev yapan geminin güverteleri arasında ilerlerken makine dairelerinden mürettebatın uyuduğu alanlara geçiliyor.\n\nMürettebatın yaşam alanları ve geminin denizcilik tarihi ziyaretin odağıdır.",
     "addr": "SE1 2JH",
-    "id": "hms-belfast"
+    "id": "hms-belfast",
+    "building": "1938’de denize indirilen tarihî kruvazör 1971’den beri müze gemisi olarak korunur."
   },
   {
     "name": "Hogarth's House",
@@ -1650,9 +1678,10 @@
     "other": "https://www.visitlondon.com/things-to-do/place/148208-hogarth-s-house",
     "pass": "Mağazada %10 indirim",
     "slug": "hogarths-house",
-    "detail": "William Hogarth’ın kır evi bugün yoğun bir yolun yanında. Bahçedeki yaşlı dut ağacı, çevrenin kırsal olduğu yıllardan kalma.",
+    "detail": "William Hogarth’ın kır evi bugün yoğun bir yolun yanında. Bahçedeki yaşlı dut ağacı, çevrenin kırsal olduğu yıllardan kalma.\n\nSanatçının baskıları ve tarihî bahçe onun toplumsal hiciv dünyasına giriş sağlar.",
     "addr": "W4 2QN",
-    "id": "hogarth-s-house"
+    "id": "hogarth-s-house",
+    "building": "18. yüzyıl başlarına ait Chiswick evi Hogarth tarafından 1749’da satın alındı."
   },
   {
     "name": "Museum of Homelessness",
@@ -1664,8 +1693,9 @@
     "about": "Evsizliği deneyimleyen kişilerin anlattığı nesne hikâyeleri",
     "source": "https://museumofhomelessness.org/faqs",
     "other": "https://www.ianvisits.co.uk/venues/museum-of-homelessness/",
-    "detail": "Evsizlik deneyimi olan kişiler koleksiyonu birlikte oluşturuyor. Ziyaretlerde nesnelerin sahiplerinden alınan anlatılar canlı olarak aktarılıyor.",
-    "id": "museum-of-homelessness"
+    "detail": "Evsizlik deneyimi olan kişiler koleksiyonu birlikte oluşturuyor. Ziyaretlerde nesnelerin sahiplerinden alınan anlatılar canlı olarak aktarılıyor.\n\nKişisel nesneler ve sahiplerinin anlatıları evsizliği yaşayan insanların deneyimlerine odaklanır.",
+    "id": "museum-of-homelessness",
+    "building": "2015’te kurulan topluluk temelli müze Finsbury Park’ta kalıcı bir mekân geliştirdi."
   },
   {
     "name": "Honeywood Museum",
@@ -1678,8 +1708,9 @@
     "source": "https://friendsofhoneywood.co.uk/index.html",
     "other": "https://www.visitlondon.com/things-to-do/place/492099-honeywood-museum",
     "winter": 20270106,
-    "detail": "Carshalton göletlerinin yanındaki ev, Wandle Nehri çevresindeki değirmenlerin ve yerel ailelerin hikâyelerini bir araya getiriyor.",
-    "id": "honeywood-museum"
+    "detail": "Carshalton göletlerinin yanındaki ev, Wandle Nehri çevresindeki değirmenlerin ve yerel ailelerin hikâyelerini bir araya getiriyor.\n\nEdward dönemi iç mekânları ve Wandle vadisinin yerel tarihi öne çıkar.",
+    "id": "honeywood-museum",
+    "building": "Carshalton’daki tarihî konut farklı dönemlerde genişletildi."
   },
   {
     "name": "Honourable Artillery Company Museum",
@@ -1691,8 +1722,9 @@
     "about": "Honourable Artillery Company’nin askerî arşivi",
     "source": "https://hac.org.uk/",
     "other": "https://theundergroundmap.com/index.html/article.html?id=2872&show=all",
-    "detail": "Armoury House’daki koleksiyon, askerî birliğin tören kıyafetleri ve hizmet kayıtları üzerinden Londra ile bağını anlatıyor.",
-    "id": "honourable-artillery-company-museum"
+    "detail": "Armoury House’daki koleksiyon, askerî birliğin tören kıyafetleri ve hizmet kayıtları üzerinden Londra ile bağını anlatıyor.\n\nÜniformalar ve arşiv belgeleri kurumun tarihini anlatır; ziyaret erişimi teyit edilmelidir.",
+    "id": "honourable-artillery-company-museum",
+    "building": "18. yüzyıl Armoury House tarihî askerî kurumun merkezidir."
   },
   {
     "name": "Horniman Museum and Gardens",
@@ -1724,9 +1756,10 @@
     "hours": "S",
     "about": "Stephen Wright’ın buluntu nesnelerle dönüştürdüğü ev",
     "source": "https://www.ianvisits.co.uk/calendar/open-day-at-the-house-of-dreams-353856/",
-    "detail": "Stephen Wright evini mozaikler, buluntu nesneler ve kendi hayatından yazılarla kapladı. Odalar sanatçının kayıplarını ve anılarını anlatıyor.",
+    "detail": "Stephen Wright evini mozaikler, buluntu nesneler ve kendi hayatından yazılarla kapladı. Odalar sanatçının kayıplarını ve anılarını anlatıyor.\n\nMozaikler, buluntu nesneler ve kişisel yazılar sanatçının yaşam anlatısını oluşturur.",
     "addr": "SE22 8RG",
-    "id": "house-of-dreams-museum"
+    "id": "house-of-dreams-museum",
+    "building": "East Dulwich’teki özel konut Stephen Wright’ın uzun süreli sanat projesidir."
   },
   {
     "name": "Quentin Blake Centre for Illustration",
@@ -1742,8 +1775,9 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "quentin-blake-centre-for-illustration",
     "jan": true,
-    "detail": "Eski New River Head su tesisleri illüstrasyon sanatına ayrıldı. Merkez, Quentin Blake’in çalışmalarının yanı sıra farklı çizerlere de yer veriyor.",
-    "id": "quentin-blake-centre-for-illustration"
+    "detail": "Eski New River Head su tesisleri illüstrasyon sanatına ayrıldı. Merkez, Quentin Blake’in çalışmalarının yanı sıra farklı çizerlere de yer veriyor.\n\nİllüstrasyon sergileri ve eğitim programları merkezin odağıdır; güncel açılış durumu teyit edilmelidir.",
+    "id": "quentin-blake-centre-for-illustration",
+    "building": "New River Head’in tarihî su tesisleri illüstrasyon merkezine dönüştürülmek üzere seçildi."
   },
   {
     "name": "Household Cavalry Museum",
@@ -1755,8 +1789,9 @@
     "about": "Atlı muhafızların çalışan ahırları ve tören gelenekleri",
     "source": "https://householdcavalrymuseum.co.uk/tickets/",
     "other": "https://www.visitlondon.com/things-to-do/place/935901-the-household-cavalry-museum",
-    "detail": "Horse Guards binasında bir cam bölmenin ardından görevdeki süvari birliğinin gerçek ahırlarını görebilirsin.",
-    "id": "household-cavalry-museum"
+    "detail": "Horse Guards binasında bir cam bölmenin ardından görevdeki süvari birliğinin gerçek ahırlarını görebilirsin.\n\nTören üniformaları, at donanımı ve görevdeki birliğin gündelik yaşamı öne çıkar.",
+    "id": "household-cavalry-museum",
+    "building": "18. yüzyıl Horse Guards binasındaki tarihî ahırlarda yer alır."
   },
   {
     "name": "Hunterian Museum",
@@ -1768,8 +1803,9 @@
     "about": "John Hunter’ın cerrahi ve anatomi koleksiyonu",
     "source": "https://hunterianmuseum.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/45782071-hunterian-museum-the-royal-college-of-surgeons-of-england",
-    "detail": "John Hunter’ın anatomi koleksiyonu, cerrahi uygulamaların geçmişini ve insan kalıntılarının nasıl toplandığına ilişkin etik soruları gündeme getiriyor.",
-    "id": "hunterian-museum"
+    "detail": "John Hunter’ın anatomi koleksiyonu, cerrahi uygulamaların geçmişini ve insan kalıntılarının nasıl toplandığına ilişkin etik soruları gündeme getiriyor.\n\nAnatomi örnekleri ve cerrahi aletler tıp tarihi ile koleksiyon etiğini birlikte düşündürür.",
+    "id": "hunterian-museum",
+    "building": "Royal College of Surgeons bünyesindeki koleksiyon John Hunter’ın 18. yüzyıl çalışmalarına dayanır."
   },
   {
     "name": "ICANDO",
@@ -1779,9 +1815,10 @@
     "hours": "Grup etkinlikleri ve konaklama için ön rezervasyon",
     "about": "Girlguiding etkinlik ve konaklama merkezi",
     "source": "https://icando.org.uk/",
-    "detail": "Girlguiding’in Buckingham Palace Road’daki bu alanı grup etkinlikleri için kullanıldı. Bireysel müze ziyareti ile izcilik programlarının koşulları farklı.",
+    "detail": "Girlguiding’in Buckingham Palace Road’daki bu alanı grup etkinlikleri için kullanıldı. Bireysel müze ziyareti ile izcilik programlarının koşulları farklı.\n\nGrup eğitimleri ve izcilik etkinlikleri ile klasik müze ziyareti birbirinden ayrılmalıdır.",
     "addr": "17–19 Buckingham Palace Road, SW1W 0PT",
-    "id": "icando"
+    "id": "icando",
+    "building": "Girlguiding’in Londra merkezindeki etkinlik alanı olarak kullanılmıştır."
   },
   {
     "name": "Imperial War Museum London",
@@ -1811,8 +1848,9 @@
     "hours": "R",
     "about": "Londra’nın gönüllü süvari birlikleri",
     "source": "https://www.museumslondon.org/museum/68/inns-of-court-and-city-yeomanry-museum",
-    "detail": "Birliğin geçmişinde hukuk öğrencileri ve avukatların oluşturduğu gönüllü birlikler var. Arşiv, bu kişilerin askerî hizmetlerini belgeliyor.",
-    "id": "inns-of-court-city-yeomanry-museum"
+    "detail": "Birliğin geçmişinde hukuk öğrencileri ve avukatların oluşturduğu gönüllü birlikler var. Arşiv, bu kişilerin askerî hizmetlerini belgeliyor.\n\nÜniformalar ve hizmet belgeleri kurumsal geçmişi anlatır; erişim koşulları teyit edilmelidir.",
+    "id": "inns-of-court-city-yeomanry-museum",
+    "building": "Hukuk çevreleriyle ilişkili tarihî gönüllü askerî birliklerin koleksiyonudur."
   },
   {
     "name": "Institute of Archaeology Collections",
@@ -1822,9 +1860,10 @@
     "hours": "A",
     "about": "UCL’nin arkeoloji eğitim koleksiyonları",
     "source": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
-    "detail": "UCL’in araştırma koleksiyonları kazılardan gelen malzemelerle öğrencilerin taş, seramik ve metal nesneleri tanımlama çalışmalarını destekliyor.",
+    "detail": "UCL’in araştırma koleksiyonları kazılardan gelen malzemelerle öğrencilerin taş, seramik ve metal nesneleri tanımlama çalışmalarını destekliyor.\n\nArkeolojik öğretim koleksiyonları farklı bölgelerden seramik ve taş nesneleri içerir; araştırma erişimi ayrı düzenlenir.",
     "addr": "WC1H 0PY",
-    "id": "institute-of-archaeology-collections"
+    "id": "institute-of-archaeology-collections",
+    "building": "UCL Institute of Archaeology 1937’de kuruldu."
   },
   {
     "name": "Institute of Contemporary Arts",
@@ -1837,8 +1876,9 @@
     "source": "https://www.ica.art/visit-contact",
     "other": "https://www.ianvisits.co.uk/venues/institute-of-contemporary-arts/",
     "winter": 20270101,
-    "detail": "The Mall’daki merkezde sergiler, bağımsız film gösterimleri ve tartışmalar aynı programda buluşuyor. Sinema biletleri sergilerden ayrı düzenleniyor.",
-    "id": "institute-of-contemporary-arts"
+    "detail": "The Mall’daki merkezde sergiler, bağımsız film gösterimleri ve tartışmalar aynı programda buluşuyor. Sinema biletleri sergilerden ayrı düzenleniyor.\n\nÇağdaş sanat, deneysel film ve kamusal tartışma programları sunar.",
+    "id": "institute-of-contemporary-arts",
+    "building": "1947’de kurulan ICA 1968’de The Mall’daki mekânına taşındı."
   },
   {
     "name": "Islington Museum",
@@ -1851,8 +1891,9 @@
     "source": "https://www.islington.gov.uk/libraries-arts-and-heritage/heritage/islington-museum/visiting-us",
     "other": "https://www.ianvisits.co.uk/venues/Islington-Museum/",
     "winter": 20270104,
-    "detail": "Finsbury Kütüphanesi’nin altındaki koleksiyon, Islington’daki konut mücadelelerini, göçü ve yerel siyasi hareketleri anlatıyor.",
-    "id": "islington-museum"
+    "detail": "Finsbury Kütüphanesi’nin altındaki koleksiyon, Islington’daki konut mücadelelerini, göçü ve yerel siyasi hareketleri anlatıyor.\n\nYerel toplumsal hareketler, göç ve gündelik yaşam koleksiyonun önemli konularıdır.",
+    "id": "islington-museum",
+    "building": "2008’de Finsbury Library bünyesinde açıldı."
   },
   {
     "name": "Jack the Ripper Museum",
@@ -1864,8 +1905,9 @@
     "about": "1888 Whitechapel cinayetlerinin canlandırmaları",
     "source": "https://www.jacktherippermuseum.com/",
     "other": "https://www.visitlondon.com/things-to-do/place/49272656-jack-the-ripper-museum",
-    "detail": "Odalar 1888 Whitechapel cinayetlerinin geçtiği dönemi canlandırıyor. Sahne düzenlemeleriyle tarihî belgeleri ayırarak gezmek yararlı.",
-    "id": "jack-the-ripper-museum"
+    "detail": "Odalar 1888 Whitechapel cinayetlerinin geçtiği dönemi canlandırıyor. Sahne düzenlemeleriyle tarihî belgeleri ayırarak gezmek yararlı.\n\nCanlandırmalar ile belgelerin ayrımı ve mağdurların tarihsel bağlamı önemlidir.",
+    "id": "jack-the-ripper-museum",
+    "building": "Whitechapel yakınındaki tarihî sıra evinde 2015’te açıldı."
   },
   {
     "name": "Jewel Tower",
@@ -1878,8 +1920,9 @@
     "source": "https://www.english-heritage.org.uk/visit/places/jewel-tower/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/281309-english-heritage-jewel-tower",
     "jan": true,
-    "detail": "III. Edward’ın değerli eşyalarını saklamak için yaptırdığı kule, eski Westminster Sarayı’ndan ayakta kalan az sayıdaki yapıdan biri.",
-    "id": "jewel-tower"
+    "detail": "III. Edward’ın değerli eşyalarını saklamak için yaptırdığı kule, eski Westminster Sarayı’ndan ayakta kalan az sayıdaki yapıdan biri.\n\nOrta Çağ taş mimarisi ve Westminster’ın tarihine ilişkin sergiler öne çıkar.",
+    "id": "jewel-tower",
+    "building": "1365 dolaylarında III. Edward’ın hazinesi için inşa edildi."
   },
   {
     "name": "Jewish Museum London",
@@ -1890,9 +1933,10 @@
     "about": "Britanya’daki Yahudi topluluklarının tarihi",
     "source": "https://jewishmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/427257-jewish-museum-london",
-    "detail": "Camden’daki bina kapandıktan sonra koleksiyonun bir bölümü ortak sergiler ve eğitim programlarıyla farklı mekânlarda izleyiciyle buluşuyor.",
+    "detail": "Camden’daki bina kapandıktan sonra koleksiyonun bir bölümü ortak sergiler ve eğitim programlarıyla farklı mekânlarda izleyiciyle buluşuyor.\n\nYahudi gündelik yaşamı, dinî nesneler ve göç tarihi koleksiyonun temelidir; güncel sergi mekânları ayrıca teyit edilmelidir.",
     "addr": "Eski adres · Raymond Burton House, NW1 7NB",
-    "id": "jewish-museum-london"
+    "id": "jewish-museum-london",
+    "building": "1932’de kurulan kurumun Camden’daki eski müze binası 2023’te kapandı."
   },
   {
     "name": "Keats House",
@@ -1903,9 +1947,10 @@
     "about": "Şair John Keats’in Hampstead yılları",
     "source": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/keats-house/visit-keats-house",
     "other": "https://www.visitlondon.com/things-to-do/place/130927-keats-house",
-    "detail": "John Keats bu evde yaşarken komşusu Fanny Brawne ile tanıştı. Mektuplar ve el yazmaları, şiirlerinin arkasındaki kişisel dünyayı gösteriyor.",
+    "detail": "John Keats bu evde yaşarken komşusu Fanny Brawne ile tanıştı. Mektuplar ve el yazmaları, şiirlerinin arkasındaki kişisel dünyayı gösteriyor.\n\nEl yazmaları, mektuplar ve dönem odaları şairin yaşamını anlatır.",
     "addr": "NW3 2RR",
-    "id": "keats-house"
+    "id": "keats-house",
+    "building": "1810’larda inşa edilen Wentworth Place, Keats’in 1818–1820 arasında yaşadığı evdir."
   },
   {
     "name": "Kelmscott House Museum",
@@ -1917,8 +1962,9 @@
     "about": "William Morris’in tasarımları ve sosyalist hareketle ilişkisi",
     "source": "https://williammorrissociety.org/our-museum/",
     "other": "https://www.museumslondon.org/museum/122/william-morris-society-kelmscott-house-museum",
-    "detail": "William Morris’in Hammersmith’te yaşadığı evin eski araba garajı ve bodrumu bugün derneğin sergi alanları. Evin geri kalanı özel konut.",
-    "id": "kelmscott-house-museum"
+    "detail": "William Morris’in Hammersmith’te yaşadığı evin eski araba garajı ve bodrumu bugün derneğin sergi alanları. Evin geri kalanı özel konut.\n\nWilliam Morris Society’nin sergileri tasarım, baskı ve Arts and Crafts hareketine odaklanır.",
+    "id": "kelmscott-house-museum",
+    "building": "William Morris 1878’den itibaren Thames kıyısındaki bu evde yaşadı."
   },
   {
     "name": "Kennel Club Dog Art Gallery",
@@ -1928,9 +1974,10 @@
     "hours": "Hafta içi randevuyla",
     "about": "Köpek tasvirli resimler ve heykeller",
     "source": "https://www.royalkennelclub.com/memberships/our-club-and-venues/gallery/",
-    "detail": "Köpek portreleri ve spor resimleri, farklı ırkların görünüşü kadar insanlar ile hayvanlar arasındaki ilişkinin nasıl resmedildiğini de gösteriyor.",
+    "detail": "Köpek portreleri ve spor resimleri, farklı ırkların görünüşü kadar insanlar ile hayvanlar arasındaki ilişkinin nasıl resmedildiğini de gösteriyor.\n\nKöpek portreleri ve tarihî baskılar hayvanların sanat tarihindeki temsilini gösterir.",
     "addr": "W1J 8AB",
-    "id": "kennel-club-dog-art-gallery"
+    "id": "kennel-club-dog-art-gallery",
+    "building": "Kennel Club bünyesindeki uzmanlık sanat koleksiyonudur."
   },
   {
     "name": "Kensington Palace",
@@ -1943,9 +1990,10 @@
     "other": "https://www.visitlondon.com/things-to-do/place/428001-kensington-palace",
     "pass": "Girişte %50 indirim",
     "slug": "kensington-palace",
-    "detail": "Kraliçe Victoria’nın çocukluk odaları ile devlet daireleri, saraydaki aile hayatı ve resmî kabuller için ayrılmış alanları karşılaştırma fırsatı sunuyor.",
+    "detail": "Kraliçe Victoria’nın çocukluk odaları ile devlet daireleri, saraydaki aile hayatı ve resmî kabuller için ayrılmış alanları karşılaştırma fırsatı sunuyor.\n\nKraliyet devlet daireleri ve Victoria’nın çocukluk mekânları farklı saray yaşamlarını anlatır.",
     "addr": "W8 4PX",
-    "id": "kensington-palace"
+    "id": "kensington-palace",
+    "building": "17. yüzyıldaki Nottingham House, William ve Mary döneminde kraliyet sarayına dönüştürüldü."
   },
   {
     "name": "Kenwood House",
@@ -1957,8 +2005,9 @@
     "about": "Robert Adam’ın kütüphanesi ve Avrupa resmi",
     "source": "https://www.english-heritage.org.uk/visit/places/kenwood/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/425658-kenwood-house",
-    "detail": "Robert Adam’ın mavi ve pembe tonlarındaki kütüphanesi ile Rembrandt’ın otoportresi, Hampstead Heath kıyısındaki evin öne çıkan parçaları.",
-    "id": "kenwood-house"
+    "detail": "Robert Adam’ın mavi ve pembe tonlarındaki kütüphanesi ile Rembrandt’ın otoportresi, Hampstead Heath kıyısındaki evin öne çıkan parçaları.\n\nRembrandt’ın otoportresi ve Vermeer’in gitar çalan kadın tablosu koleksiyonun tanınmış eserleridir.",
+    "id": "kenwood-house",
+    "building": "18. yüzyılda Robert Adam tarafından yeniden düzenlenen malikânedir."
   },
   {
     "name": "Kew Gardens",
@@ -1968,9 +2017,10 @@
     "hours": "Mevsime ve bilet türüne göre değişir",
     "about": "Kraliyet botanik koleksiyonları ve cam seralar",
     "source": "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets?src=BuyTicketsTwo",
-    "detail": "Palm House nemli tropik iklimi, Temperate House ise daha serin bölgelerin bitki örtüsünü yansıtıyor. İki serayı peş peşe gezmek farkı belirginleştiriyor.",
+    "detail": "Palm House nemli tropik iklimi, Temperate House ise daha serin bölgelerin bitki örtüsünü yansıtıyor. İki serayı peş peşe gezmek farkı belirginleştiriyor.\n\nPalm House, Temperate House ve botanik koleksiyonları bitki çeşitliliği ile sera mimarisini gösterir.",
     "addr": "TW9 3AB",
-    "id": "kew-gardens"
+    "id": "kew-gardens",
+    "building": "1759’a uzanan botanik bahçeleri tarihî kraliyet arazilerinden gelişti."
   },
   {
     "name": "Kew Palace",
