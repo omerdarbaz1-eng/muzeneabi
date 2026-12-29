@@ -148,19 +148,22 @@
     "area": "City of London",
     "district": "City of London",
     "price": "0",
-    "hours": "Pazartesi–cuma 10.00–17.00 (son giriş 16.30); her ayın üçüncü perşembesi 20.00’ye kadar. Hafta sonu ve resmî tatiller kapalı.",
+    "hours": "Pazartesi–cuma 10.00–17.00 (son giriş 16.30); her ayın üçüncü perşembesi 20.00’ye kadar. Hafta sonu ve resmî tatillerde kapalı. 21 Aralık 2026–15 Ocak 2027 kapalı.",
     "about": "İngiltere Merkez Bankası’nın banknotları ve altın rezervlerinin tarihi",
     "source": "https://www.bankofengland.co.uk/museum/plan-your-visit",
-    "detail": "Stock Office, bankanın yaklaşık iki yüzyıl önceki iç mekânını canlandırır. Rotunda’da gerçek altın külçesini kaldırmayı deneyebilir, Banknote Gallery’de banknot tasarımlarını ve güvenlik özelliklerini inceleyebilirsin. Modern Economy salonu merkez bankasının ekonomideki rolünü anlatır.",
+    "detail": "Stock Office, bankanın iki yüzyıl önceki çalışma ortamını canlandırır. Banknot galerisinde paranın tasarımı ve sahteciliğe karşı güvenlik özellikleri anlatılır.\n\nRotunda’da gerçek bir altın külçesini kaldırmayı deneyebilirsin. Modern Economy salonu merkez bankasının fiyat istikrarı ve finans sistemi üzerindeki rolünü açıklar.",
     "addr": "Bartholomew Lane, EC2R 8AH",
     "winter": 20270115,
     "id": "bank-of-england-museum",
-    "access": "Ücretsiz, rezervasyon gerekmiyor. 15 kişiden büyük gruplar önceden haber vermeli.",
+    "access": "Ücretsiz, bireysel ziyaret için rezervasyon gerekmez. Ortalama ziyaret bir saat.",
     "researchSources": [
-      "https://www.bankofengland.co.uk/museum/plan-your-visit",
-      "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum"
+      "https://www.bankofengland.co.uk/museum",
+      "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum",
+      "https://www.bankofengland.co.uk/gold"
     ],
-    "researchChecked": "2026-12-29"
+    "researchChecked": "2026-12-29",
+    "building": "Threadneedle Street’teki banka binasının mimari gelişimi müzenin tarih bölümünde ve Building the Bank sergisinde anlatılır.",
+    "verifiedDate": "2026-12-29"
   },
   {
     "name": "Bankside Gallery",
@@ -737,22 +740,23 @@
     "name": "Churchill War Rooms",
     "area": "Whitehall",
     "district": "Westminster",
-    "price": "Yetişkin £34 · 5–15 yaş £17 · 4 yaş ve altı ücretsiz",
+    "price": "Yetişkin £34; 5–15 yaş £17; 0–4 yaş ücretsiz (31 Mart 2027’ye kadar).",
     "hours": "Cuma ve cumartesi 09.00, diğer günler 09.30 açılış",
     "about": "Churchill’in savaş kabinesi ve yeraltı odaları",
     "source": "https://tickets.iwm.org.uk/event-tickets/72926?branches.branchID=2995&catID=68418",
     "other": "https://www.visitlondon.com/things-to-do/place/439238-churchill-war-rooms",
-    "pass": "Yetişkin £17, çocuk £8,50",
+    "pass": "National Art Pass: yetişkin £17, çocuk £8.50.",
     "slug": "churchill-war-rooms-imperial-war-museums",
-    "detail": "Harita Odası, 1945’teki çalışma ortamını korur. Kabine Odası, Churchill’in yatak odası ve ABD başkanıyla gizli görüşmeler için kullanılan telefon odası ziyaretin önemli duraklarıdır.",
+    "detail": "İkinci Dünya Savaşı sırasında Britanya hükûmetinin yeraltındaki çalışma merkezi olarak kullanılan odalar, savaş dönemindeki gündelik yaşamı ve karar alma süreçlerini anlatır.\n\nHarita Odası 1945’te bırakıldığı düzeni korur. Kabine Odası, Churchill’in yatak odası ve yaşamını anlatan Churchill Museum ziyaretin diğer önemli duraklarıdır.",
     "addr": "Clive Steps, King Charles Street, SW1A 2AQ",
     "id": "churchill-war-rooms",
-    "building": "Westminster’daki devlet dairelerinin bodrumu 1938’de savaş yönetimi için hazırlandı. Imperial War Museums 1984’te mekânı halka açtı; Churchill Müzesi 2005’te eklendi.",
+    "building": "1938’de hükûmetin acil durum merkezi için parlamento yakınındaki New Public Offices binasının bodrumu seçildi.",
     "researchSources": [
       "https://www.iwm.org.uk/file-download/download/public/2704",
       "https://tickets.iwm.org.uk/event-tickets/72926?branches.branchID=2995&catID=68418"
     ],
-    "researchChecked": "2026-12-29"
+    "researchChecked": "2026-12-29",
+    "verifiedDate": "2026-12-29"
   },
   {
     "name": "City of London Police Museum",
@@ -3295,7 +3299,7 @@
     "district": "Camden",
     "addr": "13 Lincoln’s Inn Fields, WC2A 3BP",
     "price": "0",
-    "hours": "C",
+    "hours": "Çarşamba–pazar 10.00–17.00 (son giriş genellikle 16.30). Pazartesi ve salı kapalı. 4–12 Ocak 2027 bakım nedeniyle kapalı.",
     "about": "Mimar Soane’un ışıklıklarla birbirine bağladığı odalar ve antikalar",
     "source": "https://www.soane.org/your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/282088-sir-john-soane-s-museum",
@@ -3305,8 +3309,22 @@
       20270117,
       "https://www.soane.org/whats-on"
     ],
-    "detail": "Soane yan yana üç evi birleştirerek kendi koleksiyonuna göre düzenledi. Resim odasındaki hareketli paneller, tek bir duvarın arkasına başka tablolar saklıyor.",
-    "id": "sir-john-soane-s-museum"
+    "detail": "Mimar John Soane’un evi, antik heykelleri, mimari maketleri ve resimleri alışılmadık bir mekânsal düzen içinde birleştirir. 1833 tarihli özel parlamento yasası koleksiyonun korunmasını sağladı.\n\nResim Odası’nın hareketli panelleri Hogarth ve diğer sanatçıların eserlerine yer açar. Bodrumdaki I. Seti lahdi, üzerindeki hiyerogliflerle koleksiyonun en önemli parçalarındandır.",
+    "id": "sir-john-soane-s-museum",
+    "story": [
+      "I. Seti’nin lahdi",
+      "Mısır firavununun kaymaktaşından yapılmış lahdi.",
+      "1817’de Belzoni tarafından yeniden keşfedildi; Henry Salt’a verilen izin kapsamında Mısır’dan çıkarıldı, 1821’de Londra’da sergilendi ve 1824’te Soane’a satıldı.",
+      "https://collections.soane.org/object-m470"
+    ],
+    "access": "Ücretsiz, rezervasyonsuz giriş; Holborn metrosundan yaklaşık beş dakika yürüyüş.",
+    "researchSources": [
+      "https://www.soane.org/your-visit",
+      "https://www.soane.org/about/our-history",
+      "https://www.soane.org/picture-room",
+      "https://collections.soane.org/object-m470"
+    ],
+    "verifiedDate": "2026-12-29"
   },
   {
     "name": "Somerset House",
