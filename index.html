@@ -1,6 +1,30 @@
-<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#782e40"><link rel="manifest" href="manifest.json"><title>Müze ne abi?</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#292521;font:16px/1.6 system-ui}main{max-width:720px;margin:auto;padding:24px}h1{font: bold 48px Georgia;letter-spacing:-2px;margin:24px 0 0}h2,h3{line-height:1.25}button,a{color:#782e40}button,input{font:inherit;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white}button{cursor:pointer;font-weight:bold}form{display:flex;gap:8px;margin:24px 0}input{min-width:0;flex:1}article{background:white;padding:20px;border-radius:18px;margin:16px 0}img{width:100%;max-height:380px;object-fit:contain;border-radius:12px}a{overflow-wrap:anywhere}small{color:#655d55}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions>a{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:bold;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white;text-decoration:none;min-height:50px}.actions>a:hover,.actions>button:hover{background:#f7f3eb}.actions>a:focus-visible,.actions>button:focus-visible{outline:2px solid #782e40;outline-offset:2px}summary{cursor:pointer}select,#filter{font:inherit;background:white;padding:12px;border:1px solid #cbbfb3;border-radius:12px;width:100%;margin:4px 0}.row{display:block;width:100%;text-align:left;margin:8px 0}.row small{display:block;font-weight:400}.checks label{display:block;margin:12px 0}.today{color:#782e40;font-weight:700}article{overflow-wrap:anywhere}#photo img{margin-top:16px}#works{margin-top:12px}#london{color:white;background:#782e40}button:hover{background:#fcf6f1}@media(max-width:490px){main{padding:16px}h1{font-size:42px}.actions>a{flex:1;padding:9px;font-size:14px}article{padding:16px}}</style><main><header><h1>müze ne abi?</h1><p>Gitmeden önce, neye bakacağını bil.</p><small>Londra kataloğu · Sürüm 8 · 29 Aralık 2026</small></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><button id="london">Londra müzeleri</button><div id="out" aria-live="polite"></div></main><script src="london-1.js"></script><script src="london-2.js"></script><script>
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#782e40"><link rel="manifest" href="manifest.json"><title>Müze ne abi?</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#292521;font:16px/1.6 system-ui}main{max-width:720px;margin:auto;padding:24px}h1{font: bold 48px Georgia;letter-spacing:-2px;margin:24px 0 0}h2,h3{line-height:1.25}button,a{color:#782e40}button,input{font:inherit;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white}button{cursor:pointer;font-weight:bold}form{display:flex;gap:8px;margin:24px 0}input{min-width:0;flex:1}article{background:white;padding:20px;border-radius:18px;margin:16px 0}img{width:100%;max-height:380px;object-fit:contain;border-radius:12px}a{overflow-wrap:anywhere}small{color:#655d55}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions>a{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:bold;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white;text-decoration:none;min-height:50px}.actions>a:hover,.actions>button:hover{background:#f7f3eb}.actions>a:focus-visible,.actions>button:focus-visible{outline:2px solid #782e40;outline-offset:2px}summary{cursor:pointer}select,#filter{font:inherit;background:white;padding:12px;border:1px solid #cbbfb3;border-radius:12px;width:100%;margin:4px 0}.row{display:block;width:100%;text-align:left;margin:8px 0}.row small{display:block;font-weight:400}.checks label{display:block;margin:12px 0}.today{color:#782e40;font-weight:700}article{overflow-wrap:anywhere}#photo img{margin-top:16px}#works{margin-top:12px}#london{color:white;background:#782e40}button:hover{background:#fcf6f1}@media(max-width:490px){main{padding:16px}h1{font-size:42px}.actions>a{flex:1;padding:9px;font-size:14px}article{padding:16px}}article>h3:first-child{margin:0 0 16px}
+figure{margin:0;min-width:0}figure img{display:block;background:#f5f1eb;height:210px;border-radius:9px}
+figcaption{text-align:center;font:italic 15px/1.4 Georgia,serif;margin:7px 0 0}
+figcaption a{color:#60564c;text-decoration:none}figcaption a:hover{text-decoration:underline}
+.feature{display:grid;grid-template-columns:42% 1fr;gap:20px;align-items:center}
+.feature p,.opinions p{margin:0 0 6px}.feature details{margin-top:14px;font-size:14px}
+.feature summary{font-weight:600;color:#782e40;margin-bottom:8px}
+#works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+#works:empty{display:none}#works:not(:empty)[data-main="1"]{border-top:1px solid #eee5dc;margin-top:20px;padding-top:18px}
+.opinions div+div{border-top:1px solid #eee5dc;padding-top:14px;margin-top:14px}
+.opinions small{font-size:12px;color:#795748}
+@media(max-width:540px){.feature{display:block}.feature figure{margin-bottom:18px}#works img{height:150px}figcaption{font-size:14px}}
+#home{color:inherit;text-decoration:none}#home:focus-visible{outline:2px solid #782e40}#search button{background:#782e40;color:white;padding-inline:22px}
+#bio p,.visit p{margin:8px 0}#building h3{font-size:16px;margin:18px 0 6px}
+.access{background:#f7f3eb;border-radius:10px;padding:12px;font-size:15px}
+.references{font-size:14px;margin-top:12px}
+</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><div id="out" aria-live="polite"></div></main><script src="london-1.js"></script><script src="london-2.js"></script><script src="information.js"></script><script src="gallery.js"></script><script>
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
+$('home').onclick=e=>{
+ e.preventDefault()
+ ++seq
+ $('q').value=''
+ out.replaceChildren()
+ window.scrollTo(0,0)
+ $('q').focus({preventScroll:true})
+};
 $('search').onsubmit=async e=>{e.preventDefault();const token=++seq,raw=$('q').value.trim(),q=norm(raw);if(!q)return;out.textContent='Müzeler aranıyor…';try{const requests=['tr','en'].flatMap(lang=>[api(lang,{action:'query',titles:raw,redirects:1,prop:'description|pageimages|pageprops',pithumbsize:160}),api(lang,{action:'query',generator:'search',gsrsearch:raw+' '+(lang==='tr'?'müze':'museum'),gsrlimit:15,prop:'description|pageimages|pageprops',pithumbsize:160})].map(p=>p.then(d=>Object.values(d.query?.pages||{}).map(x=>({...x,lang}))).catch(()=>[])));const all=(await Promise.all(requests)).flat();if(token!==seq)return;const candidates=all.filter(p=>p.pageid&&!Object.prototype.hasOwnProperty.call(p.pageprops||{},'disambiguation')&&/^Q\d+$/.test(p.pageprops?.wikibase_item||''));const ids=[...new Set(candidates.map(p=>p.pageprops.wikibase_item))];let verified=new Set();if(ids.length){const rows=await sparql('SELECT DISTINCT ?museum WHERE { VALUES ?museum { '+ids.map(id=>'wd:'+id).join(' ')+' } ?museum wdt:P31/wdt:P279* wd:Q33506. }');verified=new Set(rows.map(r=>r.museum.value.split('/').pop()))}if(token!==seq)return;const seen=new Set();const results=candidates.filter(p=>verified.has(p.pageprops.wikibase_item)).map(p=>{const n=norm(p.title),d=norm(p.description||'');return {...p,score:(n===q?200:n===q+' museum'||n===q+' muzesi'?190:n.startsWith(q+' ')?150:n.includes(q)?100:d.includes(q)?60:0)+(p.lang==='tr'?3:0)}}).filter(p=>p.score>3).sort((a,b)=>b.score-a.score).filter(p=>{const key=p.pageprops.wikibase_item;if(seen.has(key))return false;seen.add(key);return true}).slice(0,8);if(results.length&&results[0].score>=190){show(results[0]);return}out.innerHTML='<h2>Müze sonuçları</h2>';if(!results.length){out.textContent='Eşleşen müze bulunamadı. Müzenin tam adını veya İngilizce adını deneyin.';return}results.forEach(p=>{const b=document.createElement('button');b.style.cssText='display:block;width:100%;text-align:left;margin:8px 0';b.textContent=p.title+' · '+(p.description||p.lang.toUpperCase());b.onclick=()=>show(p);out.append(b)})}catch{if(token===seq)out.textContent='Kaynaklara ulaşılamadı. Tekrar deneyin.'}};
 
 async function show(p){
@@ -12,7 +36,7 @@ async function show(p){
  const d=await api(p.lang,{action:'query',pageids:p.pageid,prop:'extracts|pageimages|pageprops|info',exintro:1,explaintext:1,pithumbsize:800,inprop:'url'})
  if(token!==seq)return
  const m=Object.values(d.query.pages)[0],title=m.title
- out.innerHTML='<article><h2>'+esc(title)+'</h2><div class="actions">'+link('https://www.google.com/maps/search/?api=1&query='+enc(title),'Haritada aç')+link('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(title+' ziyareti')+'&location='+enc(title),'Takvime ekle')+'</div><p>'+esc(m.extract)+'</p>'+link(m.fullurl,'Vikipedi')+(m.thumbnail?'<img src="'+esc(m.thumbnail.source)+'" alt="">':'')+'<div id="building"></div></article><article id="works">Eserler aranıyor…</article><article>'+link('https://eksisozluk.com/?q='+enc(title),'Ekşi Sözlük')+' · '+link('https://www.reddit.com/search/?q='+enc(title),'Reddit')+'</article>'
+ out.innerHTML='<article><h2>'+esc(title)+'</h2><div class="actions">'+link('https://www.google.com/maps/search/?api=1&query='+enc(title),'Haritada aç')+link('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(title+' ziyareti')+'&location='+enc(title),'Takvime ekle')+'</div><p>'+esc(m.extract)+'</p>'+link(m.fullurl,'Vikipedi')+(m.thumbnail?'<img src="'+esc(m.thumbnail.source)+'" alt="">':'')+'<div id="building"></div></article>' +gallery()
  const id=m.pageprops.wikibase_item
  loadFacts(id,token);loadWorks(id,token)
  }catch{if(token===seq)out.textContent='Bilgiler yüklenemedi.'}
@@ -33,13 +57,12 @@ async function loadFacts(id,t){
  if(info.length)$('building').insertAdjacentHTML('beforeend','<p>'+info.join('<br>')+'</p>'+link('https://www.wikidata.org/wiki/'+id,'Wikidata'))
  }catch{}
 }
-async function loadWorks(id,t){try{const rows=await sparql('SELECT DISTINCT ?item ?itemLabel ?itemDescription ?image ?originLabel WHERE { ?item wdt:P195 wd:'+id+'; wdt:P18 ?image. OPTIONAL {?item wdt:P495 ?origin} SERVICE wikibase:label {bd:serviceParam wikibase:language "tr,en".} } LIMIT 12');if(t!==seq)return;const el=$('works');if(!rows.length){el.textContent='Fotoğraflı koleksiyon kaydı bulunamadı.';return}const render=r=>'<article><img loading="lazy" src="'+esc(r.image.value)+'" alt="'+esc(r.itemLabel.value)+'"><h3>'+esc(r.itemLabel.value)+'</h3><p>'+esc(r.itemDescription?.value||'Açıklama bulunamadı.')+'</p><p>Köken: '+esc(r.originLabel?.value||'Bilinmiyor')+'</p>'+link(r.item.value,'Eser kaydı')+' · '+link('https://commons.wikimedia.org/wiki/File:'+enc(decodeURIComponent(r.image.value.split('/').pop())),'Görsel ve lisans')+'</article>';el.innerHTML='<small>Fotoğraflı koleksiyon örnekleri; önem sıralaması değildir.</small>'+render(rows[0])+(rows.length>1?'<details><summary>Daha fazla eser</summary>'+rows.slice(1).map(render).join('')+'</details>':'')}catch{if(t===seq)$('works').textContent='Koleksiyon kaynağına ulaşılamadı.'}}
 const aliases={11:'İngiltere Merkez Bankası',29:'britanya müzesi|british müzesi|ingiliz müzesi',47:'charles dickens müzesi|dickens',67:'tasarım müzesi',114:'horniman',120:'iwm london|emperyal savaş müzesi',142:'leighton house|leighton|leighton house müzesi',152:'londra ulaşım müzesi',174:'londra müzesi',182:'ulusal galeri',183:'ulusal denizcilik müzesi',185:'doğa tarihi müzesi|tabiat tarihi müzesi',231:'bilim müzesi',233:'sherlock holmes',236:'sir john soane|john soane',249:'kule köprüsü',250:'londra kulesi',262:'v&a|va|victoria ve albert|v&a south kensington',264:'wallace koleksiyonu',282:'young va',283:'va east museum|v&a east',284:'va east storehouse'}
 const labels={D:'Her gün 10.00–17.00',E:'Her gün 10.00–18.00',B:'Salı–pazar 10.00–17.00',C:'Çarşamba–pazar 10.00–17.00',T:'Salı–cumartesi 10.00–17.00',S:'Yalnızca ilan edilen ziyaret günlerinde',P:'Sergi ve etkinlik takvimine göre değişir',A:'Araştırma koleksiyonu · Önceden izin gerekir',R:'Randevuyla ziyaret',x:'Bu mekân ziyarete kapalı', '?':'Halka açık ziyaret teyit edilemedi'}
 const schedule=r=>labels[r.hours]||r.hours
-const archive=r=>['x','?','A'].includes(r.hours)||/binası kapalı|alanı kapalı|ziyaret yok|ziyareti yok|ziyarete kapalı/.test(r.hours)
+const archive=r=>[58,119,209].includes(r.i)||['x','?','A'].includes(r.hours)||/binası kapalı|alanı kapalı|ziyaret yok|ziyareti yok|ziyarete kapalı/.test(r.hours)
 function fee(r){
- if(r.price==='-')return archive(r)?'Genel ziyaret tarifesi yok':'Ücret teyit edilemedi'
+ if(r.price==='-')return archive(r)?'':'Ücret bilgisi için randevu sırasında kurumla görüşün.'
  if(r.price==='0')return 'Genel giriş ücretsiz'
  if(/^\d/.test(r.price)&&/^\d+(\.\d+)?\+?$/.test(r.price))return 'Yetişkin £'+r.price.replace('+',' ve üzeri')
  return r.price
@@ -65,18 +88,6 @@ function cards(el,rows){
  }
  if(!rows.length)el.textContent='Eşleşme bulunamadı.'
 }
-$('london').onclick=()=>{
- ++seq
- out.innerHTML='<h2>Londra müzeleri</h2><p>Müzeler, tarihî evler, galeriler ve özel koleksiyonlar</p><input id="filter" placeholder="Ad veya semt" aria-label="Ad veya semt"><select id="district" aria-label="İlçe"><option value="">Tüm ilçeler</option>'+[...new Set(museums.map(r=>r.district))].sort().map(s=>'<option>'+esc(s)+'</option>').join('')+'</select><div class="checks"><label><input type="checkbox" id="free"> Ücretsiz</label><label><input type="checkbox" id="pass"> Art Pass avantajı</label><label><input type="checkbox" id="all"> Kapalı, erişimi belirsiz ve araştırmaya özel kayıtları da göster</label></div><p id="count"></p><section id="rows"></section>'
- function draw(){
- const q=$('filter').value.trim(),rows=(q?findLocal(q,true).map(x=>x.r):[...museums].sort((a,b)=>a.name.localeCompare(b.name,'en'))).filter(r=>
- ($('all').checked||!archive(r))&&(!$('free').checked||r.price==='0')&&(!$('pass').checked||r.pass)&&(!$('district').value||r.district===$('district').value))
- $('count').textContent=rows.length+' sonuç · Toplam '+museums.length+' kayıt'
- cards($('rows'),rows)
- }
- for(const id of ['filter','district','free','pass','all'])$(id).oninput=draw
- draw()
-}
 const worldSearch=$('search').onsubmit
 $('search').onsubmit=e=>{
  e.preventDefault()
@@ -94,6 +105,7 @@ const trDate=n=>dateFrom(n).toLocaleDateString('tr-TR',{year:'numeric',month:'lo
 function today(r,n=dayNumber()){
  const d=dateFrom(n).getUTCDay(),i=r.i
  if(archive(r))return schedule(r)
+ if(i===12&&n>=20261228&&n<=20261231)return 'Bugün 12.00–17.00'
  if((r.winter&&n>=20261229&&n<=r.winter)||(r.jan&&n===20270101)||(r.eve&&n===20261231)||
  (i===205&&n===20261229)||([142,236].includes(i)&&n>=20270104&&n<=20270112)||(i===185&&n===20270210)||(i===201&&n>=20270105&&n<=20270207))return 'Bugün kapalı · Özel takvim'
  if((i===47&&n===20270329)||(i===150&&n>=20261227&&n<=20261231))return i===47?'Bugün 10.00–17.00':'Bugün 10.00–16.00'
@@ -115,17 +127,20 @@ function today(r,n=dayNumber()){
  return 'Haftalık programa göre bugün '+times
 }
 function localShow(r){
- const token=++seq,n=dayNumber(),address=[r.addr,r.area,r.district,'London'].filter(Boolean).join(', '),place=r.name+', '+address
- const status=today(r),event=r.event&&n>=20261229&&n<=r.event[1]?r.event:null
- out.innerHTML='<article><small>'+esc(r.district)+' · Londra</small><h2>'+esc(r.name)+'</h2><div class="actions">'+(archive(r)?'':link('https://www.google.com/maps/search/?api=1&query='+enc(place),'Haritada aç')+link('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(r.name+' ziyareti')+'&location='+enc(place)+'&details='+enc(schedule(r)),'Takvime ekle'))+'</div></article>'+
- '<article><h3>Ziyaret bilgileri</h3><p>'+esc(address)+'</p><p><b>'+esc(fee(r))+'</b></p>'+(status?'<p class="today">'+esc(status)+'</p>':'')+(status===schedule(r)?'':'<p>'+esc(schedule(r))+'</p>')+
- '<p><b>National Art Pass</b><br>'+esc(r.pass||(r.price==='0'?'Genel giriş zaten ücretsiz. Ek avantaj teyit edilemedi.':'Kart avantajı teyit edilemedi.'))+'</p><small>29 Aralık 2026 · Londra saati · Özel günlerde saat ve ücretler değişebilir.</small><p>'+[r.source&&link(r.source,'Kaynak'),r.other&&link(r.other,'Ek kaynak'),r.slug&&link('https://www.artfund.org/explore/museums-and-galleries/'+r.slug,'Art Fund')].filter(Boolean).join(' · ')+'</p></article>'+
- '<article><h3>Önümüzdeki 7 gün</h3>'+(event?link(event[2],event[0])+'<p>'+trDate(event[1])+' tarihine kadar · Ziyaret günlerinde</p>':'Bu hafta için doğrulanmış etkinlik kaydı yok.')+'</article>'+
- '<article id="intro"><h3>Müze hakkında</h3><div id="bio">'+esc(r.about)+'.</div><div id="photo"></div><div id="building">'+(r.building?'<h3>Binanın hikâyesi</h3>'+esc(r.building):'')+'</div></article>'+
- '<article><h3>Görmeden çıkma</h3>'+(r.story?'<b>'+esc(r.story[0])+'</b><p>'+esc(r.story[1])+'</p><h3>Bu eser buraya nasıl geldi?</h3><p>'+esc(r.story[2])+'</p>'+link(r.story[3],'Eserin hikâyesi'):'')+'<div id="works">Fotoğraflı eserler aranıyor…</div></article>'+
- '<article><h3>Gidenler ne diyor?</h3>'+link('https://eksisozluk.com/?q='+enc(r.name),'Ekşi Sözlük')+' · '+link('https://www.reddit.com/search/?q='+enc(r.name),'Reddit')+'</article>'
- if(archive(r)){$('works').parentElement.hidden=true;return}
- enrich(r,token)
+ const token=++seq,n=dayNumber()
+ const address=[127,146,147,149,166,167,209,291].includes(r.i)?r.addr:[...new Set([r.addr,r.area,r.district,'London'].filter(Boolean))].join(', ')
+ const place=r.name+', '+address,status=today(r),event=r.event&&n>=20261229&&n<=r.event[1]?r.event:null
+ const tools=archive(r)?'':'<div class="actions">'+link('https://www.google.com/maps/search/?api=1&query='+enc(place),'Haritada aç')+link('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(r.name+' ziyareti')+'&location='+enc(place)+'&details='+enc(schedule(r)),'Takvime ekle')+'</div>'
+ const sources=[link(r.source,'Ziyaret bilgileri'),r.other&&link(r.other,'Ek kaynak'),r.slug&&link('https://www.artfund.org/explore/museums-and-galleries/'+r.slug,'Art Fund')].filter(Boolean)
+ const intro='<article id="intro"><h3>Müze hakkında</h3><div id="bio"><p>'+esc(r.about)+'.</p><p>'+esc(r.detail)+'</p></div><div id="photo"></div><div id="building">'+(r.building?'<h3>Binanın hikâyesi</h3>'+esc(r.building):'')+'</div></article>'
+ out.innerHTML='<article><small>'+esc(r.district)+' · Londra</small><h2>'+esc(r.name)+'</h2>'+tools+'</article>'+
+ '<article class="visit"><h3>Ziyaret bilgileri</h3><p>'+esc(address)+'</p>'+(fee(r)?'<p><b>'+esc(fee(r))+'</b></p>':'')+
+ (status?'<p class="today">'+esc(status)+'</p>':'')+(status===schedule(r)?'':'<p>'+esc(schedule(r))+'</p>')+
+ (r.access?'<p class="access">'+esc(r.access)+'</p>':'')+(r.pass?'<p><b>National Art Pass</b> · '+esc(r.pass)+'</p>':'')+
+ '<div class="references">'+sources.join(' · ')+'</div><small>29 Aralık 2026 · Londra saati · Özel günlerde saat ve ücretler değişebilir.</small></article>'+intro+
+ (event?'<article><h3>Önümüzdeki 7 gün</h3>'+link(event[2],event[0])+'<p>'+trDate(event[1])+' tarihine kadar · Ziyaret günlerinde</p>'+(r.eventNote?'<p>'+esc(r.eventNote)+'</p>':'')+'</article>':'')+
+ (archive(r)?'':gallery(r))
+ if(!archive(r))enrich(r,token)
 }
 async function enrich(r,t){
  try{
@@ -135,9 +150,12 @@ async function enrich(r,t){
  if(!/^Q\d+$/.test(id)||'disambiguation' in m.pageprops||!r.keys.some(k=>key(m.title).includes(k)))throw Error()
  if(m.thumbnail)$('photo').innerHTML='<img loading="lazy" src="'+esc(m.thumbnail.source)+'" alt="'+esc(m.title)+'"><small>'+link(m.fullurl,'Görsel kaynağı')+'</small>'
  const tr=m.langlinks?.[0]?.['*']
- if(tr)api('tr',{action:'query',titles:tr,prop:'extracts|info',inprop:'url',exintro:1,explaintext:1,exsentences:4}).then(d=>{const page=Object.values(d.query.pages)[0];if(t===seq&&page.extract)$('bio').innerHTML=esc(page.extract)+' '+link(page.fullurl,'Vikipedi')}).catch(()=>{})
+ if(tr)api('tr',{action:'query',titles:tr,prop:'extracts|info',inprop:'url',exintro:1,explaintext:1,exsentences:4}).then(d=>{
+ const page=Object.values(d.query.pages)[0]
+ if(t===seq&&page.extract)$('bio').insertAdjacentHTML('beforeend','<details><summary>Daha fazla bilgi</summary><p>'+esc(page.extract)+'</p>'+link(page.fullurl,'Vikipedi')+'</details>')
+ }).catch(()=>{})
  loadFacts(id,t)
  loadWorks(id,t)
- }catch{if(t===seq)$('works').textContent='Fotoğraflı koleksiyon yüklenemedi.'}
+ }catch{emptyGallery(t)}
 }
 </script></html>
