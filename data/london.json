@@ -2833,7 +2833,7 @@
     "district": "Westminster",
     "addr": "Trafalgar Square, WC2N 5DN",
     "price": "0",
-    "hours": "Her gün 10.00–19.00, cuma 21.00’e kadar",
+    "hours": "Her gün 10.00–18.00, cuma 21.00’e kadar. 24–26 Aralık ve 1 Ocak kapalı. 29–30 Aralık 2026 ve 2–3 Ocak 2027 saat 19.00’a kadar açık.",
     "about": "Van Gogh’un Ayçiçekleri dâhil Avrupa resim sanatı",
     "source": "https://www.nationalgallery.org.uk/visiting/plan-your-visit/",
     "pass": "Sergilerde %50 indirim",
@@ -2853,7 +2853,13 @@
     ],
     "detail": "Koleksiyon Orta Çağ’dan 20. yüzyıl başına kadar Avrupa resmini izliyor. Aynı konunun farklı dönemlerde nasıl resmedildiğini karşılaştırmak için komşu salonlara bak.\n\nVan Gogh’un Ayçiçekleri, Velázquez’in Aynadaki Venüs’ü ve Turner’ın The Fighting Temeraire tablosu koleksiyonun önemli eserleridir. Sergilenme durumları değişebilir.",
     "id": "national-gallery",
-    "building": "1824’te John Julius Angerstein’ın koleksiyonunun satın alınmasıyla kuruldu. Trafalgar Square’deki William Wilkins tasarımı bina 1838’de açıldı."
+    "building": "1824’te John Julius Angerstein’ın koleksiyonunun satın alınmasıyla kuruldu. Trafalgar Square’deki William Wilkins tasarımı bina 1838’de açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.nationalgallery.org.uk/visiting/plan-your-visit/",
+      "https://www.nationalgallery.org.uk/about-us/organisation/policies/visitor-admissions-policy",
+      "https://www.nationalgallery.org.uk/whats-on/what-s-on-this-christmas"
+    ]
   },
   {
     "name": "National Maritime Museum",
@@ -2900,7 +2906,7 @@
     "district": "Kensington and Chelsea",
     "addr": "Cromwell Road, SW7 5BD",
     "price": "0",
-    "hours": "Her gün 10.00–17.50, son giriş 17.30",
+    "hours": "Her gün 10.00–17.50, son giriş 17.30. 24–26 Aralık ve 10 Şubat 2027 kapalı.",
     "about": "Hope adlı mavi balinanın iskeleti, fosiller ve mineraller",
     "source": "https://www.nhm.ac.uk/visit.html",
     "other": "https://www.visitlondon.com/things-to-do/place/427179-natural-history-museum",
@@ -2915,8 +2921,11 @@
     "detail": "Alfred Waterhouse’un tasarladığı binanın pişmiş toprak duvarlarında da hayvanlar var. Salonlara geçmeden sütunlardaki kabartmalara bak.\n\nHintze Hall’daki mavi balina iskeleti, dinozor galerisi ve Treasures Gallery ziyaretin önemli duraklarıdır. Koleksiyonun bilimsel değeri yalnızca sergilenen örneklerden değil araştırma depolarından da gelir.",
     "id": "natural-history-museum",
     "researchSources": [
-      "https://www.nhm.ac.uk/discover/collections.html"
-    ]
+      "https://www.nhm.ac.uk/discover/collections.html",
+      "https://www.nhm.ac.uk/visit.html",
+      "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Old Operating Theatre Museum and Herb Garret",
