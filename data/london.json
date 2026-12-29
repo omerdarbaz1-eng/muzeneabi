@@ -2395,12 +2395,18 @@
     "district": "City of London",
     "price": "0",
     "hours": "Pazar–perşembe 10.00–18.00, cuma ve cumartesi 10.00–23.00",
-    "about": "Smithfield’daki eski pazar yapılarında Londra’nın sosyal tarihi",
+    "about": "Londra’nın tarih öncesinden günümüze uzanan toplumsal tarihini anlatan şehir müzesi. 28 Kasım 2026’da Smithfield’daki yeni mekânında açıldı.",
     "source": "https://www.londonmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/97363-london-museum",
-    "detail": "Smithfield’ın eski pazar yapılarında Londra’nın tarihini izlerken, demir taşıyıcılar ve yeraltı bölümleri de şehrin ticari geçmişini anlatıyor.",
+    "detail": "Real Time, Our Time ve Past Time bölümlerinde kentin gündelik yaşamı, kültürü ve değişimi ele alınıyor. Roma mozaiği, Lord Mayor’ın tören arabası, Banksy’nin Piranhas eseri ve Anna Pavlova’nın kostümü koleksiyonun öne çıkan parçaları arasında.",
     "addr": "EC1A 9AG",
-    "id": "london-museum"
+    "id": "london-museum",
+    "building": "Smithfield’ın tarihî General Market binası on yıllık dönüşüm projesiyle müzeye uyarlandı. Eski pazarın mimari izleri korunurken galerilerden çalışan tren hatları da görülebiliyor.",
+    "researchSources": [
+      "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-unveils-new-home-smithfield/",
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum"
+    ],
+    "verifiedDate": "2026-12-29"
   },
   {
     "name": "London Museum Docklands",
