@@ -2258,8 +2258,8 @@
     "name": "London Film Museum",
     "area": "Covent Garden",
     "district": "Westminster",
-    "price": "Güncel bilet satışı doğrulanmadı.",
-    "hours": "Eski Covent Garden sergisi için güncel ziyaret programı doğrulanmadı.",
+    "price": "Giriş bileti yok.",
+    "hours": "Eski Covent Garden müzesi kapalı; Bond sergisi Ocak 2021’de sona erdi, işletmeci şirket Mayıs 2026’da tasfiyeye girdi.",
     "about": "Sinema dekorları ve film yapımı",
     "source": "https://whichmuseum.co.uk/museum/london-film-museum-4540/opening-hours",
     "other": "https://whichmuseum.com/museum/london-film-museum-4540",
@@ -2267,10 +2267,10 @@
     "addr": "Eski adres · Wellington Street, Covent Garden",
     "id": "london-film-museum",
     "building": "Eski Covent Garden sergi mekânı sinema koleksiyonlarına ayrılmıştı.",
-    "visitVerification": "pending",
+    "visitVerification": "source-checked",
     "researchSources": [
-      "https://whichmuseum.co.uk/museum/london-film-museum-4540/opening-hours",
-      "https://en.wikipedia.org/wiki/London_Film_Museum"
+      "https://find-and-update.company-information.service.gov.uk/company/07540740/insolvency",
+      "https://jamesbond007.se/eng/nyheter/bond_in_motion_london_film_museum_exhibition_closure"
     ],
     "visitCheckedDate": "2026-12-29"
   },
@@ -2573,8 +2573,8 @@
     "name": "Museum of Asian Music",
     "area": "Acton",
     "district": "Ealing",
-    "price": "Eski müze için bilet satışı bulunamadı.",
-    "hours": "İkincil kaynak 2020'de kapandığını bildiriyor; yeniden açılış doğrulanmadı.",
+    "price": "Güncel giriş bileti bulunamadı.",
+    "hours": "Acton müzesinin 2020’de kapandığı bildiriliyor; yeniden açılış duyurusu bulunamadı. İşletmeci kurum aktif, kayıtlı merkezi Coventry’de.",
     "about": "Asya müzik gelenekleri",
     "source": "https://whichmuseum.com/es/museo/museum-of-asian-music-londres-4436",
     "detail": "Acton’daki koleksiyon, Güney Asya müzik geleneklerini telli çalgılar, vurmalı çalgılar ve icra biçimleri üzerinden tanıtmak amacıyla oluşturuldu.\n\nAsya müzik aletleri ve icra gelenekleri odağındadır; güncel erişim teyit edilmelidir.",
@@ -2583,9 +2583,10 @@
     "access": "Birkbeck’in kapanan müzeler araştırmasına göre 2014’te kapandı.",
     "id": "museum-of-asian-music",
     "building": "Acton’daki Asian Music Circuit girişimiyle ilişkili koleksiyondur.",
-    "visitVerification": "pending",
+    "visitVerification": "partial",
     "researchSources": [
-      "https://www.london-wegweiser.de/london_museum_asianmusicmuseum.html"
+      "https://www.london-wegweiser.de/london_museum_asianmusicmuseum.html",
+      "https://find-and-update.company-information.service.gov.uk/company/02602664"
     ],
     "visitCheckedDate": "2026-12-29"
   },
@@ -4271,17 +4272,18 @@
     "name": "Westminster Dragoons Museum",
     "area": "Fulham",
     "district": "Hammersmith and Fulham",
-    "price": "Giriş ücreti yayımlanmamış.",
-    "hours": "Fulham'daki koleksiyon için halka açık ziyaret saatleri doğrulanmadı.",
+    "price": "Giriş ücreti resmî sitede yayımlanmamış.",
+    "hours": "Düzenli ziyaret saatleri yayımlanmamış; ziyaret öncesi kurumla iletişim gerekli: 020 8856 7995, contact@westminsterdragoonsmuseum.co.uk.",
     "about": "Westminster süvari alayının tarihçesi",
     "source": "https://westminsterdragoonsmuseum.co.uk/",
     "detail": "Gönüllü süvari birliğinin koleksiyonu, atlı birliklerden zırhlı araçlara geçişi üniformalar, fotoğraflar ve askerî hatıralarla belgeliyor.",
-    "addr": "SW6 3JS",
+    "addr": "Army Reserve Centre, Fulham House, 87 Fulham High Street, London SW6 3JS",
     "id": "westminster-dragoons-museum",
     "building": "Tarihî gönüllü süvari birliğinin uzmanlık koleksiyonudur; sürekli halka açık teşhir teyit edilmelidir.",
-    "visitVerification": "pending",
+    "visitVerification": "partial",
     "researchSources": [
-      "https://westminsterdragoonsmuseum.co.uk/"
+      "https://westminsterdragoonsmuseum.co.uk/",
+      "https://westminsterdragoonsmuseum.co.uk/guidon/"
     ],
     "visitCheckedDate": "2026-12-29"
   },
