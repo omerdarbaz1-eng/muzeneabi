@@ -22,4 +22,14 @@ class ReviewTests(unittest.TestCase):
         self.assertEqual(propose(audit,review)[0]['proposed_price'],'14')
         signal['multiple_hosts']=False
         self.assertEqual(propose(audit,review),[])
+    def test_guarded_update(self):
+        from apply_verified import apply
+        from datetime import date
+        r={'id':'x','price':'10','about':'keep'}
+        u={'id':'x','field':'price','old':'10','new':'14','verified':True,'sources':['https://museum.example/visit','https://tourism.example/visit'],'checked_date':date.today().isoformat()}
+        self.assertEqual(apply([r.copy()],[u])[0]['about'],'keep')
+        self.assertEqual(apply([r.copy()],[u])[0]['price'],'14')
+        with self.assertRaises(ValueError): apply([r.copy()],[dict(u,old='9')])
+        with self.assertRaises(ValueError): apply([r.copy()],[dict(u,verified=False)])
+        with self.assertRaises(ValueError): apply([r.copy()],[dict(u,sources=u['sources'][:1])])
 if __name__=='__main__': unittest.main()
