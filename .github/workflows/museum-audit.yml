@@ -7,6 +7,7 @@ on:
     paths:
       - scripts/audit_museums.py
       - scripts/summarize_audit.py
+      - scripts/test_audit.py
       - .github/workflows/museum-audit.yml
 permissions:
   contents: read
@@ -29,6 +30,7 @@ jobs:
           key: museum-baseline-${{ github.run_id }}
           restore-keys: museum-baseline-
       - run: python -m py_compile scripts/audit_museums.py scripts/summarize_audit.py
+      - run: python scripts/test_audit.py
       - run: python scripts/audit_museums.py
       - run: python scripts/summarize_audit.py
       - run: cp museum-audit.json previous-audit.json
