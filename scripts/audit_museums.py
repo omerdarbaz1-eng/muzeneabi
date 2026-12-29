@@ -1,4 +1,4 @@
-import json, re, concurrent.futures, urllib.request, urllib.parse, urllib.robotparser, hashlib, datetime, html
+import json, re, urllib.error, concurrent.futures, urllib.request, urllib.parse, urllib.robotparser, hashlib, datetime, html
 from pathlib import Path
 from html.parser import HTMLParser
 
@@ -22,7 +22,11 @@ def inspect(url):
         u=urllib.parse.urlsplit(url)
         if u.scheme!='https' or not u.hostname: raise ValueError('invalid URL')
         robots=urllib.robotparser.RobotFileParser()
-        robots.parse(fetch(u.scheme+'://'+u.netloc+'/robots.txt').splitlines())
+        try:
+            robots.parse(fetch(u.scheme+'://'+u.netloc+'/robots.txt').splitlines())
+        except urllib.error.HTTPError as e:
+            if e.code not in (404,410): raise
+            robots.parse(['User-agent: *','Disallow:'])
         if not robots.can_fetch(AGENT,url): return {'status':'robots-disallowed'}
         parser=Visible(); parser.feed(fetch(url))
         lines=parser.parts
@@ -30,16 +34,21 @@ def inspect(url):
         return {'status':'fetched','fingerprint':hashlib.sha256('\n'.join(hits).encode()).hexdigest(),'evidence':hits[:35]}
     except Exception as e: return {'status':'unavailable','reason':str(e)[:200]}
 
+def sources(x):
+    values=[x.get('source'),x.get('other')]
+    values.extend(x.get('researchSources') or [])
+    return list(dict.fromkeys(v for v in values if isinstance(v,str) and v.startswith('https://')))
+
 def main():
     data=json.loads(Path('data/london.json').read_text())
     ids=[x['id'] for x in data]
     if len(set(ids))!=len(ids): raise ValueError('Duplicate museum IDs')
-    urls=sorted({x[k] for x in data for k in ('source','other') if isinstance(x.get(k),str) and x[k].startswith('https://')})
+    urls=sorted({url for x in data for url in sources(x)})
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results=dict(zip(urls,pool.map(inspect,urls)))
     report=[]
     for x in data:
-        report.append({'id':x['id'],'name':x['name'],'missing':[k for k in ('price','hours','addr','building','detail','pass') if not x.get(k)],'current_price':x.get('price'),'current_hours':x.get('hours'),'sources':[{ 'url':x[k],**results.get(x[k],{'status':'unavailable'})} for k in ('source','other') if x.get(k)]})
+        report.append({'id':x['id'],'name':x['name'],'missing':[k for k in ('price','hours','addr','building','detail','pass') if not x.get(k)],'current_price':x.get('price'),'current_hours':x.get('hours'),'sources':[{ 'url':url,**results.get(url,{'status':'unavailable'})} for url in sources(x)]})
     Path('museum-audit.json').write_text(json.dumps({'date':datetime.datetime.now(datetime.timezone.utc).isoformat(),'count':len(data),'records':report},ensure_ascii=False,indent=2))
     print(f'Audited {len(data)} records; {sum(v["status"]=="fetched" for v in results.values())}/{len(urls)} source URLs fetched. Evidence requires review; catalogue unchanged.')
 if __name__=='__main__': main()
