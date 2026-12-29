@@ -1381,13 +1381,17 @@
     "area": "Tower Hill",
     "district": "Tower Hamlets",
     "addr": "EC3N 4AB",
-    "price": "Londra Kulesi biletine dâhil",
-    "hours": "Kule takvimine bağlı",
+    "price": "Tower of London biletine dahil: yetişkin £38, 5–17 yaş £19.",
+    "hours": "Tower of London ziyaret programına bağlı; 1 Ocak kapalı. Müze içi geçici kapanışlar olabilir.",
     "about": "Royal Fusiliers alayının üniformaları ve madalyaları",
     "source": "https://www.fusiliermuseumlondon.org/visit-us",
     "detail": "Londra Kulesi içindeki müze, birliğin askerî seferlerini askerlerin mektupları, madalyaları ve kişisel eşyalarıyla anlatıyor.\n\nAlay tarihini madalyalar, portreler ve kişisel belgeler üzerinden incelemek mümkündür.",
     "id": "fusiliers-museum",
-    "building": "Tower of London içindeki tarihî subay binasında yer alır."
+    "building": "Tower of London içindeki tarihî subay binasında yer alır.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1"
+    ]
   },
   {
     "name": "Galton Collection",
@@ -1629,14 +1633,18 @@
     "name": "Hampton Court Palace",
     "area": "Hampton",
     "district": "Richmond upon Thames",
-    "price": "33+",
-    "hours": "Gün ve sezona göre değişir",
+    "price": "Yetişkin £33’dan; 5–15 yaş £16.50’den.",
+    "hours": "29–30 Aralık 10.00–19.30; 31 Aralık–3 Ocak 10.00–16.30. Saatler mevsime göre değişir.",
     "about": "VIII. Henry’nin mutfakları ve Barok kraliyet daireleri",
     "source": "https://www.hrp.org.uk/hampton-court-palace/visit/opening-and-closing-times/",
     "detail": "VIII. Henry’nin büyük mutfaklarından William ve Mary için tasarlanan barok dairelere geçerken sarayın iki ayrı dönemini görebilirsin.\n\nTudor mutfakları, Büyük Salon ve barok devlet daireleri başlıca duraklardır.",
     "addr": "KT8 9AU",
     "id": "hampton-court-palace",
-    "building": "Kardinal Wolsey’nin 16. yüzyıldaki sarayı daha sonra VIII. Henry’ye geçti."
+    "building": "Kardinal Wolsey’nin 16. yüzyıldaki sarayı daha sonra VIII. Henry’ye geçti.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.hrp.org.uk/hampton-court-palace/visit/?noredirect=1"
+    ]
   },
   {
     "name": "Handel Hendrix House",
@@ -2055,8 +2063,8 @@
     "name": "Kensington Palace",
     "area": "Kensington Gardens",
     "district": "Kensington and Chelsea",
-    "price": "24.70+",
-    "hours": "Mevsim ve tarihe göre değişir",
+    "price": "Yetişkin £16’dan, çocuk (16 yaş altı) £8’dan başlayan fiyatlar.",
+    "hours": "29 Aralık kapalı; 30 Aralık–3 Ocak 10.00–16.00. Kraliçe daireleri ve King's Gallery 2027 ilkbaharına kadar kapalı.",
     "about": "Kraliçe Victoria’nın çocukluk odaları ve saray yaşamı",
     "source": "https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/?Step=View",
     "other": "https://www.visitlondon.com/things-to-do/place/428001-kensington-palace",
@@ -2065,7 +2073,12 @@
     "detail": "Kraliçe Victoria’nın çocukluk odaları ile devlet daireleri, saraydaki aile hayatı ve resmî kabuller için ayrılmış alanları karşılaştırma fırsatı sunuyor.\n\nKraliyet devlet daireleri ve Victoria’nın çocukluk mekânları farklı saray yaşamlarını anlatır.",
     "addr": "W8 4PX",
     "id": "kensington-palace",
-    "building": "17. yüzyıldaki Nottingham House, William ve Mary döneminde kraliyet sarayına dönüştürüldü."
+    "building": "17. yüzyıldaki Nottingham House, William ve Mary döneminde kraliyet sarayına dönüştürüldü.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.hrp.org.uk/kensington-palace/visit/",
+      "https://www.hrp.org.uk/kensington-palace/visit/opening-and-closing-times/"
+    ]
   },
   {
     "name": "Kenwood House",
@@ -3472,14 +3485,18 @@
     "name": "Royal Armouries, Tower of London",
     "area": "Tower Hill",
     "district": "Tower Hamlets",
-    "price": "Londra Kulesi biletine dâhil",
-    "hours": "Kule takvimine bağlı",
+    "price": "White Tower ziyareti Tower of London biletine dahil: yetişkin £38, 5–17 yaş £19.",
+    "hours": "Tower of London ziyaret programına bağlı; 1 Ocak kapalı.",
     "about": "Beyaz Kule’de kraliyet zırhları ve silahlar",
     "source": "https://www.hrp.org.uk/tower-of-london/visit/",
     "detail": "White Tower’daki Line of Kings sergisi, hükümdarların zırhlarını ahşap atlar üzerinde gösteren yüzyıllık bir sergileme geleneğini sürdürüyor.",
     "addr": "White Tower, EC3N 4AB",
     "id": "royal-armouries-tower-of-london",
-    "building": "11. yüzyıl sonlarında inşa edilen White Tower, Royal Armouries koleksiyonunun Londra’daki tarihî mekânıdır."
+    "building": "11. yüzyıl sonlarında inşa edilen White Tower, Royal Armouries koleksiyonunun Londra’daki tarihî mekânıdır.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1"
+    ]
   },
   {
     "name": "Royal College of Nursing Library and Museum",
@@ -4007,15 +4024,20 @@
     "name": "Tower of London",
     "area": "Tower Hill",
     "district": "Tower Hamlets",
-    "price": "38+",
-    "hours": "Kışın 09.00–16.30, pazar ve pazartesi 10.00’da açılır",
+    "price": "Yetişkin £38; 5–17 yaş £19; 0–4 yaş ücretsiz.",
+    "hours": "29–31 Aralık ve 2–3 Ocak 09.00–16.30; 1 Ocak kapalı. Son giriş 15.30. Mevsimsel değişiklikler olabilir.",
     "about": "Kraliyet mücevherleri, Beyaz Kule ve kale tarihi",
     "source": "https://www.hrp.org.uk/tower-of-london/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/22249-hm-tower-of-london",
     "detail": "Norman döneminde yapılan White Tower, çevresine eklenen surların merkezinde duruyor. Taç mücevherleri ayrı bir binada sergilendiğinden giriş sırasını ayrıca hesaba kat.",
     "addr": "Tower Hill, EC3N 4AB",
     "id": "tower-of-london",
-    "building": "William the Conqueror döneminde temelleri atılan kale yüzyıllar boyunca genişletildi."
+    "building": "William the Conqueror döneminde temelleri atılan kale yüzyıllar boyunca genişletildi.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1",
+      "https://www.hrp.org.uk/tower-of-london/?gad=1"
+    ]
   },
   {
     "name": "Twinings Museum",
