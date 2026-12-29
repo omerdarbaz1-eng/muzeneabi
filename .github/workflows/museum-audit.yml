@@ -1,0 +1,29 @@
+name: Museum source audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * 1'
+  push:
+    paths:
+      - scripts/audit_museums.py
+      - .github/workflows/museum-audit.yml
+permissions:
+  contents: read
+concurrency:
+  group: museum-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/audit_museums.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: museum-audit
+          path: museum-audit.json
+          retention-days: 30
