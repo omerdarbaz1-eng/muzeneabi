@@ -1974,8 +1974,12 @@
       20270321,
       "https://www.rbkc.gov.uk/museums/magic-and-mess-artists-studio-revealed"
     ],
-    "detail": "Leighton’ın üst kattaki atölyesinin geniş pencereleri resim yapmak için gün ışığı topluyor. Alt kattaki çinili salon ise misafirleri ağırlamak için tasarlanmış.",
-    "id": "leighton-house-museum"
+    "detail": "Leighton’ın 1864’te satın aldığı arsada kurduğu ev, çalışma, yaşam ve misafir ağırlama alanlarını birleştirir. 1873 Şam seyahati Arap Salonu’nun çini koleksiyonunun temelini oluşturdu; Richard Burton gibi aracılar da koleksiyona katkıda bulundu. Sanatçının üst kattaki atölyesi ve 1877–1881 arasında yapılan Arap Salonu ziyaretin başlıca duraklarıdır.",
+    "id": "leighton-house-museum",
+    "researchSources": [
+      "https://www.rbkc.gov.uk/museums/history-leighton-house",
+      "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house"
+    ]
   },
   {
     "name": "Museum of Freemasonry",
@@ -3647,8 +3651,13 @@
       20270110,
       "https://www.vam.ac.uk/south-kensington?src=google_ads_grant_brand_generic_uk"
     ],
-    "detail": "Döküm salonlarında Avrupa’nın farklı kentlerindeki anıtların gerçek boyutlu kopyaları bir arada. Traianus Sütunu salona sığması için iki bölüme ayrılmış.",
-    "id": "victoria-and-albert-museum"
+    "detail": "South Kensington, V&A’nın Londra’daki ana sanat ve tasarım müzesidir. Döküm salonlarında Traianus Sütunu gibi anıtların kopyaları bulunur. Young V&A çocuklara, East Museum çağdaş kültüre, East Storehouse ise koleksiyonların saklanmasına ve araştırılmasına odaklanır.",
+    "id": "victoria-and-albert-museum",
+    "researchSources": [
+      "https://www.vam.ac.uk/visit/",
+      "https://www.vam.ac.uk/articles/about-va-east-museum",
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+    ]
   },
   {
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
@@ -3928,8 +3937,13 @@
     "source": "https://www.vam.ac.uk/young/visit",
     "pass": "Sergilerde %50 indirim",
     "slug": "young-v-and-a",
-    "detail": "Bethnal Green’deki Play, Imagine ve Design galerileri çocukların nesnelerle deney yapması, hikâye kurması ve kendi tasarımlarını üretmesi için düzenlendi.",
-    "id": "young-v-a"
+    "detail": "Play, Imagine ve Design galerileri çocukların oyun, hikâye ve tasarım yoluyla yaratıcılıklarını geliştirmelerine yöneliktir. South Kensington’daki geniş tarihsel koleksiyonlardan ve East Storehouse’daki açık depo deneyiminden farklı olarak çocuklar burada başlıca hedef kitledir.",
+    "id": "young-v-a",
+    "researchSources": [
+      "https://www.vam.ac.uk/visit/",
+      "https://www.vam.ac.uk/articles/about-va-east-museum",
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+    ]
   },
   {
     "name": "V&A East Museum",
@@ -3948,21 +3962,33 @@
       20270110,
       "https://www.vam.ac.uk/whatson?venue=east-museum"
     ],
-    "detail": "Stratford’daki Why We Make galerilerinde moda, mimarlık, müzik ve tasarım nesneleri üreticilerin onları neden yaptığı sorusu etrafında buluşuyor.",
-    "id": "v-a-east-museum"
+    "detail": "Why We Make adlı iki kalıcı galeride sanat, moda, mimarlık ve performans alanlarından 500’ü aşkın nesne çağdaş kültür üzerinden yorumlanır. Yakındaki East Storehouse koleksiyon deposunu açarken bu müze tematik sergiler sunar.",
+    "id": "v-a-east-museum",
+    "researchSources": [
+      "https://www.vam.ac.uk/visit/",
+      "https://www.vam.ac.uk/articles/about-va-east-museum",
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+    ]
   },
   {
     "name": "V&A East Storehouse",
     "area": "Hackney Wick",
     "district": "Hackney",
-    "addr": "Parkes Street, E20 3AX",
+    "addr": "2 Parkes Street, E20 3AX",
     "price": "0",
     "hours": "Her gün 10.00–18.00, perşembe ve cumartesi 22.00’ye kadar",
     "about": "V&A’in ziyaretçilere açık koleksiyon deposu ve sahne dekorları",
     "source": "https://www.vam.ac.uk/east/storehouse/visit/",
     "other": "https://www.visitlondon.com/blog/va-east-storehouse",
-    "detail": "Depo koridorlarında eserlerin nasıl saklandığını görebilirsin. Order an Object hizmetiyle uygun bir nesneyi yakından incelemek için önceden randevu alınabiliyor.",
-    "id": "v-a-east-storehouse"
+    "detail": "250 binden fazla nesneye ev sahipliği yapan açık depoda Torrijos Sarayı’nın yaldızlı tavanı ve Frank Lloyd Wright’ın Kaufmann ofisi gibi büyük ölçekli eserler bulunur. East Museum tematik sergiler sunarken burada koleksiyonların korunması ve araştırılması ön plandadır.",
+    "id": "v-a-east-storehouse",
+    "building": "Diller Scofidio + Renfro ve Austin-Smith:Lord tarafından tasarlanan dört katlı mekân, 2012 Londra Olimpiyatları’nın eski medya merkezinin bir bölümünü dönüştürür.",
+    "access": "Genel giriş için rezervasyon gerekmez. Order an Object randevusu en az iki hafta önceden alınmalıdır.",
+    "researchSources": [
+      "https://www.vam.ac.uk/visit/",
+      "https://www.vam.ac.uk/articles/about-va-east-museum",
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+    ]
   },
   {
     "name": "The Charterhouse",
