@@ -14,7 +14,7 @@ figcaption a{color:#60564c;text-decoration:none}figcaption a:hover{text-decorati
 #bio p,.visit p{margin:8px 0}#building h3{font-size:16px;margin:18px 0 6px}
 .access{background:#f7f3eb;border-radius:10px;padding:12px;font-size:15px}
 .references{font-size:14px;margin-top:12px}
-</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><div id="out" aria-live="polite"></div></main><script src="london-1.js"></script><script src="london-2.js"></script><script src="information.js"></script><script src="gallery.js"></script><script>
+</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><div id="out" aria-live="polite"></div></main><script src="gallery.js"></script><script id="app-source" type="text/plain">
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
 $('home').onclick=e=>{
@@ -158,4 +158,10 @@ async function enrich(r,t){
  loadWorks(id,t)
  }catch{emptyGallery(t)}
 }
+</script><script>
+(async function(){
+try{const response=await fetch('data/london.json',{cache:'no-cache'});if(!response.ok)throw Error();const records=await response.json();if(!Array.isArray(records)||!records.length)throw Error();window.londonData=records;}
+catch{for(const src of ['london-1.js','london-2.js','information.js'])await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=reject;document.head.append(s)});}
+const s=document.createElement('script');s.textContent=document.getElementById('app-source').textContent;document.body.append(s);
+})().catch(()=>{document.getElementById('out').textContent='Müze bilgileri yüklenemedi. Lütfen sayfayı yenileyin.'});
 </script></html>
