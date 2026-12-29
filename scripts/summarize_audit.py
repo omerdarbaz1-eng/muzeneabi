@@ -23,11 +23,13 @@ for record in data['records']:
                 signals.setdefault('free admission',set()).add(host)
             for price in re.findall(r'£\s*(\d+(?:\.\d{1,2})?)',line):
                 if re.search(r'adult',line,re.I):
-                    signals.setdefault('adult price mention £'+price,set()).add(host)
+                    signals.setdefault('adult price mention £'+format(__import__('decimal').Decimal(price).normalize(),'f'),set()).add(host)
             if re.search(r'\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|daily|every day)\b',line,re.I):
                 for start,end in re.findall(r'\b(\d{1,2}[:.]\d{2})\s*(?:–|—|-|to)\s*(\d{1,2}[:.]\d{2})\b',line,re.I):
                     signals.setdefault('hours mention '+start.replace('.',':')+'–'+end.replace('.',':'),set()).add(host)
     candidates.append({'id':record['id'],'name':record['name'],'signals':[{'value':k,'hosts':sorted(v),'multiple_hosts':len(v)>=2} for k,v in signals.items()]})
+    closures=[{'url':s['url'],'line':line} for s in evidence for line in s['evidence'] if re.search(r'closed|closure|bank holiday|christmas|new year',line,re.I)]
+    candidates[-1]['closure_mentions']=closures[:30]
     changed=[s['url'] for s in evidence if old.get((record['id'],s['url'])) and old[(record['id'],s['url'])]!=s.get('fingerprint')]
     reasons=[]
     if record['missing']: reasons.append('Missing: '+', '.join(record['missing']))
