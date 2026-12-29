@@ -175,11 +175,13 @@
     "researchSources": [
       "https://www.bankofengland.co.uk/museum",
       "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum",
-      "https://www.bankofengland.co.uk/gold"
+      "https://www.bankofengland.co.uk/gold",
+      "https://www.bankofengland.co.uk/museum/plan-your-visit"
     ],
     "researchChecked": "2026-12-29",
     "building": "Threadneedle Street’teki banka binasının mimari gelişimi müzenin tarih bölümünde ve Building the Bank sergisinde anlatılır.",
-    "verifiedDate": "2026-12-29"
+    "verifiedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Bankside Gallery",
@@ -1504,13 +1506,17 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "price": "0",
-    "hours": "Salı–cumartesi 13.00–17.00",
+    "hours": "Salı–cumartesi 13.00–17.00; son giriş 16.45. 5 Ocak 2027 saat 13.00’e kadar ve 25 Mart 17.00–1 Nisan 13.00 kapalı.",
     "about": "UCL’nin hayvan iskeletleri ve karşılaştırmalı anatomi koleksiyonu",
     "source": "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology",
     "detail": "Öğretim koleksiyonunda soyu tükenmiş türlerin kalıntıları da bulunuyor. Micrarium bölümünde küçük canlılar arkadan aydınlatılan lamlar üzerinde görülebiliyor.\n\nQuagga iskeleti ve Tazmanya kaplanı örnekleri nesli tükenmiş türlerin tarihini anlatır.",
     "addr": "WC1E 6DE",
     "id": "grant-museum-of-zoology-and-comparative-anatomy",
-    "building": "Robert Edmond Grant tarafından 1828’de kurulan UCL öğretim koleksiyonudur."
+    "building": "Robert Edmond Grant tarafından 1828’de kurulan UCL öğretim koleksiyonudur.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology"
+    ]
   },
   {
     "name": "Discover Greenwich",
@@ -1546,7 +1552,7 @@
     "area": "Bassishaw",
     "district": "City of London",
     "price": "0",
-    "hours": "Genellikle 10.00–17.00",
+    "hours": "Her gün 10.00–17.00; son giriş 16.45. 31 Aralık 10.00–16.00; 1, 16 ve 17 Ocak 2027 kapalı.",
     "about": "Londra manzaraları ve galerinin altındaki Roma amfitiyatrosu",
     "source": "https://guildhall-art-gallery.myshopify.com/pages/ticketing",
     "pass": "Sergilerde %50 indirim",
@@ -1554,7 +1560,11 @@
     "detail": "Galerinin alt katında, 1988’deki kazılarda ortaya çıkarılan Roma amfitiyatrosunun giriş kalıntıları korunuyor.\n\nViktorya dönemi resimleri ve Roma amfitiyatrosu kalıntıları iki farklı tarihsel katman sunar.",
     "addr": "EC2V 5AE",
     "id": "guildhall-art-gallery",
-    "building": "Mevcut galeri binası 1999’da açıldı."
+    "building": "Mevcut galeri binası 1999’da açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery"
+    ]
   },
   {
     "name": "Gunnersbury Park Museum",
@@ -2718,7 +2728,7 @@
     "area": "Smithfield",
     "district": "City of London",
     "price": "0",
-    "hours": "Pazar–perşembe 10.00–18.00, cuma ve cumartesi 10.00–23.00",
+    "hours": "Pazar–perşembe 10.00–18.00; cuma–cumartesi 10.00–23.00. 24–26 Aralık kapalı.",
     "about": "Londra’nın tarih öncesinden günümüze uzanan toplumsal tarihini anlatan şehir müzesi. 28 Kasım 2026’da Smithfield’daki yeni mekânında açıldı.",
     "source": "https://www.londonmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/97363-london-museum",
@@ -2728,9 +2738,11 @@
     "building": "Smithfield’ın tarihî General Market binası on yıllık dönüşüm projesiyle müzeye uyarlandı. Eski pazarın mimari izleri korunurken galerilerden çalışan tren hatları da görülebiliyor.",
     "researchSources": [
       "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-unveils-new-home-smithfield/",
-      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum"
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum",
+      "https://www.londonmuseum.org.uk/smithfield/visit/"
     ],
-    "verifiedDate": "2026-12-29"
+    "verifiedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "London Museum Docklands",
@@ -2738,7 +2750,7 @@
     "area": "Isle of Dogs",
     "district": "Tower Hamlets",
     "price": "0",
-    "hours": "D",
+    "hours": "Her gün 10.00–17.00; 24–26 Aralık kapalı.",
     "about": "Thames limanı, şeker ticareti ve kölelik tarihi",
     "source": "https://www.londonmuseum.org.uk/docklands/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/283887-museum-of-london-docklands",
@@ -2750,7 +2762,11 @@
     "detail": "Batı Hindistan rıhtımlarındaki eski şeker deposunda, Londra’nın liman ekonomisi ile köleleştirilmiş insanların emeği arasındaki bağ ele alınıyor.\n\nLondon, Sugar & Slavery galerisi limanın sömürgecilik ve kölelik tarihini ele alır.",
     "addr": "E14 4AL",
     "id": "london-museum-docklands",
-    "building": "1802 tarihli West India Docks deposunda 2003’te açıldı."
+    "building": "1802 tarihli West India Docks deposunda 2003’te açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.londonmuseum.org.uk/"
+    ]
   },
   {
     "name": "Museum of Richmond",
@@ -3075,13 +3091,17 @@
     "district": "Camden",
     "addr": "WC1E 6BT",
     "price": "0",
-    "hours": "Salı–cumartesi 13.00–17.00",
+    "hours": "Salı–cumartesi 13.00–17.00; son giriş 16.45. 5 Ocak 2027 saat 13.00’e kadar ve 25 Mart 17.00–1 Nisan 13.00 kapalı.",
     "about": "Antik Mısır ve Sudan’dan arkeolojik buluntular",
     "source": "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum",
     "other": "https://www.visitlondon.com/things-to-do/place/3176578-petrie-museum-of-egyptian-archaeology",
     "detail": "UCL’deki vitrinlerde takılar, kumaşlar ve günlük kullanım kapları bulunuyor. Eski Mısır’ı gündelik işlerden yola çıkarak keşfedebilirsin.\n\nTarkhan elbisesi ve gündelik kullanım nesneleri Mısır arkeolojisinin önemli örnekleridir.",
     "id": "petrie-museum-of-egyptian-archaeology",
-    "building": "1892’de Amelia Edwards’ın bağışıyla UCL’de kurulan koleksiyonun kökeni oluştu."
+    "building": "1892’de Amelia Edwards’ın bağışıyla UCL’de kurulan koleksiyonun kökeni oluştu.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.ucl.ac.uk/engage/museums-collections/petrie-museum-egyptian-and-sudanese-archaeology/visit-petrie-museum"
+    ]
   },
   {
     "name": "The Photographers' Gallery",
@@ -3734,7 +3754,7 @@
     "district": "Camden",
     "addr": "13 Lincoln’s Inn Fields, WC2A 3BP",
     "price": "0",
-    "hours": "Çarşamba–pazar 10.00–17.00 (son giriş genellikle 16.30). Pazartesi ve salı kapalı. 4–12 Ocak 2027 bakım nedeniyle kapalı.",
+    "hours": "Çarşamba–pazar 10.00–17.00; son giriş genellikle 16.30. 4–12 Ocak 2027 kapalı. Rezervasyon gerekmez.",
     "about": "Mimar Soane’un ışıklıklarla birbirine bağladığı odalar ve antikalar",
     "source": "https://www.soane.org/your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/282088-sir-john-soane-s-museum",
@@ -3759,7 +3779,8 @@
       "https://www.soane.org/picture-room",
       "https://collections.soane.org/object-m470"
     ],
-    "verifiedDate": "2026-12-29"
+    "verifiedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Somerset House",
