@@ -441,8 +441,9 @@
       20270711,
       "https://museumcompass.com/institutions/british-museum"
     ],
-    "detail": "Great Court’un cam çatısı altında eski okuma salonunun çevresini dolaşabilirsin. Mısır ve Asur galerileri için avlunun batı tarafına yönel.",
-    "id": "british-museum"
+    "detail": "Great Court’un cam çatısı altında eski okuma salonunun çevresini dolaşabilirsin. Mısır ve Asur galerileri için avlunun batı tarafına yönel.\n\nRosetta Taşı, Mısır hiyerogliflerinin çözülmesinde kilit rol oynadı. Asur kabartmaları ve Parthenon heykelleri de koleksiyonun önemli parçalarıdır; bunların edinilme koşulları ve iade talepleri ayrıca tartışılmaktadır.",
+    "id": "british-museum",
+    "building": "1753’te Parlamento kararıyla kurulan müze 1759’da ziyaretçilere açıldı. Robert Smirke’un tasarladığı neoklasik ana bina 19. yüzyılda inşa edildi."
   },
   {
     "name": "British Optical Association Museum",
@@ -833,13 +834,17 @@
     "source": "https://courtauld.ac.uk/gallery/plan-your-visit/",
     "pass": "Kalıcı koleksiyona ücretsiz giriş",
     "slug": "courtauld-gallery",
-    "detail": "Somerset House’daki galerinin öne çıkan eserlerinden biri Manet’nin Folies-Bergère’de Bir Bar tablosu. Aynadaki yansımalar izleyicinin konumunu sorgulatıyor.",
+    "detail": "Somerset House’daki galerinin öne çıkan eserlerinden biri Manet’nin Folies-Bergère’de Bir Bar tablosu. Aynadaki yansımalar izleyicinin konumunu sorgulatıyor.\n\nManet’nin Folies-Bergère’de Bir Bar tablosu, Van Gogh’un Sargılı Kulaklı Otoportresi ve Seurat’nın eserleri koleksiyonun önemli parçalarıdır; teşhir değişebilir.",
     "event": [
       "Salman Toor: Someone Like You",
       20270110,
       "https://courtauld.ac.uk/whats-on/"
     ],
-    "id": "courtauld-gallery"
+    "id": "courtauld-gallery",
+    "building": "1932’de kurulan Courtauld Institute’un galerisi bugün tarihî Somerset House kompleksindedir.",
+    "researchSources": [
+      "https://courtauld.ac.uk/gallery/the-collection/"
+    ]
   },
   {
     "name": "Crime Museum",
@@ -929,9 +934,13 @@
     "hours": "Her gün 10.00–17.00, son giriş 16.15",
     "about": "Çay ticaretinde kullanılan 19. yüzyıl yelkenlisi",
     "source": "https://www.rmg.co.uk/cutty-sark?bcndyn=d2lkOjQ2NnxjaWQ6NTU1&gad_id=716129221618",
-    "detail": "Çin’den çay taşıyan yelkenli, daha sonra Avustralya yün ticaretinde kullanıldı. Bugün yükseltilmiş gövdesinin altında yürüyebilirsin.",
+    "detail": "Çin’den çay taşıyan yelkenli, daha sonra Avustralya yün ticaretinde kullanıldı. Bugün yükseltilmiş gövdesinin altında yürüyebilirsin.\n\nÇay ve yün ticaretinde kullanılan geminin güverteleri ve mürettebat yaşam alanları gezilebilir. Yükseltilmiş gövdenin altından geminin yapısını incelemek mümkündür.",
     "addr": "SE10 9NG",
-    "id": "cutty-sark-museum"
+    "id": "cutty-sark-museum",
+    "building": "1869’da İskoçya’da inşa edilen gemi 1954’te Greenwich’teki kuru havuza yerleştirildi.",
+    "researchSources": [
+      "https://www.visitgreenwich.org.uk/socsea24/experience-maritime-greenwich"
+    ]
   },
   {
     "name": "Danson House",
@@ -976,8 +985,9 @@
       20270404,
       "https://designmuseum.org/exhibitions-and-displays/es-devlin-other-worlds"
     ],
-    "detail": "Eski Commonwealth Institute’un kıvrımlı çatısı altında yer alan Designer Maker User sergisi, aynı ürünü tasarlayan, üreten ve kullanan kişilerin gözünden inceliyor.",
-    "id": "design-museum"
+    "detail": "Eski Commonwealth Institute’un kıvrımlı çatısı altında yer alan Designer Maker User sergisi, aynı ürünü tasarlayan, üreten ve kullanan kişilerin gözünden inceliyor.\n\nDesigner Maker User sergisi ürünlerin tasarım, üretim ve kullanım süreçlerini karşılaştırır. Geçici sergiler moda, mimarlık ve teknolojiye de uzanır.",
+    "id": "design-museum",
+    "building": "1989’da Shad Thames’te açılan müze 2016’da eski Commonwealth Institute binasına taşındı."
   },
   {
     "name": "Dr Johnson's House",
@@ -1034,8 +1044,12 @@
     "other": "https://www.visitlondon.com/things-to-do/place/187472-dulwich-picture-gallery",
     "jan": true,
     "eve": true,
-    "detail": "John Soane, tabloların üstten gelen gün ışığıyla aydınlanması için çatı fenerleri tasarladı. Galerinin merkezinde kurucuların anıt mezarı bulunuyor.",
-    "id": "dulwich-picture-gallery"
+    "detail": "John Soane, tabloların üstten gelen gün ışığıyla aydınlanması için çatı fenerleri tasarladı. Galerinin merkezinde kurucuların anıt mezarı bulunuyor.\n\nRembrandt, Poussin, Canaletto ve Gainsborough eserleri koleksiyonun öne çıkan örnekleridir. Heykel bahçesi çağdaş eserler de barındırır.",
+    "id": "dulwich-picture-gallery",
+    "building": "John Soane’un tasarladığı galeri 1817’de halka açıldı. Üstten aydınlatılan salonları müze mimarisinde etkili oldu.",
+    "researchSources": [
+      "https://www.dulwichpicturegallery.org.uk/explore/about-our-collection/"
+    ]
   },
   {
     "name": "Eastbury Manor House",
@@ -1195,8 +1209,12 @@
     "about": "Foundling Hospital’da büyüyen çocuklar ve ailelerinden kalan hatıralar",
     "source": "https://foundlingmuseum.org.uk/visit-us/",
     "other": "https://www.ianvisits.co.uk/venues/foundling-museum/",
-    "detail": "Ailelerin çocuklarını daha sonra tanıyabilmek için bıraktıkları kumaş parçaları ve küçük işaretler, kurumun kayıtlarının en kişisel bölümünü oluşturuyor.",
-    "id": "foundling-museum"
+    "detail": "Ailelerin çocuklarını daha sonra tanıyabilmek için bıraktıkları kumaş parçaları ve küçük işaretler, kurumun kayıtlarının en kişisel bölümünü oluşturuyor.\n\nAnnelerin bıraktığı tanıma işaretleri, Hogarth’ın bağışladığı sanat eserleri ve Handel’in müzik mirası kurumun sosyal tarihini anlatır.",
+    "id": "foundling-museum",
+    "building": "1739’da Thomas Coram’ın kurduğu Foundling Hospital’ın mirasını taşıyan müze 2004’te açıldı.",
+    "researchSources": [
+      "https://foundlingmuseum.org.uk/our-story/history/"
+    ]
   },
   {
     "name": "Francis Skaryna Belarusian Library and Museum",
@@ -1221,9 +1239,13 @@
     "other": "https://www.visitlondon.com/things-to-do/place/169272-freud-museum",
     "pass": "Girişte %50 indirim",
     "slug": "freud-museum",
-    "detail": "Freud Viyana’dan ayrılırken çalışma odasının eşyalarını Londra’ya getirdi. Ünlü divanı bugün hâlâ antik nesne koleksiyonunun önünde duruyor.",
+    "detail": "Freud Viyana’dan ayrılırken çalışma odasının eşyalarını Londra’ya getirdi. Ünlü divanı bugün hâlâ antik nesne koleksiyonunun önünde duruyor.\n\nFreud’un çalışma odasındaki özgün divan, Viyana’dan getirilen antik nesneler ve kişisel kitaplığı psikanalizin gelişimine ışık tutar.",
     "addr": "NW3 5SX",
-    "id": "freud-museum"
+    "id": "freud-museum",
+    "building": "Freud ailesi Nazi zulmünden kaçarak 1938’de bu eve yerleşti. Anna Freud’un vasiyetiyle 1986’da müze açıldı.",
+    "researchSources": [
+      "https://www.freud.org.uk/about-us/the-house/"
+    ]
   },
   {
     "name": "Fulham Palace",
@@ -1275,8 +1297,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/281260-the-garden-museum",
     "pass": "Girişte %50 indirim",
     "slug": "garden-museum",
-    "detail": "Eski St Mary-at-Lambeth Kilisesi’nde kurulan müzenin avlusunda bitki koleksiyoncusu Tradescant ailesinin mezarı da bulunuyor.",
-    "id": "garden-museum"
+    "detail": "Eski St Mary-at-Lambeth Kilisesi’nde kurulan müzenin avlusunda bitki koleksiyoncusu Tradescant ailesinin mezarı da bulunuyor.\n\nBahçe aletleri, bahçe tasarımı ve bitki yetiştiriciliği tarihine ilişkin koleksiyonlar ile Tradescant ailesinin mezarı ziyaretin önemli duraklarıdır.",
+    "id": "garden-museum",
+    "building": "1977’de eski St Mary-at-Lambeth kilisesini korumak amacıyla kuruldu."
   },
   {
     "name": "Garrick's Temple to Shakespeare",
@@ -1616,8 +1639,12 @@
       20270120,
       "https://www.horniman.ac.uk/"
     ],
-    "detail": "Frederick Horniman’ın koleksiyonundan büyüyen müzenin müzik bölümünde dünyanın farklı yerlerinden çalgıları karşılaştırabilirsin. Bahçe ayrı bir geziye de değer.",
-    "id": "horniman-museum-and-gardens"
+    "detail": "Frederick Horniman’ın koleksiyonundan büyüyen müzenin müzik bölümünde dünyanın farklı yerlerinden çalgıları karşılaştırabilirsin. Bahçe ayrı bir geziye de değer.\n\nDünya kültürleri ve müzik aletleri koleksiyonları, bahçeler, akvaryum ve kelebek evi farklı ziyaret deneyimleri sunar. Galerilerin erişimi yenilemeler nedeniyle değişebilir.",
+    "id": "horniman-museum-and-gardens",
+    "building": "Frederick Horniman’ın çay ticaretinden gelen servetiyle oluşturduğu koleksiyon için Arts and Crafts üslubundaki müze 1901’de açıldı.",
+    "researchSources": [
+      "https://www.horniman.ac.uk/about-the-horniman/"
+    ]
   },
   {
     "name": "House of Dreams Museum",
@@ -1700,9 +1727,10 @@
       20270228,
       "https://www.artfund.org/explore/exhibitions/2026/07/31/childhood-in-war"
     ],
-    "detail": "Eski Bethlem Hastanesi binasında yer alan müze, savaşın cephe dışındaki etkilerini aile mektupları, ses kayıtları ve gündelik eşyalarla anlatıyor.",
+    "detail": "Eski Bethlem Hastanesi binasında yer alan müze, savaşın cephe dışındaki etkilerini aile mektupları, ses kayıtları ve gündelik eşyalarla anlatıyor.\n\nBirinci ve İkinci Dünya Savaşı galerileri ile Holokost galerileri savaşın toplumlar ve bireyler üzerindeki etkisini kişisel nesnelerle anlatır.",
     "addr": "Lambeth Road, SE1 6HZ",
-    "id": "imperial-war-museum-london"
+    "id": "imperial-war-museum-london",
+    "building": "1917’de kurulan kurum 1936’da eski Bethlem Royal Hospital binasına taşındı."
   },
   {
     "name": "Inns of Court & City Yeomanry Museum",
@@ -2138,9 +2166,10 @@
     "other": "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum",
     "pass": "Girişte %50 indirim",
     "slug": "london-transport-museum",
-    "detail": "Covent Garden’daki eski çiçek pazarında atlı otobüslerden ilk yeraltı trenlerine kadar Londra’nın büyümesine eşlik eden araçlar sergileniyor.",
+    "detail": "Covent Garden’daki eski çiçek pazarında atlı otobüslerden ilk yeraltı trenlerine kadar Londra’nın büyümesine eşlik eden araçlar sergileniyor.\n\nAtlı otobüsler, tarihî metro araçları ve ulaşım afişleri Londra’nın büyümesini anlatır. Acton’daki depo ayrı bir mekândır ve belirli günlerde ziyaret edilir.",
     "addr": "WC2E 7BB",
-    "id": "london-transport-museum"
+    "id": "london-transport-museum",
+    "building": "Covent Garden’daki eski çiçek pazarı binasında 1980’de açıldı."
   },
   {
     "name": "London Transport Museum Depot",
@@ -2485,8 +2514,9 @@
       20270110,
       "https://museumofthehome.org.uk/plan-your-visit/"
     ],
-    "detail": "Dönem odaları, Londra’da bir oturma odasının yüzyıllar içinde geçirdiği değişimi gösteriyor. Mobilyalar kadar evde kimlerin yaşadığına da dikkat et.",
-    "id": "museum-of-the-home"
+    "detail": "Dönem odaları, Londra’da bir oturma odasının yüzyıllar içinde geçirdiği değişimi gösteriyor. Mobilyalar kadar evde kimlerin yaşadığına da dikkat et.\n\nDönem odaları ev içi yaşamın değişimini, bahçeler ise farklı dönemlerin bitki ve bahçe kültürünü anlatır.",
+    "id": "museum-of-the-home",
+    "building": "1714’te tamamlanan Geffrye hayır evlerinde 1914’te müze açıldı."
   },
   {
     "name": "Museum of the Order of St John",
@@ -2568,8 +2598,9 @@
       20270131,
       "https://www.nationalgallery.org.uk/whats-on/"
     ],
-    "detail": "Koleksiyon Orta Çağ’dan 20. yüzyıl başına kadar Avrupa resmini izliyor. Aynı konunun farklı dönemlerde nasıl resmedildiğini karşılaştırmak için komşu salonlara bak.",
-    "id": "national-gallery"
+    "detail": "Koleksiyon Orta Çağ’dan 20. yüzyıl başına kadar Avrupa resmini izliyor. Aynı konunun farklı dönemlerde nasıl resmedildiğini karşılaştırmak için komşu salonlara bak.\n\nVan Gogh’un Ayçiçekleri, Velázquez’in Aynadaki Venüs’ü ve Turner’ın The Fighting Temeraire tablosu koleksiyonun önemli eserleridir. Sergilenme durumları değişebilir.",
+    "id": "national-gallery",
+    "building": "1824’te John Julius Angerstein’ın koleksiyonunun satın alınmasıyla kuruldu. Trafalgar Square’deki William Wilkins tasarımı bina 1838’de açıldı."
   },
   {
     "name": "National Maritime Museum",
@@ -2581,9 +2612,13 @@
     "source": "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
     "pass": "Sergilerde %50 indirim",
     "slug": "national-maritime-museum",
-    "detail": "Greenwich’teki galerilerde deniz seferlerini rotalar, ticaret ve mürettebatın kişisel hikâyeleri üzerinden takip edebilirsin.",
+    "detail": "Greenwich’teki galerilerde deniz seferlerini rotalar, ticaret ve mürettebatın kişisel hikâyeleri üzerinden takip edebilirsin.\n\nNelson’ın Trafalgar ceketi ve Turner’ın Trafalgar tablosu denizcilik tarihinin farklı temsillerini sunar. Çocuklara yönelik AHOY! galerisi de bulunur.",
     "addr": "SE10 9NF",
-    "id": "national-maritime-museum"
+    "id": "national-maritime-museum",
+    "building": "1937’de Greenwich’te açıldı; tarihî denizcilik eğitimi yapıları müze kompleksine dahil edildi.",
+    "researchSources": [
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/royal-museums-greenwich"
+    ]
   },
   {
     "name": "National Portrait Gallery",
@@ -2617,14 +2652,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/427179-natural-history-museum",
     "pass": "Sergilerde %50 indirim",
     "slug": "natural-history-museum",
-    "building": "Alfred Waterhouse’un tasarladığı ana yapının pişmiş toprak cephelerinde hayvan kabartmaları var. Müzenin girişindeki Hintze Hall, uzun kemerleriyle bir katedralin orta nefini andırıyor.",
+    "building": "Alfred Waterhouse’un tasarladığı ana yapının pişmiş toprak cephelerinde hayvan kabartmaları var. Müzenin girişindeki Hintze Hall, uzun kemerleriyle bir katedralin orta nefini andırıyor. Alfred Waterhouse’un tasarladığı yapı 1881’de açıldı; pişmiş toprak cepheleri doğa motifleriyle süslüdür.",
     "event": [
       "Visions of Nature",
       20270103,
       "https://www.nhm.ac.uk/whats-on.html?pin=j-oceans"
     ],
-    "detail": "Alfred Waterhouse’un tasarladığı binanın pişmiş toprak duvarlarında da hayvanlar var. Salonlara geçmeden sütunlardaki kabartmalara bak.",
-    "id": "natural-history-museum"
+    "detail": "Alfred Waterhouse’un tasarladığı binanın pişmiş toprak duvarlarında da hayvanlar var. Salonlara geçmeden sütunlardaki kabartmalara bak.\n\nHintze Hall’daki mavi balina iskeleti, dinozor galerisi ve Treasures Gallery ziyaretin önemli duraklarıdır. Koleksiyonun bilimsel değeri yalnızca sergilenen örneklerden değil araştırma depolarından da gelir.",
+    "id": "natural-history-museum",
+    "researchSources": [
+      "https://www.nhm.ac.uk/discover/collections.html"
+    ]
   },
   {
     "name": "Old Operating Theatre Museum and Herb Garret",
@@ -3134,9 +3172,13 @@
     "source": "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=rogmls&cg=rmgmls",
     "pass": "Girişte %50 indirim",
     "slug": "royal-observatory",
-    "detail": "Meridyen çizgisi ile denizde boylam bulmak için geliştirilen Harrison saatleri, zaman ölçümünün seyir güvenliğiyle bağını açıklıyor.",
+    "detail": "Meridyen çizgisi ile denizde boylam bulmak için geliştirilen Harrison saatleri, zaman ölçümünün seyir güvenliğiyle bağını açıklıyor.\n\nBaşlangıç meridyeni, tarihî teleskoplar ve denizcilikte boylam hesaplaması için geliştirilen saatler kurumun bilimsel mirasını anlatır. Resmî site geçici restorasyon kapanışı bildiriyor; ziyaret saatleri ayrıca teyit edilmeli.",
     "addr": "SE10 8XJ",
-    "id": "royal-observatory-greenwich"
+    "id": "royal-observatory-greenwich",
+    "building": "1675’te II. Charles tarafından kuruldu; Flamsteed House Christopher Wren’in tasarımıdır.",
+    "researchSources": [
+      "https://www.rmg.co.uk/plan-your-visit/visit-royal-museums-greenwich"
+    ]
   },
   {
     "name": "Royal Pharmaceutical Society Museum",
@@ -3228,13 +3270,14 @@
     "about": "Buhar makineleri, uzay araçları ve tıp tarihi",
     "source": "https://www.sciencemuseum.org.uk/visit",
     "other": "https://www.artfund.org/explore/museums-and-galleries/science-museum",
-    "detail": "Giriş katındaki büyük buhar makinelerinden uzay uçuşlarına uzanan galerilerde, bir buluşun günlük hayata geçişini farklı ölçeklerde izleyebilirsin.",
+    "detail": "Giriş katındaki büyük buhar makinelerinden uzay uçuşlarına uzanan galerilerde, bir buluşun günlük hayata geçişini farklı ölçeklerde izleyebilirsin.\n\nBuhar makineleri, erken dönem bilgisayarlar ve uzay araştırmalarına ilişkin nesneler üzerinden bilimsel gelişmelerin gündelik hayata etkisini inceleyebilirsin.",
     "event": [
       "Becoming America: How Science Shaped a Nation",
       20270425,
       "https://www.ianvisits.co.uk/calendar/becoming-america-how-science-shaped-a-nation-431010/"
     ],
-    "id": "science-museum"
+    "id": "science-museum",
+    "building": "Kökenleri 1857’deki South Kensington Museum’a uzanır; 1909’da bağımsız kurum haline geldi."
   },
   {
     "name": "Serpentine Galleries",
@@ -3482,8 +3525,9 @@
       20270214,
       "https://www.artfund.org/explore/museums-and-galleries/tate-britain"
     ],
-    "detail": "Britanya’da üretilen sanatın kronolojik düzeni farklı dönemleri karşılaştırmayı kolaylaştırıyor. Turner’ın eserleri için Clore Gallery bölümüne de bak.",
-    "id": "tate-britain"
+    "detail": "Britanya’da üretilen sanatın kronolojik düzeni farklı dönemleri karşılaştırmayı kolaylaştırıyor. Turner’ın eserleri için Clore Gallery bölümüne de bak.\n\nTurner koleksiyonu ve Britanya sanatının farklı dönemleri burada öne çıkar. Tate Modern ise uluslararası modern ve çağdaş sanat ağırlıklıdır.",
+    "id": "tate-britain",
+    "building": "1897’de Millbank’te National Gallery of British Art adıyla açıldı."
   },
   {
     "name": "Tate Modern",
@@ -3497,8 +3541,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/344410-tate-modern",
     "pass": "Sergilerde %50 indirim",
     "slug": "tate-modern",
-    "building": "Giles Gilbert Scott’ın tasarladığı Bankside elektrik santralini Herzog & de Meuron müzeye dönüştürdü. Eski türbinlerin bulunduğu yüksek salon bugün büyük ölçekli yerleştirmelere ayrılıyor.",
-    "detail": "Bankside Elektrik Santrali’nin eski kazan dairesi galeri katlarına, yakıt tankları ise performans ve hareketli görüntü alanlarına dönüştürüldü.",
+    "building": "Giles Gilbert Scott’ın tasarladığı Bankside elektrik santralini Herzog & de Meuron müzeye dönüştürdü. Eski türbinlerin bulunduğu yüksek salon bugün büyük ölçekli yerleştirmelere ayrılıyor. 2000’de eski Bankside elektrik santralinde açıldı. Herzog & de Meuron dönüşüm projesini yürüttü.",
+    "detail": "Bankside Elektrik Santrali’nin eski kazan dairesi galeri katlarına, yakıt tankları ise performans ve hareketli görüntü alanlarına dönüştürüldü.\n\nTurbine Hall büyük ölçekli sanat projelerine ev sahipliği yapar. Tate Britain’dan farklı olarak uluslararası modern ve çağdaş sanata odaklanır.",
     "event": [
       "Frida: The Making of an Icon",
       20270103,
@@ -3738,14 +3782,17 @@
       "Dördüncü Hertford Markisi tabloyu 1865’te Paris’teki açık artırmada satın aldı. Ailenin koleksiyonuyla birlikte bugünkü müzeye ulaştı.",
       "https://wallacecollection-org.cf-numiko.com/documents/695/Laughing_Cavalier_Lending_Press_Release.pdf#page=1"
     ],
-    "building": "Hertford House bir zamanlar Sir Richard ve Lady Wallace’ın Londra’daki eviydi. Resimler ve dekoratif sanatlar bugün hâlâ konutun odalarında bir arada sergileniyor.",
+    "building": "Hertford House bir zamanlar Sir Richard ve Lady Wallace’ın Londra’daki eviydi. Resimler ve dekoratif sanatlar bugün hâlâ konutun odalarında bir arada sergileniyor. Lady Wallace koleksiyonu 1897’de Britanya’ya bağışladı; Hertford House 1900’de müze olarak açıldı.",
     "event": [
       "Rachel Kneebone · Heykel sergisi",
       20270425,
       "https://www.wallacecollection.org/"
     ],
-    "detail": "Hertford House’un üst katındaki büyük resim galerisinin yanı sıra alt kattaki silah ve zırh salonlarına da zaman ayırabilirsin.",
-    "id": "wallace-collection"
+    "detail": "Hertford House’un üst katındaki büyük resim galerisinin yanı sıra alt kattaki silah ve zırh salonlarına da zaman ayırabilirsin.\n\nFransız rokoko sanatı, porselenler, mobilyalar ve tarihî zırhlar eski konutun odalarında birlikte görülebilir.",
+    "id": "wallace-collection",
+    "researchSources": [
+      "https://www.wallacecollection.org/explore/collection/history-collection/"
+    ]
   },
   {
     "name": "Walthamstow Pumphouse Museum",
