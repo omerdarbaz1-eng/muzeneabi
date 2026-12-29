@@ -746,12 +746,12 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "addr": "48–49 Doughty Street, WC1N 2LX",
-    "price": "Yetişkin £14 · İndirimli £12 · 6–16 yaş £8 · 6 yaş altı ücretsiz",
-    "hours": "Çarşamba–pazar 10.00–17.00, son giriş 16.00",
+    "price": "Yetişkin £14; 6–16 yaş £8; indirimli £12; 6 yaş altı ücretsiz.",
+    "hours": "Çar–Paz 10.00–17.00; son giriş 16.00. 1 Ocak 2027 kapalı.",
     "about": "Dickens’ın yaşadığı evde el yazmaları ve kişisel eşyaları",
     "source": "https://dickensmuseum.com/pages/admissions",
     "other": "https://dickensmuseum.digitickets.co.uk/event-tickets/7124?catID=6649",
-    "pass": "Ücretsiz giriş",
+    "pass": "Ücretsiz",
     "jan": true,
     "story": [
       "Dickens’ın yazı masası",
@@ -769,9 +769,12 @@
     "id": "charles-dickens-museum",
     "researchSources": [
       "https://www.collections.dickensmuseum.com/object-dh105",
-      "https://dickensmuseum.com/collections/london-literary-house-tours"
+      "https://dickensmuseum.com/collections/london-literary-house-tours",
+      "https://dickensmuseum.com/pages/admissions",
+      "https://www.visitlondon.com/things-to-do/place/26616-the-charles-dickens-museum"
     ],
-    "researchChecked": "2026-12-29"
+    "researchChecked": "2026-12-29",
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Chelsea Physic Garden",
@@ -1674,14 +1677,20 @@
     "area": "Mayfair",
     "district": "Westminster",
     "addr": "W1K 4HB",
-    "price": "16",
-    "hours": "C",
+    "price": "Yetişkin £16; öğrenci £12; 13–17 yaş £6; aileyle 12 yaş ve altı ücretsiz.",
+    "hours": "Çar–Paz 10.00–17.00; son giriş 16.00. 29–30 Aralık açık; 31 Aralık 15.00 kapanış; 1 ve 6 Ocak kapalı.",
     "about": "Besteci Händel ile gitarist Jimi Hendrix’in komşu evleri",
     "source": "https://handelhendrix.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house",
     "detail": "Handel’in beste yaptığı ev ile Jimi Hendrix’in 1960’larda oturduğu daire yan yana. İki müzisyenin Londra’sını aynı merdivenlerden keşfedebilirsin.\n\nHandel’in bestecilik ortamı ve Hendrix’in yeniden düzenlenen dairesi karşılaştırılabilir.",
     "id": "handel-hendrix-house",
-    "building": "Brook Street’teki komşu tarihî evler iki müzisyenin yaşamına ayrılmıştır."
+    "building": "Brook Street’teki komşu tarihî evler iki müzisyenin yaşamına ayrılmıştır.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://handelhendrix.org/visit",
+      "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house"
+    ],
+    "pass": "Ücretsiz (rezervasyonsuz)"
   },
   {
     "name": "Headstone Manor & Museum",
@@ -2313,15 +2322,20 @@
     "area": "Kings Cross",
     "district": "Islington",
     "addr": "N1 9RT",
-    "price": "8",
-    "hours": "Salı–pazar 10.00–16.30",
+    "price": "Yetişkin £7.50; çocuk £3.75; indirimli £6; aile £16; 7 yaş altı ücretsiz (Visit London tarifesi).",
+    "hours": "Sal–Paz ve resmî tatil pazartesileri 10.00–16.30.",
     "about": "Eski buz deposunda kanal taşımacılığı ve tekne yaşamı",
     "source": "https://www.canalmuseum.org.uk/",
     "pass": "Girişte %50 indirim",
     "slug": "london-canal-museum",
     "detail": "Eski bir buz deposunda kurulan müzenin kuyuları, Norveç’ten getirilen buzun kanallar üzerinden Londra’ya nasıl dağıtıldığını anlatıyor.\n\nKanal tekneleri ve buz kuyuları su taşımacılığı ile gıda ticaretini ilişkilendirir.",
     "id": "london-canal-museum",
-    "building": "1862 tarihli eski buz deposunda 1992’de müze açıldı."
+    "building": "1862 tarihli eski buz deposunda 1992’de müze açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.canalmuseum.org.uk/",
+      "https://www.visitlondon.com/things-to-do/place/427286-london-canal-museum"
+    ]
   },
   {
     "name": "London Film Museum",
@@ -2668,8 +2682,8 @@
     "area": "Notting Hill",
     "district": "Kensington and Chelsea",
     "addr": "W11 1QT",
-    "price": "26–59 yaş £14 · 17–25 ve 60+ £10 · 7–16 yaş £8",
-    "hours": "Ziyaret gününe göre değişir",
+    "price": "26–59 yaş £14; 7–16 yaş £8; 17–25 ve 60+ £10; aile £36.",
+    "hours": "Pzt–Cmt 10.00–17.00; Paz 11.00–17.00; 24–26 Aralık ve 1 Ocak kapalı.",
     "about": "Gündelik ambalajların ve reklamların zaman içindeki değişimi",
     "source": "https://museumofbrands.com/plan-your-visit/admissions/",
     "other": "https://www.visitlondon.com/things-to-do/place/279891-museum-of-brands",
@@ -2678,7 +2692,12 @@
     "jan": true,
     "detail": "Time Tunnel bölümünde ürün ambalajları dönem sırasıyla diziliyor. Aynı markanın yazı karakterini ve renklerini kuşaklar boyunca takip edebilirsin.\n\nAmbalajlar ve reklamlar tasarım ile toplumsal değişim arasındaki ilişkiyi gösterir.",
     "id": "museum-of-brands",
-    "building": "Robert Opie’nin tüketim kültürü koleksiyonundan gelişen müze Notting Hill’de yer alır."
+    "building": "Robert Opie’nin tüketim kültürü koleksiyonundan gelişen müze Notting Hill’de yer alır.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://museumofbrands.com/plan-your-visit/admissions/",
+      "https://www.visitlondon.com/things-to-do/place/279891-museum-of-brands"
+    ]
   },
   {
     "name": "Museum of Comedy",
@@ -3758,14 +3777,19 @@
     "area": "Regent's Park",
     "district": "Westminster",
     "addr": "NW1 6XE",
-    "price": "19",
-    "hours": "Her gün 09.30–18.00, son giriş 17.30",
+    "price": "Yetişkin £19; 6–15 yaş £14; indirimli £17; 6 yaş altı ücretsiz.",
+    "hours": "Her gün 09.30–18.00; son giriş 17.30; 25 Aralık kapalı.",
     "about": "Arthur Conan Doyle’un dedektifinin kurgusal evi",
     "source": "https://www.sherlock-holmes.co.uk/plan-your-visit/access-information/",
     "other": "https://www.visitlondon.com/things-to-do/place/48930-sherlock-holmes-museum",
     "detail": "Baker Street’teki odalar Arthur Conan Doyle’un öykülerindeki ayrıntılara göre döşenmiş. Holmes ile Watson’ın paylaştığı hayalî evi canlandırıyor.",
     "id": "sherlock-holmes-museum",
-    "building": "1990’da açılan müze Baker Street’teki tarihî sıra evini edebî bir canlandırma olarak kullanır."
+    "building": "1990’da açılan müze Baker Street’teki tarihî sıra evini edebî bir canlandırma olarak kullanır.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.sherlock-holmes.co.uk/plan-your-visit/",
+      "https://www.visitlondon.com/things-to-do/place/48930-sherlock-holmes-museum"
+    ]
   },
   {
     "name": "Shirley Windmill",
