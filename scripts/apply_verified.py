@@ -3,8 +3,10 @@ import argparse, json
 from pathlib import Path
 from urllib.parse import urlsplit
 from datetime import date
+from copy import deepcopy
 
 def apply(records, updates):
+    records=deepcopy(records)
     by_id={r['id']:r for r in records}
     if len(by_id)!=len(records): raise ValueError('Duplicate catalogue IDs')
     seen=set()
@@ -15,8 +17,8 @@ def apply(records, updates):
         if u['field'] not in ('price','hours'): raise ValueError('Unsupported field')
         if u.get('verified') is not True: raise ValueError('Review required')
         sources=u['sources']
-        hosts={urlsplit(s).hostname for s in sources if urlsplit(s).scheme=='https'}
-        if len(hosts-{None})<2: raise ValueError('Two source hosts required')
+        hosts={(urlsplit(s).hostname or '').removeprefix('www.') for s in sources if urlsplit(s).scheme=='https'}
+        if len(hosts-{''})<2: raise ValueError('Two source hosts required')
         checked=date.fromisoformat(u['checked_date'])
         if checked>date.today() or (date.today()-checked).days>30: raise ValueError('Stale review')
         r=by_id[u['id']]
@@ -35,7 +37,7 @@ def main():
     path=Path('data/london.json')
     records=json.loads(path.read_text())
     updates=json.loads(a.updates.read_text())
-    apply(records,updates)
+    records=apply(records,updates)
     if a.write:
         tmp=path.with_suffix('.tmp')
         tmp.write_text(json.dumps(records,ensure_ascii=False,indent=2)+'\n')
