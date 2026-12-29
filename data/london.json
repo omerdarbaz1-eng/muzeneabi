@@ -9,8 +9,9 @@
     "about": "Ernő Goldfinger’ın tasarladığı modernist ev ve sanat koleksiyonu",
     "source": "https://www.nationaltrust.org.uk/visit/london/2-willow-road?view=map",
     "other": "https://www.artfund.org/explore/museums-and-galleries/2-willow-road",
-    "detail": "Goldfinger bu sıra evlerden birini ailesi için tasarladı. Hareketli bölmeler, odaları farklı kullanımlara açıyor.",
-    "id": "2-willow-road"
+    "detail": "Goldfinger bu sıra evlerden birini ailesi için tasarladı. Hareketli bölmeler, odaları farklı kullanımlara açıyor.\n\nÖzgün mobilyalar, hareketli bölmeler ve ailenin modern sanat koleksiyonu mimarın yaşam anlayışını gösterir.",
+    "id": "2-willow-road",
+    "building": "Ernő Goldfinger tarafından tasarlanan modernist sıra evler 1939’da tamamlandı."
   },
   {
     "name": "7 Hammersmith Terrace",
@@ -23,9 +24,10 @@
     "other": "https://en.wikipedia.org/wiki/7_Hammersmith_Terrace",
     "pass": "Girişte %25 indirim",
     "slug": "emery-walkers-house",
-    "detail": "William Morris’in dostu olan matbaacı Walker’ın evinde duvar kâğıtları, mobilyalar ve kitaplar aynı tasarım çevresinin izlerini taşıyor.",
+    "detail": "William Morris’in dostu olan matbaacı Walker’ın evinde duvar kâğıtları, mobilyalar ve kitaplar aynı tasarım çevresinin izlerini taşıyor.\n\nArts and Crafts hareketinin tekstilleri, kitapları ve mobilyaları evin tarihî iç mekânlarında bir araya gelir.",
     "addr": "7 Hammersmith Terrace, W6 9TS",
-    "id": "7-hammersmith-terrace"
+    "id": "7-hammersmith-terrace",
+    "building": "Thames kıyısındaki Gürcü dönemi evi matbaacı Emery Walker’ın konutuydu."
   },
   {
     "name": "Sambourne House",
@@ -40,8 +42,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/119305-18-stafford-terrace-linley-sambourne-house",
     "pass": "Girişte %50 indirim",
     "slug": "sambourne-house",
-    "detail": "Sambourne, Punch dergisi için çizdiği karakterlerin pozlarını önce fotoğraf makinesiyle deniyordu. Evdeki fotoğraf arşivi bu çalışma yöntemini belgeliyor.",
-    "id": "sambourne-house"
+    "detail": "Sambourne, Punch dergisi için çizdiği karakterlerin pozlarını önce fotoğraf makinesiyle deniyordu. Evdeki fotoğraf arşivi bu çalışma yöntemini belgeliyor.\n\nÖzgün duvar kâğıtları, çizimler ve fotoğraflar bir Viktorya dönemi sanatçısının ev ve çalışma hayatını gösterir.",
+    "id": "sambourne-house",
+    "building": "18 Stafford Terrace adresindeki Viktorya dönemi evi Sambourne ailesinin 1875’ten itibaren yaşadığı konuttur."
   },
   {
     "name": "575 Wandsworth Road",
@@ -53,8 +56,9 @@
     "about": "Khadambi Asalache’nin ahşap oymalarla süslediği ev",
     "source": "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road?trk=public_post_comment-text",
     "other": "https://www.ianvisits.co.uk/articles/tickets-alert-visit-the-remarkable-carved-house-at-575-wandsworth-road-88001/",
-    "detail": "Kenya doğumlu şair Asalache, bulduğu ahşap parçalarını yıllar içinde kapılardan raflara uzanan ince desenlere dönüştürdü.",
-    "id": "575-wandsworth-road"
+    "detail": "Kenya doğumlu şair Asalache, bulduğu ahşap parçalarını yıllar içinde kapılardan raflara uzanan ince desenlere dönüştürdü.\n\nEl yapımı ahşap oymalar, boyalı yüzeyler ve seramikler birlikte değerlendirilmelidir.",
+    "id": "575-wandsworth-road",
+    "building": "19. yüzyıl sıra evinin iç mekânı Khadambi Asalache tarafından kişisel bir sanat eserine dönüştürüldü."
   },
   {
     "name": "All Hallows-by-the-Tower Crypt Museum",
@@ -65,8 +69,9 @@
     "hours": "Hafta içi 08.00–17.00, cumartesi 10.00–17.00, pazar 12.30–17.00. Kilise saatleri",
     "about": "Kilisenin mahzenindeki Roma ve Sakson dönemi buluntuları",
     "source": "https://ahbtt.org.uk/visit/",
-    "detail": "Mahzende Roma döneminden bir döşeme parçası korunuyor. Bugünkü kilisenin altında Londra’nın çok daha eski sokak seviyesini görebilirsin.",
-    "id": "all-hallows-by-the-tower-crypt-museum"
+    "detail": "Mahzende Roma döneminden bir döşeme parçası korunuyor. Bugünkü kilisenin altında Londra’nın çok daha eski sokak seviyesini görebilirsin.\n\nMahzendeki Roma döşemesi ve tarihî kilise kalıntıları Londra’nın farklı dönemlerini bir araya getirir.",
+    "id": "all-hallows-by-the-tower-crypt-museum",
+    "building": "Kökeni Sakson dönemine uzanan kilise savaş hasarından sonra yeniden inşa edildi."
   },
   {
     "name": "Anaesthesia Heritage Centre",
@@ -77,9 +82,10 @@
     "about": "Anestezi tarihini anlatan tıbbi aletler",
     "source": "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia/Opening-times",
     "winter": 20270103,
-    "detail": "İlk eter inhalerlerinden modern cihazlara uzanan koleksiyon, ameliyat sırasında solunumu kontrol etmenin nasıl değiştiğini anlatıyor.",
+    "detail": "İlk eter inhalerlerinden modern cihazlara uzanan koleksiyon, ameliyat sırasında solunumu kontrol etmenin nasıl değiştiğini anlatıyor.\n\nAnestezi maskeleri, inhalerler ve tarihî tıbbi cihazlar ameliyatlarda ağrı kontrolünün gelişimini gösterir.",
     "addr": "21 Portland Place, W1B 1PY",
-    "id": "anaesthesia-heritage-centre"
+    "id": "anaesthesia-heritage-centre",
+    "building": "Association of Anaesthetists bünyesindeki uzmanlık koleksiyonudur."
   },
   {
     "name": "Apsley House",
@@ -91,8 +97,9 @@
     "about": "Wellington Dükü’nün evi ve resim koleksiyonu",
     "source": "https://www.english-heritage.org.uk/visit/places/apsley-house/prices-and-opening-times",
     "other": "https://www.visitlondon.com/things-to-do/place/9974-english-heritage-apsley-house-the-wellington-museum",
-    "detail": "Hyde Park Corner’daki evin Waterloo Galerisi, askerî zaferlerin ardından düzenlenen ziyafetlerin de mekânıydı.",
-    "id": "apsley-house"
+    "detail": "Hyde Park Corner’daki evin Waterloo Galerisi, askerî zaferlerin ardından düzenlenen ziyafetlerin de mekânıydı.\n\nWaterloo Galerisi, Velázquez’in eserleri ve Wellington’a sunulan diplomatik hediyeler koleksiyonun önemli parçalarıdır.",
+    "id": "apsley-house",
+    "building": "Robert Adam tarafından 1770’lerde tasarlanan konut daha sonra Wellington Dükü tarafından genişletildi."
   },
   {
     "name": "Arsenal Football Club Museum",
@@ -102,9 +109,10 @@
     "hours": "Pazartesi–cumartesi 09.30–18.00, pazar 10.00–16.00. Maç günlerinde değişir",
     "about": "Arsenal’in kupaları ve kulüp tarihi",
     "source": "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only",
-    "detail": "Eski Highbury stadından hatıralar, kulübün Woolwich’te başlayan tarihini günümüzdeki Emirates Stadyumu’na bağlıyor.",
+    "detail": "Eski Highbury stadından hatıralar, kulübün Woolwich’te başlayan tarihini günümüzdeki Emirates Stadyumu’na bağlıyor.\n\nKupalar, formalar ve futbolculara ait hatıralar kulübün sportif geçmişini belgeler.",
     "addr": "Emirates Stadium, N5 1GB",
-    "id": "arsenal-football-club-museum"
+    "id": "arsenal-football-club-museum",
+    "building": "Emirates Stadium kompleksindeki müze kulübün Woolwich ve Highbury dönemlerini de anlatır."
   },
   {
     "name": "Art in Perpetuity Trust",
@@ -115,8 +123,9 @@
     "hours": "Sergi döneminde perşembe–pazar 12.00–17.00",
     "about": "Deptford’daki sanatçı atölyeleri ve çağdaş sanat galerisi",
     "source": "https://aptstudios.org/contact",
-    "detail": "Sanatçıların kurduğu A.P.T, Deptford Creek kıyısındaki eski bir sanayi yapısında üretim ve sergilemeyi bir araya getiriyor.",
-    "id": "art-in-perpetuity-trust"
+    "detail": "Sanatçıların kurduğu A.P.T, Deptford Creek kıyısındaki eski bir sanayi yapısında üretim ve sergilemeyi bir araya getiriyor.\n\nKalıcı müze koleksiyonundan ziyade değişen çağdaş sanat sergileri ve sanatçı üretimleri öne çıkar.",
+    "id": "art-in-perpetuity-trust",
+    "building": "1995’te kurulan sanatçı girişimi Deptford’daki eski endüstriyel mekânı atölye ve galeri olarak kullanır."
   },
   {
     "name": "artsdepot",
@@ -128,8 +137,9 @@
     "about": "North Finchley’de çağdaş sanat sergileri",
     "source": "https://www.artsdepot.co.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/246488-artsdepot",
-    "detail": "Merkezdeki Apthorp Gallery, tiyatro ve dans salonlarıyla aynı binada. Sergiler değiştiği için ziyareti güncel programa göre planlamak gerekiyor.",
-    "id": "artsdepot"
+    "detail": "Merkezdeki Apthorp Gallery, tiyatro ve dans salonlarıyla aynı binada. Sergiler değiştiği için ziyareti güncel programa göre planlamak gerekiyor.\n\nGörsel sanat sergileri, tiyatro ve performans programları birlikte değerlendirilmelidir; kalıcı koleksiyonlu klasik bir müze değildir.",
+    "id": "artsdepot",
+    "building": "North Finchley’de 2004’te açılan çok amaçlı sanat merkezidir."
   },
   {
     "name": "Baden-Powell House Exhibition",
@@ -139,9 +149,10 @@
     "hours": "x",
     "about": "İzcilik tarihine ayrılan eski sergi",
     "source": "https://www.britainexpress.com/London/Baden_Powell_House.htm",
-    "detail": "İzciliğin kurucusu Robert Baden-Powell anısına kurulan bina bir dönem gençlere konaklama da sağlıyordu. Eski sergi artık burada gezilemiyor.",
+    "detail": "İzciliğin kurucusu Robert Baden-Powell anısına kurulan bina bir dönem gençlere konaklama da sağlıyordu. Eski sergi artık burada gezilemiyor.\n\nEski izcilik sergisi tarihsel bir kayıttır; mevcut ziyaret edilebilir müze olarak değerlendirilmemelidir.",
     "addr": "SW7 5JS",
-    "id": "baden-powell-house-exhibition"
+    "id": "baden-powell-house-exhibition",
+    "building": "1961’de açılan yapı izcilik hareketinin kurucusuna adanmıştı."
   },
   {
     "name": "Bank of England Museum",
@@ -204,9 +215,10 @@
     "about": "Rubens’in tavan resimlerini barındıran kraliyet salonu",
     "source": "https://www.hrp.org.uk/banqueting-house/visit/tickets-and-prices/",
     "other": "https://www.ianvisits.co.uk/venues/banqueting-house-whitehall/",
-    "detail": "Inigo Jones’un tasarladığı yapı, Whitehall Sarayı’ndan günümüze kalan bölümlerden biri. I. Charles 1649’da bu salonun hemen dışında idam edildi.",
+    "detail": "Inigo Jones’un tasarladığı yapı, Whitehall Sarayı’ndan günümüze kalan bölümlerden biri. I. Charles 1649’da bu salonun hemen dışında idam edildi.\n\nRubens’in tavan resimleri Stuart hanedanının kraliyet temsilini anlamak için önemlidir.",
     "addr": "SW1A 2ER",
-    "id": "banqueting-house-whitehall"
+    "id": "banqueting-house-whitehall",
+    "building": "Inigo Jones’un tasarladığı salon 1622’de tamamlandı."
   },
   {
     "name": "Barbican Centre",
@@ -219,13 +231,14 @@
     "source": "https://www.barbican.org.uk/your-visit/general-info/opening-hours",
     "pass": "Sergilerde %50 indirim",
     "slug": "barbican-art-gallery",
-    "detail": "Ana galerinin yanı sıra The Curve adlı kıvrımlı sergi alanı da var. Sanatçılar burada çoğu kez mekânın biçimine özel işler üretiyor.",
+    "detail": "Ana galerinin yanı sıra The Curve adlı kıvrımlı sergi alanı da var. Sanatçılar burada çoğu kez mekânın biçimine özel işler üretiyor.\n\nArt Gallery ve The Curve değişen sergiler sunar; mimari, avlular ve göl çevresi de ziyaretin parçasıdır.",
     "event": [
       "Robert Ryman: The Real Thing",
       20270228,
       "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing"
     ],
-    "id": "barbican-centre"
+    "id": "barbican-centre",
+    "building": "Chamberlin, Powell and Bon tarafından tasarlanan Brutalist sanat merkezi 1982’de açıldı."
   },
   {
     "name": "Barnet Museum",
@@ -237,8 +250,9 @@
     "about": "Barnet’in yerel tarihi ve 1471 Muharebesi",
     "source": "https://www.barnetmuseum.co.uk/visit-us.html",
     "other": "https://www.visitlondon.com/things-to-do/place/239064-barnet-museum",
-    "detail": "Güller Savaşı sırasında York ve Lancaster taraftarlarının karşılaştığı Barnet’in hikâyesi, yerel ailelerin gündelik eşyalarıyla birlikte anlatılıyor.",
-    "id": "barnet-museum"
+    "detail": "Güller Savaşı sırasında York ve Lancaster taraftarlarının karşılaştığı Barnet’in hikâyesi, yerel ailelerin gündelik eşyalarıyla birlikte anlatılıyor.\n\n1471 Barnet Muharebesi ve yerel gündelik yaşam koleksiyonları başlıca konulardır.",
+    "id": "barnet-museum",
+    "building": "Yerel tarih koleksiyonlarını tarihî bir konut içinde sunan müze Barnet’in geçmişine odaklanır."
   },
   {
     "name": "Battle of Britain Bunker",
@@ -250,9 +264,10 @@
     "source": "https://battleofbritainbunker.co.uk/",
     "pass": "Girişte %50 indirim",
     "slug": "battle-of-britain-bunker",
-    "detail": "Yer seviyesinin altındaki harekât odasında büyük bir harita masası var. Görevliler uçakların konumunu bu masa üzerinde güncelliyordu.",
+    "detail": "Yer seviyesinin altındaki harekât odasında büyük bir harita masası var. Görevliler uçakların konumunu bu masa üzerinde güncelliyordu.\n\nKorunan harekât odası ve ziyaretçi merkezindeki sergiler hava savunmasının tarihini açıklar.",
     "addr": "Wren Avenue, UB10 0BE",
-    "id": "battle-of-britain-bunker"
+    "id": "battle-of-britain-bunker",
+    "building": "1939’da tamamlanan yeraltı merkezi RAF’ın 11 Group harekât yönetimi için kullanıldı."
   },
   {
     "name": "Ben Uri Gallery, The London Jewish Museum of Art",
@@ -263,8 +278,9 @@
     "hours": "Çarşamba–cuma 10.00–17.30",
     "about": "Britanya’da göç, Yahudi kimliği ve görsel sanatlar",
     "source": "https://benuri.org/visit-us/",
-    "detail": "1915’te Londra’nın East End bölgesinde kurulan Ben Uri, göç eden sanatçıların Britanya sanatına katkılarını koleksiyon ve araştırma projeleriyle belgeliyor.",
-    "id": "ben-uri-gallery-the-london-jewish-museum-of-art"
+    "detail": "1915’te Londra’nın East End bölgesinde kurulan Ben Uri, göç eden sanatçıların Britanya sanatına katkılarını koleksiyon ve araştırma projeleriyle belgeliyor.\n\nGöç, kimlik ve Britanya sanatına katkı temaları David Bomberg ve diğer sanatçıların eserleri üzerinden incelenebilir; teşhir değişkendir.",
+    "id": "ben-uri-gallery-the-london-jewish-museum-of-art",
+    "building": "1915’te kurulan sanat topluluğunun kökenleri Londra’nın Yahudi göçmen çevrelerine dayanır."
   },
   {
     "name": "Benjamin Franklin House",
@@ -278,8 +294,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/442418-benjamin-franklin-house",
     "pass": "Girişte %50 indirim",
     "slug": "benjamin-franklin-house",
-    "detail": "Franklin burada Britanya ile Amerikan kolonileri arasındaki görüşmelerde görev yaptığı yıllarda yaşadı. Evin bodrumu bir dönem anatomi çalışmalarında kullanıldı.",
-    "id": "benjamin-franklin-house"
+    "detail": "Franklin burada Britanya ile Amerikan kolonileri arasındaki görüşmelerde görev yaptığı yıllarda yaşadı. Evin bodrumu bir dönem anatomi çalışmalarında kullanıldı.\n\nTarihî odalar ve yorumlayıcı ziyaret deneyimi Franklin’in bilimsel ve diplomatik çalışmalarını anlatır.",
+    "id": "benjamin-franklin-house",
+    "building": "18. yüzyıl başlarından kalma Craven Street evi Franklin’in 1757–1775 arasındaki Londra yaşamıyla ilişkilidir."
   },
   {
     "name": "Bentley Priory Museum",
@@ -290,9 +307,10 @@
     "about": "Kraliyet Hava Kuvvetleri’nin eski karargâhı",
     "source": "https://bentleypriorymuseum.org.uk/visit-us/opening-hours-admission/",
     "other": "https://www.visitlondon.com/things-to-do/place/32599618-bentley-priory-museum",
-    "detail": "İkinci Dünya Savaşı sırasında Hugh Dowding’in avcı uçaklarını yönettiği merkezdi. Sergi, radar bilgisinin pilotlara nasıl ulaştığını izliyor.",
+    "detail": "İkinci Dünya Savaşı sırasında Hugh Dowding’in avcı uçaklarını yönettiği merkezdi. Sergi, radar bilgisinin pilotlara nasıl ulaştığını izliyor.\n\nDowding’in çalışma ortamı ve tarihî sergiler Britanya Muharebesi’nin kurumsal tarihini anlatır.",
     "addr": "HA7 3FB",
-    "id": "bentley-priory-museum"
+    "id": "bentley-priory-museum",
+    "building": "18. yüzyıl malikânesi daha sonra RAF Fighter Command karargâhı olarak kullanıldı."
   },
   {
     "name": "Black Cultural Archives",
@@ -304,8 +322,9 @@
     "about": "Britanya’daki siyah toplulukların arşivleri",
     "source": "https://blackculturalarchives.org/",
     "other": "https://www.visitlondon.com/things-to-do/place/442369-black-cultural-archives",
-    "detail": "Brixton’daki merkez, kişisel mektuplar ve sözlü tarih kayıtları üzerinden göç, örgütlenme ve ırkçılıkla mücadele deneyimlerini aktarıyor.",
-    "id": "black-cultural-archives"
+    "detail": "Brixton’daki merkez, kişisel mektuplar ve sözlü tarih kayıtları üzerinden göç, örgütlenme ve ırkçılıkla mücadele deneyimlerini aktarıyor.\n\nSergiler, fotoğraflar ve arşiv belgeleri Britanya’daki Siyah toplulukların tarihini görünür kılar; arşiv erişimi sergi ziyaretinden farklı olabilir.",
+    "id": "black-cultural-archives",
+    "building": "1981’de kurulan arşiv 2014’te Windrush Square’deki Raleigh Hall merkezine taşındı."
   },
   {
     "name": "Bethlem Museum of the Mind",
@@ -318,8 +337,9 @@
     "source": "https://museumofthemind.org.uk/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/442382-bethlem-museum-of-the-mind-and-gallery",
     "winter": 20270101,
-    "detail": "Hastanenin eski idare binasında hasta kayıtları ve sanat eserleri yan yana yer alıyor. Böylece tanıların yanında hastaların kendi anlatılarına da yer açılıyor.",
-    "id": "bethlem-museum-of-the-mind"
+    "detail": "Hastanenin eski idare binasında hasta kayıtları ve sanat eserleri yan yana yer alıyor. Böylece tanıların yanında hastaların kendi anlatılarına da yer açılıyor.\n\nHastaların ürettiği sanat eserleri ve ruh sağlığı tarihine ilişkin nesneler müzenin merkezindedir.",
+    "id": "bethlem-museum-of-the-mind",
+    "building": "Bethlem Royal Hospital’ın Beckenham kampüsündeki Art Deco idare binasında yer alır."
   },
   {
     "name": "Borough Road Gallery",
@@ -330,8 +350,9 @@
     "hours": "Sergi dönemlerinde",
     "about": "David Bomberg ve Borough Group ressamları",
     "source": "https://www.lsbu.ac.uk/student-life/facilities/facility-finder/borough-road-gallery",
-    "detail": "Bomberg’in Borough Polytechnic’teki derslerinden doğan sanatçı çevresini tanıtıyor. Aynı şehrin farklı ressamların elinde nasıl değiştiğini izleyebilirsin.",
-    "id": "borough-road-gallery"
+    "detail": "Bomberg’in Borough Polytechnic’teki derslerinden doğan sanatçı çevresini tanıtıyor. Aynı şehrin farklı ressamların elinde nasıl değiştiğini izleyebilirsin.\n\nDavid Bomberg ve Borough Group çevresindeki sanatçıların eserleri savaş sonrası Britanya resmine farklı bir bakış sunar.",
+    "id": "borough-road-gallery",
+    "building": "London South Bank University bünyesindeki galeri 2012’de açıldı."
   },
   {
     "name": "Boston Manor House",
@@ -343,8 +364,9 @@
     "about": "Brentford’da 17. yüzyıl malikânesi",
     "source": "https://bostonmanorhouse.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/433208-boston-manor-house",
-    "detail": "1623’te inşa edilen evin bezemeli alçı tavanları, dönemin zengin ailelerinin evlerini nasıl süslediklerini gösteriyor.",
-    "id": "boston-manor-house"
+    "detail": "1623’te inşa edilen evin bezemeli alçı tavanları, dönemin zengin ailelerinin evlerini nasıl süslediklerini gösteriyor.\n\nBezemeli alçı tavanlar, dönem odaları ve evin restorasyonuna ilişkin ayrıntılar öne çıkar.",
+    "id": "boston-manor-house",
+    "building": "1623 tarihli Jakoben malikânesi tarihî parkın içinde yer alır."
   },
   {
     "name": "Bow Street Police Museum",
@@ -358,9 +380,10 @@
     "other": "https://www.ianvisits.co.uk/venues/bow-street-police-museum/",
     "pass": "Girişte %50 indirim",
     "slug": "bow-street-police-museum",
-    "detail": "Eski hücrelerde, Bow Street Runners adıyla bilinen görevlilerden modern polis teşkilatına geçiş anlatılıyor.",
+    "detail": "Eski hücrelerde, Bow Street Runners adıyla bilinen görevlilerden modern polis teşkilatına geçiş anlatılıyor.\n\nKorunan hücreler ve polislik tarihine ilişkin nesneler Londra’daki adalet kurumlarının gelişimini anlatır.",
     "addr": "WC2E 7AW",
-    "id": "bow-street-police-museum"
+    "id": "bow-street-police-museum",
+    "building": "Eski Bow Street polis karakolu ve mahkeme kompleksinin bir bölümünde 2021’de açıldı."
   },
   {
     "name": "Brent Museum",
@@ -371,8 +394,9 @@
     "hours": "Willesden Green Kütüphanesi saatlerinde",
     "about": "Brent’in gündelik hayatı ve göç tarihi",
     "source": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
-    "detail": "Willesden Green Kütüphanesi’ndeki koleksiyon, Wembley’deki büyük etkinliklerle mahalle sakinlerinin aile hikâyelerini buluşturuyor.",
-    "id": "brent-museum"
+    "detail": "Willesden Green Kütüphanesi’ndeki koleksiyon, Wembley’deki büyük etkinliklerle mahalle sakinlerinin aile hikâyelerini buluşturuyor.\n\nMahalle yaşamı, göç ve Wembley’nin toplumsal tarihi fotoğraf ve nesnelerle anlatılır.",
+    "id": "brent-museum",
+    "building": "Willesden Green’deki kütüphane ve kültür merkezi bünyesinde yerel tarih koleksiyonlarını sunar."
   },
   {
     "name": "British Airways Heritage Centre",
@@ -383,9 +407,10 @@
     "hours": "Yalnızca önceden alınan randevuyla, normal ofis saatlerinde",
     "about": "British Airways’in uçuş arşivi ve hatıraları",
     "source": "https://www.britishairways.com/content/information/about-ba/history-and-heritage",
-    "detail": "Uçuş tarifeleri, üniformalar ve reklam afişleri, havayolunun öncüllerinden bugüne yolculuk alışkanlıklarının nasıl değiştiğini gösteriyor.",
+    "detail": "Uçuş tarifeleri, üniformalar ve reklam afişleri, havayolunun öncüllerinden bugüne yolculuk alışkanlıklarının nasıl değiştiğini gösteriyor.\n\nÜniformalar, afişler, uçuş belgeleri ve uçak modelleri sivil havacılığın gelişimini gösterir; erişim koşulları ayrıca doğrulanmalıdır.",
     "other": "https://www.ianvisits.co.uk/venues/british-airways-heritage-collection/",
-    "id": "british-airways-heritage-centre"
+    "id": "british-airways-heritage-centre",
+    "building": "Havayolunun kurumsal mirasını koruyan uzmanlık arşivi ve koleksiyonudur."
   },
   {
     "name": "British Dental Association Museum",
@@ -396,9 +421,10 @@
     "about": "Britanya Diş Hekimleri Birliği koleksiyonu",
     "source": "https://www.bda.org/learning/museum/",
     "other": "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
-    "detail": "Tarihî dişçi koltukları, aletler ve yapay dişler üzerinden tedavinin gündelik yönünü kayda alan koleksiyonun eski salonu kapalı.",
+    "detail": "Tarihî dişçi koltukları, aletler ve yapay dişler üzerinden tedavinin gündelik yönünü kayda alan koleksiyonun eski salonu kapalı.\n\nDişçilik aletleri, protezler ve tarihî tedavi ekipmanları koleksiyonun temelini oluşturur; eski sergi salonunun kapalı olduğu kaydı korunmalıdır.",
     "addr": "W1G 8YS",
-    "id": "british-dental-association-museum"
+    "id": "british-dental-association-museum",
+    "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur."
   },
   {
     "name": "British Library",
@@ -412,13 +438,14 @@
     "other": "https://www.ianvisits.co.uk/venues/british-library/",
     "pass": "Sergilerde %50 indirim",
     "slug": "british-library",
-    "detail": "Treasures Gallery’de el yazmalarının kenar notlarına ve düzeltmelere bak. Bir eserin basılmadan önceki hâlini görmek mümkün.",
+    "detail": "Treasures Gallery’de el yazmalarının kenar notlarına ve düzeltmelere bak. Bir eserin basılmadan önceki hâlini görmek mümkün.\n\nTreasures Gallery tarihî el yazmaları, basılı kitaplar ve müzik belgelerini dönüşümlü olarak sergiler.",
     "event": [
       "Agatha Christie: A World of Mystery",
       20270620,
       "https://events.bl.uk/"
     ],
-    "id": "british-library"
+    "id": "british-library",
+    "building": "1997’de açılan St Pancras binası Colin St John Wilson ve ekibi tarafından tasarlandı."
   },
   {
     "name": "British Museum",
@@ -455,8 +482,9 @@
     "about": "Gözlüklerin ve optik aletlerin tarihi",
     "source": "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit",
     "other": "https://www.ianvisits.co.uk/venues/british-optical-association-museum/",
-    "detail": "Eski gözlük çerçeveleri ve görme testleri, gözlüklerin tıbbi bir araçtan kişisel bir aksesuara dönüşümünü anlatıyor.",
-    "id": "british-optical-association-museum"
+    "detail": "Eski gözlük çerçeveleri ve görme testleri, gözlüklerin tıbbi bir araçtan kişisel bir aksesuara dönüşümünü anlatıyor.\n\nGözlükler, optik aletler ve görme muayenesi cihazları görme biliminin tarihini gösterir.",
+    "id": "british-optical-association-museum",
+    "building": "1901’de kurulan optik tarih koleksiyonu College of Optometrists bünyesindedir."
   },
   {
     "name": "British Red Cross Museum and Archives",
@@ -467,9 +495,10 @@
     "about": "Britanya Kızılhaçı’nın insani yardım arşivi",
     "source": "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
     "other": "https://www.ianvisits.co.uk/venues/british-red-cross-museum-and-archives/",
-    "detail": "Gönüllülerin günlükleri, üniformalar ve yardım malzemeleri, savaş ve afet dönemlerinde sahada yürütülen çalışmaları belgeliyor.",
+    "detail": "Gönüllülerin günlükleri, üniformalar ve yardım malzemeleri, savaş ve afet dönemlerinde sahada yürütülen çalışmaları belgeliyor.\n\nÜniformalar, yardım malzemeleri ve kişisel belgeler insani yardımın tarihini anlatır; arşiv erişimi normal müze ziyaretinden farklıdır.",
     "addr": "EC2Y 9AL",
-    "id": "british-red-cross-museum-and-archives"
+    "id": "british-red-cross-museum-and-archives",
+    "building": "British Red Cross’un 1870’e uzanan kurumsal tarihini belgeleyen uzmanlık koleksiyonudur."
   },
   {
     "name": "Brixton Windmill",
@@ -480,9 +509,10 @@
     "about": "Brixton’ın un üretimi ve yel değirmeni",
     "source": "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
     "other": "https://www.visitlondon.com/things-to-do/place/281846-brixton-windmill",
-    "detail": "1816’da yapılan değirmen, çevresi binalarla dolup rüzgârı kesilince farklı güç kaynaklarıyla da çalıştırıldı.",
+    "detail": "1816’da yapılan değirmen, çevresi binalarla dolup rüzgârı kesilince farklı güç kaynaklarıyla da çalıştırıldı.\n\nDeğirmen taşları ve tarihî mekanizmalar tahılın una dönüşmesini anlatır; iç mekân erişimi rehberli turlara bağlı olabilir.",
     "addr": "SW2 5DA",
-    "id": "brixton-windmill"
+    "id": "brixton-windmill",
+    "building": "1816’da inşa edilen yel değirmeni Ashby ailesinin un üretimiyle ilişkilidir."
   },
   {
     "name": "Bromley Museum",
