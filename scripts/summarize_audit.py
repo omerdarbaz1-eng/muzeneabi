@@ -1,4 +1,5 @@
-import json
+import json, re
+from urllib.parse import urlsplit
 from pathlib import Path
 
 data=json.loads(Path('museum-audit.json').read_text())
@@ -9,10 +10,21 @@ if previous.exists():
         for source in record['sources']:
             old[(record['id'],source['url'])]=source.get('fingerprint')
 rows=[]
+candidates=[]
 for record in data['records']:
     sources=record['sources']
     available=[s for s in sources if s['status']=='fetched']
     evidence=[s for s in available if s.get('evidence')]
+    signals={}
+    for s in evidence:
+        host=(urlsplit(s['url']).hostname or '').removeprefix('www.')
+        for line in s['evidence']:
+            if re.search(r'free (general )?(admission|entry)|admission is free|entry is free',line,re.I):
+                signals.setdefault('free admission',set()).add(host)
+            for price in re.findall(r'£\s*(\d+(?:\.\d{1,2})?)',line):
+                if re.search(r'adult',line,re.I):
+                    signals.setdefault('adult price mention £'+price,set()).add(host)
+    candidates.append({'id':record['id'],'name':record['name'],'signals':[{'value':k,'hosts':sorted(v),'multiple_hosts':len(v)>=2} for k,v in signals.items()]})
     changed=[s['url'] for s in evidence if old.get((record['id'],s['url'])) and old[(record['id'],s['url'])]!=s.get('fingerprint')]
     reasons=[]
     if record['missing']: reasons.append('Missing: '+', '.join(record['missing']))
@@ -21,5 +33,6 @@ for record in data['records']:
     if changed: reasons.append('Source text changed; review required')
     if reasons: rows.append({'id':record['id'],'name':record['name'],'reasons':reasons,'changed_sources':changed})
 summary={'count':data['count'],'review_count':len(rows),'baseline_available':previous.exists(),'review':rows}
+summary['candidates']=candidates
 Path('museum-review.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2))
 print(f"{len(rows)} of {data['count']} records flagged for review. No prices or hours changed.")
