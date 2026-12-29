@@ -145,14 +145,15 @@
     "name": "Baden-Powell House Exhibition",
     "area": "South Kensington",
     "district": "Kensington and Chelsea",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "İzcilik tarihine ayrılan eski sergi",
     "source": "https://www.britainexpress.com/London/Baden_Powell_House.htm",
     "detail": "İzciliğin kurucusu Robert Baden-Powell anısına kurulan bina bir dönem gençlere konaklama da sağlıyordu. Eski sergi artık burada gezilemiyor.\n\nEski izcilik sergisi tarihsel bir kayıttır; mevcut ziyaret edilebilir müze olarak değerlendirilmemelidir.",
     "addr": "SW7 5JS",
     "id": "baden-powell-house-exhibition",
-    "building": "1961’de açılan yapı izcilik hareketinin kurucusuna adanmıştı."
+    "building": "1961’de açılan yapı izcilik hareketinin kurucusuna adanmıştı.",
+    "visitVerification": "pending"
   },
   {
     "name": "Bank of England Museum",
@@ -522,14 +523,15 @@
     "name": "Bromley Museum",
     "area": "Orpington",
     "district": "Bromley",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Bromley’nin eski yerel tarih koleksiyonu",
     "source": "https://www.aboutbritain.com/BromleyMuseum.htm",
     "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.\n\nEski müze kapalıdır; yerel arşiv ve koleksiyonlar ayrı değerlendirilmelidir.",
     "addr": "BR6 0HH",
     "id": "bromley-museum",
-    "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır."
+    "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır.",
+    "visitVerification": "pending"
   },
   {
     "name": "Bruce Castle Museum",
@@ -1367,14 +1369,15 @@
     "name": "Galton Collection",
     "area": "Bloomsbury",
     "district": "Camden",
-    "price": "-",
-    "hours": "A",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
+    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
     "about": "Francis Galton’ın ölçüm araçları ve öjeni araştırmalarının tarihi",
     "source": "https://find.london/museums/galton-collection/",
     "detail": "Francis Galton’ın ölçüm araçları ve belgeleri, öjeninin üniversite araştırmalarında nasıl kurumsallaştığını eleştirel biçimde incelemek için kullanılıyor.\n\nÖlçüm cihazları öjeni tarihinin eleştirel incelenmesine hizmet eder; halka açık sürekli teşhir varsayılmamalıdır.",
     "addr": "WC1E 6BT",
     "id": "galton-collection",
-    "building": "UCL bünyesindeki bilim tarihi araştırma koleksiyonudur."
+    "building": "UCL bünyesindeki bilim tarihi araştırma koleksiyonudur.",
+    "visitVerification": "pending"
   },
   {
     "name": "Garden Museum",
@@ -2093,13 +2096,14 @@
     "area": "Clerkenwell",
     "district": "Islington",
     "addr": "EC1R 5EW",
-    "price": "-",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
     "hours": "Yalnızca belirli bir çalışma için önceden randevuyla",
     "about": "Bağımsız sanat baskıları ve sanatçı kitapları",
     "source": "https://l-13.org/pages/contact",
     "detail": "Atölye, sanatçılarla birlikte sınırlı sayıda baskı ve sanatçı kitabı üretiyor. Sergi tarihleri üretim takvimine göre değişiyor.\n\nSanatçı yayınları ve baskılar öne çıkar; sürekli halka açık müze değildir.",
     "id": "l-13-light-industrial-workshop",
-    "building": "Clerkenwell çevresindeki bağımsız sanat üretim girişimidir."
+    "building": "Clerkenwell çevresindeki bağımsız sanat üretim girişimidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Lambeth Palace",
@@ -2236,29 +2240,35 @@
     "name": "London Film Museum",
     "area": "Covent Garden",
     "district": "Westminster",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Sinema dekorları ve film yapımı",
     "source": "https://whichmuseum.co.uk/museum/london-film-museum-4540/opening-hours",
     "other": "https://whichmuseum.com/museum/london-film-museum-4540",
     "detail": "Covent Garden’daki mekân özellikle James Bond filmlerinde kullanılan araçlara ayrılan sergiyle tanındı. Eski sergi sona erdi.\n\nFilm aksesuarları ve araçlar eski serginin odağıydı; güncel ziyaret mekânı olarak teyit edilmemiştir.",
     "addr": "Eski adres · Wellington Street, Covent Garden",
     "id": "london-film-museum",
-    "building": "Eski Covent Garden sergi mekânı sinema koleksiyonlarına ayrılmıştı."
+    "building": "Eski Covent Garden sergi mekânı sinema koleksiyonlarına ayrılmıştı.",
+    "visitVerification": "pending"
   },
   {
     "name": "London Fire Brigade Museum",
     "area": "Southwark",
     "district": "Southwark",
-    "price": "-",
-    "hours": "x",
+    "price": "Fiziksel müze kapalı; giriş bileti yok.",
+    "hours": "Yeni müze hazırlıkları sürüyor; çevrimiçi sergiler mevcut.",
     "about": "Londra İtfaiyesi’nin tarihî araç ve gereçleri",
     "source": "https://www.london-fire.gov.uk/museum/visiting-the-museum",
     "other": "https://en.wikipedia.org/wiki/London_Fire_Brigade_Museum",
     "detail": "Eski Southwark itfaiye yerleşkesinde sergilenen araçlar ve üniformalar, Londra’da yangınla mücadelenin profesyonelleşmesini belgeliyor.\n\nYangınla mücadele araçları ve kişisel hatıralar kurum tarihini anlatır; güncel erişim ayrıca doğrulanmalıdır.",
     "addr": "Eski adres · Southwark Bridge Road",
     "id": "london-fire-brigade-museum",
-    "building": "Koleksiyon eski Southwark itfaiye yerleşkesiyle ilişkilidir."
+    "building": "Koleksiyon eski Southwark itfaiye yerleşkesiyle ilişkilidir.",
+    "researchSources": [
+      "https://www.london-fire.gov.uk/museum/visiting-the-museum/",
+      "https://www.london.gov.uk/sites/default/files/2026-07/Museums%20in%20London%20July%202026.pdf"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "London Mithraeum",
@@ -2277,15 +2287,16 @@
     "name": "London Motorcycle Museum",
     "area": "Greenford",
     "district": "Ealing",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Britanya üretimi motosikletlerin eski Greenford koleksiyonu",
     "source": "https://www.ealing.gov.uk/download/downloads/id/18066/town_briefing.pdf#page=25",
     "other": "https://en.wikipedia.org/wiki/London_Motorcycle_Museum",
     "detail": "Greenford’daki eski koleksiyon, Britanya motosiklet üretiminin özellikle Triumph gibi markalar üzerinden izlenebildiği bir mekândı. Müze 2019’da kapandı.\n\nTarihî motosiklet koleksiyonu artık eski mekânda ziyaret edilemez.",
     "addr": "Eski adres · Oldfield Lane South",
     "id": "london-motorcycle-museum",
-    "building": "Greenford’daki eski müze 1999’da açılmıştı."
+    "building": "Greenford’daki eski müze 1999’da açılmıştı.",
+    "visitVerification": "pending"
   },
   {
     "name": "London Museum of Water & Steam",
@@ -2516,22 +2527,23 @@
     "name": "Museum of Army Music",
     "area": "Twickenham",
     "district": "Richmond upon Thames",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Britanya ordusunda müzik ve bando tarihi",
     "source": "https://museumofarmymusic.com/visit-us/",
     "detail": "Kneller Hall’dan 2021’de ayrılan koleksiyonda 18. yüzyıla uzanan çalgılar, el yazmaları ve askerî bando kayıtları bulunuyor.\n\nBando çalgıları ve müzik belgeleri korunur; mevcut sergi adresi teyit edilmelidir.",
     "addr": "Eski adres · Kneller Hall",
     "access": "Koleksiyon yeni bir yer bulunana kadar kapalı.",
     "id": "museum-of-army-music",
-    "building": "Koleksiyon tarihî Kneller Hall askerî müzik okuluyla bağlantılıdır."
+    "building": "Koleksiyon tarihî Kneller Hall askerî müzik okuluyla bağlantılıdır.",
+    "visitVerification": "pending"
   },
   {
     "name": "Museum of Asian Music",
     "area": "Acton",
     "district": "Ealing",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Asya müzik gelenekleri",
     "source": "https://whichmuseum.com/es/museo/museum-of-asian-music-londres-4436",
     "detail": "Acton’daki koleksiyon, Güney Asya müzik geleneklerini telli çalgılar, vurmalı çalgılar ve icra biçimleri üzerinden tanıtmak amacıyla oluşturuldu.\n\nAsya müzik aletleri ve icra gelenekleri odağındadır; güncel erişim teyit edilmelidir.",
@@ -2539,7 +2551,8 @@
     "other": "https://mapping-museums.bbk.ac.uk/wp-content/uploads/2025/11/Closed-museums-and-their-collections-2000-25_a-summary-of-the-data-FINAL-1.pdf#page=49",
     "access": "Birkbeck’in kapanan müzeler araştırmasına göre 2014’te kapandı.",
     "id": "museum-of-asian-music",
-    "building": "Acton’daki Asian Music Circuit girişimiyle ilişkili koleksiyondur."
+    "building": "Acton’daki Asian Music Circuit girişimiyle ilişkili koleksiyondur.",
+    "visitVerification": "pending"
   },
   {
     "name": "Museum of Brands",
@@ -2591,41 +2604,47 @@
     "name": "Museum of Domestic Design and Architecture",
     "area": "Colindale",
     "district": "Barnet",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Duvar kâğıdı ve ev tasarımı arşivi",
     "source": "https://moda.mdx.ac.uk/",
     "other": "https://en.wikipedia.org/wiki/Museum_of_Domestic_Design_and_Architecture",
     "detail": "MoDA’nın en bilinen arşivlerinden biri Silver Studio’nun duvar kâğıdı ve tekstil desenleri. Eski müze alanı kapalı olsa da tasarımlar araştırmalarda kullanılıyor.\n\nSilver Studio desenleri ve dekorasyon belgeleri araştırma koleksiyonudur; sürekli teşhir varsayılmamalıdır.",
     "addr": "NW9 5HF",
     "id": "museum-of-domestic-design-and-architecture",
-    "building": "Middlesex University bünyesindeki tasarım arşividir."
+    "building": "Middlesex University bünyesindeki tasarım arşividir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Museum of Immigration and Diversity",
     "area": "Spitalfields",
     "district": "Tower Hamlets",
-    "price": "-",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
     "hours": "Düzenli ziyarete kapalı",
     "about": "Spitalfields’da göç ve eski sinagog",
     "source": "https://www.thespitalfieldstrust.com/faqs/",
     "detail": "19 Princelet Street’teki ev önce ipek dokumacılarının yaşamına, daha sonra arkasına eklenen sinagogla Yahudi göçmenlerin ibadetine ev sahipliği yaptı.\n\nDokumacılık ve göç tarihinin mimari izleri öne çıkar; erişim sınırlıdır.",
     "addr": "E1 6QH",
     "id": "museum-of-immigration-and-diversity",
-    "building": "1719 tarihli Spitalfields evinin arkasına 19. yüzyılda sinagog eklendi."
+    "building": "1719 tarihli Spitalfields evinin arkasına 19. yüzyılda sinagog eklendi.",
+    "visitVerification": "pending"
   },
   {
     "name": "Museum of Life Sciences",
     "area": "Southwark",
     "district": "Southwark",
-    "price": "-",
-    "hours": "A",
+    "price": "Halka açık giriş bileti yok.",
+    "hours": "Üniversite üyeleri ve davetliler; akademik ziyaret randevuyla.",
     "about": "King’s College’da biyolojik örnekler",
     "source": "https://en.wikipedia.org/wiki/Museum_of_Life_Sciences",
     "detail": "King’s College London’daki eğitim koleksiyonu, hayvan ve bitki örneklerini karşılaştırmalı biyoloji ve anatomi derslerinde kullanıyor.\n\nKarşılaştırmalı anatomi ve doğa tarihi örnekleri eğitim amaçlıdır.",
     "addr": "SE1 1UL",
     "id": "museum-of-life-sciences",
-    "building": "King’s College London bünyesindeki bilimsel öğretim koleksiyonudur."
+    "building": "King’s College London bünyesindeki bilimsel öğretim koleksiyonudur.",
+    "researchSources": [
+      "https://www.kcl.ac.uk/lsm/centre-for-education/museums/museum-of-life-sciences"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "London Museum",
@@ -2929,14 +2948,15 @@
     "name": "Parasol unit foundation for contemporary art",
     "area": "",
     "district": "Hackney",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Çağdaş sanat vakfının eski sergi alanı",
     "source": "https://en.wikipedia.org/wiki/Parasol_Unit_Foundation_for_Contemporary_Art",
     "detail": "Londra’daki galeri alanının kapanmasından sonra vakıf sergilerini farklı kurumlarla iş birliği içinde düzenlemeye devam etti.\n\nÇağdaş sanat projeleri kurumun iş birlikleriyle sürdürülür; eski adres aktif müze değildir.",
     "addr": "N1 7RW",
     "id": "parasol-unit-foundation-for-contemporary-art",
-    "building": "2004’te kurulan vakfın eski Wharf Road galerisi kapanmıştır."
+    "building": "2004’te kurulan vakfın eski Wharf Road galerisi kapanmıştır.",
+    "visitVerification": "pending"
   },
   {
     "name": "Peckham Platform",
@@ -3187,14 +3207,15 @@
     "name": "Red Mansion Foundation",
     "area": "Portland Place",
     "district": "Westminster",
-    "price": "-",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
     "hours": "Sabit bir sergi salonu için ziyaret takvimi yayımlanmıyor.",
     "about": "Çağdaş Çin sanatı",
     "source": "https://redmansion.co.uk/",
     "detail": "Vakıf, Britanya ile Çin arasında sanatçı değişimleri ve sergiler düzenleyerek iki ülkedeki çağdaş sanat çevrelerini buluşturuyor.",
     "addr": "Londra · Proje mekânı etkinliğe göre değişir",
     "id": "red-mansion-foundation",
-    "building": "1999’da kurulan vakıf çağdaş sanat alanında kültürlerarası iş birliklerine odaklanmıştır; mevcut mekân teyit edilmelidir."
+    "building": "1999’da kurulan vakıf çağdaş sanat alanında kültürlerarası iş birliklerine odaklanmıştır; mevcut mekân teyit edilmelidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Redbridge Museum",
@@ -3254,14 +3275,19 @@
     "area": "Bankside",
     "district": "Southwark",
     "addr": "SE1 9AR",
-    "price": "-",
-    "hours": "x",
+    "price": "Etkinliğe göre değişir; güncel genel giriş ücreti doğrulanmadı.",
+    "hours": "Günlük ziyarete kapalı; belirli etkinliklerde açık.",
     "about": "Elizabeth dönemi tiyatrosunun arkeolojik kalıntıları",
     "source": "https://www.roseplayhouse.org.uk/preservation",
     "other": "https://www.museumslondon.org/museum/85/the-rose-theatre-exhibition",
     "detail": "Bankside’daki Elizabeth dönemi tiyatrosundan kalan temeller, Shakespeare’in oyunlarının sahnelendiği dönemde izleyicilerin sahneyi nasıl çevrelediğini gösteriyor.",
     "id": "rose-theatre-exhibition",
-    "building": "1587’de inşa edilen Rose Theatre’ın arkeolojik kalıntıları 1989’da yeniden keşfedildi."
+    "building": "1587’de inşa edilen Rose Theatre’ın arkeolojik kalıntıları 1989’da yeniden keşfedildi.",
+    "researchSources": [
+      "https://www.roseplayhouse.org.uk/visit-1",
+      "https://www.roseplayhouse.org.uk/guided-tours"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Royal Academy of Arts",
@@ -3367,14 +3393,15 @@
     "name": "Royal London Hospital Archives and Museum",
     "area": "Whitechapel",
     "district": "Tower Hamlets",
-    "price": "-",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
     "hours": "Sergi alanı kapalı. Arşiv randevuyla",
     "about": "East End’de hastane ve sağlık hizmetleri",
     "source": "https://www.museumslondon.org/museum/141/royal-london-hospital-museum",
     "detail": "Whitechapel’daki hastanenin arşivi, Doğu Londra’da hastanelerin gelişimi ve hemşirelik eğitimi üzerine araştırmalarda kullanılıyor.",
     "addr": "E1 2AA",
     "id": "royal-london-hospital-archives-and-museum",
-    "building": "1740’ta kurulan hastanenin Whitechapel yerleşkesi tarihî tıp koleksiyonlarıyla ilişkilidir; güncel erişim teyit edilmelidir."
+    "building": "1740’ta kurulan hastanenin Whitechapel yerleşkesi tarihî tıp koleksiyonlarıyla ilişkilidir; güncel erişim teyit edilmelidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Royal Mews",
@@ -3630,14 +3657,15 @@
     "name": "Soseki Museum in London",
     "area": "Clapham",
     "district": "Lambeth",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Japon yazar Natsume Sōseki’nin Londra yılları",
     "source": "https://whichmuseum.com/museum/soseki-museum-london-4455",
     "detail": "Japon yazar Natsume Sōseki’nin Londra’da geçirdiği yıllara ayrılan eski müze, yazarın Clapham’daki konaklama yerinin karşısında kurulmuştu.",
     "addr": "SW4 0NG",
     "id": "soseki-museum-in-london",
-    "building": "1984’te kurulan eski özel müze 2016’da kapandı; güncel erişim varsayılmamalıdır."
+    "building": "1984’te kurulan eski özel müze 2016’da kapandı; güncel erişim varsayılmamalıdır.",
+    "visitVerification": "pending"
   },
   {
     "name": "South London Gallery",
@@ -3659,15 +3687,20 @@
     "name": "Southside House",
     "area": "Wimbledon",
     "district": "Merton",
-    "price": "-",
-    "hours": "x",
+    "price": "Ziyaret bileti yok; kalıcı olarak kapalı.",
+    "hours": "2022’de satış sonrası ziyarete kapandı.",
     "about": "Wimbledon’da dönem mobilyaları ve aile koleksiyonu",
     "source": "https://www.museumslondon.org/museum/135/southside-house",
     "other": "https://www.visitlondon.com/things-to-do/place/433218-southside-house",
     "detail": "Wimbledon Common yakınındaki tarihî ev, Pennington Mellor Munthe ailesinin kişisel koleksiyonu ve sıra dışı iç düzeniyle tanınıyordu.",
     "addr": "SW19 4RJ",
     "id": "southside-house",
-    "building": "17. yüzyıl kökenli özel konutun güncel ziyaret durumu ayrıca teyit edilmelidir."
+    "building": "17. yüzyıl kökenli özel konutun güncel ziyaret durumu ayrıca teyit edilmelidir.",
+    "researchSources": [
+      "https://www.museumslondon.org/museum/135/southside-house",
+      "https://www.britainexpress.com/London/Southside-House.htm"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Spencer House",
@@ -3892,14 +3925,15 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "addr": "WC1E 6BT",
-    "price": "-",
-    "hours": "A",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
+    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
     "about": "UCL’nin kayaç, mineral ve fosil örnekleri",
     "source": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/facilities-and-infrastructure/rock-room",
     "other": "https://www.museumslondon.org/museum/98/ucl-geology-collections",
     "detail": "Üniversitenin kayaç, mineral ve fosil örnekleri hem derslerde hem de araştırmalarda kullanılıyor. Koleksiyonun farklı bölümleri için erişim koşulları değişebiliyor.",
     "id": "ucl-geology-collections",
-    "building": "UCL’nin jeoloji öğretim ve araştırma koleksiyonları üniversitenin 19. yüzyıla uzanan bilimsel mirasının parçasıdır."
+    "building": "UCL’nin jeoloji öğretim ve araştırma koleksiyonları üniversitenin 19. yüzyıla uzanan bilimsel mirasının parçasıdır.",
+    "visitVerification": "pending"
   },
   {
     "name": "Upminster Tithe Barn Museum of Nostalgia",
@@ -4091,14 +4125,15 @@
     "name": "Wandsworth Museum",
     "area": "Wandsworth",
     "district": "Wandsworth",
-    "price": "-",
-    "hours": "x",
+    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
+    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
     "about": "Wandsworth’un eski yerel tarih müzesi",
     "source": "https://en.wikipedia.org/wiki/Wandsworth_Museum",
     "detail": "Eski müzenin yerel tarih koleksiyonu, Wandsworth’un sanayi ve gündelik yaşam geçmişini kapsıyor. Araştırma için ilçenin miras hizmetlerine başvurulabilir.",
     "addr": "SW18 1RX",
     "id": "wandsworth-museum",
-    "building": "Eski bağımsız müze mekânı kapanmıştır; koleksiyonun güncel erişim koşulları teyit edilmelidir."
+    "building": "Eski bağımsız müze mekânı kapanmıştır; koleksiyonun güncel erişim koşulları teyit edilmelidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Wellcome Collection",
@@ -4166,27 +4201,29 @@
     "name": "Westminster Dragoons Museum",
     "area": "Fulham",
     "district": "Hammersmith and Fulham",
-    "price": "-",
-    "hours": "R",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
+    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
     "about": "Westminster süvari alayının tarihçesi",
     "source": "https://westminsterdragoonsmuseum.co.uk/",
     "detail": "Gönüllü süvari birliğinin koleksiyonu, atlı birliklerden zırhlı araçlara geçişi üniformalar, fotoğraflar ve askerî hatıralarla belgeliyor.",
     "addr": "SW6 3JS",
     "id": "westminster-dragoons-museum",
-    "building": "Tarihî gönüllü süvari birliğinin uzmanlık koleksiyonudur; sürekli halka açık teşhir teyit edilmelidir."
+    "building": "Tarihî gönüllü süvari birliğinin uzmanlık koleksiyonudur; sürekli halka açık teşhir teyit edilmelidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "White Lodge Museum and Ballet Resource Centre",
     "area": "Richmond",
     "district": "Richmond upon Thames",
-    "price": "-",
-    "hours": "A",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
+    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
     "about": "Kraliyet Bale Okulu’nun dans arşivi",
     "source": "https://www.royalballetschool.org.uk/discover/history/white-lodge-history-timeline/",
     "detail": "Richmond Park’taki eski kraliyet av köşkü bugün bale okulu. Okulun özel koleksiyonları dans eğitiminin geçmişini fotoğraf ve belgelerle kayda geçiriyor.",
     "addr": "TW10 5HR",
     "id": "white-lodge-museum-and-ballet-resource-centre",
-    "building": "Richmond Park’taki 18. yüzyıl av köşkü 1955’ten beri Royal Ballet School tarafından kullanılır."
+    "building": "Richmond Park’taki 18. yüzyıl av köşkü 1955’ten beri Royal Ballet School tarafından kullanılır.",
+    "visitVerification": "pending"
   },
   {
     "name": "Whitechapel Gallery",
@@ -4487,14 +4524,15 @@
     "area": "Wapping",
     "district": "Tower Hamlets",
     "addr": "98 Wapping High Street, E1W 2NE",
-    "price": "-",
-    "hours": "R",
+    "price": "Giriş ücreti henüz doğrulanmadı.",
+    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
     "about": "Thames Nehri’nde polislik tarihi",
     "source": "https://museumsatlas.com/en/united-kingdom/museum/thames-river-police-museum/",
     "detail": "Wapping Polis Karakolu’ndaki koleksiyon, Thames üzerindeki yük hırsızlığıyla mücadeleden nehirde kurtarma çalışmalarına uzanan polislik tarihini anlatıyor.",
     "access": "Karakol içinde yer alıyor. Rezervasyon sırasında kimlik ve bağış koşullarını sorun.",
     "id": "thames-police-museum",
-    "building": "Wapping’deki tarihî nehir polisi yerleşkesi 1798’de kurulan Marine Police geleneğiyle ilişkilidir."
+    "building": "Wapping’deki tarihî nehir polisi yerleşkesi 1798’de kurulan Marine Police geleneğiyle ilişkilidir.",
+    "visitVerification": "pending"
   },
   {
     "name": "Southwark Heritage Centre and Walworth Library",
