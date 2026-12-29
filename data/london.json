@@ -902,14 +902,19 @@
     "name": "Crime Museum",
     "area": "",
     "district": "Westminster",
-    "price": "-",
-    "hours": "Halka açık düzenli ziyaret yok",
+    "price": "Halka açık bilet satışı yok.",
+    "hours": "Genel ziyaretçilere kapalı.",
     "about": "Metropolitan Police’in adli delil koleksiyonu",
     "source": "https://en.wikipedia.org/wiki/Crime_Museum",
     "detail": "Metropolitan Police’in gerçek soruşturmalardan sakladığı nesneler polis eğitiminde kullanılıyor. Koleksiyonun halka açık kalıcı bir salonu yok.\n\nHalka açık kalıcı müze değildir; ziyaret edilebilir bir mekân gibi sunulmamalıdır.",
     "addr": "New Scotland Yard",
     "id": "crime-museum",
-    "building": "Metropolitan Police bünyesindeki koleksiyon 19. yüzyılda oluşturuldu."
+    "building": "Metropolitan Police bünyesindeki koleksiyon 19. yüzyılda oluşturuldu.",
+    "researchSources": [
+      "https://www.met.police.uk/police-forces/metropolitan-police/areas/about-us/about-the-met/met-museums-archives/exhibitions/",
+      "https://www.museumsassociation.org/museums-journal/reviews/2026/02/criminal-records-150-years-of-the-crime-museum/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Crofton Roman Villa",
@@ -975,14 +980,18 @@
     "name": "Cuming Museum",
     "area": "Walworth",
     "district": "Southwark",
-    "price": "-",
-    "hours": "Düzenli galeri ziyareti yok",
+    "price": "Eski müze için bilet satışı yok.",
+    "hours": "Bağımsız müze ziyareti yok; koleksiyondan seçkiler Southwark Heritage Centre’da sergileniyor.",
     "about": "Cuming ailesinin Southwark koleksiyonu",
     "source": "https://www.museumslondon.org/museum/124/the-cuming-museum",
     "detail": "Baba ve oğul Cuming’in biriktirdiği nesneler Southwark’ın yerel tarih koleksiyonuna katıldı. 2013 yangınından sonra sergileme düzeni değişti.\n\nCuming ailesinin koleksiyonu ve Southwark yerel tarihi farklı sergileme düzenlerinde korunur.",
     "addr": "Walworth Road",
     "id": "cuming-museum",
-    "building": "1906’da açılan müzenin tarihî binası 2013 yangınından etkilendi."
+    "building": "1906’da açılan müzenin tarihî binası 2013 yangınından etkilendi.",
+    "researchSources": [
+      "https://www.southwark.gov.uk/local-history-and-heritage/southwark-heritage-centre"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Cutty Sark Museum",
@@ -1441,15 +1450,20 @@
     "name": "Gordon Museum of Pathology",
     "area": "Southwark",
     "district": "Southwark",
-    "price": "-",
-    "hours": "A",
+    "price": "Halka açık bilet satışı yok.",
+    "hours": "Yetkili ziyaretçiler için pazartesi–cuma 09.00–17.30. Genel ziyaretçilere kapalı.",
     "about": "Tıp eğitiminde kullanılan patoloji örnekleri",
     "source": "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum/visiting-the-gordon-museum",
     "other": "https://en.wikipedia.org/wiki/Gordon_Museum_of_Pathology",
     "detail": "Guy’s Hastanesi yerleşkesindeki patoloji örnekleri tıp eğitimi için korunuyor. Erişim mesleki ve akademik koşullara bağlı.\n\nPatoloji örnekleri ve tarihî tıp modelleri eğitim amaçlıdır; genel turistik erişim varsayılmamalıdır.",
-    "addr": "SE1 1UL",
+    "addr": "Hodgkin Building, Guy’s Campus, London SE1 1UL",
     "id": "gordon-museum-of-pathology",
-    "building": "King’s College London bünyesindeki uzmanlık öğretim koleksiyonudur."
+    "building": "King’s College London bünyesindeki uzmanlık öğretim koleksiyonudur.",
+    "researchSources": [
+      "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum/visiting-the-gordon-museum",
+      "https://www.atlasobscura.com/places/gordon-museum"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Grant Museum of Zoology and Comparative Anatomy",
@@ -1928,15 +1942,19 @@
     "name": "Jewish Museum London",
     "area": "Camden Town",
     "district": "Camden",
-    "price": "-",
-    "hours": "Camden binası kapalı. Gezici programlar var",
+    "price": "Eski Camden binasında bilet satışı yok.",
+    "hours": "Camden binası kapalı; geçici etkinlikler ayrı mekânlarda düzenlenebilir.",
     "about": "Britanya’daki Yahudi topluluklarının tarihi",
     "source": "https://jewishmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/427257-jewish-museum-london",
     "detail": "Camden’daki bina kapandıktan sonra koleksiyonun bir bölümü ortak sergiler ve eğitim programlarıyla farklı mekânlarda izleyiciyle buluşuyor.\n\nYahudi gündelik yaşamı, dinî nesneler ve göç tarihi koleksiyonun temelidir; güncel sergi mekânları ayrıca teyit edilmelidir.",
     "addr": "Eski adres · Raymond Burton House, NW1 7NB",
     "id": "jewish-museum-london",
-    "building": "1932’de kurulan kurumun Camden’daki eski müze binası 2023’te kapandı."
+    "building": "1932’de kurulan kurumun Camden’daki eski müze binası 2023’te kapandı.",
+    "researchSources": [
+      "https://jewishmuseum.org.uk/2023/06/01/jewish-museum-london-announces-closure-of-current-building/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Keats House",
