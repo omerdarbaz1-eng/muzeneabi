@@ -32,7 +32,9 @@ for record in data['records']:
     reasons=[]
     if record['missing']: reasons.append('Missing: '+', '.join(record['missing']))
     if not evidence: reasons.append('No usable visit evidence')
-    if len(evidence)<2: reasons.append('Fewer than two evidence sources')
+    if len({(urlsplit(s['url']).hostname or '').removeprefix('www.') for s in evidence})<2: reasons.append('Fewer than two evidence sources')
+    if not any(s['url']==record.get('official_source') for s in evidence): reasons.append('Primary source evidence missing')
+    if len([k for k in signals if k.startswith('adult price') or k=='free admission'])>1: reasons.append('Conflicting or multiple price mentions')
     if changed: reasons.append('Source text changed; review required')
     if reasons: rows.append({'id':record['id'],'name':record['name'],'reasons':reasons,'changed_sources':changed})
 summary={'count':data['count'],'review_count':len(rows),'baseline_available':previous.exists(),'review':rows}
