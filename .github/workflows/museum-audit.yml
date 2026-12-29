@@ -8,6 +8,7 @@ on:
       - scripts/audit_museums.py
       - scripts/summarize_audit.py
       - scripts/test_audit.py
+      - scripts/propose_updates.py
       - .github/workflows/museum-audit.yml
 permissions:
   contents: read
@@ -33,6 +34,7 @@ jobs:
       - run: python scripts/test_audit.py
       - run: python scripts/audit_museums.py
       - run: python scripts/summarize_audit.py
+      - run: python scripts/propose_updates.py
       - run: cp museum-audit.json previous-audit.json
       - uses: actions/cache/save@v4
         with:
@@ -44,4 +46,5 @@ jobs:
           path: |
             museum-audit.json
             museum-review.json
+            museum-proposals.json
           retention-days: 30
