@@ -12,3 +12,8 @@
 - Ana sayfa sade kalmalı, başlık ana sayfaya dönmeli, gezdim özelliği şimdilik eklenmemelidir. Müze şubeleri, benzer müzeler, ziyaret süresi, yakın metro ve aile uygunluğu veri olarak desteklenmelidir.
 - Ücretsiz, hesapsız kullanım korunmalıdır. Kalıcı yayın: https://omerdarbaz1-eng.github.io/muzeneabi/
 - Her güncelleme sonunda tamamlanan, doğrulanamayan ve ertelenen işler açıkça belirtilmelidir.
+
+## Otomasyon
+- Codex kredileri tek tek veri girmek yerine tekrar kullanılabilir otomasyon geliştirmek için kullanılmalıdır.
+- Haftalık GitHub Actions kaynak denetimi `scripts/audit_museums.py` ile çalışır; rapor kanıtları insan incelemesi gerektirir. Doğrulanmamış fiyat ve saatler otomatik yayımlanmaz.
+- Ücretli API ekleme; kaynak erişim kurallarına uy; mevcut JSON ve yayın adresini koru.
