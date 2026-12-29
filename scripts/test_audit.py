@@ -14,4 +14,12 @@ class ReviewTests(unittest.TestCase):
             self.assertIn('Conflicting or multiple price mentions',result['review'][0]['reasons'])
             self.assertTrue(any(s['multiple_hosts'] and s['value'].startswith('hours') for s in result['candidates'][0]['signals']))
             self.assertFalse((p/'data/london.json').exists())
+    def test_proposals(self):
+        from propose_updates import propose
+        audit={'records':[{'id':'x','name':'X','current_price':'10','official_source':'https://museum.example/visit','sources':[]}]}
+        signal={'value':'adult price mention £14','hosts':['museum.example','tourism.example'],'multiple_hosts':True}
+        review={'candidates':[{'id':'x','signals':[signal]}]}
+        self.assertEqual(propose(audit,review)[0]['proposed_price'],'14')
+        signal['multiple_hosts']=False
+        self.assertEqual(propose(audit,review),[])
 if __name__=='__main__': unittest.main()
