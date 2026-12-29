@@ -148,13 +148,19 @@
     "area": "City of London",
     "district": "City of London",
     "price": "0",
-    "hours": "Hafta içi 10.00–17.00",
+    "hours": "Pazartesi–cuma 10.00–17.00 (son giriş 16.30); her ayın üçüncü perşembesi 20.00’ye kadar. Hafta sonu ve resmî tatiller kapalı.",
     "about": "İngiltere Merkez Bankası’nın banknotları ve altın rezervlerinin tarihi",
     "source": "https://www.bankofengland.co.uk/museum/plan-your-visit",
-    "detail": "Gerçek bir altın külçesini kaldırmayı deneyebileceğin müzede, banknotlardaki güvenlik ayrıntılarının zamanla nasıl değiştiğini de inceleyebilirsin.",
+    "detail": "Stock Office, bankanın yaklaşık iki yüzyıl önceki iç mekânını canlandırır. Rotunda’da gerçek altın külçesini kaldırmayı deneyebilir, Banknote Gallery’de banknot tasarımlarını ve güvenlik özelliklerini inceleyebilirsin. Modern Economy salonu merkez bankasının ekonomideki rolünü anlatır.",
     "addr": "Bartholomew Lane, EC2R 8AH",
     "winter": 20270115,
-    "id": "bank-of-england-museum"
+    "id": "bank-of-england-museum",
+    "access": "Ücretsiz, rezervasyon gerekmiyor. 15 kişiden büyük gruplar önceden haber vermeli.",
+    "researchSources": [
+      "https://www.bankofengland.co.uk/museum/plan-your-visit",
+      "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum"
+    ],
+    "researchChecked": "2026-12-29"
   },
   {
     "name": "Bankside Gallery",
@@ -168,17 +174,23 @@
     "other": "https://www.banksidegallery.com/about/about/",
     "pass": "Mağazada %10 indirim",
     "slug": "bankside-gallery",
-    "detail": "Royal Watercolour Society ve Royal Society of Painter-Printmakers aynı galeriyi paylaşıyor. Suluboya, gravür ve diğer özgün baskılar dönüşümlü sergilerde bir araya geliyor. Sergilenen eserlerin çoğu satın alınabiliyor.",
+    "detail": "Suluboya ve özgün baskı sanatına odaklanan galeride iki sanat topluluğunun yaklaşık 300 sanatçısı temsil edilir. Kalıcı eser listesi yerine dönüşümlü sergiler bulunur. 28 Ocak 2027’ye kadar Mini Picture Show kapsamında küçük boyutlu özgün baskılar ve suluboyalar görülebilir.",
     "building": "Galeri, 1980’de Kraliçe II. Elizabeth tarafından açıldı. İki sanat topluluğunun ortak bir sergi alanı kurması için yürütülen bağış kampanyasıyla hayata geçti.",
     "jan": true,
-    "access": "Tate Modern ile Blackfriars İstasyonu arasında, Thames Path üzerinde. Girişte rampa var. Rezervasyon gerekmiyor.",
+    "access": "Ücretsiz, rezervasyonsuz ve rampalı giriş. Köpek kabul ediliyor. Yakın metro: Blackfriars, Southwark ve London Bridge.",
     "event": [
       "Mini Picture Show 2026",
       20270128,
       "https://www.banksidegallery.com/exhibitions/161-mini-picture-show-2026/overview/"
     ],
     "eventNote": "İki topluluğun üyelerinden küçük boyutlu suluboyalar ve özgün baskılar. Çerçeveli eserler satın alındığında aynı gün götürülebildiğinden seçki değişebiliyor.",
-    "id": "bankside-gallery"
+    "id": "bankside-gallery",
+    "researchSources": [
+      "https://www.banksidegallery.com/about/",
+      "https://www.banksidegallery.com/contact",
+      "https://www.banksidegallery.com/exhibitions/161-mini-picture-show-2026/overview/"
+    ],
+    "researchChecked": "2026-12-29"
   },
   {
     "name": "Banqueting House, Whitehall",
@@ -675,8 +687,13 @@
       20270418,
       "https://www.artfund.org/explore/exhibitions/2026/10/21/dickensian-london-the-magic-lantern-city"
     ],
-    "detail": "Yemek odası ve hizmet alanları, Dickens’ın romanlarında sıkça karşılaşılan ev içi sınıf ayrımlarını aynı yapı içinde görme fırsatı veriyor.",
-    "id": "charles-dickens-museum"
+    "detail": "Dickens’ın aile hayatını ve Viktorya döneminin ev düzenini çalışma odası, yemek odası ve hizmet alanları üzerinden keşfedebilirsin. Çalışma odasında 1859’da satın aldığı ve 1870’e kadar Gad’s Hill Place’te kullandığı masa ile sandalye sergilenir. Büyük Umutlar ve Müşterek Dostumuz gibi romanlarının bazı bölümlerini bu masada yazmıştır.",
+    "id": "charles-dickens-museum",
+    "researchSources": [
+      "https://www.collections.dickensmuseum.com/object-dh105",
+      "https://dickensmuseum.com/collections/london-literary-house-tours"
+    ],
+    "researchChecked": "2026-12-29"
   },
   {
     "name": "Chelsea Physic Garden",
@@ -720,16 +737,22 @@
     "name": "Churchill War Rooms",
     "area": "Whitehall",
     "district": "Westminster",
-    "price": "34",
+    "price": "Yetişkin £34 · 5–15 yaş £17 · 4 yaş ve altı ücretsiz",
     "hours": "Cuma ve cumartesi 09.00, diğer günler 09.30 açılış",
     "about": "Churchill’in savaş kabinesi ve yeraltı odaları",
     "source": "https://tickets.iwm.org.uk/event-tickets/72926?branches.branchID=2995&catID=68418",
     "other": "https://www.visitlondon.com/things-to-do/place/439238-churchill-war-rooms",
-    "pass": "Girişte %50 indirim",
+    "pass": "Yetişkin £17, çocuk £8,50",
     "slug": "churchill-war-rooms-imperial-war-museums",
-    "detail": "Harita odasındaki telefonlar ve masalar, savaş kabinesinin yeraltında yürüttüğü haberleşme düzenini koruyor.",
-    "addr": "SW1A 2AQ",
-    "id": "churchill-war-rooms"
+    "detail": "Harita Odası, 1945’teki çalışma ortamını korur. Kabine Odası, Churchill’in yatak odası ve ABD başkanıyla gizli görüşmeler için kullanılan telefon odası ziyaretin önemli duraklarıdır.",
+    "addr": "Clive Steps, King Charles Street, SW1A 2AQ",
+    "id": "churchill-war-rooms",
+    "building": "Westminster’daki devlet dairelerinin bodrumu 1938’de savaş yönetimi için hazırlandı. Imperial War Museums 1984’te mekânı halka açtı; Churchill Müzesi 2005’te eklendi.",
+    "researchSources": [
+      "https://www.iwm.org.uk/file-download/download/public/2704",
+      "https://tickets.iwm.org.uk/event-tickets/72926?branches.branchID=2995&catID=68418"
+    ],
+    "researchChecked": "2026-12-29"
   },
   {
     "name": "City of London Police Museum",
