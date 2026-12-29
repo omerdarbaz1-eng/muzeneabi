@@ -145,15 +145,19 @@
     "name": "Baden-Powell House Exhibition",
     "area": "South Kensington",
     "district": "Kensington and Chelsea",
-    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
-    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
+    "price": "Eski müze için bilet satışı yok.",
+    "hours": "Tarihî izcilik müzesi kapalı.",
     "about": "İzcilik tarihine ayrılan eski sergi",
     "source": "https://www.britainexpress.com/London/Baden_Powell_House.htm",
     "detail": "İzciliğin kurucusu Robert Baden-Powell anısına kurulan bina bir dönem gençlere konaklama da sağlıyordu. Eski sergi artık burada gezilemiyor.\n\nEski izcilik sergisi tarihsel bir kayıttır; mevcut ziyaret edilebilir müze olarak değerlendirilmemelidir.",
     "addr": "SW7 5JS",
     "id": "baden-powell-house-exhibition",
     "building": "1961’de açılan yapı izcilik hareketinin kurucusuna adanmıştı.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://www.britainexpress.com/London/Baden_Powell_House.htm"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Bank of England Museum",
@@ -523,15 +527,19 @@
     "name": "Bromley Museum",
     "area": "Orpington",
     "district": "Bromley",
-    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
-    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
+    "price": "Eski müzede bilet satışı yok.",
+    "hours": "The Priory müzesi Ekim 2015’te kapandı; koleksiyon Bromley Historic Collections’a devredildi.",
     "about": "Bromley’nin eski yerel tarih koleksiyonu",
     "source": "https://www.aboutbritain.com/BromleyMuseum.htm",
     "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.\n\nEski müze kapalıdır; yerel arşiv ve koleksiyonlar ayrı değerlendirilmelidir.",
     "addr": "BR6 0HH",
     "id": "bromley-museum",
     "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://museumdata.uk/museums/q26482037/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Bruce Castle Museum",
@@ -1369,15 +1377,20 @@
     "name": "Galton Collection",
     "area": "Bloomsbury",
     "district": "Camden",
-    "price": "Giriş ücreti henüz doğrulanmadı.",
-    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
+    "price": "Sürekli müze teşhiri için bilet yok; ilgili kütüphane arşivleri ücretsiz ve randevulu.",
+    "hours": "Nesne koleksiyonu araştırma amaçlı; halka açık sürekli teşhir yok.",
     "about": "Francis Galton’ın ölçüm araçları ve öjeni araştırmalarının tarihi",
     "source": "https://find.london/museums/galton-collection/",
     "detail": "Francis Galton’ın ölçüm araçları ve belgeleri, öjeninin üniversite araştırmalarında nasıl kurumsallaştığını eleştirel biçimde incelemek için kullanılıyor.\n\nÖlçüm cihazları öjeni tarihinin eleştirel incelenmesine hizmet eder; halka açık sürekli teşhir varsayılmamalıdır.",
     "addr": "WC1E 6BT",
     "id": "galton-collection",
     "building": "UCL bünyesindeki bilim tarihi araştırma koleksiyonudur.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://www.ucl.ac.uk/engage/prejudice-in-power/resources-about-eugenics/ucls-collections-relation-eugenics",
+      "https://profjoecain.net/galton-collection-university-college-london-ucl/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Garden Museum",
@@ -2287,8 +2300,8 @@
     "name": "London Motorcycle Museum",
     "area": "Greenford",
     "district": "Ealing",
-    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
-    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
+    "price": "Bilet satışı yok.",
+    "hours": "2019 Ekim ayında kalıcı olarak kapandı.",
     "about": "Britanya üretimi motosikletlerin eski Greenford koleksiyonu",
     "source": "https://www.ealing.gov.uk/download/downloads/id/18066/town_briefing.pdf#page=25",
     "other": "https://en.wikipedia.org/wiki/London_Motorcycle_Museum",
@@ -2296,7 +2309,11 @@
     "addr": "Eski adres · Oldfield Lane South",
     "id": "london-motorcycle-museum",
     "building": "Greenford’daki eski müze 1999’da açılmıştı.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://register-of-charities.charitycommission.gov.uk/en/charity-search"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "London Museum of Water & Steam",
@@ -2604,8 +2621,8 @@
     "name": "Museum of Domestic Design and Architecture",
     "area": "Colindale",
     "district": "Barnet",
-    "price": "Mevcut katalogda kapalı olarak kayıtlı; güncel bilet bilgisi doğrulanmadı.",
-    "hours": "Katalogda kapalı; güncel durum doğrulanmadı.",
+    "price": "Kalıcı olarak kapalı; bilet satışı yok.",
+    "hours": "Temmuz 2024 itibarıyla faaliyetleri sona erdi.",
     "about": "Duvar kâğıdı ve ev tasarımı arşivi",
     "source": "https://moda.mdx.ac.uk/",
     "other": "https://en.wikipedia.org/wiki/Museum_of_Domestic_Design_and_Architecture",
@@ -2613,7 +2630,12 @@
     "addr": "NW9 5HF",
     "id": "museum-of-domestic-design-and-architecture",
     "building": "Middlesex University bünyesindeki tasarım arşividir.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://moda.mdx.ac.uk/",
+      "https://www.artfund.org/explore/museums-and-galleries/museum-of-domestic-design-and-architecture"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Museum of Immigration and Diversity",
@@ -3925,15 +3947,19 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "addr": "WC1E 6BT",
-    "price": "Giriş ücreti henüz doğrulanmadı.",
-    "hours": "Önceden iletişim veya randevu gerekebilir; güncel koşullar doğrulanmadı.",
+    "price": "Genel giriş bileti yok.",
+    "hours": "Rock Room halka kapalı; araştırma ve özel etkinlik erişimi ayrı düzenlenir.",
     "about": "UCL’nin kayaç, mineral ve fosil örnekleri",
     "source": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/facilities-and-infrastructure/rock-room",
     "other": "https://www.museumslondon.org/museum/98/ucl-geology-collections",
     "detail": "Üniversitenin kayaç, mineral ve fosil örnekleri hem derslerde hem de araştırmalarda kullanılıyor. Koleksiyonun farklı bölümleri için erişim koşulları değişebiliyor.",
     "id": "ucl-geology-collections",
     "building": "UCL’nin jeoloji öğretim ve araştırma koleksiyonları üniversitenin 19. yüzyıla uzanan bilimsel mirasının parçasıdır.",
-    "visitVerification": "pending"
+    "visitVerification": "source-checked",
+    "researchSources": [
+      "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/facilities-and-infrastructure/rock-room"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Upminster Tithe Barn Museum of Nostalgia",
