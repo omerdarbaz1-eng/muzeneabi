@@ -1057,7 +1057,7 @@
     "district": "Kensington and Chelsea",
     "addr": "W8 6AG",
     "price": "0",
-    "hours": "Pazartesi–perşembe 10.00–17.00, cuma–pazar 10.00–18.00",
+    "hours": "Pazartesi–perşembe 10.00–17.00; cuma–pazar 10.00–18.00. 24–26 Aralık ve 25 Ocak 2027 kapalı.",
     "about": "Endüstriyel tasarım, grafik ve gündelik nesneler",
     "source": "https://designmuseum.org/plan-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/606805-design-museum",
@@ -1070,7 +1070,12 @@
     ],
     "detail": "Eski Commonwealth Institute’un kıvrımlı çatısı altında yer alan Designer Maker User sergisi, aynı ürünü tasarlayan, üreten ve kullanan kişilerin gözünden inceliyor.\n\nDesigner Maker User sergisi ürünlerin tasarım, üretim ve kullanım süreçlerini karşılaştırır. Geçici sergiler moda, mimarlık ve teknolojiye de uzanır.",
     "id": "design-museum",
-    "building": "1989’da Shad Thames’te açılan müze 2016’da eski Commonwealth Institute binasına taşındı."
+    "building": "1989’da Shad Thames’te açılan müze 2016’da eski Commonwealth Institute binasına taşındı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://designmuseum.org/plan-your-visit",
+      "https://designmuseum.org/plan-your-visit/opening-hours"
+    ]
   },
   {
     "name": "Dr Johnson's House",
@@ -2890,7 +2895,7 @@
     "district": "Westminster",
     "addr": "WC2H 0HE",
     "price": "0",
-    "hours": "Her gün 10.30–18.00, cuma ve cumartesi 21.00’e kadar",
+    "hours": "Pazar–perşembe 10.30–18.00; cuma–cumartesi 10.30–21.00. Son giriş kapanıştan 30 dakika önce. 24–26 Aralık kapalı.",
     "about": "Tudor hanedanından günümüze Britanya portreleri",
     "source": "https://www.npg.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/95587-national-portrait-gallery",
@@ -2903,7 +2908,12 @@
       "https://www.npg.org.uk/whatson/exhibitions/2026/tim-walkers-fairyland-love-and-legends"
     ],
     "id": "national-portrait-gallery",
-    "building": "1856’da kurulan galeri St Martin’s Place’deki binasına 1896’da taşındı."
+    "building": "1856’da kurulan galeri St Martin’s Place’deki binasına 1896’da taşındı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.npg.org.uk/visit/",
+      "https://www.npg.org.uk/about/gallery-planning-and-policies/admission-policy"
+    ]
   },
   {
     "name": "Natural History Museum",
