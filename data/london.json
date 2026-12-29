@@ -522,9 +522,10 @@
     "hours": "x",
     "about": "Bromley’nin eski yerel tarih koleksiyonu",
     "source": "https://www.aboutbritain.com/BromleyMuseum.htm",
-    "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.",
+    "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.\n\nEski müze kapalıdır; yerel arşiv ve koleksiyonlar ayrı değerlendirilmelidir.",
     "addr": "BR6 0HH",
-    "id": "bromley-museum"
+    "id": "bromley-museum",
+    "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır."
   },
   {
     "name": "Bruce Castle Museum",
@@ -535,9 +536,10 @@
     "about": "Tottenham’da Haringey’nin tarihi",
     "source": "https://haringey.gov.uk/media/899/download?inline=#page=13",
     "other": "https://www.artfund.org/explore/museums-and-galleries/bruce-castle-museum",
-    "detail": "Tarihî malikânedeki koleksiyonda Haringey’nin yanı sıra binayı okul olarak kullanan Hill ailesinin posta reformları da yer tutuyor.",
+    "detail": "Tarihî malikânedeki koleksiyonda Haringey’nin yanı sıra binayı okul olarak kullanan Hill ailesinin posta reformları da yer tutuyor.\n\nPosta tarihi, yerel fotoğraflar ve Tottenham’ın gelişimi öne çıkar.",
     "addr": "N17 8NU",
-    "id": "bruce-castle-museum"
+    "id": "bruce-castle-museum",
+    "building": "16. yüzyıl kökenli malikâne 1906’da müze olarak açıldı."
   },
   {
     "name": "Brunei Gallery",
@@ -549,8 +551,9 @@
     "about": "SOAS’ta Asya, Afrika ve Orta Doğu sanatı",
     "source": "https://www.soas.ac.uk/about/news/new-chapter-brunei-gallery-soas",
     "other": "https://www.ianvisits.co.uk/venues/brunei-gallery-soas/",
-    "detail": "Galeri adını Brunei Sultanlığı’ndan alıyor. Sergi salonlarının üzerindeki Japon esintili çatı bahçesinin açılış saatleri farklı olabiliyor.",
-    "id": "brunei-gallery"
+    "detail": "Galeri adını Brunei Sultanlığı’ndan alıyor. Sergi salonlarının üzerindeki Japon esintili çatı bahçesinin açılış saatleri farklı olabiliyor.\n\nAsya, Afrika ve Orta Doğu odaklı geçici sergiler ile Japon bahçesi öne çıkar.",
+    "id": "brunei-gallery",
+    "building": "SOAS bünyesindeki galeri 1995’te açıldı."
   },
   {
     "name": "Brunel Museum",
@@ -562,8 +565,9 @@
     "about": "Thames Tüneli’nin yapımı ve Brunel ailesi",
     "source": "https://thebrunelmuseum.com/visiting-us/find-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/225133-brunel-museum-and-engine-house-rotherhithe",
-    "detail": "Rotherhithe’taki yuvarlak kuyu, nehir yatağının altından geçen tünele inen yayalar için bir zamanlar giriş görevi görüyordu.",
-    "id": "brunel-museum"
+    "detail": "Rotherhithe’taki yuvarlak kuyu, nehir yatağının altından geçen tünele inen yayalar için bir zamanlar giriş görevi görüyordu.\n\nMarc ve Isambard Kingdom Brunel’in mühendislik mirası anlatılır.",
+    "id": "brunel-museum",
+    "building": "Thames Tunnel 1843’te açıldı; müze eski makine dairesi ve giriş kuyusuyla ilişkilidir."
   },
   {
     "name": "Buckingham Palace",
@@ -574,9 +578,10 @@
     "about": "Buckingham Sarayı’nın devlet salonları",
     "source": "https://tickets.rct.uk/product/11/9068",
     "other": "https://www.visitlondon.com/things-to-do/place/427311-buckingham-palace",
-    "detail": "Devlet salonları resmî kabuller için hâlâ kullanılıyor. Taht Salonu ile Beyaz Kabul Salonu farklı tören biçimleri için düzenlenmiş.",
+    "detail": "Devlet salonları resmî kabuller için hâlâ kullanılıyor. Taht Salonu ile Beyaz Kabul Salonu farklı tören biçimleri için düzenlenmiş.\n\nDevlet salonlarında kraliyet koleksiyonundan tablolar ve mobilyalar bulunur; erişim mevsimseldir.",
     "addr": "Buckingham Palace, SW1A 1AA",
-    "id": "buckingham-palace"
+    "id": "buckingham-palace",
+    "building": "1703 tarihli Buckingham House zamanla genişletilerek kraliyet sarayına dönüştü."
   },
   {
     "name": "The Building Centre",
@@ -587,9 +592,10 @@
     "about": "Mimarlık ve yapı malzemeleri sergileri",
     "source": "https://buildingcentre.co.uk/",
     "other": "https://www.ianvisits.co.uk/venues/the-building-centre/",
-    "detail": "Store Street’teki merkez, mimari çizimleri gerçek malzeme örnekleriyle bir araya getirerek tasarım kararlarının binalara nasıl yansıdığını gösteriyor.",
+    "detail": "Store Street’teki merkez, mimari çizimleri gerçek malzeme örnekleriyle bir araya getirerek tasarım kararlarının binalara nasıl yansıdığını gösteriyor.\n\nMalzeme örnekleri ve mimari sergiler yapı teknolojisini açıklar.",
     "addr": "WC1E 7BT",
-    "id": "the-building-centre"
+    "id": "the-building-centre",
+    "building": "1931’de kurulan merkez mimarlık ve yapı sektörüne odaklanır."
   },
   {
     "name": "Burgh House & Hampstead Museum",
@@ -599,9 +605,10 @@
     "hours": "Çarşamba ve perşembe 10.00–16.00, hafta sonu ayrıca açık",
     "about": "Hampstead’in yerel tarihi ve sanatçıları",
     "source": "https://www.burghhouse.org.uk/",
-    "detail": "1704 tarihli ev, Hampstead’in kaplıca bölgesi olduğu dönemden kalma. Yerel koleksiyon mahallenin sanatçı ve yazar çevrelerine de uzanıyor.",
+    "detail": "1704 tarihli ev, Hampstead’in kaplıca bölgesi olduğu dönemden kalma. Yerel koleksiyon mahallenin sanatçı ve yazar çevrelerine de uzanıyor.\n\nHampstead’in yerel tarihine ilişkin resimler, belgeler ve gündelik nesneler öne çıkar.",
     "addr": "NW3 1LT",
-    "id": "burgh-house-hampstead-museum"
+    "id": "burgh-house-hampstead-museum",
+    "building": "1704 tarihli Queen Anne üslubundaki konut bugün kültür merkezidir."
   },
   {
     "name": "Camden Arts Centre",
@@ -616,8 +623,9 @@
     "winter": 20261229,
     "jan": true,
     "eve": true,
-    "detail": "Finchley Road’daki yapı uzun süre halk kütüphanesiydi. Bugün sergilerin yanında sanatçıların çalışabildiği atölyelere de ev sahipliği yapıyor.",
-    "id": "camden-arts-centre"
+    "detail": "Finchley Road’daki yapı uzun süre halk kütüphanesiydi. Bugün sergilerin yanında sanatçıların çalışabildiği atölyelere de ev sahipliği yapıyor.\n\nÇağdaş sanat sergileri ve seramik atölyeleri merkezin karakterini oluşturur.",
+    "id": "camden-arts-centre",
+    "building": "1897’de açılan eski Hampstead kütüphanesi 1960’larda sanat merkezine dönüştü."
   },
   {
     "name": "Camden Arts Projects",
@@ -629,8 +637,9 @@
     "source": "https://camdenartsprojects.com/about",
     "other": "https://www.artfund.org/explore/museums-and-galleries/camden-arts-projects",
     "addr": "176 Prince of Wales Road",
-    "detail": "Eski bir Metodist şapelinden dönüştürülen binanın yüksek tavanlı ana salonunda dönemsel sergiler düzenleniyor.",
-    "id": "camden-arts-projects"
+    "detail": "Eski bir Metodist şapelinden dönüştürülen binanın yüksek tavanlı ana salonunda dönemsel sergiler düzenleniyor.\n\nSabit koleksiyon yerine dönemsel sanat projeleri sunulur.",
+    "id": "camden-arts-projects",
+    "building": "Eski şapel yapısının sergi mekânına dönüşümü mimari karakterini belirler."
   },
   {
     "name": "Campbell Works",
@@ -641,8 +650,9 @@
     "hours": "Randevu ve sergi günlerinde",
     "about": "Çağdaş sanatçıların bağımsız sergileri",
     "source": "https://campbell.works/contact/",
-    "detail": "Stoke Newington’daki küçük mekânda sergiler, sanatçıların uzun süreli araştırma ve iş birlikleriyle şekilleniyor.",
-    "id": "campbell-works"
+    "detail": "Stoke Newington’daki küçük mekânda sergiler, sanatçıların uzun süreli araştırma ve iş birlikleriyle şekilleniyor.\n\nSergi ve araştırma projeleri programa bağlıdır; kalıcı teşhir varsayılmamalıdır.",
+    "id": "campbell-works",
+    "building": "Stoke Newington’daki bağımsız sanatçı girişimidir."
   },
   {
     "name": "Canada House Gallery",
@@ -654,8 +664,9 @@
     "about": "Kanadalı sanatçılar ve kültürel ilişkiler",
     "source": "https://culturecanada.co.uk/contact/",
     "other": "https://www.ianvisits.co.uk/venues/canada-house-gallery/",
-    "detail": "Trafalgar Meydanı’ndaki Kanada Yüksek Komiserliği binasında yer alıyor. Galerinin ziyaret koşulları diplomatik binanın giriş kurallarına bağlı.",
-    "id": "canada-house-gallery"
+    "detail": "Trafalgar Meydanı’ndaki Kanada Yüksek Komiserliği binasında yer alıyor. Galerinin ziyaret koşulları diplomatik binanın giriş kurallarına bağlı.\n\nKanada sanatına odaklanan sergiler diplomatik mekânın erişim koşullarına tabidir.",
+    "id": "canada-house-gallery",
+    "building": "19. yüzyıl neoklasik yapısı 1925’te Canada House olarak açıldı."
   },
   {
     "name": "Carlyle's House",
@@ -667,8 +678,9 @@
     "about": "Jane ve Thomas Carlyle’ın Chelsea’deki evi",
     "source": "https://www.nationaltrust.org.uk/visit/london/the-carlyles-house",
     "other": "https://www.visitlondon.com/things-to-do/place/217967-national-trust-carlyle-s-house",
-    "detail": "Evde korunan mektuplar ve kişisel eşyalar, Jane’in yazışmalarıyla Thomas’ın çalışma hayatını aynı çatı altında anlatıyor.",
-    "id": "carlyle-s-house"
+    "detail": "Evde korunan mektuplar ve kişisel eşyalar, Jane’in yazışmalarıyla Thomas’ın çalışma hayatını aynı çatı altında anlatıyor.\n\nÖzgün çalışma odası, mobilyalar ve aile portreleri edebiyat tarihine ışık tutar.",
+    "id": "carlyle-s-house",
+    "building": "Chelsea’deki 18. yüzyıl sıra evi Thomas ve Jane Carlyle’ın 1834’ten itibaren konutuydu."
   },
   {
     "name": "Cartoon Museum",
@@ -681,8 +693,9 @@
     "source": "https://www.cartoonmuseum.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/284589-the-cartoon-museum",
     "winter": 20270113,
-    "detail": "Siyasi hicivden çocuk dergilerine uzanan koleksiyonda orijinal çizimlerle basılı sayfalar arasındaki farkları inceleyebilirsin.",
-    "id": "cartoon-museum"
+    "detail": "Siyasi hicivden çocuk dergilerine uzanan koleksiyonda orijinal çizimlerle basılı sayfalar arasındaki farkları inceleyebilirsin.\n\nBritanya karikatürü, çizgi roman ve siyasi hiciv örnekleri dönüşümlü sergilenir.",
+    "id": "cartoon-museum",
+    "building": "2006’da açılan müze 2019’da Wells Street’e taşındı."
   },
   {
     "name": "Centre for Recent Drawing",
@@ -694,8 +707,9 @@
     "about": "Çağdaş çizim sanatı",
     "source": "https://c4rd.org.uk/",
     "other": "https://en.wikipedia.org/wiki/Centre_for_Recent_Drawing",
-    "detail": "C4RD adıyla da bilinen merkez, çizimi bir hazırlık aşamasının ötesinde başlı başına bir sanat pratiği olarak ele alıyor.",
-    "id": "centre-for-recent-drawing"
+    "detail": "C4RD adıyla da bilinen merkez, çizimi bir hazırlık aşamasının ötesinde başlı başına bir sanat pratiği olarak ele alıyor.\n\nGeçici projelerde çizginin farklı malzeme ve anlatım biçimleri incelenir.",
+    "id": "centre-for-recent-drawing",
+    "building": "Bağımsız sanat girişimi çağdaş çizim pratiğine odaklanır."
   },
   {
     "name": "Charles Dickens Museum",
@@ -738,9 +752,10 @@
     "about": "Şifalı bitkiler ve eczacılık tarihi",
     "source": "https://www.chelseaphysicgarden.co.uk/visit/opening-times-and-tickets/?sfnsn=scwspmo",
     "other": "https://www.visitlondon.com/things-to-do/place/213179-chelsea-physic-garden",
-    "detail": "Eczacılar 1673’te burada bitki yetiştirmeye başladı. Thames’e yakın, duvarlarla çevrili bahçe soğuğa hassas türler için korunak sağlıyor.",
+    "detail": "Eczacılar 1673’te burada bitki yetiştirmeye başladı. Thames’e yakın, duvarlarla çevrili bahçe soğuğa hassas türler için korunak sağlıyor.\n\nTıbbi bitkiler, seralar ve ekonomik botanik koleksiyonları öne çıkar.",
     "addr": "SW3 4HS",
-    "id": "chelsea-physic-garden"
+    "id": "chelsea-physic-garden",
+    "building": "1673’te eczacılar tarafından kurulan tarihî botanik bahçesidir."
   },
   {
     "name": "Chisenhale Gallery",
@@ -751,8 +766,9 @@
     "hours": "Sergi dönemlerinde",
     "about": "Doğu Londra’da deneysel sanat",
     "source": "https://chisenhale.co.uk/visitus",
-    "detail": "Eski bir fabrikadaki galeri yeni eserlerin üretimine destek veriyor. Çoğu sergide salonun tamamı tek bir sanatçının projesine ayrılıyor.",
-    "id": "chisenhale-gallery"
+    "detail": "Eski bir fabrikadaki galeri yeni eserlerin üretimine destek veriyor. Çoğu sergide salonun tamamı tek bir sanatçının projesine ayrılıyor.\n\nYeni sipariş edilen çağdaş sanat eserleri ve mekâna özgü projeler sunulur.",
+    "id": "chisenhale-gallery",
+    "building": "Eski endüstriyel yapı 1980’lerde sanatçıların kullanımına geçti."
   },
   {
     "name": "Chiswick House",
@@ -763,9 +779,10 @@
     "about": "Palladio’dan esinlenen villa ve peyzaj bahçeleri",
     "source": "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/",
     "other": "https://www.visitlondon.com/things-to-do/place/282253-chiswick-house-and-grounds",
-    "detail": "Lord Burlington’ın İtalya’daki Palladio villalarından esinlenerek yaptırdığı evin sekizgen salonu, bahçenin uzun görüş hatlarıyla bağlantılı.",
+    "detail": "Lord Burlington’ın İtalya’daki Palladio villalarından esinlenerek yaptırdığı evin sekizgen salonu, bahçenin uzun görüş hatlarıyla bağlantılı.\n\nKubbe salonu, klasik heykeller ve peyzaj bahçesi birlikte değerlendirilmelidir.",
     "addr": "W4 2RP",
-    "id": "chiswick-house"
+    "id": "chiswick-house",
+    "building": "Lord Burlington’ın 1720’lerde yaptırdığı villa Palladio mimarisinden etkilenmiştir."
   },
   {
     "name": "Churchill War Rooms",
@@ -797,9 +814,10 @@
     "hours": "Guildhall Library saatlerine bağlı",
     "about": "City of London polis teşkilatının tarihi",
     "source": "https://www.visitlondon.com/things-to-do/place/45635905-city-of-london-police-museum",
-    "detail": "Guildhall’daki koleksiyon, Londra’nın finans bölgesinde çalışan polis teşkilatının tarihini üniformalar ve soruşturma kayıtlarıyla anlatıyor.",
+    "detail": "Guildhall’daki koleksiyon, Londra’nın finans bölgesinde çalışan polis teşkilatının tarihini üniformalar ve soruşturma kayıtlarıyla anlatıyor.\n\nÜniformalar ve tarihî belgeler Square Mile’ın polislik geçmişini anlatır.",
     "addr": "EC2V 7HH",
-    "id": "city-of-london-police-museum"
+    "id": "city-of-london-police-museum",
+    "building": "Koleksiyon City of London polis teşkilatının tarihine ayrılmıştır."
   },
   {
     "name": "Cinema Museum",
@@ -811,8 +829,9 @@
     "about": "Film gösterim cihazları ve eski sinema salonları",
     "source": "https://cinemamuseum.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/8909143-the-cinema-museum",
-    "detail": "Charlie Chaplin’in çocukken kaldığı eski yoksullar evinde sinema salonlarından kurtarılan afişler, koltuklar ve projeksiyon makineleri bir araya gelmiş.",
-    "id": "cinema-museum"
+    "detail": "Charlie Chaplin’in çocukken kaldığı eski yoksullar evinde sinema salonlarından kurtarılan afişler, koltuklar ve projeksiyon makineleri bir araya gelmiş.\n\nSinema koltukları, projeksiyon cihazları ve afişler sinemaya gitme kültürünü belgeler.",
+    "id": "cinema-museum",
+    "building": "Eski Lambeth Workhouse kompleksindeki Master’s House’da bulunur."
   },
   {
     "name": "Clarence House",
@@ -823,9 +842,10 @@
     "about": "Kraliyet ailesinin yaşadığı tarihî konut",
     "source": "https://www.rct.uk/visit/clarence-house",
     "other": "https://www.visitlondon.com/things-to-do/place/1043920-clarence-house",
-    "detail": "John Nash’in tasarladığı konut, Kraliçe Anne Elizabeth’in uzun yıllar yaşadığı evdi. Bugün de kraliyet konutu olarak kullanılıyor.",
+    "detail": "John Nash’in tasarladığı konut, Kraliçe Anne Elizabeth’in uzun yıllar yaşadığı evdi. Bugün de kraliyet konutu olarak kullanılıyor.\n\nKraliyet ailesinin sanat koleksiyonu ve tarihî kabul odaları öne çıkar; erişim sınırlıdır.",
     "addr": "Stable Yard, St James’s Palace",
-    "id": "clarence-house"
+    "id": "clarence-house",
+    "building": "John Nash tarafından 1825–1827 arasında inşa edildi."
   },
   {
     "name": "Clink Prison Museum",
@@ -836,9 +856,10 @@
     "about": "Southwark’ta hapishane tarihinin canlandırılması",
     "source": "https://www.clink.co.uk/plan-your-visit.html",
     "other": "https://www.visitlondon.com/things-to-do/place/442416-clink-prison-museum",
-    "detail": "Southwark’taki eski hapishanenin yerinde kurulan müze, borçluların ve dinî nedenlerle tutuklananların koşullarını canlandırmalarla ele alıyor.",
+    "detail": "Southwark’taki eski hapishanenin yerinde kurulan müze, borçluların ve dinî nedenlerle tutuklananların koşullarını canlandırmalarla ele alıyor.\n\nBugünkü müze canlandırmalar üzerinden tarihî hapishane yaşamını yorumlar.",
     "addr": "SE1 9DG",
-    "id": "clink-prison-museum"
+    "id": "clink-prison-museum",
+    "building": "Southwark’taki tarihî Clink hapishanesi Winchester piskoposlarının yetki alanındaydı."
   },
   {
     "name": "The Clockworks",
@@ -849,9 +870,10 @@
     "about": "Elektrikli saatler ve zaman ölçümü",
     "source": "https://theclockworks.org/visit-us/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/the-clockworks",
-    "detail": "Elektrikli saatler ve zaman sinyalleri üzerine uzmanlaşmış koleksiyonda bir merkezden çok sayıda saatin nasıl eşitlendiği anlatılıyor.",
+    "detail": "Elektrikli saatler ve zaman sinyalleri üzerine uzmanlaşmış koleksiyonda bir merkezden çok sayıda saatin nasıl eşitlendiği anlatılıyor.\n\nElektrikli saatler ve senkronizasyon sistemleri endüstriyel zaman ölçümünü anlatır.",
     "addr": "SE27 0JW",
-    "id": "the-clockworks"
+    "id": "the-clockworks",
+    "building": "West Norwood’daki uzmanlık koleksiyonu elektrikli zaman ölçümüne odaklanır."
   },
   {
     "name": "Courtauld Gallery",
@@ -884,9 +906,10 @@
     "hours": "Halka açık düzenli ziyaret yok",
     "about": "Metropolitan Police’in adli delil koleksiyonu",
     "source": "https://en.wikipedia.org/wiki/Crime_Museum",
-    "detail": "Metropolitan Police’in gerçek soruşturmalardan sakladığı nesneler polis eğitiminde kullanılıyor. Koleksiyonun halka açık kalıcı bir salonu yok.",
+    "detail": "Metropolitan Police’in gerçek soruşturmalardan sakladığı nesneler polis eğitiminde kullanılıyor. Koleksiyonun halka açık kalıcı bir salonu yok.\n\nHalka açık kalıcı müze değildir; ziyaret edilebilir bir mekân gibi sunulmamalıdır.",
     "addr": "New Scotland Yard",
-    "id": "crime-museum"
+    "id": "crime-museum",
+    "building": "Metropolitan Police bünyesindeki koleksiyon 19. yüzyılda oluşturuldu."
   },
   {
     "name": "Crofton Roman Villa",
@@ -897,9 +920,10 @@
     "about": "Roma villasının arkeolojik kalıntıları",
     "source": "https://www.bromley.gov.uk/local-history-heritage/crofton-roman-villa",
     "other": "https://www.visitlondon.com/things-to-do/place/442398-crofton-roman-villa",
-    "detail": "Orpington İstasyonu yakınındaki kalıntılarda, sıcak havanın döşemenin altında dolaştığı Roma ısıtma sisteminin izleri görülebiliyor.",
+    "detail": "Orpington İstasyonu yakınındaki kalıntılarda, sıcak havanın döşemenin altında dolaştığı Roma ısıtma sisteminin izleri görülebiliyor.\n\nHypocaust ısıtma sistemi ve döşeme kalıntıları Roma konut yaşamını gösterir.",
     "addr": "Crofton Road, BR6 8AF",
-    "id": "crofton-roman-villa"
+    "id": "crofton-roman-villa",
+    "building": "Orpington’daki Roma villası kalıntıları koruyucu bir yapı içinde sergilenir."
   },
   {
     "name": "Crossness Pumping Station",
@@ -913,8 +937,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/199271-crossness-pumping-station",
     "pass": "Girişte %50 indirim",
     "slug": "crossness-pumping-station",
-    "detail": "Londra’nın kanalizasyon sistemi için kurulan istasyonda dev buhar makineleri, renkli dökme demir sütunlarla çevrili.",
-    "id": "crossness-pumping-station"
+    "detail": "Londra’nın kanalizasyon sistemi için kurulan istasyonda dev buhar makineleri, renkli dökme demir sütunlarla çevrili.\n\nSüslü dökme demir mimari ve tarihî buhar makineleri endüstri mirasının örnekleridir.",
+    "id": "crossness-pumping-station",
+    "building": "Joseph Bazalgette’in kanalizasyon projesinin parçası olan istasyon 1865’te açıldı."
   },
   {
     "name": "Crystal Palace Museum",
@@ -926,9 +951,10 @@
     "source": "https://www.crystalpalacepark.org.uk/crystal-palace-museum-reopens-zwy4",
     "other": "https://www.visitlondon.com/things-to-do/place/198405-crystal-palace-museum",
     "winter": 20270107,
-    "detail": "1851 Büyük Sergisi’nin ardından Sydenham’a taşınan cam sarayın maket ve fotoğrafları, 1936 yangınında kaybolan yapıyı tanıtıyor.",
+    "detail": "1851 Büyük Sergisi’nin ardından Sydenham’a taşınan cam sarayın maket ve fotoğrafları, 1936 yangınında kaybolan yapıyı tanıtıyor.\n\nFotoğraflar, maketler ve kurtarılan parçalar 1936’da yanan sarayı belgeler.",
     "addr": "SE19 2BA",
-    "id": "crystal-palace-museum"
+    "id": "crystal-palace-museum",
+    "building": "Sydenham’daki Crystal Palace’ın tarihine ayrılan müze eski mühendislik okulu yapısıyla ilişkilidir."
   },
   {
     "name": "Cubitt Gallery",
@@ -941,8 +967,9 @@
     "source": "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education",
     "pass": "Mağazada %10 indirim",
     "slug": "cubitt-gallery-studios-and-education",
-    "detail": "Sanatçıların yönettiği Cubitt’te küratörler belirli dönemlerde değişiyor. Bu yüzden her sergi dizisi farklı bir araştırma konusuna odaklanabiliyor.",
-    "id": "cubitt-gallery"
+    "detail": "Sanatçıların yönettiği Cubitt’te küratörler belirli dönemlerde değişiyor. Bu yüzden her sergi dizisi farklı bir araştırma konusuna odaklanabiliyor.\n\nKüratöryel program değişkendir; kalıcı eser listesi yerine güncel sergiler önemlidir.",
+    "id": "cubitt-gallery",
+    "building": "1991’de kurulan sanatçı girişimi atölye ve sergi faaliyetlerini birleştirir."
   },
   {
     "name": "Cuming Museum",
@@ -952,9 +979,10 @@
     "hours": "Düzenli galeri ziyareti yok",
     "about": "Cuming ailesinin Southwark koleksiyonu",
     "source": "https://www.museumslondon.org/museum/124/the-cuming-museum",
-    "detail": "Baba ve oğul Cuming’in biriktirdiği nesneler Southwark’ın yerel tarih koleksiyonuna katıldı. 2013 yangınından sonra sergileme düzeni değişti.",
+    "detail": "Baba ve oğul Cuming’in biriktirdiği nesneler Southwark’ın yerel tarih koleksiyonuna katıldı. 2013 yangınından sonra sergileme düzeni değişti.\n\nCuming ailesinin koleksiyonu ve Southwark yerel tarihi farklı sergileme düzenlerinde korunur.",
     "addr": "Walworth Road",
-    "id": "cuming-museum"
+    "id": "cuming-museum",
+    "building": "1906’da açılan müzenin tarihî binası 2013 yangınından etkilendi."
   },
   {
     "name": "Cutty Sark Museum",
@@ -981,9 +1009,10 @@
     "about": "Bexley’de Gürcü dönemi malikânesi",
     "source": "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house",
     "other": "https://www.museumslondon.org/museum/148/danson-house",
-    "detail": "Danson Park’taki villanın iç mekânları 18. yüzyılın yemek, müzik ve misafir ağırlama alışkanlıklarına göre düzenlenmiş.",
+    "detail": "Danson Park’taki villanın iç mekânları 18. yüzyılın yemek, müzik ve misafir ağırlama alışkanlıklarına göre düzenlenmiş.\n\nDönem odaları, dekoratif sanatlar ve park peyzajı öne çıkar.",
     "addr": "DA6 8HL",
-    "id": "danson-house"
+    "id": "danson-house",
+    "building": "18. yüzyıl Palladyan villası Sir John Boyd için yaptırıldı."
   },
   {
     "name": "Dennis Severs' House",
@@ -994,9 +1023,10 @@
     "about": "Huguenot dokumacı ailesinin hayatını canlandıran odalar",
     "source": "https://checkout.dennissevershouse.co.uk/events/dennissevershouse/1739235",
     "other": "https://www.ianvisits.co.uk/articles/tickets-alert-the-atmospheric-dennis-severs-house-christmas-experience-93105/",
-    "detail": "Odalar hayalî bir ipek dokumacısı ailesi biraz önce dışarı çıkmış gibi düzenlenmiş. Yarım kalmış yemekler, kokular ve sesler de anlatının parçası.",
+    "detail": "Odalar hayalî bir ipek dokumacısı ailesi biraz önce dışarı çıkmış gibi düzenlenmiş. Yarım kalmış yemekler, kokular ve sesler de anlatının parçası.\n\nKurgusal aile anlatısı, sesler ve nesneler tarihî atmosfer yaratır; özgün aile evi olarak değerlendirilmemelidir.",
     "addr": "E1 6BX",
-    "id": "dennis-severs-house"
+    "id": "dennis-severs-house",
+    "building": "Spitalfields’deki 18 Folgate Street tarihî sıra evi Dennis Severs tarafından yeniden yorumlandı."
   },
   {
     "name": "Design Museum",
@@ -1032,8 +1062,9 @@
     "pass": "Girişte %50 indirim",
     "slug": "dr-johnsons-house",
     "winter": 20270101,
-    "detail": "Samuel Johnson, İngilizce sözlüğünü hazırlarken yardımcılarıyla bu evin çatı katında çalıştı. Dönemin baskıları kelimelerin nasıl derlendiğini gösteriyor.",
-    "id": "dr-johnson-s-house"
+    "detail": "Samuel Johnson, İngilizce sözlüğünü hazırlarken yardımcılarıyla bu evin çatı katında çalıştı. Dönemin baskıları kelimelerin nasıl derlendiğini gösteriyor.\n\nSözlük baskıları, portreler ve çatı katındaki çalışma mekânı öne çıkar.",
+    "id": "dr-johnson-s-house",
+    "building": "17. yüzyıl sonlarından kalma Gough Square evi Johnson’ın sözlük çalışmalarına ev sahipliği yaptı."
   },
   {
     "name": "Dorich House",
@@ -1044,9 +1075,10 @@
     "about": "Heykeltıraş Dora Gordine’in evi ve atölyesi",
     "source": "https://www.dorichhousemuseum.org.uk/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/dorich-house-museum",
-    "detail": "Heykeltıraş Dora Gordine’in evi, büyük heykellerin üretildiği yüksek tavanlı atölyeler ile yaşam alanlarını birleştiriyor.",
+    "detail": "Heykeltıraş Dora Gordine’in evi, büyük heykellerin üretildiği yüksek tavanlı atölyeler ile yaşam alanlarını birleştiriyor.\n\nHeykel atölyeleri, Gordine’in eserleri ve Rus sanat koleksiyonu öne çıkar.",
     "addr": "SW15 3RN",
-    "id": "dorich-house"
+    "id": "dorich-house",
+    "building": "1936’da tamamlanan ev Dora Gordine ve Richard Hare için tasarlandı."
   },
   {
     "name": "Down House",
@@ -1059,8 +1091,9 @@
     "source": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/147133-down-house-home-of-charles-darwin",
     "jan": true,
-    "detail": "Darwin’in araştırmalarını sürdürdüğü çalışma odası ve düşünmek için sık sık yürüdüğü Sandwalk patikası aynı ziyaretin parçaları.",
-    "id": "down-house"
+    "detail": "Darwin’in araştırmalarını sürdürdüğü çalışma odası ve düşünmek için sık sık yürüdüğü Sandwalk patikası aynı ziyaretin parçaları.\n\nÇalışma odası, sera ve Sandwalk patikası evrim araştırmalarının bağlamını gösterir.",
+    "id": "down-house",
+    "building": "Charles Darwin 1842’den itibaren ailesiyle bu evde yaşadı."
   },
   {
     "name": "Dulwich Picture Gallery",
@@ -1090,9 +1123,10 @@
     "about": "Tudor dönemi tuğla malikâne ve duvar resimleri",
     "source": "https://eastburymanorhouse.org.uk/visit-us/plan-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/285567-national-trust-eastbury-manor-house",
-    "detail": "Elizabeth dönemi tuğla işçiliğini avludan görebilirsin. İçerideki duvar resimleri evin erken dönem süslemelerinden izler taşıyor.",
+    "detail": "Elizabeth dönemi tuğla işçiliğini avludan görebilirsin. İçerideki duvar resimleri evin erken dönem süslemelerinden izler taşıyor.\n\nTarihî duvar resimleri, merdivenler ve tuğla işçiliği öne çıkar.",
     "addr": "IG11 9SN",
-    "id": "eastbury-manor-house"
+    "id": "eastbury-manor-house",
+    "building": "1570’lerde tamamlanan Elizabeth dönemi tuğla malikânesidir."
   },
   {
     "name": "Eltham Palace",
@@ -1102,9 +1136,10 @@
     "hours": "Mevsimlik takvim",
     "about": "Orta Çağ saray kalıntıları ve Art Deco konut",
     "source": "https://www.english-heritage.org.uk/globalassets/group-admission-prices--site-opening-times-26-27.pdf#page=4",
-    "detail": "Orta Çağ’dan kalan büyük salon, Courtauld ailesinin 1930’larda yaptırdığı Art Deco yaşam alanlarına açılıyor.",
+    "detail": "Orta Çağ’dan kalan büyük salon, Courtauld ailesinin 1930’larda yaptırdığı Art Deco yaşam alanlarına açılıyor.\n\nArt Deco giriş salonu ve tarihî büyük salon iki farklı mimari dönemi karşılaştırır.",
     "addr": "SE9 5NP",
-    "id": "eltham-palace"
+    "id": "eltham-palace",
+    "building": "Orta Çağ kraliyet sarayının büyük salonu 1930’larda Courtauld ailesinin konutuyla birleştirildi."
   },
   {
     "name": "Enfield Museum",
@@ -1115,8 +1150,9 @@
     "hours": "Sergi dönemlerinde",
     "about": "Enfield’in yerel tarih koleksiyonu",
     "source": "https://castlesandmuseums.co.uk/museums/enfield-museum/",
-    "detail": "Dugdale Arts Centre’daki koleksiyonda oyuncaklar, fotoğraflar ve yerel üretim örnekleri Enfield’ın büyümesini anlatıyor.",
-    "id": "enfield-museum"
+    "detail": "Dugdale Arts Centre’daki koleksiyonda oyuncaklar, fotoğraflar ve yerel üretim örnekleri Enfield’ın büyümesini anlatıyor.\n\nEnfield’ın sanayi geçmişi, gündelik yaşamı ve yerel fotoğrafları koleksiyonun konularıdır.",
+    "id": "enfield-museum",
+    "building": "Yerel tarih müzesi Dugdale Arts Centre bünyesinde faaliyet gösterir."
   },
   {
     "name": "Estorick Collection of Modern Italian Art",
@@ -1130,8 +1166,9 @@
     "other": "https://www.visitlondon.com/things-to-do/place/282093-estorick-collection-of-modern-italian-art",
     "pass": "Girişte %50 indirim",
     "slug": "estorick-collection-of-modern-italian-art",
-    "detail": "Eric ve Salome Estorick’in biriktirdiği eserler arasında hız ve hareketi resme taşımaya çalışan İtalyan Fütüristleri öne çıkıyor.",
-    "id": "estorick-collection-of-modern-italian-art"
+    "detail": "Eric ve Salome Estorick’in biriktirdiği eserler arasında hız ve hareketi resme taşımaya çalışan İtalyan Fütüristleri öne çıkıyor.\n\nBoccioni, Balla ve diğer İtalyan modernistlerin eserleri koleksiyonun temelini oluşturur.",
+    "id": "estorick-collection-of-modern-italian-art",
+    "building": "1998’de açılan koleksiyon Canonbury’deki Gürcü dönemi konutunda bulunur."
   },
   {
     "name": "Fan Museum",
@@ -1142,9 +1179,10 @@
     "about": "Farklı dönemlerden el yelpazeleri",
     "source": "https://www.thefanmuseum.org.uk/access-facilities",
     "other": "https://www.visitlondon.com/things-to-do/place/176522-the-fan-museum",
-    "detail": "Greenwich’te yan yana iki tarihî evde sergilenen yelpazeler, katlama tekniklerinin yanı sıra dönemin moda ve siyasetini de yansıtıyor.",
+    "detail": "Greenwich’te yan yana iki tarihî evde sergilenen yelpazeler, katlama tekniklerinin yanı sıra dönemin moda ve siyasetini de yansıtıyor.\n\nBoyalı ve katlanır yelpazeler dekoratif sanat, moda ve zanaat tarihini anlatır.",
     "addr": "SE10 8ER",
-    "id": "fan-museum"
+    "id": "fan-museum",
+    "building": "Greenwich’teki iki 18. yüzyıl evi 1991’de yelpaze müzesi olarak açıldı."
   },
   {
     "name": "Faraday Museum",
@@ -1156,8 +1194,9 @@
     "about": "Michael Faraday’ın laboratuvarı",
     "source": "https://www.rigb.org/visit",
     "other": "https://www.ianvisits.co.uk/venues/faraday-museum/",
-    "detail": "Royal Institution’ın alt katında Faraday’ın laboratuvarı korunuyor. Deney düzenekleri, elektriğin hareket üretmekte nasıl kullanıldığını gösteriyor.",
-    "id": "faraday-museum"
+    "detail": "Royal Institution’ın alt katında Faraday’ın laboratuvarı korunuyor. Deney düzenekleri, elektriğin hareket üretmekte nasıl kullanıldığını gösteriyor.\n\nFaraday’ın laboratuvarı ve tarihî deney araçları elektromanyetizma araştırmalarını anlatır.",
+    "id": "faraday-museum",
+    "building": "Royal Institution’ın Albemarle Street binası 1799’da kurulan kurumun bilimsel çalışmalarına ev sahipliği yapar."
   },
   {
     "name": "Fashion and Textile Museum",
@@ -1171,8 +1210,9 @@
     "other": "https://www.museumslondon.org/museum/54/fashion-and-textile-museum",
     "pass": "Girişte %50 indirim",
     "slug": "fashion-and-textile-museum",
-    "detail": "Zandra Rhodes’un kurduğu müzenin renkli binasını Ricardo Legorreta tasarladı. İçerideki sergiler belirli tasarımcılar veya dönemler etrafında değişiyor.",
-    "id": "fashion-and-textile-museum"
+    "detail": "Zandra Rhodes’un kurduğu müzenin renkli binasını Ricardo Legorreta tasarladı. İçerideki sergiler belirli tasarımcılar veya dönemler etrafında değişiyor.\n\nModa, tekstil ve desen tasarımı üzerine değişen sergiler sunulur.",
+    "id": "fashion-and-textile-museum",
+    "building": "2003’te Zandra Rhodes tarafından kurulan müze Ricardo Legorreta tasarımı binada yer alır."
   },
   {
     "name": "Fenton House",
