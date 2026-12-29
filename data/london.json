@@ -1875,7 +1875,7 @@
     "area": "Southwark",
     "district": "Southwark",
     "price": "0",
-    "hours": "E",
+    "hours": "Her gün 10.00–18.00; 24–26 Aralık kapalı.",
     "about": "Savaşın askerler ve siviller üzerindeki etkileri",
     "source": "https://www.iwm.org.uk/file-download/download/public/9110#page=2",
     "other": "https://www.artfund.org/explore/museums-and-galleries/imperial-war-museum-london",
@@ -1887,7 +1887,12 @@
     "detail": "Eski Bethlem Hastanesi binasında yer alan müze, savaşın cephe dışındaki etkilerini aile mektupları, ses kayıtları ve gündelik eşyalarla anlatıyor.\n\nBirinci ve İkinci Dünya Savaşı galerileri ile Holokost galerileri savaşın toplumlar ve bireyler üzerindeki etkisini kişisel nesnelerle anlatır.",
     "addr": "Lambeth Road, SE1 6HZ",
     "id": "imperial-war-museum-london",
-    "building": "1917’de kurulan kurum 1936’da eski Bethlem Royal Hospital binasına taşındı."
+    "building": "1917’de kurulan kurum 1936’da eski Bethlem Royal Hospital binasına taşındı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://tickets.iwm.org.uk/tickets?branches.branchID=2992",
+      "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Visitor%20Map%20Oct%202025.pdf"
+    ]
   },
   {
     "name": "Inns of Court & City Yeomanry Museum",
@@ -2837,7 +2842,7 @@
     "district": "Kensington and Chelsea",
     "addr": "SW3 4HT",
     "price": "0",
-    "hours": "Salı–pazar 10.00–17.30",
+    "hours": "Salı–pazar 10.00–17.30; pazartesi, 24–26 Aralık ve 1 Ocak kapalı.",
     "about": "Britanya ordusu ve askerlerin yaşamı",
     "source": "https://www.nam.ac.uk/plan-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/95951-national-army-museum",
@@ -2846,7 +2851,12 @@
     "jan": true,
     "detail": "Chelsea’deki galeriler, askerlerin gündelik hayatıyla ordunun Britanya toplumundaki rolünü kişisel mektuplar ve üniformalarla birlikte ele alıyor.\n\nKişisel anlatılar ve üniformalar askerlik ile toplum arasındaki ilişkiyi ele alır.",
     "id": "national-army-museum",
-    "building": "1960’ta kurulan müze Chelsea’deki binasını 1971’de açtı."
+    "building": "1960’ta kurulan müze Chelsea’deki binasını 1971’de açtı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.nam.ac.uk/plan-visit",
+      "https://www.nam.ac.uk/plan-visit/galleries"
+    ]
   },
   {
     "name": "National Gallery",
@@ -3077,19 +3087,24 @@
     "name": "The Photographers' Gallery",
     "area": "Soho",
     "district": "Westminster",
-    "price": "İnternetten £12, gişede £14",
-    "hours": "Genellikle 10.30–18.00, perşembe ve cuma 20.00’ye kadar",
+    "price": "Yetişkin £12 (online £10), isteğe bağlı £2 bağış hariç; 18 yaş ve altı ücretsiz.",
+    "hours": "Pzt–Çar ve Cmt 10.30–18.00; Per–Cum 10.30–20.00; Paz ve resmî tatiller 11.00–18.00. 24 Aralık–1 Ocak kapalı.",
     "about": "Belgesel ve çağdaş fotoğraf sergileri",
     "source": "https://thephotographersgallery.org.uk/visit?dm_i=6WS%2C4K6R4%2CB0R9TD%2CGWWD8%2C1",
     "other": "https://www.visitlondon.com/things-to-do/place/398220-the-photographers-gallery",
-    "pass": "Girişte %50 indirim",
+    "pass": "National Art Pass £6, online £5 (isteğe bağlı bağış hariç).",
     "slug": "photographers-gallery",
     "winter": 20270101,
     "jan": true,
     "detail": "Soho’daki galeride belgesel fotoğraf, deneysel işler ve fotoğraf kitapları bir arada. Çevredeki Soho Photography Quarter açık havada da izlenebiliyor.\n\nFotoğraf sergileri, baskılar ve kitaplar değişen programlarla sunulur.",
     "addr": "W1F 7LW",
     "id": "the-photographers-gallery",
-    "building": "1971’de kurulan galeri 2012’de Ramillies Street’te yenilenen binasında açıldı."
+    "building": "1971’de kurulan galeri 2012’de Ramillies Street’te yenilenen binasında açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://thephotographersgallery.org.uk/visit",
+      "https://thephotographersgallery.org.uk/visit/tpg-lates"
+    ]
   },
   {
     "name": "Pitzhanger Manor",
