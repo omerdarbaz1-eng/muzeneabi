@@ -1011,8 +1011,8 @@
     "name": "Cutty Sark Museum",
     "area": "Greenwich",
     "district": "Greenwich",
-    "price": "22",
-    "hours": "Her gün 10.00–17.00, son giriş 16.15",
+    "price": "Yetişkin £22; çocuk (4–15) £12; öğrenci £18; 4 yaş altı ücretsiz.",
+    "hours": "Her gün 10.00–17.00; son giriş 16.15.",
     "about": "Çay ticaretinde kullanılan 19. yüzyıl yelkenlisi",
     "source": "https://www.rmg.co.uk/cutty-sark?bcndyn=d2lkOjQ2NnxjaWQ6NTU1&gad_id=716129221618",
     "detail": "Çin’den çay taşıyan yelkenli, daha sonra Avustralya yün ticaretinde kullanıldı. Bugün yükseltilmiş gövdesinin altında yürüyebilirsin.\n\nÇay ve yün ticaretinde kullanılan geminin güverteleri ve mürettebat yaşam alanları gezilebilir. Yükseltilmiş gövdenin altından geminin yapısını incelemek mümkündür.",
@@ -1020,8 +1020,11 @@
     "id": "cutty-sark-museum",
     "building": "1869’da İskoçya’da inşa edilen gemi 1954’te Greenwich’teki kuru havuza yerleştirildi.",
     "researchSources": [
-      "https://www.visitgreenwich.org.uk/socsea24/experience-maritime-greenwich"
-    ]
+      "https://www.visitgreenwich.org.uk/socsea24/experience-maritime-greenwich",
+      "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Danson House",
@@ -1306,8 +1309,8 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "addr": "WC1N 1AZ",
-    "price": "İnternetten £13.50, gişede £14.50",
-    "hours": "Salı–cumartesi 10.00–17.00, pazar 11.00–17.00",
+    "price": "Yetişkin £14.50 (online £13.50); indirimli £13 (online £12); 21 yaş ve altı ücretsiz.",
+    "hours": "Salı–cumartesi 10.00–17.00; pazar 11.00–17.00; pazartesi ve 1 Ocak kapalı.",
     "about": "Foundling Hospital’da büyüyen çocuklar ve ailelerinden kalan hatıralar",
     "source": "https://foundlingmuseum.org.uk/visit-us/",
     "other": "https://www.ianvisits.co.uk/venues/foundling-museum/",
@@ -1315,8 +1318,11 @@
     "id": "foundling-museum",
     "building": "1739’da Thomas Coram’ın kurduğu Foundling Hospital’ın mirasını taşıyan müze 2004’te açıldı.",
     "researchSources": [
-      "https://foundlingmuseum.org.uk/our-story/history/"
-    ]
+      "https://foundlingmuseum.org.uk/our-story/history/",
+      "https://foundlingmuseum.org.uk/visit-us/",
+      "https://www.visitlondon.com/things-to-do/place/170644-foundling-museum"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Francis Skaryna Belarusian Library and Museum",
@@ -1335,8 +1341,8 @@
     "name": "Freud Museum",
     "area": "Hampstead",
     "district": "Camden",
-    "price": "14.90",
-    "hours": "Çarşamba–pazar 10.30–17.00",
+    "price": "Yetişkin £14.90; indirimli £12.90; 12–16 yaş £9; 12 yaş altı ücretsiz.",
+    "hours": "Çarşamba–pazar 10.30–17.00; pazartesi ve salı kapalı. 1 Ocak 2027 kapalı.",
     "about": "Freud’un Viyana’dan getirdiği divan ve antika koleksiyonu",
     "source": "https://www.freud.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/169272-freud-museum",
@@ -1347,8 +1353,11 @@
     "id": "freud-museum",
     "building": "Freud ailesi Nazi zulmünden kaçarak 1938’de bu eve yerleşti. Anna Freud’un vasiyetiyle 1986’da müze açıldı.",
     "researchSources": [
-      "https://www.freud.org.uk/about-us/the-house/"
-    ]
+      "https://www.freud.org.uk/about-us/the-house/",
+      "https://www.freud.org.uk/visit/",
+      "https://www.visitlondon.com/things-to-do/place/169272-freud-museum"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Fulham Palace",
@@ -1770,8 +1779,8 @@
     "area": "Forest Hill",
     "district": "Lewisham",
     "addr": "SE23 3PQ",
-    "price": "Müze ücretsiz, kelebek evi ve bazı bölümler ücretli",
-    "hours": "Her gün 10.00–17.30",
+    "price": "0",
+    "hours": "Her gün 10.00–17.30; akvaryum ve kelebek evi ücretli.",
     "about": "Müzik aletleri, doğa tarihi ve dünya kültürleri",
     "source": "https://www.horniman.ac.uk/plan-your-visit/ticket-information/",
     "other": "https://www.visitlondon.com/things-to-do/place/288217-horniman-museum-and-gardens",
@@ -1784,8 +1793,10 @@
     "id": "horniman-museum-and-gardens",
     "building": "Frederick Horniman’ın çay ticaretinden gelen servetiyle oluşturduğu koleksiyon için Arts and Crafts üslubundaki müze 1901’de açıldı.",
     "researchSources": [
-      "https://www.horniman.ac.uk/about-the-horniman/"
-    ]
+      "https://www.horniman.ac.uk/about-the-horniman/",
+      "https://www.horniman.ac.uk/plan-your-visit/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "House of Dreams Museum",
@@ -2876,7 +2887,7 @@
     "area": "Greenwich",
     "district": "Greenwich",
     "price": "0",
-    "hours": "D",
+    "hours": "Her gün 10.00–17.00.",
     "about": "Deniz seferleri, imparatorluk ve denizcilik tarihi",
     "source": "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
     "pass": "Sergilerde %50 indirim",
@@ -2886,8 +2897,11 @@
     "id": "national-maritime-museum",
     "building": "1937’de Greenwich’te açıldı; tarihî denizcilik eğitimi yapıları müze kompleksine dahil edildi.",
     "researchSources": [
-      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/royal-museums-greenwich"
-    ]
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/royal-museums-greenwich",
+      "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "National Portrait Gallery",
@@ -3198,14 +3212,19 @@
     "area": "Greenwich",
     "district": "Greenwich",
     "price": "0",
-    "hours": "D",
+    "hours": "Her gün 10.00–17.00; bazı odalar geçici kapanabilir.",
     "about": "Inigo Jones’un tasarladığı yapı ve denizcilik resimleri",
     "source": "https://www.rmg.co.uk/queens-house?bcndyn=d2lkOjQ2NnxjaWQ6NTU1&gad_id=713435476454",
     "other": "https://www.artfund.org/explore/museums-and-galleries/queens-house",
     "detail": "Inigo Jones’un yapısında Büyük Salon’un küp biçimindeki oranlarına ve Tulip Stairs’in merkezinde taşıyıcı sütun bulunmamasına dikkat et.",
     "addr": "SE10 9NF",
     "id": "queen-s-house",
-    "building": "1616’da Inigo Jones’a sipariş edilen yapı 1630’larda tamamlandı; İngiliz klasik mimarisinin öncü örneklerindendir."
+    "building": "1616’da Inigo Jones’a sipariş edilen yapı 1630’larda tamamlandı; İngiliz klasik mimarisinin öncü örneklerindendir.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
+    ]
   },
   {
     "name": "Queer Britain",
@@ -3503,8 +3522,8 @@
     "name": "Royal Observatory, Greenwich",
     "area": "Greenwich",
     "district": "Greenwich",
-    "price": "24",
-    "hours": "D",
+    "price": "Geçici kapanış nedeniyle ziyaret yok; yayımlanan normal yetişkin tarifesi £24.",
+    "hours": "Restorasyon nedeniyle geçici olarak kapalı.",
     "about": "Başlangıç meridyeni ve denizde boylam ölçen saatler",
     "source": "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=rogmls&cg=rmgmls",
     "pass": "Girişte %50 indirim",
@@ -3514,8 +3533,11 @@
     "id": "royal-observatory-greenwich",
     "building": "1675’te II. Charles tarafından kuruldu; Flamsteed House Christopher Wren’in tasarımıdır.",
     "researchSources": [
-      "https://www.rmg.co.uk/plan-your-visit/visit-royal-museums-greenwich"
-    ]
+      "https://www.rmg.co.uk/plan-your-visit/visit-royal-museums-greenwich",
+      "https://www.rmg.co.uk/plan-your-visit/opening-times",
+      "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Royal Pharmaceutical Society Museum",
