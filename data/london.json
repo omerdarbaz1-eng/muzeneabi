@@ -464,7 +464,7 @@
     "district": "Camden",
     "addr": "Great Russell Street, WC1B 3DG",
     "price": "0",
-    "hours": "Her gün 10.00–17.00, cuma 20.30’a kadar",
+    "hours": "Her gün 10.00–17.00; cuma 20.30’a kadar. 24–26 Aralık kapalı.",
     "about": "Rosetta Taşı ve Asur kabartmaları dâhil dünya kültürleri koleksiyonu",
     "source": "https://www.britishmuseum.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/285709-british-museum",
@@ -481,7 +481,12 @@
     ],
     "detail": "Great Court’un cam çatısı altında eski okuma salonunun çevresini dolaşabilirsin. Mısır ve Asur galerileri için avlunun batı tarafına yönel.\n\nRosetta Taşı, Mısır hiyerogliflerinin çözülmesinde kilit rol oynadı. Asur kabartmaları ve Parthenon heykelleri de koleksiyonun önemli parçalarıdır; bunların edinilme koşulları ve iade talepleri ayrıca tartışılmaktadır.",
     "id": "british-museum",
-    "building": "1753’te Parlamento kararıyla kurulan müze 1759’da ziyaretçilere açıldı. Robert Smirke’un tasarladığı neoklasik ana bina 19. yüzyılda inşa edildi."
+    "building": "1753’te Parlamento kararıyla kurulan müze 1759’da ziyaretçilere açıldı. Robert Smirke’un tasarladığı neoklasik ana bina 19. yüzyılda inşa edildi.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/free-museums-in-London",
+      "https://londoncityplanner.com/london-opening-hours/"
+    ]
   },
   {
     "name": "British Optical Association Museum",
@@ -3991,7 +3996,7 @@
     "district": "Southwark",
     "addr": "Bankside, SE1 9TG",
     "price": "0",
-    "hours": "Her gün 10.00–18.00, cuma ve cumartesi 21.00’e kadar",
+    "hours": "Pazar–perşembe 10.00–18.00; cuma–cumartesi 10.00–21.00. 24–26 Aralık kapalı.",
     "about": "Eski elektrik santralinde uluslararası modern ve çağdaş sanat",
     "source": "https://www.tate.org.uk/visit/tate-modern",
     "other": "https://www.visitlondon.com/things-to-do/place/344410-tate-modern",
@@ -4004,7 +4009,12 @@
       20270103,
       "https://shop.tate.org.uk/exhibitions-at-tate-modern"
     ],
-    "id": "tate-modern"
+    "id": "tate-modern",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/free-museums-in-London",
+      "https://londoncityplanner.com/london-opening-hours/"
+    ]
   },
   {
     "name": "Tower Bridge",
@@ -4210,7 +4220,7 @@
     "district": "Kensington and Chelsea",
     "addr": "Cromwell Road, SW7 2RL",
     "price": "0",
-    "hours": "Her gün 10.00–17.45, cuma 22.00’ye kadar",
+    "hours": "Her gün 10.00–17.45; cuma bazı galeriler 22.00’ye kadar. 24–26 Aralık kapalı.",
     "about": "Seramik, moda, heykel ve İslam sanatı",
     "source": "https://www.vam.ac.uk/south-kensington/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/209165-victoria-and-albert-museum",
@@ -4226,9 +4236,12 @@
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
-      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse",
+      "https://londoncityplanner.com/london-opening-hours/",
+      "https://inside-london.co.uk/free-museums-in-london-to-explore-and-learn/"
     ],
-    "building": "1852’de kurulan müze 1857’de South Kensington’a taşındı; Aston Webb tasarımı ana cephe 1909’da açıldı."
+    "building": "1852’de kurulan müze 1857’de South Kensington’a taşındı; Aston Webb tasarımı ana cephe 1909’da açıldı.",
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
@@ -4328,7 +4341,7 @@
     "area": "",
     "district": "Camden",
     "price": "0",
-    "hours": "Salı–pazar 10.00–18.00",
+    "hours": "Salı–pazar 10.00–18.00; pazartesi kapalı. 1 Ocak kapalı.",
     "about": "Tıp, insan bedeni ve sanat",
     "source": "https://wellcomecollection.org/visit-us/opening-times",
     "detail": "Henry Wellcome’ın biriktirdiği tıp tarihi nesneleri, güncel sanat çalışmalarıyla birlikte sağlık, engellilik ve beden deneyimlerini tartışmaya açıyor.",
@@ -4339,7 +4352,12 @@
       "https://wellcomecollection.org/whats-on"
     ],
     "id": "wellcome-collection",
-    "building": "Euston Road’daki 1932 tarihli Wellcome Building ile ilişkili kültür merkezi 2007’de açıldı."
+    "building": "Euston Road’daki 1932 tarihli Wellcome Building ile ilişkili kültür merkezi 2007’de açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://wellcomecollection.org/wellcome-collection-exhibitions-and-books-2026",
+      "https://londoncityplanner.com/london-opening-hours/"
+    ]
   },
   {
     "name": "Wellington Arch",
