@@ -92,12 +92,12 @@ const worldSearch=$('search').onsubmit
 $('search').onsubmit=e=>{
  e.preventDefault()
  const q=$('q').value.trim(),hits=findLocal(q)
- if(!hits.length)return worldSearch(e)
+ if(!hits.length){++seq;out.textContent='Londra kataloğunda eşleşen müze bulunamadı.';return}
  if(hits[0].score===100&&hits[1]?.score!==100)return localShow(hits[0].r)
  ++seq
- out.innerHTML='<h2>Londra sonuçları</h2><section id="rows"></section><button id="elsewhere">Dünya müzelerinde de ara</button>'
+ out.innerHTML='<h2>Londra sonuçları</h2><section id="rows"></section>'
  cards($('rows'),hits.map(h=>h.r).filter(r=>!archive(r)||hits.length===1))
- $('elsewhere').onclick=()=>worldSearch(e)
+ 
 }
 const dayNumber=()=>Number(new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/London',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()).replaceAll('-',''))
 const dateFrom=n=>new Date(String(n).replace(/(....)(..)(..)/,'$1-$2-$3')+'T00:00:00Z')
