@@ -2752,7 +2752,7 @@
     "district": "Hackney",
     "addr": "E2 8EA",
     "price": "0",
-    "hours": "B",
+    "hours": "Salı–pazar ve resmî tatil pazartesileri 10.00–17.00; normal pazartesi kapalı. 1 Ocak 2027 kapalı.",
     "about": "Dönem odalarıyla Londra’da ev yaşamının değişimi",
     "source": "https://museumofthehome.org.uk/plan-your-visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/165531-museum-of-the-home",
@@ -2765,7 +2765,12 @@
     ],
     "detail": "Dönem odaları, Londra’da bir oturma odasının yüzyıllar içinde geçirdiği değişimi gösteriyor. Mobilyalar kadar evde kimlerin yaşadığına da dikkat et.\n\nDönem odaları ev içi yaşamın değişimini, bahçeler ise farklı dönemlerin bitki ve bahçe kültürünü anlatır.",
     "id": "museum-of-the-home",
-    "building": "1714’te tamamlanan Geffrye hayır evlerinde 1914’te müze açıldı."
+    "building": "1714’te tamamlanan Geffrye hayır evlerinde 1914’te müze açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://museumofthehome.org.uk/plan-your-visit/",
+      "https://museumofthehome.digitickets.co.uk/faqs"
+    ]
   },
   {
     "name": "Museum of the Order of St John",
@@ -3597,7 +3602,7 @@
     "district": "Kensington and Chelsea",
     "addr": "Exhibition Road, SW7 2DD",
     "price": "0",
-    "hours": "Her gün 10.00–18.00, son giriş 17.15",
+    "hours": "Her gün 10.00–18.00, son giriş 17.15; 24–26 Aralık kapalı.",
     "about": "Buhar makineleri, uzay araçları ve tıp tarihi",
     "source": "https://www.sciencemuseum.org.uk/visit",
     "other": "https://www.artfund.org/explore/museums-and-galleries/science-museum",
@@ -3608,7 +3613,12 @@
       "https://www.ianvisits.co.uk/calendar/becoming-america-how-science-shaped-a-nation-431010/"
     ],
     "id": "science-museum",
-    "building": "Kökenleri 1857’deki South Kensington Museum’a uzanır; 1909’da bağımsız kurum haline geldi."
+    "building": "Kökenleri 1857’deki South Kensington Museum’a uzanır; 1909’da bağımsız kurum haline geldi.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.sciencemuseum.org.uk/sites/default/files/2024-10/science-museum-map-nov-24.pdf",
+      "https://www.visitlondon.com/things-to-do/place/52747-science-museum"
+    ]
   },
   {
     "name": "Serpentine Galleries",
@@ -3869,7 +3879,7 @@
     "district": "Westminster",
     "addr": "Millbank, SW1P 4RG",
     "price": "0",
-    "hours": "E",
+    "hours": "Her gün 10.00–18.00; 24–26 Aralık kapalı. 1 Ocak için kaynaklar çelişiyor.",
     "about": "Britanya resmi ve Turner koleksiyonu",
     "source": "https://www.tate.org.uk/visit/tate-britain",
     "other": "https://www.visitlondon.com/things-to-do/place/607431-tate-britain",
@@ -3883,7 +3893,12 @@
     ],
     "detail": "Britanya’da üretilen sanatın kronolojik düzeni farklı dönemleri karşılaştırmayı kolaylaştırıyor. Turner’ın eserleri için Clore Gallery bölümüne de bak.\n\nTurner koleksiyonu ve Britanya sanatının farklı dönemleri burada öne çıkar. Tate Modern ise uluslararası modern ve çağdaş sanat ağırlıklıdır.",
     "id": "tate-britain",
-    "building": "1897’de Millbank’te National Gallery of British Art adıyla açıldı."
+    "building": "1897’de Millbank’te National Gallery of British Art adıyla açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://main-tate-3be997.up.railway.app/visit/tate-britain/visual-story",
+      "https://www.visitlondon.com/things-to-do/place/607431-tate-britain"
+    ]
   },
   {
     "name": "Tate Modern",
@@ -4147,7 +4162,7 @@
     "district": "Westminster",
     "addr": "Hertford House, Manchester Square, W1U 3BN",
     "price": "0",
-    "hours": "D",
+    "hours": "Her gün 10.00–17.00; 24–26 Aralık kapalı.",
     "about": "Hertford House’da Fransız mobilyaları, resimler ve zırhlar",
     "source": "https://www.wallacecollection.org/visit/access/",
     "pass": "Sergilerde %50 indirim",
@@ -4167,8 +4182,11 @@
     "detail": "Hertford House’un üst katındaki büyük resim galerisinin yanı sıra alt kattaki silah ve zırh salonlarına da zaman ayırabilirsin.\n\nFransız rokoko sanatı, porselenler, mobilyalar ve tarihî zırhlar eski konutun odalarında birlikte görülebilir.",
     "id": "wallace-collection",
     "researchSources": [
-      "https://www.wallacecollection.org/explore/collection/history-collection/"
-    ]
+      "https://www.wallacecollection.org/explore/collection/history-collection/",
+      "https://www.wallacecollection.org/visit/",
+      "https://www.sothebys.com/en/museums/the-wallace-collection"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Walthamstow Pumphouse Museum",
