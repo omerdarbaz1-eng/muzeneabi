@@ -30,7 +30,8 @@ def inspect(url):
         if not robots.can_fetch(AGENT,url): return {'status':'robots-disallowed'}
         parser=Visible(); parser.feed(fetch(url))
         lines=parser.parts
-        hits=[s[:300] for s in lines if re.search(r'£|opening hours|admission|free entry|last entry|closed|opening times',s,re.I)]
+        pattern=r'£|opening hours|admission|free entry|last entry|closed|opening times|\\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|daily)\\b|\\b\\d{1,2}[:.]\\d{2}\\b'
+        hits=[s[:300] for s in lines if re.search(pattern,s,re.I)]
         return {'status':'fetched','fingerprint':hashlib.sha256('\n'.join(hits).encode()).hexdigest(),'evidence':hits[:35]}
     except Exception as e: return {'status':'unavailable','reason':str(e)[:200]}
 
@@ -48,7 +49,7 @@ def main():
         results=dict(zip(urls,pool.map(inspect,urls)))
     report=[]
     for x in data:
-        report.append({'id':x['id'],'name':x['name'],'missing':[k for k in ('price','hours','addr','building','detail','pass') if not x.get(k)],'current_price':x.get('price'),'current_hours':x.get('hours'),'sources':[{ 'url':url,**results.get(url,{'status':'unavailable'})} for url in sources(x)]})
+        report.append({'id':x['id'],'name':x['name'],'missing':[k for k in ('price','hours','addr','building','detail','pass') if not x.get(k)],'official_source':x.get('source'),'current_price':x.get('price'),'current_hours':x.get('hours'),'sources':[{ 'url':url,**results.get(url,{'status':'unavailable'})} for url in sources(x)]})
     Path('museum-audit.json').write_text(json.dumps({'date':datetime.datetime.now(datetime.timezone.utc).isoformat(),'count':len(data),'records':report},ensure_ascii=False,indent=2))
     print(f'Audited {len(data)} records; {sum(v["status"]=="fetched" for v in results.values())}/{len(urls)} source URLs fetched. Evidence requires review; catalogue unchanged.')
 if __name__=='__main__': main()
