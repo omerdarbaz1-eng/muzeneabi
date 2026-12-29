@@ -36,7 +36,7 @@
     "district": "Kensington and Chelsea",
     "addr": "W8 7BH",
     "price": "12",
-    "hours": "Çarşamba–pazartesi, saatli giriş",
+    "hours": "Çar–Paz 10.00–17.30; son giriş 16.30; Pzt–Sal kapalı.",
     "about": "Karikatürist Edward Linley Sambourne’un Viktorya döneminden evi",
     "source": "https://www.rbkc.gov.uk/museums/sambourne-house",
     "other": "https://www.visitlondon.com/things-to-do/place/119305-18-stafford-terrace-linley-sambourne-house",
@@ -44,7 +44,11 @@
     "slug": "sambourne-house",
     "detail": "Sambourne, Punch dergisi için çizdiği karakterlerin pozlarını önce fotoğraf makinesiyle deniyordu. Evdeki fotoğraf arşivi bu çalışma yöntemini belgeliyor.\n\nÖzgün duvar kâğıtları, çizimler ve fotoğraflar bir Viktorya dönemi sanatçısının ev ve çalışma hayatını gösterir.",
     "id": "sambourne-house",
-    "building": "18 Stafford Terrace adresindeki Viktorya dönemi evi Sambourne ailesinin 1875’ten itibaren yaşadığı konuttur."
+    "building": "18 Stafford Terrace adresindeki Viktorya dönemi evi Sambourne ailesinin 1875’ten itibaren yaşadığı konuttur.",
+    "hoursCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.rbkc.gov.uk/museums/plan-your-visit"
+    ]
   },
   {
     "name": "575 Wandsworth Road",
@@ -708,15 +712,20 @@
     "area": "Fitzrovia",
     "district": "Camden",
     "addr": "W1A 3AE",
-    "price": "12",
-    "hours": "Salı–cumartesi 10.30–17.30, pazar 12.00–16.00",
+    "price": "Yetişkin £12; 60 yaş üstü ve engelli £8; öğrenci £5; 18 yaş altı ücretsiz.",
+    "hours": "Sal–Cmt 10.30–17.30; Paz 12.00–16.00; ayın son perşembesi 20.00’ye kadar. 21 Aralık 2026–13 Ocak 2027 kapalı.",
     "about": "Britanya’da karikatür ve çizgi roman tarihi",
     "source": "https://www.cartoonmuseum.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/284589-the-cartoon-museum",
     "winter": 20270113,
     "detail": "Siyasi hicivden çocuk dergilerine uzanan koleksiyonda orijinal çizimlerle basılı sayfalar arasındaki farkları inceleyebilirsin.\n\nBritanya karikatürü, çizgi roman ve siyasi hiciv örnekleri dönüşümlü sergilenir.",
     "id": "cartoon-museum",
-    "building": "2006’da açılan müze 2019’da Wells Street’e taşındı."
+    "building": "2006’da açılan müze 2019’da Wells Street’e taşındı.",
+    "visitCheckedDate": "2026-12-29",
+    "pass": "Ücretsiz",
+    "researchSources": [
+      "https://www.cartoonmuseum.org/visit-us/"
+    ]
   },
   {
     "name": "Centre for Recent Drawing",
@@ -901,11 +910,11 @@
     "area": "Strand",
     "district": "Westminster",
     "addr": "WC2R 0RN",
-    "price": "16+",
-    "hours": "Her gün 10.00–18.00",
+    "price": "Kalıcı koleksiyon £14 (bağışlı £16); 18 yaş ve altı ve öğrenciler ücretsiz.",
+    "hours": "Her gün 10.00–18.00; son giriş 17.15. 31 Aralık 15.00’te kapanır; 1 Ocak 12.00’de açılır.",
     "about": "Somerset House’da empresyonist ve postempresyonist resimler",
     "source": "https://courtauld.ac.uk/gallery/plan-your-visit/",
-    "pass": "Kalıcı koleksiyona ücretsiz giriş",
+    "pass": "Kalıcı koleksiyon ücretsiz",
     "slug": "courtauld-gallery",
     "detail": "Somerset House’daki galerinin öne çıkan eserlerinden biri Manet’nin Folies-Bergère’de Bir Bar tablosu. Aynadaki yansımalar izleyicinin konumunu sorgulatıyor.\n\nManet’nin Folies-Bergère’de Bir Bar tablosu, Van Gogh’un Sargılı Kulaklı Otoportresi ve Seurat’nın eserleri koleksiyonun önemli parçalarıdır; teşhir değişebilir.",
     "event": [
@@ -916,8 +925,10 @@
     "id": "courtauld-gallery",
     "building": "1932’de kurulan Courtauld Institute’un galerisi bugün tarihî Somerset House kompleksindedir.",
     "researchSources": [
-      "https://courtauld.ac.uk/gallery/the-collection/"
-    ]
+      "https://courtauld.ac.uk/gallery/the-collection/",
+      "https://courtauld.ac.uk/gallery/plan-your-visit/"
+    ],
+    "visitCheckedDate": "2026-12-29"
   },
   {
     "name": "Crime Museum",
@@ -1138,8 +1149,8 @@
     "area": "Dulwich",
     "district": "Southwark",
     "addr": "SE21 7AD",
-    "price": "Sergiye göre",
-    "hours": "Salı–pazar",
+    "price": "Kalıcı koleksiyon bağış dahil £10; özel sergiler £16’dan; 18 yaş altı ücretsiz.",
+    "hours": "Sal–Paz 10.00–17.00 (ziyaret sayfasında 09.30 açılış da belirtiliyor); 31 Aralık ve 1 Ocak kapalı.",
     "about": "Tarihî tablolar ve Sir John Soane’un tasarladığı galeri",
     "source": "https://www.dulwichpicturegallery.org.uk/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/187472-dulwich-picture-gallery",
@@ -1149,8 +1160,11 @@
     "id": "dulwich-picture-gallery",
     "building": "John Soane’un tasarladığı galeri 1817’de halka açıldı. Üstten aydınlatılan salonları müze mimarisinde etkili oldu.",
     "researchSources": [
-      "https://www.dulwichpicturegallery.org.uk/explore/about-our-collection/"
-    ]
+      "https://www.dulwichpicturegallery.org.uk/explore/about-our-collection/",
+      "https://www.dulwichpicturegallery.org.uk/visit-us/"
+    ],
+    "visitCheckedDate": "2026-12-29",
+    "pass": "Kalıcı koleksiyon ücretsiz"
   },
   {
     "name": "Eastbury Manor House",
@@ -1422,16 +1436,20 @@
     "area": "Lambeth",
     "district": "Lambeth",
     "addr": "SE1 7LB",
-    "price": "16",
-    "hours": "Her gün 10.00–17.00, etkinliklerde erken kapanabilir",
+    "price": "Yetişkin £16; 65+ £13; öğrenci ve 7–18 yaş £9; 6 yaş ve altı ücretsiz.",
+    "hours": "Sal–Cum 10.00–16.00; Cmt–Paz 10.00–17.00; 21 Aralık–4 Ocak kapalı.",
     "about": "Eski St Mary kilisesinde bahçecilik tarihi",
     "source": "https://www.gardenmuseum.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/281260-the-garden-museum",
-    "pass": "Girişte %50 indirim",
+    "pass": "£8",
     "slug": "garden-museum",
     "detail": "Eski St Mary-at-Lambeth Kilisesi’nde kurulan müzenin avlusunda bitki koleksiyoncusu Tradescant ailesinin mezarı da bulunuyor.\n\nBahçe aletleri, bahçe tasarımı ve bitki yetiştiriciliği tarihine ilişkin koleksiyonlar ile Tradescant ailesinin mezarı ziyaretin önemli duraklarıdır.",
     "id": "garden-museum",
-    "building": "1977’de eski St Mary-at-Lambeth kilisesini korumak amacıyla kuruldu."
+    "building": "1977’de eski St Mary-at-Lambeth kilisesini korumak amacıyla kuruldu.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://www.gardenmuseum.org.uk/visit/"
+    ]
   },
   {
     "name": "Garrick's Temple to Shakespeare",
@@ -2233,7 +2251,7 @@
     "district": "Kensington and Chelsea",
     "addr": "12 Holland Park Road, W14 8LZ",
     "price": "Yetişkin £14 · İndirimli £10 · 6–18 yaş £6 · 6 yaş altı ücretsiz",
-    "hours": "Çarşamba–pazartesi 10.00–17.30, son giriş 16.30",
+    "hours": "Pzt ve Çar–Paz 10.00–17.30; son giriş 16.30; Sal kapalı.",
     "about": "Frederic Leighton’ın evi, resim atölyesi ve Suriye çinileriyle bezeli Arap Salonu",
     "source": "https://leightonhouse.digitickets.co.uk/event-tickets/34288?catID=34420",
     "other": "https://www.rbkc.gov.uk/museums/plan-your-visit",
@@ -2257,8 +2275,10 @@
     "id": "leighton-house-museum",
     "researchSources": [
       "https://www.rbkc.gov.uk/museums/history-leighton-house",
-      "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house"
-    ]
+      "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house",
+      "https://www.rbkc.gov.uk/museums/plan-your-visit"
+    ],
+    "hoursCheckedDate": "2026-12-29"
   },
   {
     "name": "Museum of Freemasonry",
@@ -2408,8 +2428,8 @@
     "name": "London Transport Museum",
     "area": "Covent Garden",
     "district": "Westminster",
-    "price": "Yıllık giriş £27",
-    "hours": "E",
+    "price": "Yetişkin yıllık giriş kartı £27; indirimli £25; çocuklar ücretsiz; saatli giriş rezervasyonu gerekli.",
+    "hours": "Her gün 10.00–18.00; son giriş 17.15 (2024 resmî belge).",
     "about": "Atlı otobüslerden metroya Londra ulaşımı",
     "source": "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7",
     "other": "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum",
@@ -2418,7 +2438,11 @@
     "detail": "Covent Garden’daki eski çiçek pazarında atlı otobüslerden ilk yeraltı trenlerine kadar Londra’nın büyümesine eşlik eden araçlar sergileniyor.\n\nAtlı otobüsler, tarihî metro araçları ve ulaşım afişleri Londra’nın büyümesini anlatır. Acton’daki depo ayrı bir mekândır ve belirli günlerde ziyaret edilir.",
     "addr": "WC2E 7BB",
     "id": "london-transport-museum",
-    "building": "Covent Garden’daki eski çiçek pazarı binasında 1980’de açıldı."
+    "building": "Covent Garden’daki eski çiçek pazarı binasında 1980’de açıldı.",
+    "visitCheckedDate": "2026-12-29",
+    "researchSources": [
+      "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7"
+    ]
   },
   {
     "name": "London Transport Museum Depot",
