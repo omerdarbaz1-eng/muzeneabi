@@ -3057,7 +3057,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/69004-queen-elizabeth-s-hunting-lodge",
     "detail": "VIII. Henry döneminde yaptırılan ahşap yapı, Epping Ormanı’nda avı üst katlardan izlemeye imkân veren geniş pencereleriyle dikkat çekiyor.",
     "addr": "E4 7QH",
-    "id": "queen-elizabeth-s-hunting-lodge"
+    "id": "queen-elizabeth-s-hunting-lodge",
+    "building": "1543 tarihli Tudor av köşkü, Epping Forest içindeki kraliyet av alanının mimari mirasıdır."
   },
   {
     "name": "King's Gallery",
@@ -3070,7 +3071,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/448996-the-king-s-gallery",
     "detail": "Buckingham Sarayı’na bitişik galeride Royal Collection’dan seçilen eserler dönüşümlü olarak gösteriliyor. Her sergi koleksiyonun farklı bir bölümünü bir araya getiriyor.",
     "addr": "SW1A 1AA",
-    "id": "king-s-gallery"
+    "id": "king-s-gallery",
+    "building": "Eski saray şapelinin bulunduğu alanda 1962’de açılan galeri 2002’de genişletildi; eski adı Queen’s Gallery’dir."
   },
   {
     "name": "Queen's House",
@@ -3083,7 +3085,8 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/queens-house",
     "detail": "Inigo Jones’un yapısında Büyük Salon’un küp biçimindeki oranlarına ve Tulip Stairs’in merkezinde taşıyıcı sütun bulunmamasına dikkat et.",
     "addr": "SE10 9NF",
-    "id": "queen-s-house"
+    "id": "queen-s-house",
+    "building": "1616’da Inigo Jones’a sipariş edilen yapı 1630’larda tamamlandı; İngiliz klasik mimarisinin öncü örneklerindendir."
   },
   {
     "name": "Queer Britain",
@@ -3096,7 +3099,8 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/queer-britain",
     "detail": "King’s Cross’taki koleksiyon, Birleşik Krallık’ta LGBTİ+ tarihini kişisel fotoğraflar, gündelik eşyalar ve hak mücadelelerinden belgelerle anlatıyor.",
     "addr": "N1C 4BH",
-    "id": "queer-britain"
+    "id": "queer-britain",
+    "building": "2022’de Granary Square’de açılan kurum Britanya’nın LGBTİ+ tarihine odaklanır."
   },
   {
     "name": "Ragged School Museum",
@@ -3110,7 +3114,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/67111-ragged-school-museum",
     "jan": true,
     "detail": "Regent’s Canal kıyısındaki eski depolar, Thomas Barnardo’nun yoksul çocuklar için kurduğu okula dönüştürüldü. Sınıfta dönemin ders düzeni canlandırılıyor.",
-    "id": "ragged-school-museum"
+    "id": "ragged-school-museum",
+    "building": "19. yüzyıl kanal depoları 1877’de Copperfield Road Ragged School olarak kullanılmaya başlandı."
   },
   {
     "name": "Rainham Hall",
@@ -3123,7 +3128,8 @@
     "other": "https://www.ianvisits.co.uk/venues/rainham-hall/",
     "detail": "Deniz tüccarı John Harle’ın 1729’da yaptırdığı ev, Thames üzerinden ticaretin Rainham’daki gündelik hayatı nasıl şekillendirdiğini anlatıyor.",
     "addr": "RM13 9YN",
-    "id": "rainham-hall"
+    "id": "rainham-hall",
+    "building": "1729 tarihli Gürcü dönemi tüccar konutu National Trust tarafından korunur."
   },
   {
     "name": "Ranger's House (Wernher Collection)",
@@ -3135,7 +3141,8 @@
     "about": "Julius Wernher’in resim, mücevher ve dekoratif sanat koleksiyonu",
     "source": "https://www.english-heritage.org.uk/visit/places/rangers-house-the-wernher-collection/prices-and-opening-times/",
     "detail": "Julius Wernher’in topladığı küçük boyutlu oymalar, mücevherler ve tablolar, Greenwich Park’ın kenarındaki kırmızı tuğlalı evde sergileniyor.",
-    "id": "ranger-s-house-wernher-collection"
+    "id": "ranger-s-house-wernher-collection",
+    "building": "18. yüzyıl başlarına tarihlenen kırmızı tuğlalı villa Wernher koleksiyonuna ev sahipliği yapar."
   },
   {
     "name": "Red House",
@@ -3148,7 +3155,8 @@
     "other": "https://www.ianvisits.co.uk/venues/red-house/",
     "detail": "Philip Webb’in William Morris için tasarladığı evde arkadaş çevresinin yaptığı duvar resimleri ve vitraylar, Arts and Crafts hareketinin ilk yıllarını yansıtıyor.",
     "addr": "DA6 8JF",
-    "id": "red-house"
+    "id": "red-house",
+    "building": "1859–1860 yıllarında Philip Webb tarafından tasarlanan konut Arts and Crafts mimarisinin öncülerindendir."
   },
   {
     "name": "Red Mansion Foundation",
@@ -3160,7 +3168,8 @@
     "source": "https://redmansion.co.uk/",
     "detail": "Vakıf, Britanya ile Çin arasında sanatçı değişimleri ve sergiler düzenleyerek iki ülkedeki çağdaş sanat çevrelerini buluşturuyor.",
     "addr": "Londra · Proje mekânı etkinliğe göre değişir",
-    "id": "red-mansion-foundation"
+    "id": "red-mansion-foundation",
+    "building": "1999’da kurulan vakıf çağdaş sanat alanında kültürlerarası iş birliklerine odaklanmıştır; mevcut mekân teyit edilmelidir."
   },
   {
     "name": "Redbridge Museum",
@@ -3172,7 +3181,8 @@
     "about": "Redbridge’in arkeolojik buluntuları ve yerel tarihi",
     "source": "https://visionrcl.org.uk/culture/museum/",
     "detail": "Ilford’daki merkezde tarih öncesi hayvan kalıntılarından aile fotoğraflarına kadar uzanan nesnelerle bölgenin değişimi anlatılıyor.",
-    "id": "redbridge-museum"
+    "id": "redbridge-museum",
+    "building": "Ilford Central Library bünyesindeki müze 2000’de açıldı."
   },
   {
     "name": "RCM Museum of Music",
@@ -3184,7 +3194,8 @@
     "about": "Tarihî çalgılar ve müzik el yazmaları",
     "source": "https://www.rcm.ac.uk/museum/",
     "detail": "Royal College of Music’in koleksiyonu çalgı yapımını el yazmaları ve müzisyen portreleriyle birlikte ele alıyor. Çalgıların iç yapısını gösteren örnekler de var.",
-    "id": "rcm-museum-of-music"
+    "id": "rcm-museum-of-music",
+    "building": "Royal College of Music’in South Kensington yerleşkesindeki yenilenen müze 2021’de açıldı."
   },
   {
     "name": "Riverside Gallery",
@@ -3196,7 +3207,8 @@
     "source": "https://www.richmond.gov.uk/old_town_hall",
     "detail": "Richmond’daki Old Town Hall içinde bulunan galeride yerel sanatçıların projeleri ve dönemsel sergiler belediyenin sanat programı kapsamında düzenleniyor.",
     "addr": "TW9 1TP",
-    "id": "riverside-gallery"
+    "id": "riverside-gallery",
+    "building": "Richmond’un tarihî belediye binası içindeki galeri yerel sanat programının parçasıdır."
   },
   {
     "name": "Autograph",
@@ -3209,7 +3221,8 @@
     "about": "Autograph’ta fotoğraf, ırk ve kimlik",
     "source": "https://autograph.org.uk/visit-us/",
     "detail": "Rivington Place’teki kurum, fotoğraf arşivleri ve yeni sipariş edilen eserler aracılığıyla ırk, kimlik ve temsil konularını tartışmaya açıyor.",
-    "id": "autograph"
+    "id": "autograph",
+    "building": "David Adjaye tasarımı Rivington Place 2007’de açıldı; Autograph 1988’de kurulmuştur."
   },
   {
     "name": "Rose Theatre Exhibition",
@@ -3222,7 +3235,8 @@
     "source": "https://www.roseplayhouse.org.uk/preservation",
     "other": "https://www.museumslondon.org/museum/85/the-rose-theatre-exhibition",
     "detail": "Bankside’daki Elizabeth dönemi tiyatrosundan kalan temeller, Shakespeare’in oyunlarının sahnelendiği dönemde izleyicilerin sahneyi nasıl çevrelediğini gösteriyor.",
-    "id": "rose-theatre-exhibition"
+    "id": "rose-theatre-exhibition",
+    "building": "1587’de inşa edilen Rose Theatre’ın arkeolojik kalıntıları 1989’da yeniden keşfedildi."
   },
   {
     "name": "Royal Academy of Arts",
@@ -3240,7 +3254,8 @@
       20270131,
       "https://www.ianvisits.co.uk/calendar/in-the-cradle-of-british-art-john-constable-and-the-ra-437450/"
     ],
-    "id": "royal-academy-of-arts"
+    "id": "royal-academy-of-arts",
+    "building": "1768’de kurulan akademi 1867’de Burlington House’a taşındı."
   },
   {
     "name": "Royal Academy of Music Museum",
@@ -3253,7 +3268,8 @@
     "source": "https://www.ram.ac.uk/your-visit",
     "other": "https://www.artfund.org/explore/museums-and-galleries/royal-academy-of-music-museum",
     "detail": "Tarihî yaylı çalgılar ve piyanolar üzerinden sesin nasıl üretildiğini inceleyebilirsin. Müze, bugün de müzik eğitimi verilen akademinin parçası.",
-    "id": "royal-academy-of-music-museum"
+    "id": "royal-academy-of-music-museum",
+    "building": "1822’de kurulan akademinin Marylebone Road yerleşkesinde tarihî çalgı koleksiyonları korunur."
   },
   {
     "name": "Royal Air Force Museum London",
@@ -3266,7 +3282,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/58831-royal-air-force-museum-london",
     "detail": "Hendon’daki eski havaalanının hangarlarında farklı kuşaklardan uçaklar ve yer ekiplerinin kullandığı araçlar bir arada sergileniyor.",
     "addr": "NW9 5LL",
-    "id": "royal-air-force-museum-london"
+    "id": "royal-air-force-museum-london",
+    "building": "Eski Hendon havaalanındaki müze 1972’de açıldı."
   },
   {
     "name": "Royal Armouries, Tower of London",
@@ -3278,7 +3295,8 @@
     "source": "https://www.hrp.org.uk/tower-of-london/visit/",
     "detail": "White Tower’daki Line of Kings sergisi, hükümdarların zırhlarını ahşap atlar üzerinde gösteren yüzyıllık bir sergileme geleneğini sürdürüyor.",
     "addr": "White Tower, EC3N 4AB",
-    "id": "royal-armouries-tower-of-london"
+    "id": "royal-armouries-tower-of-london",
+    "building": "11. yüzyıl sonlarında inşa edilen White Tower, Royal Armouries koleksiyonunun Londra’daki tarihî mekânıdır."
   },
   {
     "name": "Royal College of Nursing Library and Museum",
@@ -3290,7 +3308,8 @@
     "source": "https://www.rcn.org.uk/library/About-us/Library-and-Museum",
     "detail": "Hemşirelerin kendi kayıtları, üniformaları ve eğitim malzemeleri üzerinden bakım emeğinin ve mesleki standartların değişimi anlatılıyor.",
     "addr": "W1G 0RN",
-    "id": "royal-college-of-nursing-library-and-museum"
+    "id": "royal-college-of-nursing-library-and-museum",
+    "building": "20 Cavendish Square’deki tarihî konut meslek örgütünün kütüphane ve miras faaliyetlerine ev sahipliği yapar."
   },
   {
     "name": "Royal College of Physicians Museum",
@@ -3302,7 +3321,8 @@
     "about": "Hekimlik tarihi ve tıbbi aletler",
     "source": "https://www.rcp.ac.uk/about-us/rcp-museum/",
     "detail": "Denys Lasdun’ın tasarladığı binadaki anatomi tabloları ve hekim portreleri, tıp bilgisinin nasıl kaydedildiğini ve aktarıldığını gösteriyor.",
-    "id": "royal-college-of-physicians-museum"
+    "id": "royal-college-of-physicians-museum",
+    "building": "Denys Lasdun tasarımı Regent’s Park binası 1964’te açıldı."
   },
   {
     "name": "Royal Hospital Chelsea Museum",
@@ -3315,7 +3335,8 @@
     "other": "https://www.museumslondon.org/museum/183/royal-hospital-chelsea-museum",
     "detail": "Kırmızı ceketleriyle tanınan Chelsea Pensioners burada yaşıyor. Müze, eski askerlerin hayatını madalyalar ve kişisel kayıtlarla aktarıyor.",
     "addr": "Royal Hospital Road, SW3 4HT",
-    "id": "royal-hospital-chelsea-museum"
+    "id": "royal-hospital-chelsea-museum",
+    "building": "Christopher Wren tasarımı Royal Hospital 17. yüzyıl sonunda eski askerler için kuruldu."
   },
   {
     "name": "Royal London Hospital Archives and Museum",
@@ -3327,7 +3348,8 @@
     "source": "https://www.museumslondon.org/museum/141/royal-london-hospital-museum",
     "detail": "Whitechapel’daki hastanenin arşivi, Doğu Londra’da hastanelerin gelişimi ve hemşirelik eğitimi üzerine araştırmalarda kullanılıyor.",
     "addr": "E1 2AA",
-    "id": "royal-london-hospital-archives-and-museum"
+    "id": "royal-london-hospital-archives-and-museum",
+    "building": "1740’ta kurulan hastanenin Whitechapel yerleşkesi tarihî tıp koleksiyonlarıyla ilişkilidir; güncel erişim teyit edilmelidir."
   },
   {
     "name": "Royal Mews",
@@ -3340,7 +3362,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/478563-royal-mews",
     "detail": "Kraliyet törenlerinde kullanılan arabaların yanında onları çeken atların bakıldığı çalışma alanları da bulunuyor. Altın devlet arabası en büyük örneklerden.",
     "addr": "SW1A 1AA",
-    "id": "royal-mews"
+    "id": "royal-mews",
+    "building": "John Nash tarafından tasarlanan Buckingham Palace ahırları 1825’te tamamlandı."
   },
   {
     "name": "Royal Observatory, Greenwich",
@@ -3370,7 +3393,8 @@
     "about": "Eczacılık tarihi ve ilaç ambalajları",
     "source": "https://www.rpharms.com/",
     "detail": "Eski ilaç şişeleri, havanlar ve eczane kayıtları, ilaçların tek tek hazırlandığı dönemden seri üretime geçişi belgeliyor.",
-    "id": "royal-pharmaceutical-society-museum"
+    "id": "royal-pharmaceutical-society-museum",
+    "building": "1841’de kurulan meslek örgütünün koleksiyonu eczacılık tarihini korur."
   },
   {
     "name": "Saatchi Gallery",
@@ -3388,7 +3412,8 @@
       20270109,
       "https://www.saatchigallery.com/exhibition/conversations-with-strangers"
     ],
-    "id": "saatchi-gallery"
+    "id": "saatchi-gallery",
+    "building": "1801’de kurulan Duke of York’s askerî okulunun tarihî yapısında galeri 2008’de açıldı."
   },
   {
     "name": "St Bartholomew's Hospital Museum",
@@ -3400,7 +3425,8 @@
     "about": "St Bartholomew Hastanesi’nin yüzyıllara uzanan tarihi",
     "source": "https://bartsnorthwing.org.uk/visit/museum/",
     "detail": "1123’te kurulan hastanenin arşivleri, hayır kurumu olarak başlayan yapının yüzyıllar içinde tıp eğitimi veren bir merkeze dönüşümünü anlatıyor.",
-    "id": "st-bartholomew-s-hospital-museum"
+    "id": "st-bartholomew-s-hospital-museum",
+    "building": "Smithfield’daki hastanenin 18. yüzyıl yapıları James Gibbs’in tasarımlarıyla ilişkilidir."
   },
   {
     "name": "St Paul's Cathedral",
@@ -3413,7 +3439,8 @@
     "source": "https://www.stpauls.co.uk/planning-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/284990-st-paul-s-cathedral",
     "detail": "1666 Büyük Londra Yangını sonrasında Christopher Wren’in tasarladığı katedralin kubbesine çıkan rota ile mahzen ziyareti farklı katlarda ilerliyor.",
-    "id": "st-paul-s-cathedral"
+    "id": "st-paul-s-cathedral",
+    "building": "Bugünkü katedral 1675–1710 arasında inşa edildi."
   },
   {
     "name": "Salvation Army International Heritage Centre",
@@ -3426,7 +3453,8 @@
     "source": "https://www.salvationarmy.org.uk/about-us/international-heritage-centre/contact-international-heritage-centre?form=FUNFJKKFJZG",
     "winter": 20270104,
     "detail": "William ve Catherine Booth’un Doğu Londra’da başlattığı hareketin sosyal yardım, müzik ve yayın faaliyetleri kişisel belgelerle anlatılıyor.",
-    "id": "salvation-army-international-heritage-centre"
+    "id": "salvation-army-international-heritage-centre",
+    "building": "1865’te başlayan hareketin tarihî belgeleri Denmark Hill’deki miras merkezinde korunur."
   },
   {
     "name": "Science Gallery London",
@@ -3438,7 +3466,8 @@
     "about": "Sanat ve bilim ilişkisini ele alan deneysel sergiler",
     "source": "https://london.sciencegallery.com/visit",
     "detail": "King’s College London’ın Guy’s yerleşkesinde araştırmacılar, sanatçılar ve gençler sağlık ve toplum üzerine ortak sergiler hazırlıyor.",
-    "id": "science-gallery-london"
+    "id": "science-gallery-london",
+    "building": "Guy’s Hospital yakınındaki Boland House’un dönüştürülmesiyle galeri 2018’de açıldı."
   },
   {
     "name": "Science Museum",
@@ -3476,7 +3505,8 @@
       20270110,
       "https://www.serpentinegalleries.org/whats-on/"
     ],
-    "id": "serpentine-galleries"
+    "id": "serpentine-galleries",
+    "building": "South Gallery 1930’lardan kalma çay köşkünde, North Gallery ise eski barut deposunun dönüştürülmüş yapısında yer alır."
   },
   {
     "name": "Sherlock Holmes Museum",
@@ -3489,7 +3519,8 @@
     "source": "https://www.sherlock-holmes.co.uk/plan-your-visit/access-information/",
     "other": "https://www.visitlondon.com/things-to-do/place/48930-sherlock-holmes-museum",
     "detail": "Baker Street’teki odalar Arthur Conan Doyle’un öykülerindeki ayrıntılara göre döşenmiş. Holmes ile Watson’ın paylaştığı hayalî evi canlandırıyor.",
-    "id": "sherlock-holmes-museum"
+    "id": "sherlock-holmes-museum",
+    "building": "1990’da açılan müze Baker Street’teki tarihî sıra evini edebî bir canlandırma olarak kullanır."
   },
   {
     "name": "Shirley Windmill",
@@ -3502,7 +3533,8 @@
     "source": "https://www.shirleywindmill.org.uk/open-days",
     "other": "https://www.visitlondon.com/things-to-do/place/38639120-shirley-windmill",
     "detail": "Croydon’daki tuğla kule değirmenin içindeki dişliler, yelkenlerin dönüşünü değirmen taşlarına aktaran mekanizmayı gösteriyor.",
-    "id": "shirley-windmill"
+    "id": "shirley-windmill",
+    "building": "1854 tarihli kule değirmen önceki değirmenin yangında kaybedilmesinin ardından inşa edildi."
   },
   {
     "name": "The Showroom",
@@ -3514,7 +3546,8 @@
     "about": "Deneysel çağdaş sanat projeleri",
     "source": "https://theshowroom.org/about/visit",
     "detail": "Church Street çevresindeki yerel gruplarla uzun süreli ortak çalışmalar yürüten galeri, araştırma sonuçlarını sergi ve atölyelerle paylaşıyor.",
-    "id": "the-showroom"
+    "id": "the-showroom",
+    "building": "1983’te kurulan galeri 2009’da Penfold Street’teki mekânına taşındı."
   },
   {
     "name": "Sir John Soane's Museum",
@@ -3562,7 +3595,8 @@
     "slug": "somerset-house",
     "detail": "Thames’e bakan büyük avlulu yapı geçmişte devlet dairelerine ev sahipliği yaptı. Bugün farklı kanatlarda sergiler, tasarım etkinlikleri ve sanatçı atölyeleri bulunuyor.",
     "addr": "WC2R 1LA",
-    "id": "somerset-house"
+    "id": "somerset-house",
+    "building": "William Chambers tasarımı bugünkü kompleksin inşası 1776’da başladı."
   },
   {
     "name": "Soseki Museum in London",
@@ -3574,7 +3608,8 @@
     "source": "https://whichmuseum.com/museum/soseki-museum-london-4455",
     "detail": "Japon yazar Natsume Sōseki’nin Londra’da geçirdiği yıllara ayrılan eski müze, yazarın Clapham’daki konaklama yerinin karşısında kurulmuştu.",
     "addr": "SW4 0NG",
-    "id": "soseki-museum-in-london"
+    "id": "soseki-museum-in-london",
+    "building": "1984’te kurulan eski özel müze 2016’da kapandı; güncel erişim varsayılmamalıdır."
   },
   {
     "name": "South London Gallery",
@@ -3589,7 +3624,8 @@
     "pass": "Mağazada %10 indirim",
     "slug": "south-london-gallery",
     "detail": "Peckham Road’daki ana bina ve eski itfaiye istasyonu farklı sergilere ev sahipliği yapıyor. İki mekân arasında yürüyerek geçebilirsin.",
-    "id": "south-london-gallery"
+    "id": "south-london-gallery",
+    "building": "1891’de açılan galeriye 2018’de eski itfaiye istasyonu ek sergi mekânı olarak katıldı."
   },
   {
     "name": "Southside House",
@@ -3602,7 +3638,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/433218-southside-house",
     "detail": "Wimbledon Common yakınındaki tarihî ev, Pennington Mellor Munthe ailesinin kişisel koleksiyonu ve sıra dışı iç düzeniyle tanınıyordu.",
     "addr": "SW19 4RJ",
-    "id": "southside-house"
+    "id": "southside-house",
+    "building": "17. yüzyıl kökenli özel konutun güncel ziyaret durumu ayrıca teyit edilmelidir."
   },
   {
     "name": "Spencer House",
@@ -3617,7 +3654,8 @@
     "pass": "Girişte %50 indirim",
     "slug": "spencer-house",
     "detail": "Green Park’a bakan aristokrat konutunun salonlarında 18. yüzyıl neoklasik süslemeleri, duvar resimleri ve yaldızlı mobilyalar bir arada korunuyor.",
-    "id": "spencer-house"
+    "id": "spencer-house",
+    "building": "1756–1766 arasında inşa edilen aristokrat konutunun tasarımında John Vardy ve James Stuart rol aldı."
   },
   {
     "name": "Stephens Collection",
@@ -3630,7 +3668,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/243396-stephens-house-and-gardens",
     "detail": "Avenue House’daki koleksiyon, Henry Stephens’ın geliştirdiği mavi-siyah yazı mürekkebinin aile işletmesinden uluslararası bir markaya dönüşümünü anlatıyor.",
     "addr": "N3 3QE",
-    "id": "stephens-collection"
+    "id": "stephens-collection",
+    "building": "1859 tarihli Avenue House, mürekkep üreticisi Henry Charles Stephens’ın konutuydu."
   },
   {
     "name": "Strawberry Hill",
@@ -3643,7 +3682,8 @@
     "source": "https://www.strawberryhillhouse.org.uk/",
     "other": "https://www.ianvisits.co.uk/venues/strawberry-hill/",
     "detail": "Horace Walpole’un sivri kemerler ve vitraylarla düzenlediği ev, Gotik canlanma üslubunun erken örneklerinden. Odaların renkleri de bu teatral etkiyi güçlendiriyor.",
-    "id": "strawberry-hill"
+    "id": "strawberry-hill",
+    "building": "Horace Walpole 1747’den itibaren konutu Gotik üslupta yeniden düzenledi."
   },
   {
     "name": "Studio Voltaire",
@@ -3657,7 +3697,8 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/studio-voltaire",
     "winter": 20270105,
     "detail": "Clapham’daki eski şapel, sergi salonu ve sanatçı atölyelerinin birlikte kullanıldığı bir üretim merkezine dönüştürüldü.",
-    "id": "studio-voltaire"
+    "id": "studio-voltaire",
+    "building": "1994’te kurulan sanatçı girişiminin Clapham yerleşkesi 2021’de yenilendi."
   },
   {
     "name": "Sutton House",
@@ -3670,7 +3711,8 @@
     "other": "https://www.ianvisits.co.uk/venues/sutton-house/",
     "detail": "Hackney’deki Tudor dönemi evinde tüccarlar, okul öğrencileri ve 1980’lerde binaya yerleşen gruplar farklı izler bırakmış.",
     "addr": "E9 6JQ",
-    "id": "sutton-house"
+    "id": "sutton-house",
+    "building": "1535 dolaylarında Ralph Sadleir için inşa edilen Tudor konutudur."
   },
   {
     "name": "Syon House",
@@ -3685,7 +3727,8 @@
     "slug": "syon-house",
     "detail": "Northumberland ailesinin konutunda Robert Adam’ın görkemli salonlarından Capability Brown’ın düzenlediği park manzarasına geçiliyor.",
     "addr": "TW8 8JF",
-    "id": "syon-house"
+    "id": "syon-house",
+    "building": "Eski manastır alanındaki malikâne 16. yüzyılda gelişti; 18. yüzyılda Robert Adam tarafından yeniden düzenlendi."
   },
   {
     "name": "Tate Britain",
@@ -3741,7 +3784,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge",
     "detail": "Yüksek yaya geçitlerindeki cam zeminden araç trafiği görülebiliyor. Eski makine daireleri, köprünün iki kanadının buhar gücüyle nasıl açıldığını gösteriyor.",
     "addr": "EC3N 1JL",
-    "id": "tower-bridge"
+    "id": "tower-bridge",
+    "building": "1886’da yapımına başlanan köprü 1894’te açıldı."
   },
   {
     "name": "Tower of London",
@@ -3754,7 +3798,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/22249-hm-tower-of-london",
     "detail": "Norman döneminde yapılan White Tower, çevresine eklenen surların merkezinde duruyor. Taç mücevherleri ayrı bir binada sergilendiğinden giriş sırasını ayrıca hesaba kat.",
     "addr": "Tower Hill, EC3N 4AB",
-    "id": "tower-of-london"
+    "id": "tower-of-london",
+    "building": "William the Conqueror döneminde temelleri atılan kale yüzyıllar boyunca genişletildi."
   },
   {
     "name": "Twinings Museum",
@@ -3767,7 +3812,8 @@
     "source": "https://twinings.co.uk/pages/twinings-flagship-store-216-strand",
     "other": "https://www.museumslondon.org/museum/189/twinings-museum",
     "detail": "Strand’daki dar dükkân, Thomas Twining’in 1706’da satın aldığı kahvehanenin bulunduğu yerde. Eski ambalajlar çayın Britanya’da nasıl pazarlandığını gösteriyor.",
-    "id": "twinings-museum"
+    "id": "twinings-museum",
+    "building": "1706’ya uzanan Strand dükkânı ticaret ve çay kültürüyle ilişkili tarihî bir mekândır."
   },
   {
     "name": "Twist Museum",
@@ -3780,7 +3826,8 @@
     "source": "https://twistmuseum.com/plan-your-visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/49233461-twist-museum",
     "detail": "Ayna, ışık ve perspektifle kurulan odalarda aynı nesnenin farklı açılardan nasıl değiştiğini deneyebilirsin. Bazı düzenekler iki kişiyle daha kolay anlaşılıyor.",
-    "id": "twist-museum"
+    "id": "twist-museum",
+    "building": "Oxford Street’te 2022’de açılan deneyim merkezi algı bilimine odaklanır."
   },
   {
     "name": "Twickenham Museum",
@@ -3793,7 +3840,8 @@
     "source": "https://twickenham-museum.org.uk/",
     "other": "https://www.ianvisits.co.uk/venues/twickenham-museum/",
     "detail": "Thames kıyısında eski bir su işçisinin evinde kurulan müze, Twickenham ve çevresindeki yerleşimlerin nehirle ilişkisini yerel belgelerle anlatıyor.",
-    "id": "twickenham-museum"
+    "id": "twickenham-museum",
+    "building": "Thames kıyısındaki tarihî konutta yerel tarih müzesi 2001’de açıldı."
   },
   {
     "name": "Two Temple Place",
@@ -3808,7 +3856,8 @@
     "pass": "Mağazada %10 indirim",
     "slug": "two-temple-place",
     "detail": "William Waldorf Astor’un çalışma binasında merdiven korkuluklarına kadar uzanan ahşap oymalar edebî karakterler içeriyor. Ev belirli sergi ve tur günlerinde açılıyor.",
-    "id": "two-temple-place"
+    "id": "two-temple-place",
+    "building": "John Loughborough Pearson tarafından Astor için tasarlanan bina 1895’te tamamlandı."
   },
   {
     "name": "UCL Geology Collections",
@@ -3821,7 +3870,8 @@
     "source": "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/facilities-and-infrastructure/rock-room",
     "other": "https://www.museumslondon.org/museum/98/ucl-geology-collections",
     "detail": "Üniversitenin kayaç, mineral ve fosil örnekleri hem derslerde hem de araştırmalarda kullanılıyor. Koleksiyonun farklı bölümleri için erişim koşulları değişebiliyor.",
-    "id": "ucl-geology-collections"
+    "id": "ucl-geology-collections",
+    "building": "UCL’nin jeoloji öğretim ve araştırma koleksiyonları üniversitenin 19. yüzyıla uzanan bilimsel mirasının parçasıdır."
   },
   {
     "name": "Upminster Tithe Barn Museum of Nostalgia",
@@ -3834,7 +3884,8 @@
     "other": "https://www.ianvisits.co.uk/calendar/open-day-at-the-upminster-tithe-barn-museum-of-nostalgia-332225/",
     "detail": "Tarihî ahırın içindeki tarım aletleri, dükkân eşyaları ve ev gereçleri, Upminster’ın kırsal geçmişini hatırlatıyor.",
     "addr": "RM14 1AU",
-    "id": "upminster-tithe-barn-museum-of-nostalgia"
+    "id": "upminster-tithe-barn-museum-of-nostalgia",
+    "building": "15. yüzyıla tarihlenen büyük ahır tarihî tarım mimarisinin örneğidir."
   },
   {
     "name": "Upminster Windmill",
@@ -3846,7 +3897,8 @@
     "source": "https://www.upminsterwindmill.org/visit",
     "detail": "Kulenin üzerindeki ahşap gövde ve iç dişliler, rüzgâr gücüyle çalışan un değirmeninin parçalarını yerinde tanıma imkânı veriyor.",
     "addr": "RM14 2QL",
-    "id": "upminster-windmill"
+    "id": "upminster-windmill",
+    "building": "1803 tarihli yel değirmeni Essex ve Londra çevresinin tarımsal mirasını temsil eder."
   },
   {
     "name": "Vagina Museum",
@@ -3862,7 +3914,8 @@
     "slug": "vagina-museum",
     "winter": 20270106,
     "detail": "Dönemsel sergiler jinekolojik anatomi, adet sağlığı ve beden hakkındaki yanlış bilgileri bilim ve kültür tarihi üzerinden ele alıyor.",
-    "id": "vagina-museum"
+    "id": "vagina-museum",
+    "building": "2017’de başlayan girişim ilk kalıcı mekânını 2019’da Camden’da açtı; güncel adres ayrıca teyit edilmelidir."
   },
   {
     "name": "Valence House Museum",
@@ -3875,7 +3928,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/433212-valence-house-museum",
     "detail": "Dagenham’da hendekle çevrili eski malikâne, Barking ve Dagenham arşivleriyle aynı yerleşkede. Aile portreleri ve yerel sanayi kayıtları bölgenin farklı dönemlerini anlatıyor.",
     "addr": "RM8 3HT",
-    "id": "valence-house-museum"
+    "id": "valence-house-museum",
+    "building": "Orta Çağ kökenli hendekli malikâne farklı dönemlerde yeniden düzenlenmiştir."
   },
   {
     "name": "Valentines Mansion",
@@ -3888,7 +3942,8 @@
     "source": "https://valentinesmansion.com/visit-us/open-days/",
     "other": "https://www.visitlondon.com/things-to-do/place/4909706-valentine-s-mansion-gardens",
     "detail": "Ilford’daki malikânenin tarihî mutfakları ve üst katlardaki sanatçı çalışma alanları, binanın değişen kullanım biçimlerini gösteriyor.",
-    "id": "valentines-mansion"
+    "id": "valentines-mansion",
+    "building": "1690’larda inşa edilen konut Gürcü dönemi ekleriyle bugünkü biçimini kazandı."
   },
   {
     "name": "Vestry House Museum",
@@ -3903,7 +3958,8 @@
     "pass": "Mağazada %10 indirim",
     "slug": "vestry-house-museum",
     "detail": "Walthamstow’daki yapı önce yoksullar evi, sonra polis merkezi olarak kullanıldı. Yerel fotoğraf arşivi semtin sanayileşmesini ve gündelik hayatını belgeliyor.",
-    "id": "vestry-house-museum"
+    "id": "vestry-house-museum",
+    "building": "1730’da yoksullar evi olarak inşa edilen yapı 1931’de müze oldu."
   },
   {
     "name": "Victoria and Albert Museum",
@@ -3928,7 +3984,8 @@
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse"
-    ]
+    ],
+    "building": "1852’de kurulan müze 1857’de South Kensington’a taşındı; Aston Webb tasarımı ana cephe 1909’da açıldı."
   },
   {
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
@@ -3943,7 +4000,8 @@
     "pass": "Girişte %50 indirim",
     "slug": "the-viktor-wynd-museum-of-curiosities-fine-art-unnatural-history",
     "detail": "Hackney’deki küçük bodrum galerisinde doğa tarihi örnekleri, sanat eserleri ve gündelik nesneler bir merak kabinesi düzeninde yan yana yer alıyor.",
-    "id": "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history"
+    "id": "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history",
+    "building": "2014’te açılan Mare Street mekânı tarihî merak kabinesi geleneğini çağdaş bir yorumla sürdürür."
   },
   {
     "name": "Wallace Collection",
@@ -3984,7 +4042,8 @@
     "about": "Walthamstow’da pompa makineleri ve ulaşım tarihi",
     "source": "https://walthamstowpumphouse.org.uk/plan-your-visit",
     "detail": "Eski pompa istasyonunda buhar makineleriyle Walthamstow’un ulaşım ve üretim tarihine ait araçlar aynı alanda korunuyor.",
-    "id": "walthamstow-pumphouse-museum"
+    "id": "walthamstow-pumphouse-museum",
+    "building": "19. yüzyıl sonlarına ait eski kanalizasyon pompa istasyonu sanayi mirası olarak korunur."
   },
   {
     "name": "Wandle Industrial Museum",
@@ -3997,7 +4056,8 @@
     "source": "https://www.wandle.org.uk/visitingus/openingtimes.html",
     "other": "https://londonist.com/london/museums-and-galleries/wandle-industrial-museum",
     "detail": "Wandle Nehri’nin akışı değirmenlere güç sağladı. Merton’daki tekstil baskıcılığı ve William Morris’in üretim atölyeleri bu sanayi geçmişinin parçaları.",
-    "id": "wandle-industrial-museum"
+    "id": "wandle-industrial-museum",
+    "building": "1983’te kurulan müze Mitcham’daki yerel sanayi tarihine odaklanır."
   },
   {
     "name": "Wandsworth Museum",
@@ -4009,7 +4069,8 @@
     "source": "https://en.wikipedia.org/wiki/Wandsworth_Museum",
     "detail": "Eski müzenin yerel tarih koleksiyonu, Wandsworth’un sanayi ve gündelik yaşam geçmişini kapsıyor. Araştırma için ilçenin miras hizmetlerine başvurulabilir.",
     "addr": "SW18 1RX",
-    "id": "wandsworth-museum"
+    "id": "wandsworth-museum",
+    "building": "Eski bağımsız müze mekânı kapanmıştır; koleksiyonun güncel erişim koşulları teyit edilmelidir."
   },
   {
     "name": "Wellcome Collection",
@@ -4026,7 +4087,8 @@
       20270207,
       "https://wellcomecollection.org/whats-on"
     ],
-    "id": "wellcome-collection"
+    "id": "wellcome-collection",
+    "building": "Euston Road’daki 1932 tarihli Wellcome Building ile ilişkili kültür merkezi 2007’de açıldı."
   },
   {
     "name": "Wellington Arch",
@@ -4040,7 +4102,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/181523-wellington-arch",
     "jan": true,
     "detail": "Hyde Park Corner’daki kemerin tepesinde dört atlı bir savaş arabası heykeli var. Üst teras, çevredeki tören güzergâhına yukarıdan bakıyor.",
-    "id": "wellington-arch"
+    "id": "wellington-arch",
+    "building": "Decimus Burton tasarımı kemer 1820’lerde inşa edildi ve 1880’lerde bugünkü konumuna taşındı."
   },
   {
     "name": "Wesley's Chapel, Museum of Methodism and John Wesley's House",
@@ -4054,7 +4117,8 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/wesleys-chapel-museum-of-methodism-and-john-wesleys-house",
     "winter": 20270104,
     "detail": "John Wesley’nin evi ve mezarı şapelin hemen yanında. Alt kattaki müze, Metodist hareketin yayılışını mektuplar ve kişisel eşyalarla aktarıyor.",
-    "id": "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house"
+    "id": "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house",
+    "building": "1778’de açılan şapel ve 1779 tarihli Wesley evi Metodist hareketin tarihî merkezidir."
   },
   {
     "name": "Queen’s Diamond Jubilee Galleries",
@@ -4067,7 +4131,8 @@
     "source": "https://www.westminster-abbey.org/visit-us/the-queens-diamond-jubilee-galleries",
     "detail": "Westminster Abbey’nin üst galerisinde cenaze törenlerinde kullanılan figürler ve el yazmaları sergileniyor. Buradan kilisenin ana nefini yukarıdan da görebilirsin.",
     "addr": "SW1P 3PA",
-    "id": "queen-s-diamond-jubilee-galleries"
+    "id": "queen-s-diamond-jubilee-galleries",
+    "building": "Westminster Abbey’nin Orta Çağ triforium alanı 2018’de galeri olarak açıldı."
   },
   {
     "name": "Westminster Dragoons Museum",
@@ -4079,7 +4144,8 @@
     "source": "https://westminsterdragoonsmuseum.co.uk/",
     "detail": "Gönüllü süvari birliğinin koleksiyonu, atlı birliklerden zırhlı araçlara geçişi üniformalar, fotoğraflar ve askerî hatıralarla belgeliyor.",
     "addr": "SW6 3JS",
-    "id": "westminster-dragoons-museum"
+    "id": "westminster-dragoons-museum",
+    "building": "Tarihî gönüllü süvari birliğinin uzmanlık koleksiyonudur; sürekli halka açık teşhir teyit edilmelidir."
   },
   {
     "name": "White Lodge Museum and Ballet Resource Centre",
@@ -4091,7 +4157,8 @@
     "source": "https://www.royalballetschool.org.uk/discover/history/white-lodge-history-timeline/",
     "detail": "Richmond Park’taki eski kraliyet av köşkü bugün bale okulu. Okulun özel koleksiyonları dans eğitiminin geçmişini fotoğraf ve belgelerle kayda geçiriyor.",
     "addr": "TW10 5HR",
-    "id": "white-lodge-museum-and-ballet-resource-centre"
+    "id": "white-lodge-museum-and-ballet-resource-centre",
+    "building": "Richmond Park’taki 18. yüzyıl av köşkü 1955’ten beri Royal Ballet School tarafından kullanılır."
   },
   {
     "name": "Whitechapel Gallery",
@@ -4105,7 +4172,8 @@
     "slug": "whitechapel-gallery",
     "detail": "1901’de East End’de açılan galeri, dönemsel sergilerin yanında kendi sergi arşivini de kullanarak mahallenin sanat geçmişine dönüyor.",
     "addr": "E1 7QX",
-    "id": "whitechapel-gallery"
+    "id": "whitechapel-gallery",
+    "building": "Charles Harrison Townsend tasarımı galeri 1901’de açıldı; 2009’da komşu eski kütüphane binasına genişledi."
   },
   {
     "name": "Whitehall Historic House",
@@ -4118,7 +4186,8 @@
     "source": "https://www.visitlondon.com/things-to-do/place/7921-whitehall-historic-house-museum",
     "detail": "Cheam’deki ahşap iskeletli evin eğimli döşemeleri ve eklenen odaları, bir Tudor yapısının yüzyıllar boyunca nasıl değiştirildiğini gösteriyor.",
     "addr": "SM3 8QD",
-    "id": "whitehall-historic-house"
+    "id": "whitehall-historic-house",
+    "building": "1500 dolaylarına tarihlenen ahşap iskeletli Tudor konutudur."
   },
   {
     "name": "Whitewebbs Museum of Transport",
@@ -4131,7 +4200,8 @@
     "source": "https://www.whitewebbsmuseum.co.uk/visiting",
     "other": "https://www.visitlondon.com/things-to-do/place/815548-whitewebbs-museum-of-transport",
     "detail": "Enfield’daki eski pompa istasyonunda otomobiller, motosikletler ve bisikletlerle birlikte garaj ekipmanları da korunuyor.",
-    "id": "whitewebbs-museum-of-transport"
+    "id": "whitewebbs-museum-of-transport",
+    "building": "19. yüzyıl sonlarında inşa edilen eski su pompa istasyonu ulaşım koleksiyonuna ev sahipliği yapar."
   },
   {
     "name": "Wiener Holocaust Library",
@@ -4145,7 +4215,8 @@
     "other": "https://londonist.com/london/features/wiener-holocaust-library-anti-fascist-russell-square-visit",
     "detail": "Alfred Wiener’in Nazizm hakkında topladığı belgelerle başlayan arşiv, tanıklıklar ve kişisel evraklar üzerinden Holokost araştırmalarına kaynak sağlıyor.",
     "addr": "WC1B 5DP",
-    "id": "wiener-holocaust-library"
+    "id": "wiener-holocaust-library",
+    "building": "1933’te Amsterdam’da başlayan arşiv 1939’da Londra’ya taşındı; Russell Square’deki merkez 2011’de açıldı."
   },
   {
     "name": "William Morris Gallery",
@@ -4159,7 +4230,8 @@
     "pass": "Mağazada %10 indirim",
     "slug": "william-morris-gallery",
     "detail": "Morris’in gençliğinde yaşadığı evde taslaklarla bitmiş kumaşları karşılaştırarak bir bitki çiziminin tekrarlanan bir desene nasıl dönüştüğünü izleyebilirsin.",
-    "id": "william-morris-gallery"
+    "id": "william-morris-gallery",
+    "building": "18. yüzyıl tarihli Water House, Morris ailesinin 1848–1856 arasındaki konutuydu; galeri 1950’de açıldı."
   },
   {
     "name": "Wimbledon Lawn Tennis Museum",
@@ -4172,7 +4244,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/451054-wimbledon-lawn-tennis-museum-tour",
     "detail": "İlk dönem raketlerinden şampiyonların kıyafetlerine kadar uzanan koleksiyon, çim kort tenisinin değişimini anlatıyor. Kort turunun kapsamı bilet türüne bağlı.",
     "addr": "Church Road, SW19 5AE",
-    "id": "wimbledon-lawn-tennis-museum"
+    "id": "wimbledon-lawn-tennis-museum",
+    "building": "All England Club bünyesindeki müze 1977’de açıldı ve 2006’da yenilendi."
   },
   {
     "name": "Wimbledon Windmill Museum",
@@ -4185,7 +4258,8 @@
     "source": "https://www.wimbledonwindmill.org.uk/contactus",
     "other": "https://www.visitlondon.com/things-to-do/place/6353-wimbledon-windmill-museum",
     "detail": "Wimbledon Common’daki eski değirmenin içindeki modeller, farklı değirmen türlerinin rüzgâra karşı nasıl döndüğünü gösteriyor.",
-    "id": "wimbledon-windmill-museum"
+    "id": "wimbledon-windmill-museum",
+    "building": "1817 tarihli değirmen Wimbledon Common’ın kırsal üretim geçmişini temsil eder."
   },
   {
     "name": "World Rugby Museum",
@@ -4198,7 +4272,8 @@
     "other": "https://www.museumslondon.org/museum/20/world-rugby-museum",
     "detail": "Twickenham Stadyumu içindeki koleksiyonda millî takım formaları, maç topları ve turnuva hatıraları üzerinden ragbinin uluslararası gelişimi izleniyor.",
     "addr": "TW2 7BA",
-    "id": "world-rugby-museum"
+    "id": "world-rugby-museum",
+    "building": "Twickenham stadyumundaki müze 2018’de yenilenen mekânında açıldı."
   },
   {
     "name": "Young V&A",
@@ -4217,7 +4292,8 @@
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse"
-    ]
+    ],
+    "building": "1872’de Bethnal Green Museum olarak açılan yapı 2023’te Young V&A adıyla yeniden açıldı."
   },
   {
     "name": "V&A East Museum",
@@ -4242,7 +4318,8 @@
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse"
-    ]
+    ],
+    "building": "Stratford’daki Queen Elizabeth Olympic Park çevresinde geliştirilen çağdaş müze binası V&A’nın doğu Londra programının parçasıdır."
   },
   {
     "name": "V&A East Storehouse",
@@ -4275,7 +4352,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/213791-the-charterhouse",
     "detail": "Orta Çağ manastırı daha sonra aristokrat konutu, okul ve yaşlılar için bir yaşam alanı oldu. Müze bu farklı kullanımları kazılardan çıkan nesnelerle anlatıyor.",
     "addr": "EC1M 6AN",
-    "id": "the-charterhouse"
+    "id": "the-charterhouse",
+    "building": "1371’de kurulan Kartuz manastırı 1611’de Thomas Sutton’ın hayır kurumuna dönüştürüldü."
   },
   {
     "name": "The National Archives Kew",
@@ -4287,7 +4365,8 @@
     "source": "https://www.nationalarchives.gov.uk/visit/plan-your-visit/",
     "detail": "Nüfus sayımları, devlet yazışmaları ve tarihî haritalar burada korunuyor. Sergilere giriş ile özgün belgeleri okuma salonunda incelemek farklı işlemler.",
     "addr": "Bessant Drive, TW9 4DU",
-    "id": "the-national-archives-kew"
+    "id": "the-national-archives-kew",
+    "building": "Kew’deki arşiv binası 1977’de açıldı; devlet kayıtlarının korunması ve araştırılması için tasarlanmıştır."
   },
   {
     "name": "The London Archives",
@@ -4301,7 +4380,8 @@
     "other": "https://www.visitlondon.com/things-to-do/place/116245-the-london-archives",
     "winter": 20270103,
     "detail": "Eski adı London Metropolitan Archives olan merkezde okul kayıtları, sokak fotoğrafları ve yapı planları üzerinden bir adresin geçmişini araştırabilirsin.",
-    "id": "the-london-archives"
+    "id": "the-london-archives",
+    "building": "Clerkenwell’deki Northampton Road arşiv merkezi Londra’nın yerel yönetim ve toplumsal tarih belgelerini korur."
   },
   {
     "name": "Museum of Youth Culture",
@@ -4315,7 +4395,8 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/museum-of-youth-culture",
     "winter": 20270122,
     "detail": "Gençlerin kendi çektiği fotoğraflar, konser afişleri ve fanzinler, Britanya’da müzikle biçimlenen altkültürleri gündelik hayatın içinden anlatıyor.",
-    "id": "museum-of-youth-culture"
+    "id": "museum-of-youth-culture",
+    "building": "Gençlik kültürü fotoğraf arşivlerinden gelişen girişimin sergi mekânları zaman içinde değişmiştir."
   },
   {
     "name": "Paradox Museum London",
@@ -4327,7 +4408,8 @@
     "about": "Algı deneyleri ve optik yanılsamalar",
     "source": "https://paradoxmuseum.com/london/",
     "detail": "Perspektif oyunlarıyla aynı odada duran iki kişi farklı boylarda görünebiliyor. İşaretli bakış noktaları yanılsamanın hangi açıdan çalıştığını gösteriyor.",
-    "id": "paradox-museum-london"
+    "id": "paradox-museum-london",
+    "building": "Knightsbridge’de 2024’te açılan deneyim merkezi optik yanılsamalara odaklanır."
   },
   {
     "name": "Billingsgate Roman House and Baths",
@@ -4339,7 +4421,8 @@
     "source": "https://onecitylondon.com/event/guided-tours-of-billingsgate-roman-house-and-baths/",
     "detail": "Bugünkü ofis binalarının altında Roma dönemine ait bir evin ve sonradan eklenen hamamın kalıntıları korunuyor. Rehberli turda ısıtma kanallarını görebilirsin.",
     "addr": "EC3R 6DL",
-    "id": "billingsgate-roman-house-and-baths"
+    "id": "billingsgate-roman-house-and-baths",
+    "building": "Roma dönemine ait konut ve hamam kalıntıları 19. yüzyılda keşfedildi; modern yapı altında korunmaktadır."
   },
   {
     "name": "Migration Museum",
@@ -4351,7 +4434,8 @@
     "source": "https://www.migrationmuseum.org/page/335/",
     "detail": "Müze, Britanya’ya gelenlerin ve ülkeden ayrılanların hikâyelerini aile fotoğrafları ve sözlü tarih kayıtlarıyla topluyor. City of London’daki yeni merkezinin 2028’de açılması planlanıyor.",
     "addr": "Sabit ziyaret alanı yok",
-    "id": "migration-museum"
+    "id": "migration-museum",
+    "building": "2013’te kurulan girişim farklı geçici mekânlarda sergiler düzenledi; yeni merkez planı güncel olarak teyit edilmelidir."
   },
   {
     "name": "British Vintage Wireless and Television Museum",
@@ -4363,7 +4447,8 @@
     "about": "Erken dönem radyo alıcıları ve televizyonlar",
     "source": "https://www.bvwtm.org.uk/contact/",
     "detail": "Gerry Wells’in evinde biriktirdiği radyo ve televizyonlar, evde yayın dinleme ve izleme alışkanlıklarının değişimini gösteriyor.",
-    "id": "british-vintage-wireless-and-television-museum"
+    "id": "british-vintage-wireless-and-television-museum",
+    "building": "West Dulwich’teki özel konut ve atölye Gerry Wells’in yayın teknolojisi koleksiyonuna ev sahipliği yapar."
   },
   {
     "name": "Thames Police Museum",
@@ -4376,7 +4461,8 @@
     "source": "https://museumsatlas.com/en/united-kingdom/museum/thames-river-police-museum/",
     "detail": "Wapping Polis Karakolu’ndaki koleksiyon, Thames üzerindeki yük hırsızlığıyla mücadeleden nehirde kurtarma çalışmalarına uzanan polislik tarihini anlatıyor.",
     "access": "Karakol içinde yer alıyor. Rezervasyon sırasında kimlik ve bağış koşullarını sorun.",
-    "id": "thames-police-museum"
+    "id": "thames-police-museum",
+    "building": "Wapping’deki tarihî nehir polisi yerleşkesi 1798’de kurulan Marine Police geleneğiyle ilişkilidir."
   },
   {
     "name": "Southwark Heritage Centre and Walworth Library",
@@ -4388,7 +4474,8 @@
     "about": "Southwark tarihi ve Cuming koleksiyonundan seçkiler",
     "source": "https://www.southwark.gov.uk/culture-and-sport/libraries/find-library/southwark-heritage-centre-and-walworth-library",
     "detail": "Kütüphane içindeki sergiler, Cuming koleksiyonundan nesneleri ve Walworth sakinlerinin anılarını mahallenin değişimiyle birlikte ele alıyor.",
-    "id": "southwark-heritage-centre-and-walworth-library"
+    "id": "southwark-heritage-centre-and-walworth-library",
+    "building": "2021’de açılan kütüphane ve miras merkezi Cuming koleksiyonunu yerel hizmetlerle birleştirir."
   },
   {
     "name": "Chelsea FC Museum",
@@ -4401,6 +4488,7 @@
     "source": "https://www.chelseafc.com/en/stadium-tours-and-museum-matchday-information",
     "other": "https://tours.chelseafc.com/public/help.htm",
     "detail": "Stamford Bridge’deki müze, kulübün tarihini formalar, kupalar ve maç görüntüleri üzerinden anlatıyor. Soyunma odaları ve oyuncu tüneli stadyum turunun parçası.",
-    "id": "chelsea-fc-museum"
+    "id": "chelsea-fc-museum",
+    "building": "1877’de açılan Stamford Bridge spor sahası 1905’ten beri Chelsea FC’nin evidir; müze stadyum kompleksindedir."
   }
 ]
