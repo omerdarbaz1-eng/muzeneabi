@@ -24,6 +24,9 @@ for record in data['records']:
             for price in re.findall(r'£\s*(\d+(?:\.\d{1,2})?)',line):
                 if re.search(r'adult',line,re.I):
                     signals.setdefault('adult price mention £'+price,set()).add(host)
+            if re.search(r'\b(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday|daily|every day)\b',line,re.I):
+                for start,end in re.findall(r'\b(\d{1,2}[:.]\d{2})\s*(?:–|—|-|to)\s*(\d{1,2}[:.]\d{2})\b',line,re.I):
+                    signals.setdefault('hours mention '+start.replace('.',':')+'–'+end.replace('.',':'),set()).add(host)
     candidates.append({'id':record['id'],'name':record['name'],'signals':[{'value':k,'hosts':sorted(v),'multiple_hosts':len(v)>=2} for k,v in signals.items()]})
     changed=[s['url'] for s in evidence if old.get((record['id'],s['url'])) and old[(record['id'],s['url'])]!=s.get('fingerprint')]
     reasons=[]
