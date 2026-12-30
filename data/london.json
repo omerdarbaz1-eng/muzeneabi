@@ -60,7 +60,7 @@
     "alias": "18 Stafford Terrace",
     "area": "Holland Park",
     "district": "Kensington and Chelsea",
-    "addr": "W8 7BH",
+    "addr": "18 Stafford Terrace, London W8 7BH",
     "price": "12",
     "hours": "Çar–Paz 10.00–17.30; son giriş 16.30; Pzt–Sal kapalı.",
     "about": "Karikatürist Edward Linley Sambourne’un Viktorya döneminden evi",
@@ -68,27 +68,40 @@
     "other": "https://www.visitlondon.com/things-to-do/place/119305-18-stafford-terrace-linley-sambourne-house",
     "pass": "Girişte %50 indirim",
     "slug": "sambourne-house",
-    "detail": "Sambourne, Punch dergisi için çizdiği karakterlerin pozlarını önce fotoğraf makinesiyle deniyordu. Evdeki fotoğraf arşivi bu çalışma yöntemini belgeliyor.\n\nÖzgün duvar kâğıtları, çizimler ve fotoğraflar bir Viktorya dönemi sanatçısının ev ve çalışma hayatını gösterir.",
+    "detail": "Kensington’daki 18 Stafford Terrace, 1875’ten itibaren Punch dergisinin çizeri Edward Linley Sambourne ve ailesinin yaşadığı evdir. Viktorya döneminin estetik hareketini gündelik yaşam üzerinden anlamaya imkân veren evde William Morris desenleri ve farklı coğrafyalardan dekoratif nesneler bulunur. Yemek odası, sabah odası ve üst kattaki salon, evin farklı işlevlerini gösterirken çatı katındaki küçük çalışma odası sanatçının üretim ortamını tanıtır.\n\nZiyarette özellikle William Morris’in Fruit desenli duvar kâğıdına ve Sambourne’un fotoğraf makinesine dikkat edilebilir. Sanatçı fotoğrafı çizimlerine hazırlık amacıyla kullanıyordu; müzenin fotoğraf ve çizim arşivi bu iki görsel üretim biçiminin ilişkisini anlamak için önemlidir. Çatı katındaki çalışma odasının hizmetçi odasına komşu olması, dönemin ev içi çalışma düzenini de düşündürür. Yakındaki Leighton House ile birlikte ziyaret edildiğinde iki farklı Viktorya dönemi sanatçı evinin dekorasyon ve üretim anlayışlarını karşılaştırmak mümkündür.",
     "id": "sambourne-house",
     "building": "18 Stafford Terrace adresindeki Viktorya dönemi evi Sambourne ailesinin 1875’ten itibaren yaşadığı konuttur.",
     "hoursCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.rbkc.gov.uk/museums/plan-your-visit"
-    ]
+      "https://www.rbkc.gov.uk/museums/plan-your-visit",
+      "https://www.rbkc.gov.uk/museums/sambourne-house",
+      "https://www.rbkc.gov.uk/museums/filming-and-photo-shoots-sambourne-house"
+    ],
+    "access": "Girişte yedi basamak bulunur; tekerlekli sandalye erişimi yoktur. Kişisel kullanım için flaşsız fotoğraf çekilebilir. Yakın metro: High Street Kensington.",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "575 Wandsworth Road",
     "area": "Clapham",
     "district": "Lambeth",
-    "addr": "SW8 3JD",
+    "addr": "575 Wandsworth Road, Lambeth, London SW8 3JD",
     "price": "13",
-    "hours": "Yalnızca ön rezervasyonlu tur",
+    "hours": "Kış bakımı nedeniyle Mart 2027’ye kadar kapalı. Rezervasyon sayfasına göre mart–ekim çarşamba ve perşembe 11.00, 13.00, 15.00 rehberli turlar; ana sayfada mayıs–ekim de belirtiliyor. Tarihi rezervasyon takviminden kontrol edin.",
     "about": "Khadambi Asalache’nin ahşap oymalarla süslediği ev",
-    "source": "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road?trk=public_post_comment-text",
+    "source": "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road",
     "other": "https://www.ianvisits.co.uk/articles/tickets-alert-visit-the-remarkable-carved-house-at-575-wandsworth-road-88001/",
-    "detail": "Kenya doğumlu şair Asalache, bulduğu ahşap parçalarını yıllar içinde kapılardan raflara uzanan ince desenlere dönüştürdü.\n\nEl yapımı ahşap oymalar, boyalı yüzeyler ve seramikler birlikte değerlendirilmelidir.",
+    "detail": "Kenya doğumlu şair, romancı ve memur Khadambi Asalache (1935–2006), 1981’de satın aldığı bu küçük Londra evini yaklaşık yirmi yıl boyunca kişisel bir sanat eserine dönüştürdü. Yemek odasındaki rutubetli duvarı ahşapla kaplama girişimi zamanla evin neredeyse tamamına yayıldı. Asalache, atılmış ahşap kapıları ve döşeme tahtalarını değerlendirerek duvarlara, tavanlara ve mobilyalara ince oymalar işledi. Afrika evlerinden, Mağribi ve Osmanlı mimarisinden esinlenen motifleri bir araya getirdi. Bu ev, farklı kültürlerden gelen estetik biçimlerin bir göçmenin gündelik yaşamında nasıl yeniden yorumlanabileceğini gösterir.\n\nÖzellikle Lamu adasının oyma mercan taşlı evlerinden esinlenen nişler, Asalache’nin kendi ürettiği ahşap mobilyalar ve mutfaktaki yeniden kullanılmış malzemeler dikkat çekicidir. Çin seramikleri, cam mürekkep hokkaları, kartpostallar ve daktilosu da evin kişisel koleksiyonunu oluşturur. Bunlar bağımsız bir galeride sergilenen nesneler değil, sahibinin düzenlediği yaşam alanının parçalarıdır. National Trust evi Asalache’nin bıraktığı düzeni koruyarak ziyarete açmıştır. Küçük gruplarla yapılan rehberli tur, hassas yüzeyleri korurken bu bütünlüklü sanat ortamını yakından incelemeye imkân verir.",
     "id": "575-wandsworth-road",
-    "building": "19. yüzyıl sıra evinin iç mekânı Khadambi Asalache tarafından kişisel bir sanat eserine dönüştürüldü."
+    "building": "19. yüzyıl başından kalma Grade II koruma statüsündeki sıra ev. National Trust 2010’da devraldı; 2013’te ziyarete açıldı.",
+    "access": "Ön rezervasyon zorunlu; tur yaklaşık bir saat, en fazla altı kişi. Dar koridorlar ve basamaklar mevcut. Tuvalet yok. Kaymaz çorap veya uygun terlik getirin; fotoğraf çekilmez.",
+    "researchSources": [
+      "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road/booking-your-visit-to-575-wandsworth-road",
+      "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road/the-home-and-legacy-of-khadambi-asalache",
+      "https://www.nationaltrust.org.uk/visit/london/575-wandsworth-road?trk=public_post_comment-text"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30",
+    "alias": "Khadambi Asalache House"
   },
   {
     "name": "All Hallows-by-the-Tower Crypt Museum",
