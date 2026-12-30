@@ -62,3 +62,16 @@ with concurrent.futures.ThreadPoolExecutor(3) as pool:
         if result:meta[mid]=result
 for filename,d in [('names',names),('meta',meta)]:
     (out/(filename+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2))
+# Gather additional, separately reviewed museum interiors.
+extra=read(out/'interiors.json')
+for title in ['Design Museum','Commonwealth Institute']:
+    soup=BeautifulSoup(get('https://en.wikipedia.org/wiki/'+title.replace(' ','_')).content,'html.parser')
+    for img in soup.select('img'):
+        src=img.get('src','')
+        if '/commons/thumb/' not in src:continue
+        filename=urllib.parse.unquote(src.split('/')[-2])
+        if not re.search(r'\.jpe?g$',filename,re.I) or filename in names.values():continue
+        mid='detail-'+str(len(extra))
+        entry=collect((mid,filename))
+        if entry:extra[mid]=entry
+(out/'interiors.json').write_text(json.dumps(extra,ensure_ascii=False,indent=2))
