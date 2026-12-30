@@ -18,23 +18,30 @@ jobs:
           results=[]
           with sync_playwright() as p:
               b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
-              codes=json.load(open("embed-check.json"))[0]["codes"]
-              for code in codes:
-                  t=b.new_page(viewport={'width':360,'height':680})
-                  row=dict(code=code)
+              t=b.new_page(viewport={'width':390,'height':844})
+              t.set_default_timeout(12000)
+              for i in range(12):
+                  t.goto('https://omerdarbaz1-eng.github.io/muzeneabi/?check='+str(i),wait_until='domcontentloaded')
+                  t.wait_for_timeout(3000)
+                  if t.locator('#home-videos iframe').count():break
+                  t.wait_for_timeout(5000)
+              for i in range(2):
+                  row={}
                   results.append(row)
                   try:
-                      r=t.goto('https://www.instagram.com/p/'+code+'/embed/',wait_until='domcontentloaded',timeout=18000)
-                      row['status']=r.status
-                      t.wait_for_timeout(2000)
-                      row['owner']='omerdarbaz' in t.locator('body').inner_text().lower()
-                      row['images']=t.locator('img').count()
-                      row['player']=t.locator('video,.Video,.VideoSprite,.VideoPlayButton').count()
-                      row['play']=t.evaluate("""()=>Array.from(document.querySelectorAll('[aria-label]'),n=>n.ariaLabel).filter(v=>/play|video/i.test(v)).slice(0,4)""")
-                      row['height']=t.evaluate('document.body.scrollHeight')
-                  except Exception as e:row['error']=str(e)[:100]
-                  t.close()
-          open('player-check.json','w').write(json.dumps(results))
+                      frame=t.frame_locator('#home-videos iframe')
+                      row['src']=t.locator('#home-videos iframe').get_attribute('src')
+                      play=frame.locator('[aria-label="Play"]').first
+                      play.wait_for()
+                      row['owner']='omerdarbaz' in frame.locator('body').inner_text().lower()
+                      row['height']=frame.locator('body').evaluate('el=>el.scrollHeight')
+                      if i==0:
+                          play.click()
+                          t.wait_for_timeout(4500)
+                          row['playing']=frame.locator('video').evaluate_all('els=>els.some(v=>v.currentTime>0)')
+                  except Exception as e:row['error']=str(e)[:150]
+                  if not i:t.reload(wait_until='domcontentloaded')
+          open('live-check.json','w').write(json.dumps(results))
           PY
-          git add player-check.json
-          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record player checks" && git push
+          git add live-check.json
+          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record live rotation checks" && git push
