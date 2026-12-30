@@ -48,7 +48,7 @@ function gallery(r={}){
 function emptyGallery(t){
  if(t!==seq)return
  const el=$('works')
- if(el&&!el.dataset?.main)el.parentElement.hidden=true
+ if(el&&el.dataset.main!=='1')el.parentElement.hidden=true
 }
 async function loadWorks(id,t){
  try{
@@ -58,7 +58,7 @@ async function loadWorks(id,t){
  for(const r of rows){
  const title=r.itemLabel.value,file=decodeURIComponent(r.image.value.split('/').pop())
  if(!title||/^Q\d+$/.test(title)||seen.has(title)||seen.has(file)||!file.match(/\.(png|jpe?g|webp|tiff?)$/i))continue
- if(el.dataset.main&&/rosetta stone|rosetta taşı|laughing cavalier|sunflowers|ayçiçekleri|gülen şövalye/i.test(title))continue
+ if(el.dataset.main==='1'&&/rosetta stone|rosetta taşı|laughing cavalier|sunflowers|ayçiçekleri|gülen şövalye/i.test(title))continue
  seen.add(title);seen.add(file)
  const src='https://commons.wikimedia.org/wiki/Special:FilePath/'+enc(file)+'?width=640'
  const box=document.createElement('div')

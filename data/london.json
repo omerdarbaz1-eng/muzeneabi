@@ -1439,7 +1439,7 @@
     "addr": "W8 6AG",
     "price": "0",
     "hours": "Pazartesi–perşembe 10.00–17.00; cuma–pazar 10.00–18.00. 24–26 Aralık ve 25 Ocak 2027 kapalı.",
-    "about": "Endüstriyel tasarım, grafik ve gündelik nesneler",
+    "about": "Design Museum’da gündelik bir nesneye üç farklı gözle bakabilirsiniz. Onu tasarlayan kişi hangi sorunu çözmeye çalıştı? Üretici bu fikri nasıl hayata geçirdi? Kullanan kişi üründen ne bekliyor? Designer Maker User sergisi, aynı nesneyi bu üç sorunun etrafında incelemeye davet ediyor",
     "source": "https://designmuseum.org/plan-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/606805-design-museum",
     "pass": "Sergilerde %50 indirim",
@@ -1449,13 +1449,28 @@
       20270404,
       "https://designmuseum.org/exhibitions-and-displays/es-devlin-other-worlds"
     ],
-    "detail": "Eski Commonwealth Institute’un kıvrımlı çatısı altında yer alan Designer Maker User sergisi, aynı ürünü tasarlayan, üreten ve kullanan kişilerin gözünden inceliyor.\n\nDesigner Maker User sergisi ürünlerin tasarım, üretim ve kullanım süreçlerini karşılaştırır. Geçici sergiler moda, mimarlık ve teknolojiye de uzanır.",
+    "detail": "Gezerken bir nesne seçin. Önce biçimine ve malzemesine, sonra onu nasıl tutacağınıza ya da kullanacağınıza bakın. Bir ayrıntıyı değiştirdiğinizde ne olurdu? Endüstriyel tasarımdan grafik tasarıma uzanan koleksiyona bu gözle bakmak, her gün karşılaştığımız küçük kararları görünür kılıyor. Geçici sergilerde moda, mimarlık ve teknoloji de yer buluyor.",
     "id": "design-museum",
-    "building": "1989’da Shad Thames’te açılan müze 2016’da eski Commonwealth Institute binasına taşındı.",
+    "building": "Müze 1989’da Shad Thames’te açıldı. 2016’da Kensington’daki eski Commonwealth Institute binasına taşındı. Girişte cam cephenin üstündeki kıvrımlı çatıyı dışarıdan inceleyin. İçeri girdiğinizde aynı çatıyı bu kez aşağıdan görebilirsiniz.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://designmuseum.org/plan-your-visit",
       "https://designmuseum.org/plan-your-visit/opening-hours"
+    ],
+    "photo": {
+      "src": "photos/design-museum.jpg",
+      "alt": "Design Museum’un Kensington’daki giriş cephesi",
+      "width": 960,
+      "height": 640,
+      "author": "Anthony O'Neil",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Design_Museum_(2)_(geograph_5246509).jpg"
+    },
+    "alias": [
+      "Tasarım Müzesi",
+      "Londra Tasarım Müzesi",
+      "London Design Museum"
     ]
   },
   {

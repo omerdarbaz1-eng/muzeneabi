@@ -4,6 +4,8 @@ on:
   push:
     paths:
       - index.html
+      - photos/**
+      - scripts/check_photos.py
       - data/london.json
       - scripts/test_search.cjs
       - .github/workflows/search.yml
@@ -17,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - run: node scripts/test_search.cjs
+      - run: python scripts/check_photos.py
       - name: Check deployed London search
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
@@ -26,6 +29,7 @@ jobs:
             if curl -fsS --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/live/index.html &&
                curl -fsS --max-time 15 "$base/data/london.json?check=$GITHUB_SHA-$attempt" -o /tmp/live/data/london.json &&
                cmp index.html /tmp/live/index.html && cmp data/london.json /tmp/live/data/london.json; then
+              python scripts/check_photos.py "$base"
               cd /tmp/live
               node "$GITHUB_WORKSPACE/scripts/test_search.cjs"
               exit 0
