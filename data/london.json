@@ -3752,6 +3752,59 @@
         "text": "İkinci Dünya Savaşı üzerine pek çok yer gezen bir ziyaretçiyi en çok burası tatmin etmiş.",
         "source": "https://www.reddit.com/comments/1do51y8/"
       }
+    ],
+    "stops": [
+      {
+        "title": "Atriyuma yukarıdan bak",
+        "text": "Önce zeminde durup başını kaldır, sonra üst kattan aynı boşluğa bak. Aşağıda küçük görünen insanların boyunu araçlarla karşılaştırınca hangisinin ölçeği seni şaşırtıyor?",
+        "photo": {
+          "src": "photos/imperial-war-museum-london-stop-153.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Imperial War Museum atriyumunun üst kattan görünümü",
+          "author": "Nick-D",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Atrium_of_IWM_London_November_2015.jpg"
+        },
+        "history": "Müze 1936’da eski Bethlem Hastanesi binasına taşındı. Bugün atriyumdaki Witnesses to War sergisi farklı dönemlerin savaş araçlarını bir araya getiriyor.",
+        "guide": "https://www.iwm.org.uk/events/witnesses-to-war",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Spitfire’ın kanat çizgisi",
+        "text": "Uçağı yandan gördükten sonra kanatlarına yukarıdan bakabileceğin bir açı bul. Gövdeden uçlara uzanan kavis, Spitfire’ı tanımanın en kolay yollarından biri.",
+        "photo": {
+          "src": "photos/imperial-war-museum-london-stop-145.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Atriyumda asılı Spitfire’ın üstten görünüşü",
+          "author": "Peter Trimming",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Supermarine_Spitfire_at_Imperial_War_Museum_London.jpg"
+        },
+        "history": "Buradaki R6915, 1940’ta Britanya Muharebesi’nde görev yapan bir Spitfire. Kanatların üzerindeki renkli halkalar İngiliz uçaklarının tanınmasını sağlıyordu.",
+        "guide": "https://www.iwm.org.uk/events/witnesses-to-war",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "V2 roketinin yüksekliği",
+        "text": "Roketin tabanından burnuna kadar bakışını gezdir. Yanındaki balkonları birer ölçü çizgisi gibi kullanarak kaç kat yüksekliğinde olduğunu tahmin et.",
+        "photo": {
+          "src": "photos/imperial-war-museum-london-stop-146.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "Atriyumda dik duran V2 roketi",
+          "author": "Zzztriple2000 at English Wikipedia",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:V2_Imperial_war_museum_London.jpg"
+        },
+        "history": "Londra’ya ilk V2 saldırısı Eylül 1944’te gerçekleşti. Roket sesten hızlı geldiği için yerdeki insanlar yaklaşma sesini çarpmadan önce duyamıyordu.",
+        "guide": "https://www.iwm.org.uk/events/witnesses-to-war",
+        "guideCheckedDate": "2026-12-30"
+      }
     ]
   },
   {
@@ -4628,6 +4681,53 @@
         "text": "Londra’nın eski troleybüs ağının ne kadar geniş olduğunu görmek ziyaretçiyi şaşırtmış.",
         "source": "https://www.reddit.com/comments/1xrq8xh/"
       }
+    ],
+    "stops": [
+      {
+        "title": "Çiçek pazarının çatısı",
+        "text": "Araçların üzerinden tavana bak. Çapraz demir parçalarının oluşturduğu üçgenleri takip et. Aşağıda geniş bir alanı boş bırakan uzun kirişleri fark edeceksin.",
+        "photo": {
+          "src": "photos/london-transport-museum-stop-143.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Covent Garden’daki müzenin demir kafes kirişleri",
+          "author": "RichardAsh1981",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Wrought_Iron_lattice_girders_supporting_the_roof_of_the_London_Transport_Museum,_Covent_Garden.jpg"
+        },
+        "history": "Burası eskiden Covent Garden’ın çiçek pazarıydı. Ulaşım müzesi 1980’de bu binada açıldı."
+      },
+      {
+        "title": "Otobüsün arkasındaki açık kapı",
+        "text": "Fotoğrafta iki otobüsün arkasındaki açık platformlara bak. Yolcunun kaldırımdan ilk adımını nereye attığını ve hangi eliyle direğe tutunacağını hayal et.",
+        "photo": {
+          "src": "photos/london-transport-museum-stop-99.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Londra Ulaşım Müzesi’nde arkadan görülen iki kırmızı otobüs",
+          "author": "Backs of two preserved London Transport buses inside the London Transport Museum by David Hillas",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Backs_of_two_preserved_London_Transport_buses_inside_the_London_Transport_Museum_-_geograph.org.uk_-_8092908.jpg"
+        },
+        "history": "Bu tip otobüslerde sürücü önde ayrı bir kabinde oturur, biletlerle içeride dolaşan görevli ilgilenirdi. Sergideki araçlar değişebilir."
+      },
+      {
+        "title": "1890’da metro sürmek",
+        "text": "Fotoğraftaki dar kabinde sürücünün önünü görebildiği küçük camları bul. Bugün bindiğin metronun ön camıyla karşılaştır.",
+        "photo": {
+          "src": "photos/london-transport-museum-stop-100.jpg",
+          "width": 640,
+          "height": 473,
+          "alt": "1890 tarihli elektrikli lokomotifin kumanda bölümü",
+          "author": "London Transport Museum - electric locomotive 1890 by Chris Allen",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_Transport_Museum_-_electric_locomotive_1890_-_geograph.org.uk_-_7678838.jpg"
+        },
+        "history": "City and South London Railway 1890’da elektrikli lokomotiflerle açıldı. İlk trenlerde lokomotif yolcu vagonlarını çekiyordu. Fotoğraftaki aracın güncel sergi yeri teyit edilmedi."
+      }
     ]
   },
   {
@@ -5137,7 +5237,60 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Museum_of_London_Docklands_-_Joy_of_Museums_(cropped).jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Suya bakan depolar",
+        "text": "İçeri girmeden su kenarından tuğla cepheye bak. Katlar boyunca üst üste sıralanan yük kapılarını izle. Bir fıçının rıhtımdan en üst kata nasıl taşındığını gözünde canlandır.",
+        "photo": {
+          "src": "photos/london-museum-docklands-stop-136.jpg",
+          "width": 800,
+          "height": 530,
+          "alt": "West India Dock kıyısındaki 1 ve 2 numaralı depolar",
+          "author": "Warehouses 1 and 2 on the North Quay, West India Dock by Rod Grealish",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Warehouses_1_and_2_on_the_North_Quay,_West_India_Dock_-_geograph.org.uk_-_7895119.jpg"
+        },
+        "history": "Müzenin bulunduğu depo 1802’de açıldı. Burada saklanan şekerin üretiminde köleleştirilmiş insanların emeğinin nasıl kullanıldığını Sugar & Slavery galerisinde takip edebilirsin.",
+        "guide": "https://www.londonmuseum.org.uk/docklands/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Rıhtım vinçleri",
+        "text": "West India Quay boyunca yürürken vinç kolunun suya doğru ne kadar uzandığına bak. Yükün gemi ambarından çıkıp depo kapısına varması için izleyeceği yolu çiz.",
+        "photo": {
+          "src": "photos/london-museum-docklands-stop-135.jpg",
+          "width": 300,
+          "height": 697,
+          "alt": "Docklands’ta modern binaların önünde eski bir vinç",
+          "author": "John Waterlow",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Docklands_Cranes,_West_India_Quay,_London.jpg"
+        },
+        "history": "Bugün ofislerin ve otellerin çevrelediği bu kıyıda, gemilerle depolar arasındaki yük aktarımı limanın gündelik işiydi.",
+        "guide": "https://www.londonmuseum.org.uk/docklands/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Sailortown’da kıyıya çıkış",
+        "text": "Fotoğraftaki yelkenliyle başlayan yolculuğu Sailortown’un dar sokaklarında bitir. Gözlerini bir an kapatıp hangi sesin seni rıhtıma yönlendirdiğini dinle.",
+        "photo": {
+          "src": "photos/london-museum-docklands-stop-137.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "Müzede daha önce fotoğraflanan Susan Constant gemi maketi",
+          "author": "Maggie Jones",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Model_of_the_Susan_Constant_in_Museum_of_London_Docklands.jpg"
+        },
+        "history": "Susan Constant 1607’de Virginia’ya ulaştı. Sailortown ise 1840–1850 Londra’sını canlandırıyor. Fotoğraf daha eski bir denizcilik dönemini gösteriyor, maketin güncel konumu teyit edilmedi.",
+        "guide": "https://www.londonmuseum.org.uk/docklands/",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Museum of Richmond",
@@ -5511,7 +5664,54 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London,_June_2023_34.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "St Martin’s Place cephesi",
+        "text": "Eski girişin kemeri üzerindeki üç yuvarlak çerçeveyi bul. Binanın kendisi daha içeri girmeden sana ilk portrelerini gösteriyor.",
+        "photo": {
+          "src": "photos/national-portrait-gallery-stop-155.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "Galerinin St Martin’s Place tarafındaki eski girişi",
+          "author": "Grahamrob",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London,_main_entrance.JPG"
+        },
+        "history": "Galeri 1856’da kuruldu. St Martin’s Place’teki bina 1896’da açıldı. Fotoğraftaki eski kapı yerine güncel giriş tabelalarını takip et."
+      },
+      {
+        "title": "Bir büstün iki profili",
+        "text": "Bir büst seç ve önce karşıdan, sonra iki yandan bak. Çenenin açısı veya gözlerin üzerindeki gölge yüz ifadesini nasıl değiştiriyor?",
+        "photo": {
+          "src": "photos/national-portrait-gallery-stop-156.jpg",
+          "width": 960,
+          "height": 788,
+          "alt": "Galeride farklı yüksekliklerde sergilenmiş portre büstleri",
+          "author": "APK",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London_-_busts.jpg"
+        },
+        "history": "Fotoğraftaki düzen değişebilir. Bu karşılaştırmayı herhangi bir portre büstüyle yapabilirsin."
+      },
+      {
+        "title": "Yukarıdan görünen portreler",
+        "text": "Merdivenlerden bakarken uzaktan dikkatini çeken bir portre seç. Yaklaştığında seni ilk çeken şeyin yüz, kıyafet veya çerçeve olup olmadığını kontrol et.",
+        "photo": {
+          "src": "photos/national-portrait-gallery-stop-158.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Merdiven boşluğunun yanındaki çerçeveli portrelere yukarıdan bakış",
+          "author": "No Swan So Fine",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_National_Portrait_Gallery,_London,_September_2023_09.jpg"
+        },
+        "history": "Fotoğraf Eylül 2023’te çekildi. Galeri aynı yıl yenilemenin ardından yeniden açıldı. Duvarlardaki seçki zamanla değişebilir."
+      }
+    ]
   },
   {
     "name": "Natural History Museum",
@@ -6911,6 +7111,59 @@
         "score": 821,
         "text": "Bir Sherlock Holmes hayranı, tatilinde özellikle Baker Street’e uğramış ve geziden çok keyif almış.",
         "source": "https://www.reddit.com/comments/1wfq5cf/"
+      }
+    ],
+    "stops": [
+      {
+        "title": "221B’nin kapısı",
+        "text": "Kapının üzerindeki numaraya, pirinç tokmağa ve iki yandaki fenerlere bak. Bu kapıyı bir roman kapağı gibi düşün. İçeride kimin yaşadığına dair ilk ipucun hangisi?",
+        "photo": {
+          "src": "photos/sherlock-holmes-museum-stop-126.jpg",
+          "width": 600,
+          "height": 900,
+          "alt": "Sherlock Holmes Müzesi’nin siyah kapısı ve iki feneri",
+          "author": "Shemeemkadakkal ( talk ) ( Uploads )",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_Museum_door.jpg"
+        },
+        "history": "Arthur Conan Doyle, Holmes ve Watson’a Baker Street’teki bu kurgusal adresi verdi. Müze 1990’da açıldı.",
+        "guide": "https://www.sherlock-holmes.co.uk/about-the-museum/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Pencere önündeki oturma odası",
+        "text": "Kendini Watson’ın yerine koy. Pencerenin önündeki sandalyelerden hangisine oturursan hem sokağı hem de karşındaki ziyaretçiyi görebilirsin?",
+        "photo": {
+          "src": "photos/sherlock-holmes-museum-stop-120.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Kırmızı duvarlı odada pencere önündeki masa ve sandalyeler",
+          "author": "Jordan 1972 ( talk )",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_Museum_-_Sitting_Room_-_London_England.jpg"
+        },
+        "history": "Holmes’un hikâyelerinde ev aynı zamanda bir iş yeridir. Yeni bir vaka çoğu kez kapıyı çalan bir müşterinin anlattıklarıyla başlar.",
+        "guide": "https://www.sherlock-holmes.co.uk/about-the-museum/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Dedektifin çalışma masası",
+        "text": "Fotoğrafta açık defterin yanındaki küçük şişeleri bul. Masanın hangi kısmını ifade almak, hangi kısmını bir numuneyi incelemek için kullanırdın?",
+        "photo": {
+          "src": "photos/sherlock-holmes-museum-stop-121.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Ahşap masada açık defter, kalemler ve küçük şişeler",
+          "author": "Alberto Ghione from Torino, Italia",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sherlock_Holmes_Museum_Study_2.jpg"
+        },
+        "history": "Watson, Kızıl Dosya’da Holmes’la bir hastanenin laboratuvarında tanışır. Masadaki deney malzemeleri bu ilk karşılaşmayı hatırlatıyor.",
+        "guide": "https://www.sherlock-holmes.co.uk/about-the-museum/",
+        "guideCheckedDate": "2026-12-30"
       }
     ]
   },
