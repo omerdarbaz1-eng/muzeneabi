@@ -1,8 +1,32 @@
 [
-  "https://www.instagram.com/reel/Dgw9QGpIyO-/",
-  "https://www.instagram.com/reel/DgZzEYCIfrs/",
-  "https://www.instagram.com/reel/DgQ9JHUIMcp/",
-  "https://www.instagram.com/reel/DgFk0e6oZ34/",
-  "https://www.instagram.com/reel/Df9uVzVoMWF/",
-  "https://www.instagram.com/reel/DfouRt7I7Fs/"
+  {
+    "url": "https://www.instagram.com/reel/DgQ9JHUIMcp/",
+    "title": "İrlanda, 2.100 yıllık hazinesini nasıl geri aldı?",
+    "cover": "covers/DgQ9JHUIMcp.jpg"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DgZzEYCIfrs/",
+    "title": "BBC’nin binası ve komşularının itirazı",
+    "cover": "covers/DgZzEYCIfrs.jpg"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DgFk0e6oZ34/",
+    "title": "Londra polisinin hikâyesi 1829’da nasıl başladı?",
+    "cover": "covers/DgFk0e6oZ34.jpg"
+  },
+  {
+    "url": "https://www.instagram.com/reel/Df9uVzVoMWF/",
+    "title": "James Bond adını hangi kuş bilimciden aldı?",
+    "cover": "covers/Df9uVzVoMWF.jpg"
+  },
+  {
+    "url": "https://www.instagram.com/reel/DfouRt7I7Fs/",
+    "title": "İngiltere’nin savaşta kurduğu sahte şehirler",
+    "cover": "covers/DfouRt7I7Fs.jpg"
+  },
+  {
+    "url": "https://www.instagram.com/reel/Dgw9QGpIyO-/",
+    "title": "GTA’nın hikâyesi İskoçya’da nasıl başladı?",
+    "cover": "covers/Dgw9QGpIyO-.jpg"
+  }
 ]

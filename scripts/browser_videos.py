@@ -27,15 +27,23 @@ def test(browser, base):
 
     page.route('**/*',route)
     page.goto(base)
-    frame=page.locator('#home-videos iframe')
-    first=frame.get_attribute('src')
+    frame=page.locator('#player iframe')
+    card=page.locator('#home-videos .preview')
+    def selected():
+        return card.get_attribute('data-video')
+    first=selected()
     page.reload()
-    second=frame.get_attribute('src')
+    second=selected()
     assert {first,second} == {'https://www.instagram.com/p/abcdefgh/embed/',
         'https://www.youtube-nocookie.com/embed/abcdefghijk?playsinline=1&rel=0'}
-    page.click('#home-videos button')
-    assert frame.get_attribute('src')==first
+    page.click('[aria-label="Sonraki video"]')
+    assert selected()==first
     assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+    assert frame.count()==0
+    card.click()
+    assert frame.get_attribute('src')==first
+    page.keyboard.press('Escape')
+    frame.wait_for(state='detached')
     page.fill('#q','British Museum')
     page.press('#q','Enter')
     page.wait_for_url('**/#museum/british-museum')
@@ -45,7 +53,7 @@ def test(browser, base):
     page.locator('.feature').wait_for()
     assert frame.count()==0
     page.click('#home')
-    assert frame.get_attribute('src')==second
+    assert selected()==second
     videos.clear()
     page.reload()
     page.wait_for_load_state('networkidle')
@@ -55,10 +63,18 @@ def test(browser, base):
         page.reload()
         seen=[]
         for _ in videos:
-            seen.append(frame.get_attribute('src'))
-            page.click('#home-videos button')
+            seen.append(selected())
+            assert card.locator('img').evaluate('async i=>{await i.decode();return i.naturalWidth>0}')
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
+            card.click()
+            assert frame.get_attribute('src')==seen[-1]
+            page.click('#player button')
+            frame.wait_for(state='detached')
+            page.click('[aria-label="Sonraki video"]')
         assert len(set(seen))==len(videos)
-        assert frame.get_attribute('src')==seen[0]
+        assert selected()==seen[0]
+        page.click('[aria-label="Önceki video"]')
+        assert selected()==seen[-1]
         print(len(seen),'unique configured embeds cycled')
     assert not errors,errors
     page.close()

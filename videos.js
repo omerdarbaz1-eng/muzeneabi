@@ -27,35 +27,83 @@ window.homeVideos = (() => {
     } catch { return }
   }
 
-  function next() {
-    if (!active || !videos?.length) return
-    try { last = localStorage.getItem(storageKey) || last } catch {}
-    const index = videos.findIndex(v => v.href === last)
-    const item = videos[index < 0 ? Math.floor(Math.random()*videos.length) : (index+1)%videos.length]
-    last = item.href
-    try { localStorage.setItem(storageKey, last) } catch {}
-    const frame = document.createElement('iframe')
-    frame.title = 'Müze ne abi? · '+item.platform
-    frame.referrerPolicy = 'strict-origin-when-cross-origin'
-    frame.allow = 'fullscreen; picture-in-picture; encrypted-media'
-    frame.allowFullscreen = true
-    frame.src = item.src
-    frame.className = item.platform.toLowerCase()
-    const footer = document.createElement('div')
+  const player = document.getElementById('player')
+  player.addEventListener('close', () => player.replaceChildren())
+  player.addEventListener('click', event => {
+    if (event.target === player) player.close()
+  })
+
+  function play(item) {
+    const controls = document.createElement('div')
+    controls.className = 'dialog-actions'
     const open = document.createElement('a')
     open.href = item.href
     open.target = '_blank'
     open.rel = 'noopener noreferrer'
     open.textContent = item.platform === 'Instagram' ? 'Instagram’da aç' : 'YouTube’da aç'
-    footer.append(open)
+    const close = document.createElement('button')
+    close.setAttribute('aria-label','Kapat')
+    close.textContent = '✕'
+    close.onclick = () => player.close()
+    controls.append(open, close)
+    const frame = document.createElement('iframe')
+    frame.title = item.title || item.platform
+    frame.referrerPolicy = 'strict-origin-when-cross-origin'
+    frame.allow = 'fullscreen; picture-in-picture; encrypted-media'
+    frame.allowFullscreen = true
+    frame.src = item.src
+    frame.className = item.platform.toLowerCase()
+    player.replaceChildren(controls, frame)
+    player.showModal()
+    player.scrollTop = 0
+  }
+
+  function next(step=1) {
+    if (!active || !videos?.length) return
+    try { last = localStorage.getItem(storageKey) || last } catch {}
+    const previous = videos.findIndex(v => v.href === last)
+    const index = previous < 0 ? 0 : (previous + step + videos.length) % videos.length
+    const item = videos[index]
+    last = item.href
+    try { localStorage.setItem(storageKey, last) } catch {}
+    const bar = document.createElement('div')
+    bar.className = 'bar'
+    bar.innerHTML = '<span class="kicker">Kısa videolar</span>'
     if (videos.length > 1) {
-      const button = document.createElement('button')
-      button.type = 'button'
-      button.textContent = 'Sonraki video →'
-      button.onclick = next
-      footer.append(button)
+      const nav = document.createElement('div')
+      nav.className = 'turns'
+      const count = document.createElement('span')
+      count.textContent = [index+1,videos.length].map(n=>String(n).padStart(2,'0')).join(' / ')
+      nav.append(count)
+      for (const delta of [-1,1]) {
+        const button = document.createElement('button')
+        button.setAttribute('aria-label', delta===1 ? 'Sonraki video' : 'Önceki video')
+        button.innerHTML = '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
+        if (delta===-1) button.firstChild.style.transform='rotate(180deg)'
+        button.onclick = () => {
+          next(delta)
+          panel.querySelectorAll('.turns button')[delta===1?1:0].focus({preventScroll:true})
+        }
+        nav.append(button)
+      }
+      bar.append(nav)
     }
-    panel.replaceChildren(frame, footer)
+    const preview = document.createElement('button')
+    preview.className = 'preview'
+    preview.dataset.video = item.src
+    preview.onclick = () => play(item)
+    if (item.cover) {
+      const image = document.createElement('img')
+      image.src = item.cover
+      image.alt = ''
+      image.onerror = () => image.remove()
+      preview.append(image)
+    }
+    const copy = document.createElement('span')
+    copy.innerHTML = '<small>@omerdarbaz</small><strong aria-live="polite"></strong><span class="play">Videoyu izle</span>'
+    copy.querySelector('strong').textContent = item.title || item.platform
+    preview.append(copy)
+    panel.replaceChildren(bar, preview)
     panel.hidden = false
   }
 
@@ -69,7 +117,12 @@ window.homeVideos = (() => {
       const response = await fetch('data/videos.json',{cache:'no-cache'})
       if (!response.ok) return
       const rows = await response.json()
-      const items = rows.map(parse).filter(Boolean)
+      const items = rows.map(row => {
+        const item = parse(row?.url || row)
+        if (item && row?.title) item.title = row.title
+        if (item && /^covers\/[\w-]+\.jpg$/.test(row?.cover)) item.cover = row.cover
+        return item
+      }).filter(Boolean)
       videos = [...new Map(items.map(v => [v.href,v])).values()]
       next()
     } catch { /* Search remains usable when the video feed is offline. */ }
@@ -77,6 +130,7 @@ window.homeVideos = (() => {
   }
 
   function hide() {
+    if (player.open) player.close()
     active = false
     panel.replaceChildren()
     panel.hidden = true

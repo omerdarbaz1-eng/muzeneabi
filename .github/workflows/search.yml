@@ -9,6 +9,8 @@ on:
       - scripts/browser_photos.py
       - gallery.js
       - videos.js
+      - covers/**
+      - facade.svg
       - data/videos.json
       - scripts/browser_videos.py
       - data/london.json
@@ -37,7 +39,7 @@ jobs:
             if curl -fsS --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/live/index.html &&
                curl -fsS --max-time 15 "$base/data/london.json?check=$GITHUB_SHA-$attempt" -o /tmp/live/data/london.json &&
                cmp index.html /tmp/live/index.html && cmp data/london.json /tmp/live/data/london.json; then
-              for file in videos.js gallery.js data/videos.json; do
+              for file in videos.js gallery.js data/videos.json facade.svg covers/*.jpg; do
                 curl -fsS --max-time 20 "$base/$file?check=$GITHUB_SHA" | cmp "$file" -
               done
               python scripts/check_photos.py "$base"

@@ -18,12 +18,53 @@ figcaption a{color:#60564c;text-decoration:none}figcaption a:hover{text-decorati
 #bio p,.visit p{margin:8px 0}#building h3{font-size:16px;margin:18px 0 6px}
 .access{background:#f7f3eb;border-radius:10px;padding:12px;font-size:15px}
 .references{font-size:14px;margin-top:12px}
-#home-videos{width:min(100%,360px);margin:22px auto;background:white;padding:10px;border-radius:18px}
-#home-videos iframe{display:block;width:100%;border:0;border-radius:12px;aspect-ratio:9/16;background:#f7f3eb}
-#home-videos .instagram{height:clamp(540px,calc(177.78vw - 68px),630px)}
-#home-videos div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:10px 2px 0;font-size:14px}
-#home-videos button{padding:10px}
-</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><section id="home-videos" aria-label="Müze videoları" hidden></section><div id="out" aria-live="polite"></div></main><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
+main:has(#home-videos:not([hidden])){max-width:716px;padding-top:clamp(40px,12vh,128px)}
+main:has(#home-videos:not([hidden])) header{background:url(facade.svg) right bottom / 27% auto no-repeat}
+main:has(#home-videos:not([hidden])) h1{font-size:clamp(42px,8vw,72px);letter-spacing:-.055em;line-height:1.1;margin:0}
+main:has(#home-videos:not([hidden])) header p{color:#665b53;margin:10px 0 0}
+#city{display:none}
+main:has(#home-videos:not([hidden])) #city,.kicker{display:block;font:650 11px/1.4 system-ui;letter-spacing:.16em;text-transform:uppercase;color:#782e40;margin-bottom:14px}
+main:has(#home-videos:not([hidden])) #search{margin:32px 0 44px;background:#fffefa;border:1px solid #d9cec0;border-radius:15px;padding:6px;box-shadow:0 4px 12px #39261b06}
+#search:focus-within{outline:2px solid #782e40;outline-offset:3px}
+main:has(#home-videos:not([hidden])) #q{border:0;outline:0;background:transparent}
+#home-videos{border-top:1px solid #d8cdbf;padding-top:20px}
+#home-videos .bar,.turns,.preview,.play,.dialog-actions{display:flex;align-items:center}
+#home-videos .bar,.dialog-actions{justify-content:space-between}
+.bar .kicker{margin:0}
+.turns{gap:8px;font-size:13px;color:#6b6057;font-variant-numeric:tabular-nums}
+.turns span{margin-right:6px}
+.turns button,.dialog-actions button{padding:0;border-radius:50%;width:40px;height:40px;background:transparent;display:grid;place-items:center}
+.turns button:hover,.dialog-actions button:hover{background:#fff}
+.preview{width:100%;text-align:left;gap:clamp(18px,5vw,38px);margin-top:16px;padding:0;border:0;background:transparent;color:inherit}
+.preview:hover{background:transparent;color:#782e40}
+.preview img{width:27%;max-width:148px;aspect-ratio:9/16;object-fit:cover;border-radius:12px;flex:none}
+.preview strong{display:block;font:normal clamp(23px,4.6vw,36px)/1.12 Georgia,serif;letter-spacing:-.027em;max-width:21ch;text-wrap:balance}
+.preview small{display:block;font:normal 14px system-ui;color:#75685d;margin-bottom:12px}
+.play{gap:9px;font-size:14px;color:#782e40;margin-top:22px}
+.play:before{content:"";width:32px;height:32px;border-radius:50%;background:#782e40 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='white' d='M13 10L22 16L13 22Z'/%3E%3C/svg%3E") center/100%}
+#player{width:min(364px,96vw);padding:10px;border:none;border-radius:18px;background:#fffefa;max-height:95dvh}
+#player::backdrop{background:#221c18b8}
+#player iframe{width:100%;display:block;border:0;aspect-ratio:9/16;border-radius:10px}
+#player .instagram{height:clamp(535px,calc(171vw - 15px),640px)}
+.dialog-actions{padding:0 2px 8px;font-size:14px}
+@media(max-width:540px){
+ main:has(#home-videos:not([hidden])){padding:54px 20px 24px}
+ main:has(#home-videos:not([hidden])) header{background-position:right 14px}
+ main:has(#home-videos:not([hidden])) header p{font-size:15px;margin-top:18px}
+ main:has(#home-videos:not([hidden])) #search{margin:24px 0 32px}
+ #search button{padding-inline:16px}
+ #search input{padding-inline:7px}
+ .preview img{width:34%}
+ .preview small{font-size:13px;margin-bottom:8px}
+ .play{margin-top:15px}
+ .bar .kicker{letter-spacing:.11em}
+}
+@media(max-width:370px){
+ main:has(#home-videos:not([hidden])) h1{font-size:36px}
+ main:has(#home-videos:not([hidden])) header{background-position:right 19px}
+ .preview strong{font-size:21px}
+}
+</style><main><header><span id="city">Londra</span><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" aria-label="Müze ara" required placeholder="Müze ara"><button>Ara</button></form><section id="home-videos" aria-label="Müze videoları" hidden></section><div id="out" aria-live="polite"></div></main><dialog id="player" aria-label="Video"></dialog><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
 $('home').onclick=e=>{
@@ -186,7 +227,7 @@ if(typeof location!=="undefined"&&location.hash.startsWith("#museum/")){
 }else globalThis.homeVideos?.show()
 </script><script>
 (async function(){
-try{const response=await fetch('data/london.json',{cache:'no-cache'});if(!response.ok)throw Error();const records=await response.json();if(!Array.isArray(records)||!records.length)throw Error();window.londonData=records;}
+try{const response=await fetch('data/london.json',{cache:'no-cache'});if(!response.ok)throw Error();const records=await response.json();if(!Array.isArray(records)||!records.length)throw Error();window.londonData=records;document.getElementById('city').textContent='Londra · '+records.length+' müze';}
 catch{for(const src of ['london-1.js','london-2.js','information.js'])await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=reject;document.head.append(s)});}
 const s=document.createElement('script');s.textContent=document.getElementById('app-source').textContent;document.body.append(s);
 })().catch(()=>{document.getElementById('out').textContent='Müze bilgileri yüklenemedi. Lütfen sayfayı yenileyin.'});
