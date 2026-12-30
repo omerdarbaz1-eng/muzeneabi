@@ -530,14 +530,21 @@
     "name": "Borough Road Gallery",
     "area": "",
     "district": "Southwark",
-    "addr": "SE1 0AA",
+    "addr": "103 Borough Road, London SE1 0AA",
     "price": "Sergiye göre",
     "hours": "Sergi dönemlerinde",
     "about": "David Bomberg ve Borough Group ressamları",
     "source": "https://www.lsbu.ac.uk/student-life/facilities/facility-finder/borough-road-gallery",
-    "detail": "Bomberg’in Borough Polytechnic’teki derslerinden doğan sanatçı çevresini tanıtıyor. Aynı şehrin farklı ressamların elinde nasıl değiştiğini izleyebilirsin.\n\nDavid Bomberg ve Borough Group çevresindeki sanatçıların eserleri savaş sonrası Britanya resmine farklı bir bakış sunar.",
+    "detail": "London South Bank University bünyesindeki galeri, ressam David Bomberg’in savaş sonrası sanat eğitimindeki etkisini incelemek için kuruldu. Bomberg, üniversitenin öncülü Borough Polytechnic’te ders verdi. Sarah Rose’un otuz yıl boyunca oluşturduğu ve 2008’de üniversiteye emanet ettiği koleksiyon, Bomberg ile öğrencilerinin çalışmalarını bir araya getirir. Heritage Lottery Fund desteğiyle açılan galeri, üniversitenin sanat eğitimi mirasını kamuyla buluşturur.\n\n150’den fazla eserden oluşan koleksiyon, yaklaşık bir yüzyıla yayılan resim ve çizimler üzerinden figüratif sanatın gelişimini izlemeye olanak verir. Dennis Creffield ve Cliff Holden gibi Borough Group sanatçılarının çalışmaları, öğretmen ile öğrenciler arasındaki yaratıcı ilişkinin önemini gösterir. Güncel sergi ve ziyaret saatleri üniversiteden teyit edilmelidir.",
     "id": "borough-road-gallery",
-    "building": "London South Bank University bünyesindeki galeri 2012’de açıldı."
+    "building": "London South Bank University’nin Borough Road binasında 14 Haziran 2012’de açıldı.",
+    "alias": "LSBU Borough Road Gallery; Sarah Rose Collection",
+    "researchSources": [
+      "https://www.lsbu.ac.uk/student-life/facilities/facility-finder/borough-road-gallery",
+      "https://www.southwark.gov.uk/culture-and-sport/arts-and-culture/explore-culture-southwark/borough-road-gallery",
+      "https://britishartnetwork.org.uk/2012-events/opening-of-borough-road-gallery-london-south-bank-university/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Boston Manor House",
@@ -617,15 +624,23 @@
     "name": "British Airways Heritage Centre",
     "area": "Hatton",
     "district": "Hounslow",
-    "addr": "UB7 0GB",
+    "addr": "Waterside, Speedbird Way, Harmondsworth, UB7 0GA",
     "price": "0",
     "hours": "Yalnızca önceden alınan randevuyla, normal ofis saatlerinde",
     "about": "British Airways’in uçuş arşivi ve hatıraları",
     "source": "https://www.britishairways.com/content/information/about-ba/history-and-heritage",
-    "detail": "Uçuş tarifeleri, üniformalar ve reklam afişleri, havayolunun öncüllerinden bugüne yolculuk alışkanlıklarının nasıl değiştiğini gösteriyor.\n\nÜniformalar, afişler, uçuş belgeleri ve uçak modelleri sivil havacılığın gelişimini gösterir; erişim koşulları ayrıca doğrulanmalıdır.",
+    "detail": "British Airways’in Harmondsworth’taki genel merkezinde bulunan koleksiyon, şirketin ve öncülleri Imperial Airways, BOAC, BEA ve BSAA’nın tarihini belgeler. Gönüllülerin yönettiği merkez, çalışanların bağışlarıyla gelişmiştir. Ticari havacılığın büyümesi, uçuş ağlarının değişimi ve yolcu deneyimi şirket arşivi üzerinden incelenebilir.\n\nÜniformalar, uçak modelleri, fotoğraflar ve reklam afişleri havayolu tasarımının farklı dönemlerini gösterir. Örneğin 1977 tarihli Baccarat Weatherall üniforması ve 1949’da Londra’da fotoğraflanan BOAC Solent deniz uçağı kurumun çevrimiçi arşivinde belgelenmiştir; fiziksel teşhirleri ayrıca teyit edilmelidir. Merkez bir havaalanı terminalinde değildir ve ziyaret için önceden randevu alınır.",
     "other": "https://www.ianvisits.co.uk/venues/british-airways-heritage-collection/",
     "id": "british-airways-heritage-centre",
-    "building": "Havayolunun kurumsal mirasını koruyan uzmanlık arşivi ve koleksiyonudur."
+    "building": "Havayolunun kurumsal mirasını koruyan uzmanlık arşivi ve koleksiyonudur.",
+    "alias": "Speedbird Centre; British Airways Heritage Collection; BA Museum",
+    "access": "Önceden randevu zorunlu. 020 8562 5777 veya ba.1.museum@ba.com üzerinden iletişim kurulabilir.",
+    "researchSources": [
+      "https://www.britishairways.com/content/information/about-ba/history-and-heritage",
+      "https://www.visitlondon.com/things-to-do/place/1649778-british-airways-speedbird-centre-heritage-collection",
+      "https://www.ianvisits.co.uk/venues/british-airways-heritage-collection/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "British Dental Association Museum",
@@ -636,22 +651,25 @@
     "about": "Britanya Diş Hekimleri Birliği koleksiyonu",
     "source": "https://www.bda.org/learning/museum/",
     "other": "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
-    "detail": "Tarihî dişçi koltukları, aletler ve yapay dişler üzerinden tedavinin gündelik yönünü kayda alan koleksiyonun eski salonu kapalı.\n\nDişçilik aletleri, protezler ve tarihî tedavi ekipmanları koleksiyonun temelini oluşturur; eski sergi salonunun kapalı olduğu kaydı korunmalıdır.",
+    "detail": "British Dental Association’ın yaklaşık 30 bin parçalık koleksiyonu, 17. yüzyıldan günümüze Britanya’da diş hekimliğinin değişimini belgeler. İlk kadın diş hekimlerinden Lilian Lindsay’in 1919’daki bağışları koleksiyonun gelişiminde önemli rol oynadı. Dişçi koltukları, matkaplar, protezler ve ağız bakım ürünleri tedavi yöntemlerinin yanı sıra gündelik sağlık alışkanlıklarını anlamaya yardımcı olur.\n\nWaterloo dişleri adıyla bilinen tarihî protezler koleksiyonun dikkat çekici örneklerindendir. Bu nesneler diş tedavisinin etik ve toplumsal tarihini de gündeme getirir. Kurum koleksiyonunu korumaya devam etse de fiziksel müze ikinci duyuruya kadar kapalıdır; mevcut ziyaret planı yapılmamalıdır.",
     "addr": "W1G 8YS",
     "id": "british-dental-association-museum",
     "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur.",
     "researchSources": [
       "https://www.bda.org/learning/museum/",
-      "https://www.artfund.org/explore/museums-and-galleries/bda-dental-museum"
-    ]
+      "https://www.artfund.org/explore/museums-and-galleries/bda-dental-museum",
+      "https://museumsatlas.com/en/united-kingdom/museum/british-dental-museum/"
+    ],
+    "alias": "British Dental Museum; BDA Museum; Dişçilik Müzesi",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "British Library",
     "area": "St Pancras",
     "district": "Camden",
-    "addr": "NW1 2DB",
+    "addr": "96 Euston Road, London NW1 2DB",
     "price": "Hazine galerisi ücretsiz",
-    "hours": "Galeriye göre değişir",
+    "hours": "Hazine galerisi pazartesi–perşembe 09.30–20.00, cuma 09.30–18.00, cumartesi 09.30–17.00, pazar 11.00–17.00. 31 Aralık 09.30–17.00; 1 Ocak ve 30–31 Ocak 2027 kapalı.",
     "about": "Nadir el yazmaları, haritalar ve basılı kitaplar",
     "source": "https://www.bl.uk/visit/free-things-to-do-british-library",
     "other": "https://www.ianvisits.co.uk/venues/british-library/",
@@ -664,7 +682,16 @@
       "https://events.bl.uk/"
     ],
     "id": "british-library",
-    "building": "1997’de açılan St Pancras binası Colin St John Wilson ve ekibi tarafından tasarlandı."
+    "building": "1997’de açılan St Pancras binası Colin St John Wilson ve ekibi tarafından tasarlandı.",
+    "access": "Treasures Gallery ücretsiz, rezervasyonsuz ve basamaksız erişilebilir. Ücretli sergiler ve okuma salonları farklı koşullara tabidir.",
+    "alias": "British Library Treasures Gallery; Sir John Ritblat Gallery; Britanya Kütüphanesi",
+    "researchSources": [
+      "https://www.bl.uk/visit",
+      "https://events.bl.uk/exhibitions/treasures-of-the-british-library",
+      "https://freepass.today/london/place/british-library/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "British Museum",
@@ -2993,21 +3020,27 @@
     "area": "Smithfield",
     "district": "City of London",
     "price": "0",
-    "hours": "Pazar–perşembe 10.00–18.00; cuma–cumartesi 10.00–23.00. 24–26 Aralık kapalı.",
+    "hours": "Pazar–perşembe 10.00–18.00; cuma–cumartesi 10.00–23.00. 24–26 Aralık kapalı. 1–2 Ocak 2027 saat 18.00’de kapanır.",
     "about": "Londra’nın tarih öncesinden günümüze uzanan toplumsal tarihini anlatan şehir müzesi. 28 Kasım 2026’da Smithfield’daki yeni mekânında açıldı.",
     "source": "https://www.londonmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/97363-london-museum",
     "detail": "Real Time, Our Time ve Past Time bölümlerinde kentin gündelik yaşamı, kültürü ve değişimi ele alınıyor. Roma mozaiği, Lord Mayor’ın tören arabası, Banksy’nin Piranhas eseri ve Anna Pavlova’nın kostümü koleksiyonun öne çıkan parçaları arasında.",
-    "addr": "EC1A 9AG",
+    "addr": "General Market, West Smithfield, London EC1A 9AG",
     "id": "london-museum",
-    "building": "Smithfield’ın tarihî General Market binası on yıllık dönüşüm projesiyle müzeye uyarlandı. Eski pazarın mimari izleri korunurken galerilerden çalışan tren hatları da görülebiliyor.",
+    "building": "Victorian General Market binasındaki yeni müze 28 Kasım 2026’da açıldı. Poultry Market bölümü 2028 için planlanıyor.",
     "researchSources": [
       "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-unveils-new-home-smithfield/",
       "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum",
-      "https://www.londonmuseum.org.uk/smithfield/visit/"
+      "https://www.londonmuseum.org.uk/smithfield/visit/",
+      "https://www.londonmuseum.org.uk/whats-on/smithfield-general-admission/",
+      "https://www.visitlondon.com/things-to-do/place/97363-london-museum",
+      "https://www.londonmuseum.org.uk/smithfield/about/"
     ],
     "verifiedDate": "2026-12-29",
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "Ücretsiz giriş; rezervasyon kuvvetle önerilir, yer varsa biletsiz giriş de mümkün. Basamaksız giriş, asansörler, erişilebilir tuvaletler ve bebek bakım alanları. Farringdon ve Barbican yaklaşık 6 dakika.",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "London Museum Docklands",
@@ -3025,13 +3058,15 @@
       "https://www.londonmuseum.org.uk/whats-on/mudlarks-family-gallery/"
     ],
     "detail": "Batı Hindistan rıhtımlarındaki eski şeker deposunda, Londra’nın liman ekonomisi ile köleleştirilmiş insanların emeği arasındaki bağ ele alınıyor.\n\nLondon, Sugar & Slavery galerisi limanın sömürgecilik ve kölelik tarihini ele alır.",
-    "addr": "E14 4AL",
+    "addr": "No. 1 Warehouse, West India Quay, London E14 4AL",
     "id": "london-museum-docklands",
     "building": "1802 tarihli West India Docks deposunda 2003’te açıldı.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.londonmuseum.org.uk/"
-    ]
+      "https://www.londonmuseum.org.uk/",
+      "https://www.londonmuseum.org.uk/visit/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Museum of Richmond",
@@ -3243,9 +3278,13 @@
     "researchSources": [
       "https://www.nhm.ac.uk/discover/collections.html",
       "https://www.nhm.ac.uk/visit.html",
-      "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html"
+      "https://www.nhm.ac.uk/about-us/visitor-admissions-policy.html",
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/best-museums-in-london"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "Kalıcı galeriler ücretsiz; giriş garantisi için ücretsiz bilet rezervasyonu önerilir. Yoğun günlerde kuyruk olabilir.",
+    "alias": "NHM; Doğa Tarihi Müzesi; Natural History Museum South Kensington",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Old Operating Theatre Museum and Herb Garret",
@@ -3769,12 +3808,19 @@
     "district": "Camden",
     "addr": "NW1 4LE",
     "price": "0",
-    "hours": "Hafta içi 09.00–17.00",
+    "hours": "Genellikle pazartesi–cuma 09.00–17.00; resmî tatillerde, ağustos ayında ve kurumun büyük etkinliklerinde kapalı.",
     "about": "Hekimlik tarihi ve tıbbi aletler",
     "source": "https://www.rcp.ac.uk/about-us/rcp-museum/",
     "detail": "Denys Lasdun’ın tasarladığı binadaki anatomi tabloları ve hekim portreleri, tıp bilgisinin nasıl kaydedildiğini ve aktarıldığını gösteriyor.",
     "id": "royal-college-of-physicians-museum",
-    "building": "Denys Lasdun tasarımı Regent’s Park binası 1964’te açıldı."
+    "building": "Denys Lasdun tasarımı Regent’s Park binası 1964’te açıldı.",
+    "access": "Ücretsiz, en fazla beş kişilik bireysel ziyaretler hafta içi mümkün. Rehberli bina ve bahçe turları için kayıt gerekir.",
+    "alias": "RCP Museum; Royal College of Physicians",
+    "researchSources": [
+      "https://www.rcp.ac.uk/about-us/rcp-museum/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Royal Hospital Chelsea Museum",
@@ -4472,7 +4518,7 @@
     "district": "Kensington and Chelsea",
     "addr": "Cromwell Road, SW7 2RL",
     "price": "0",
-    "hours": "Her gün 10.00–17.45; cuma bazı galeriler 22.00’ye kadar. 24–26 Aralık kapalı.",
+    "hours": "Her gün 10.00–17.45; cuma bazı galeriler 22.00’ye kadar. 24–26 Aralık kapalı. 1 Ocak 2027 saat 17.45’te kapanır.",
     "about": "Seramik, moda, heykel ve İslam sanatı",
     "source": "https://www.vam.ac.uk/south-kensington/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/209165-victoria-and-albert-museum",
@@ -4490,10 +4536,16 @@
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse",
       "https://londoncityplanner.com/london-opening-hours/",
-      "https://inside-london.co.uk/free-museums-in-london-to-explore-and-learn/"
+      "https://inside-london.co.uk/free-museums-in-london-to-explore-and-learn/",
+      "https://www.vam.ac.uk/south-kensington/visit",
+      "https://www.visitlondon.com/things-to-do/place/209165-victoria-and-albert-museum"
     ],
     "building": "1852’de kurulan müze 1857’de South Kensington’a taşındı; Aston Webb tasarımı ana cephe 1909’da açıldı.",
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "Genel giriş ücretsiz, rezervasyon gerekmez. Cromwell Road ve Exhibition Road girişleri basamaksız. Tekerlekli sandalye ödünç almak için en az 24 saat önce başvurulabilir. Fashion Gallery 2028 sonbaharına kadar kapalı.",
+    "alias": "V&A; V&A South Kensington; Victoria and Albert; Victoria ve Albert Müzesi",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
@@ -4814,7 +4866,7 @@
     "district": "Tower Hamlets",
     "addr": "Cambridge Heath Road, E2 9PA",
     "price": "0",
-    "hours": "Her gün 10.00–17.45",
+    "hours": "Her gün 10.00–17.45; galeriler 17.00’den itibaren kapanır. 24–26 Aralık kapalı.",
     "about": "Çocuklar için oyuncaklar, tasarım ve etkileşimli sergiler",
     "source": "https://www.vam.ac.uk/young/visit",
     "pass": "Sergilerde %50 indirim",
@@ -4824,9 +4876,14 @@
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
-      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse",
+      "https://www.vam.ac.uk/young/visit"
     ],
-    "building": "1872’de Bethnal Green Museum olarak açılan yapı 2023’te Young V&A adıyla yeniden açıldı."
+    "building": "1872’de Bethnal Green Museum olarak açılan yapı 2023’te Young V&A adıyla yeniden açıldı.",
+    "access": "Ücretsiz, rezervasyonsuz genel giriş. Çocuklara her zaman bir yetişkin eşlik etmeli. Bethnal Green metro yaklaşık 2 dakika.",
+    "alias": "Young V&A; Museum of Childhood; Çocukluk Müzesi",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "V&A East Museum",
@@ -4834,7 +4891,7 @@
     "district": "Newham",
     "addr": "107 Carpenters Road, E20 2AR",
     "price": "0",
-    "hours": "Her gün 10.00–18.00, perşembe ve cumartesi 22.00’ye kadar",
+    "hours": "Her gün 10.00–18.00; perşembe ve cumartesi 22.00’ye kadar. 24–26 Aralık kapalı; 31 Aralık 18.00’de kapanır.",
     "about": "Doğu Londra’da tasarım ve çağdaş görsel kültür",
     "source": "https://www.vam.ac.uk/east/museum/visit",
     "other": "https://www.visitlondon.com/blog/va-east-museum",
@@ -4850,9 +4907,12 @@
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
-      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse",
+      "https://www.vam.ac.uk/east/museum/visit"
     ],
-    "building": "Stratford’daki Queen Elizabeth Olympic Park çevresinde geliştirilen çağdaş müze binası V&A’nın doğu Londra programının parçasıdır."
+    "building": "Stratford’daki Queen Elizabeth Olympic Park çevresinde geliştirilen çağdaş müze binası V&A’nın doğu Londra programının parçasıdır.",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "V&A East Storehouse",
@@ -4860,19 +4920,23 @@
     "district": "Hackney",
     "addr": "2 Parkes Street, E20 3AX",
     "price": "0",
-    "hours": "Her gün 10.00–18.00, perşembe ve cumartesi 22.00’ye kadar",
+    "hours": "Her gün 10.00–18.00; perşembe ve cumartesi 22.00’ye kadar. 24–26 Aralık kapalı; 31 Aralık 18.00’de kapanır.",
     "about": "V&A’in ziyaretçilere açık koleksiyon deposu ve sahne dekorları",
     "source": "https://www.vam.ac.uk/east/storehouse/visit/",
     "other": "https://www.visitlondon.com/blog/va-east-storehouse",
     "detail": "250 binden fazla nesneye ev sahipliği yapan açık depoda Torrijos Sarayı’nın yaldızlı tavanı ve Frank Lloyd Wright’ın Kaufmann ofisi gibi büyük ölçekli eserler bulunur. East Museum tematik sergiler sunarken burada koleksiyonların korunması ve araştırılması ön plandadır.",
     "id": "v-a-east-storehouse",
     "building": "Diller Scofidio + Renfro ve Austin-Smith:Lord tarafından tasarlanan dört katlı mekân, 2012 Londra Olimpiyatları’nın eski medya merkezinin bir bölümünü dönüştürür.",
-    "access": "Genel giriş için rezervasyon gerekmez. Order an Object randevusu en az iki hafta önceden alınmalıdır.",
+    "access": "Genel giriş ücretsiz, rezervasyon gerekmez. Order an Object randevusu en az iki hafta önceden alınmalıdır. Dört katın tamamına basamaksız erişim sağlanır.",
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
-      "https://www.vam.ac.uk/articles/about-va-east-storehouse"
-    ]
+      "https://www.vam.ac.uk/articles/about-va-east-storehouse",
+      "https://www.vam.ac.uk/east/storehouse/visit",
+      "https://www.vam.ac.uk/info/va-east-storehouse-visual-story"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "The Charterhouse",
