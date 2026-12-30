@@ -62,20 +62,15 @@ with concurrent.futures.ThreadPoolExecutor(3) as pool:
         if result:meta[mid]=result
 for filename,d in [('names',names),('meta',meta)]:
     (out/(filename+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2))
-def search(row):
-    mid=row['id']
-    time.sleep(1)
-    aliases={'london-transport-museum-depot':'Acton depot','design-museum':'Design Museum Kensington','queen-s-house':"Queen's House Greenwich",'postal-museum':'Postal Museum London','science-gallery-london':'Science Gallery London','v-a-east-storehouse':'V&A East Storehouse','v-a-east-museum':'V&A East Museum','freud-museum':'Freud Museum London','brunei-gallery':'Brunei Gallery SOAS','all-hallows-by-the-tower-crypt-museum':'All Hallows by the Tower','queen-s-diamond-jubilee-galleries':'Westminster Abbey triforium','london-museum':'London Museum Smithfield'}
-    q=aliases.get(mid,row['name'])
-    try:
-        query=dict(action='query',list='search',srsearch=q+' London filetype:bitmap',srnamespace=6,srlimit=6,format='json')
-        hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
-        return [h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
-    except Exception as e:return []
-missing=read(Path('scripts/missing-photos.json'))
-todo=[r for r in rows if r['id'] in missing and not isinstance(meta.get(r['id']),dict)]
 choices=read(out/'choices.json')
-with concurrent.futures.ThreadPoolExecutor(2) as pool:
-    for row,result in zip(todo,pool.map(search,todo)):
-        choices[row['id']]=result
-(out/'choices.json').write_text(json.dumps(choices,ensure_ascii=False,indent=2))
+picks={k:0 for k in 'all-hallows-by-the-tower-crypt-museum apsley-house art-in-perpetuity-trust black-cultural-archives brixton-windmill enfield-museum mansion-house moca-london musical-museum old-speech-room-gallery-and-museum-harrow-school spencer-house wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house whitehall-historic-house v-a-east-storehouse'.split()}
+picks.update({'sutton-house':1,'v-a-east-museum':4,'the-national-archives-kew':3,'fusiliers-museum':1})
+titles={'cinema-museum':'Cinema Museum (London)','fan-museum':'Fan Museum, Greenwich','forty-hall-museum':'Forty Hall','freud-museum':'Freud Museum','garden-museum':'Garden Museum','golden-hinde':'Golden Hinde (1973)','horniman-museum-and-gardens':'Horniman Museum','hunterian-museum':'Hunterian Museum (London)','kelmscott-house-museum':'Kelmscott House','little-holland-house':'Little Holland House, Sutton','london-transport-museum-depot':'London Transport Museum Depot','magic-circle-museum':'The Magic Circle (organisation)','osterley-park-and-house':'Osterley Park','postal-museum':'The Postal Museum, London','pushkin-house':'Pushkin House, London','queen-charlotte-s-cottage':"Queen Charlotte's Cottage",'red-house':'Red House, Bexleyheath','strawberry-hill':'Strawberry Hill House','valentines-mansion':'Valentines Mansion','wimbledon-windmill-museum':'Wimbledon Windmill','the-charterhouse':'London Charterhouse','brunei-gallery':'Brunei Gallery, SOAS','royal-observatory-greenwich':'Royal Observatory, Greenwich','lambeth-palace':'Lambeth Palace','boston-manor-house':'Boston Manor House','royal-college-of-physicians-museum':'Royal College of Physicians','jewel-tower':'Jewel Tower','london-sewing-machine-museum':'London Sewing Machine Museum','dorich-house':'Dorich House Museum','the-showroom':'The Showroom (gallery)','serpentine-galleries':'Serpentine Gallery'}
+with concurrent.futures.ThreadPoolExecutor(3) as pool:
+    selected={k:choices[k][i] for k,i in picks.items()}
+    for k,v in zip(titles,pool.map(discover,[dict(name=n) for n in titles.values()])):
+        if v.lower().endswith(('.jpg','.jpeg')):selected[k]=v
+    new={}
+    for k,result in zip(selected,pool.map(collect,[('extra-'+k,n) for k,n in selected.items()])):
+        if result:new[k]=result
+(out/'additional.json').write_text(json.dumps(new,ensure_ascii=False,indent=2))
