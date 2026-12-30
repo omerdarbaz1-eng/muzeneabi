@@ -811,14 +811,22 @@
     "area": "Tottenham",
     "district": "Haringey",
     "price": "0",
-    "hours": "Çarşamba–pazar 13.00–17.00",
+    "hours": "Çarşamba–pazar 13.00–17.00. 21 Aralık 2026–3 Ocak 2027 kapalı; 6 Ocak yeniden açılır (bağımsız ziyaret rehberi duyurusu).",
     "about": "Tottenham’da Haringey’nin tarihi",
     "source": "https://haringey.gov.uk/media/899/download?inline=#page=13",
     "other": "https://www.artfund.org/explore/museums-and-galleries/bruce-castle-museum",
-    "detail": "Tarihî malikânedeki koleksiyonda Haringey’nin yanı sıra binayı okul olarak kullanan Hill ailesinin posta reformları da yer tutuyor.\n\nPosta tarihi, yerel fotoğraflar ve Tottenham’ın gelişimi öne çıkar.",
-    "addr": "N17 8NU",
+    "detail": "Tottenham’daki Bruce Castle, adının düşündürdüğü gibi bir kale değil, 16. yüzyıl kökenli bir malikânedir. Sir William Compton döneminden kalan yuvarlak tuğla kulenin özgün işlevi kesin olarak bilinmez. Hill ailesi 1827’den itibaren burada bir okul işletti. Daha sonra Britanya posta sisteminin reformunda rol alan Rowland Hill de bu okulda çalıştı. Bahçeler 1892’de halka açıldı; yapı 1906’da yerel müzeye dönüştü.\n\nHaringey’nin geçmişini yerel toplulukların yaşamı üzerinden anlatan müzede posta tarihi, fotoğraflar, spor ve tekstil gibi farklı alanlar buluşur. 1686 tarihli malikâne resmi, Tottenham’ın mimari geçmişini incelemek için anlamlıdır. 1937 tarihli yarış motosikleti ve Tottenham’da yaşamış tekstil tasarımcısı Althea McNish’in çalışmaları da yerel tarihin farklı boyutlarını gösterir. Sergi ziyaretini çevredeki parkla birleştirmek mümkündür.",
+    "addr": "Lordship Lane, Tottenham, London N17 8NU",
     "id": "bruce-castle-museum",
-    "building": "16. yüzyıl kökenli malikâne 1906’da müze olarak açıldı."
+    "building": "16. yüzyıl kökenli malikâne 1906’da müze olarak açıldı.",
+    "access": "Ücretsiz giriş; arşiv araştırması için rezervasyon gerekir. Çocuklara yönelik etkinlikler ve parkta ağaç keşif rotası bulunur.",
+    "researchSources": [
+      "https://haringey.gov.uk/media/899/download?inline=#page=56",
+      "https://www.artfund.org/explore/museums-and-galleries/bruce-castle-museum",
+      "https://www.visitlondon.com/things-to-do/place/154195-bruce-castle-museum",
+      "https://londonsevents.com/bruce-castle-museum/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Brunei Gallery",
@@ -826,13 +834,20 @@
     "district": "Camden",
     "addr": "WC1H 0XG",
     "price": "0",
-    "hours": "Salı–cumartesi 10.30–17.00, perşembe geç kapanış",
+    "hours": "Sergi değişimi nedeniyle kapalı; 14 Ocak 2027 açılır. Salı–cumartesi 10.30–17.00, perşembe 20.00’ye kadar. Resmî tatillerde kapalı.",
     "about": "SOAS’ta Asya, Afrika ve Orta Doğu sanatı",
     "source": "https://www.soas.ac.uk/about/news/new-chapter-brunei-gallery-soas",
     "other": "https://www.ianvisits.co.uk/venues/brunei-gallery-soas/",
-    "detail": "Galeri adını Brunei Sultanlığı’ndan alıyor. Sergi salonlarının üzerindeki Japon esintili çatı bahçesinin açılış saatleri farklı olabiliyor.\n\nAsya, Afrika ve Orta Doğu odaklı geçici sergiler ile Japon bahçesi öne çıkar.",
+    "detail": "SOAS bünyesinde 1996’da açılan galeri, üniversitenin Asya, Afrika ve Orta Doğu üzerine yürüttüğü araştırmaları kamuoyuyla buluşturur. 2024’te eski Brunei Gallery adı yerine SOAS Gallery kullanılmaya başlandı. Geçici sergiler sanatçılar, araştırmacılar ve küratörler arasında iş birliği kurar.\n\nSergiler tarihî nesnelerden çağdaş fotoğraf, video ve yerleştirmelere kadar farklı üretim biçimlerine yer verir. Japon çatı bahçesine sergi salonlarından ulaşılır ve bahçe aynı saatlerde açıktır. 14 Ocak 2027’de başlayacak In-/Visible Spectrums II sergisi çağdaş Çin deneyimlerini kültürel ve teknolojik dönüşümler üzerinden ele alacaktır.",
     "id": "brunei-gallery",
-    "building": "SOAS bünyesindeki galeri 1995’te açıldı."
+    "building": "1996’da açılan galeri, 2024’ten itibaren SOAS Gallery adıyla faaliyet gösterir.",
+    "alias": "SOAS Gallery; Brunei Gallery; SOAS Sanat Galerisi",
+    "researchSources": [
+      "https://www.soas.ac.uk/about/news/new-chapter-brunei-gallery-soas",
+      "https://www.soas.ac.uk/soas-library/soas-gallery?mod=article_inline",
+      "https://www.soas.ac.uk/about/event/visible-spectrums-ii-unfinished-modernity"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Brunel Museum",
@@ -943,17 +958,22 @@
   },
   {
     "name": "Camden Arts Projects",
-    "area": "Hampstead",
+    "area": "Camden",
     "district": "Camden",
     "price": "0",
     "hours": "Çarşamba–pazar 11.00–18.00",
     "about": "Eski Zabludowicz Collection binasında çağdaş sanat sergileri",
     "source": "https://camdenartsprojects.com/about",
     "other": "https://www.artfund.org/explore/museums-and-galleries/camden-arts-projects",
-    "addr": "176 Prince of Wales Road",
+    "addr": "176 Prince of Wales Road, London NW5 3PT",
     "detail": "Eski bir Metodist şapelinden dönüştürülen binanın yüksek tavanlı ana salonunda dönemsel sergiler düzenleniyor.\n\nSabit koleksiyon yerine dönemsel sanat projeleri sunulur.",
     "id": "camden-arts-projects",
-    "building": "Eski şapel yapısının sergi mekânına dönüşümü mimari karakterini belirler."
+    "building": "1860’ların sonunda inşa edilen ibadet mekânı 1963’te London Drama Centre’a ev sahipliği yaptı; 2017’de çağdaş sanat galerisine dönüştürüldü.",
+    "researchSources": [
+      "https://camdenartsprojects.com/about"
+    ],
+    "alias": "CAP; eski Zabludowicz Collection binası",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Campbell Works",
@@ -986,15 +1006,23 @@
     "name": "Carlyle's House",
     "area": "Chelsea",
     "district": "Kensington and Chelsea",
-    "addr": "SW3 5HL",
+    "addr": "24 Cheyne Row, Chelsea, London SW3 5HL",
     "price": "12",
-    "hours": "Mevsimlik, seçili günlerde",
+    "hours": "Açık sezonda çarşamba, yalnız önceden alınan saatli biletle. 30 Aralık kapalı; yeni biletler perşembe günleri yayımlanır.",
     "about": "Jane ve Thomas Carlyle’ın Chelsea’deki evi",
     "source": "https://www.nationaltrust.org.uk/visit/london/the-carlyles-house",
     "other": "https://www.visitlondon.com/things-to-do/place/217967-national-trust-carlyle-s-house",
-    "detail": "Evde korunan mektuplar ve kişisel eşyalar, Jane’in yazışmalarıyla Thomas’ın çalışma hayatını aynı çatı altında anlatıyor.\n\nÖzgün çalışma odası, mobilyalar ve aile portreleri edebiyat tarihine ışık tutar.",
+    "detail": "1708’de inşa edilen Cheyne Row’daki sıra ev, İskoçya’dan Londra’ya taşınan Thomas ve Jane Carlyle’ın 1834’ten itibaren yaşadığı konuttur. Çiftin edebiyat çevresi Charles Dickens, George Eliot ve John Stuart Mill gibi isimleri içeriyordu. Jane’in mektupları ev yaşamı ve dönemin toplumsal ilişkileri hakkında ayrıntılı tanıklıklar sunar. Yapı 1895’te bağışlarla satın alınarak müze olarak açıldı; 1934’te National Trust’a devredildi.\n\nEvde Jane’in 1849’da hazırladığı dekoratif paravan, yatak odası perdeleri, mobilyalar ve Thomas’ın kitapları gibi özgün eşyalar korunur. Robert Tait’in çiftin ev yaşamını gösteren resmi, salonun tarihî düzeninin yeniden oluşturulmasına kaynaklık etmiştir. Çatı katındaki çalışma odası ve küçük duvarlı bahçe, yazarlık ile gündelik hayat arasındaki ilişkiyi mekân üzerinden anlamaya yardımcı olur.",
     "id": "carlyle-s-house",
-    "building": "Chelsea’deki 18. yüzyıl sıra evi Thomas ve Jane Carlyle’ın 1834’ten itibaren konutuydu."
+    "building": "Chelsea’deki 18. yüzyıl sıra evi Thomas ve Jane Carlyle’ın 1834’ten itibaren konutuydu.",
+    "access": "Yetişkin £12, 5–17 yaş £6, 5 yaş altı ücretsiz. Çok sayıda merdiven nedeniyle tekerlekli sandalye kullanımına uygun değil. Rehber ve yardımcı köpekler kabul edilir.",
+    "researchSources": [
+      "https://www.nationaltrust.org.uk/visit/london/the-carlyles-house",
+      "https://www.nationaltrust.org.uk/visit/london/the-carlyles-house/the-history-of-carlyles-house",
+      "https://www.nationaltrust.org.uk/visit/london/the-carlyles-house/things-to-see-and-do-in-carlyles-house",
+      "https://www.artfund.org/explore/museums-and-galleries/carlyles-house"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Cartoon Museum",
@@ -1090,16 +1118,24 @@
   },
   {
     "name": "Chisenhale Gallery",
-    "area": "",
+    "area": "Bow",
     "district": "Tower Hamlets",
-    "addr": "E3 5QZ",
+    "addr": "64 Chisenhale Road, Bow, London E3 5QZ",
     "price": "0",
-    "hours": "Sergi dönemlerinde",
+    "hours": "Sergi dönemlerinde çarşamba–pazar 12.00–18.00. Sonraki ilan edilen sergi 16 Ocak 2027’de başlar.",
     "about": "Doğu Londra’da deneysel sanat",
     "source": "https://chisenhale.co.uk/visitus",
     "detail": "Eski bir fabrikadaki galeri yeni eserlerin üretimine destek veriyor. Çoğu sergide salonun tamamı tek bir sanatçının projesine ayrılıyor.\n\nYeni sipariş edilen çağdaş sanat eserleri ve mekâna özgü projeler sunulur.",
     "id": "chisenhale-gallery",
-    "building": "Eski endüstriyel yapı 1980’lerde sanatçıların kullanımına geçti."
+    "building": "Eski endüstriyel yapı 1980’lerde sanatçıların kullanımına geçti.",
+    "access": "Ücretsiz giriş; galeri zemin katta ve basamaksız. Mile End ve Bethnal Green istasyonlarından yürünebilir.",
+    "researchSources": [
+      "https://chisenhale.co.uk/visitus",
+      "https://chisenhale.co.uk/contactus",
+      "https://www.newexhibitions.com/e/69545",
+      "https://www.artrabbit.com/events/wisrah-c-v-da-r-celestino?__cc=1"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Chiswick House",
@@ -1165,15 +1201,27 @@
     "name": "Cinema Museum",
     "area": "Lambeth",
     "district": "Lambeth",
-    "addr": "SE11 4TH",
+    "addr": "2 Dugard Way, Kennington, London SE11 4TH",
     "price": "15",
-    "hours": "Rezervasyonlu rehberli turlar",
+    "hours": "Yalnız önceden rezervasyonlu turlar ve etkinlikler. 2 Ocak 2027 saat 11.00 ve 14.00 turu ilan edildi; yer durumunu bilet sayfasından kontrol edin.",
     "about": "Film gösterim cihazları ve eski sinema salonları",
     "source": "https://cinemamuseum.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/8909143-the-cinema-museum",
     "detail": "Charlie Chaplin’in çocukken kaldığı eski yoksullar evinde sinema salonlarından kurtarılan afişler, koltuklar ve projeksiyon makineleri bir araya gelmiş.\n\nSinema koltukları, projeksiyon cihazları ve afişler sinemaya gitme kültürünü belgeler.",
     "id": "cinema-museum",
-    "building": "Eski Lambeth Workhouse kompleksindeki Master’s House’da bulunur."
+    "building": "Eski Lambeth Workhouse kompleksindeki Master’s House’da bulunur.",
+    "access": "Yetişkin £15; 18 yaş altı, 65 yaş üstü, öğrenci ve belirli sosyal yardım alanlar £12; gerekli refakatçi ücretsiz. Zemin kat basamaksız, üst kata asansör ve erişilebilir tuvalet var. Tur yaklaşık iki saat, kısa film gösterimi dahil.",
+    "event": [
+      "Museum Tour",
+      20270102,
+      "https://cinemamuseum.org.uk/schedule/category/tours/"
+    ],
+    "researchSources": [
+      "https://cinemamuseum.org.uk/visit/",
+      "https://cinemamuseum.org.uk/schedule/category/tours/",
+      "https://www.visitlondon.com/things-to-do/place/8909143-the-cinema-museum"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Clarence House",
