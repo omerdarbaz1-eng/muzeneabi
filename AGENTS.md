@@ -15,7 +15,7 @@
 
 ## Otomasyon
 - Codex kredileri tek tek veri girmek yerine tekrar kullanılabilir otomasyon geliştirmek için kullanılmalıdır.
-- Haftalık GitHub Actions kaynak denetimi `scripts/audit_museums.py` ile çalışır; rapor kanıtları insan incelemesi gerektirir. Doğrulanmamış fiyat ve saatler otomatik yayımlanmaz.
+- Günlük GitHub Actions kaynak denetimi `scripts/batch.py` üzerinden `scripts/audit_museums.py` ile çalışır (bkz. research/README.md); rapor kanıtları insan incelemesi gerektirir. Doğrulanmamış fiyat ve saatler otomatik yayımlanmaz.
 - Ücretli API ekleme; kaynak erişim kurallarına uy; mevcut JSON ve yayın adresini koru.
 
 ## İçerik ve arama kalite kuralları

@@ -32,10 +32,12 @@ jobs:
           key: museum-batch-v1-${{ github.run_id }}
           restore-keys: museum-batch-v1-
       - run: python -m py_compile scripts/audit_museums.py scripts/summarize_audit.py
-      - run: python scripts/test_audit.py
+      - run: python -m unittest discover -s scripts
       - run: python scripts/batch.py
       - run: python scripts/summarize_audit.py
       - run: python scripts/propose_updates.py
+      - id: report
+        run: python scripts/checkpoint.py
       - run: cp museum-audit.json previous-audit.json
       - uses: actions/cache/save@v4
         with:
@@ -45,9 +47,10 @@ jobs:
           key: museum-batch-v1-${{ github.run_id }}
       - uses: actions/upload-artifact@v4
         with:
-          name: museum-audit
+          name: museum-audit-${{ steps.report.outputs.metrics }}
           path: |
             museum-audit.json
             museum-review.json
             museum-proposals.json
+            museum-queue.json
           retention-days: 90

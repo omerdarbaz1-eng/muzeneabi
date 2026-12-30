@@ -1,0 +1,35 @@
+# Müze araştırma kuyruğu
+
+`partial.json` ilk turu kısmen işlenmiş sabit kimlikleri tutar. PROGRESS.md ile aynı değişiklikte güncelleyin. Yeni kayıt otomatik kuyruğa girer. Bir tarama başarılı olsa bile ilk tur tamamlanmış sayılmaz.
+
+GitHub Actions → Museum source audit her gün 05.23 UTC'de, ilgili dosyalar değişince veya elle çalışır. Aynı anda en çok 12 farklı sunucu taranır. Kanıt bulunan URL yedi gün, diğerleri bir gün önbellekte kalır. Önbellek silinirse yeniden taranır. Çalışma çıktısını 90 gün içinde indirin. Alıntıları site dosyalarına eklemeyin.
+
+Yerelde depo kökünde sırasıyla çalıştırın.
+
+    python -m unittest discover -s scripts
+    python scripts/batch.py
+    python scripts/summarize_audit.py
+    python scripts/propose_updates.py
+    python scripts/checkpoint.py
+
+museum-queue.json dosyasında no_evidence kullanılabilir metin yok, missing_primary ana bağlantıda kanıt yok, primary_only yalnız ana bağlantı, compare_sources karşılaştırılabilecek sayfalar var anlamına gelir. Ana bağlantı resmî olmayabilir. museum-review.json içindeki çelişki ve kapanışları kontrol edin. museum-proposals.json yalnızca aday fiyatları içerir.
+
+## Yayın öncesi
+
+Resmî kurum ve bağımsız ikinci kaynağı açıp şube, geçerlilik dönemi, yetişkin genel giriş ücreti, sergi istisnaları ve saatleri karşılaştırın. Uyuşmazlıkta erteleyin. Alıntının anlamını ve kaynak sahipliğini insan doğrular. museum-audit.json içindeki aynı müzeye ait tam evidence satırlarını kullanın. Aşağıdaki örnek kurgusaldır.
+
+```json
+[{
+  "id":"example", "field":"price", "old":"9", "new":"10",
+  "checked_date":"YYYY-MM-DD", "verified":true,
+  "official_and_independent_confirmed":true,
+  "sources":["https://a.example","https://b.example"],
+  "quotes":{"https://a.example":"Adult £10","https://b.example":"Adults £10"}
+}]
+```
+
+    python scripts/apply_verified.py /tmp/review.json --audit /tmp/report/museum-audit.json
+    python scripts/apply_verified.py /tmp/review.json --audit /tmp/report/museum-audit.json --write
+    git diff -- data/london.json
+
+Yalnız price ve hours desteklenir. Önce deneme yapın. Tek hatalı satır bütün yazımı durdurur. Kaynak tarihi en fazla yedi günlük olmalıdır. Git farkını kontrol edip inceleme kaydını PROGRESS.md'ye ekleyin. Diğer içerik alanları ayrıca editoryal inceleme gerektirir.
