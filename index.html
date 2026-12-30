@@ -68,7 +68,7 @@ function fee(r){
  return r.price
 }
 const key=s=>norm(s).replace(/ı/g,'i').replace(/\b(muzesi|muze|museum|the)\b/g,' ').replace(/\s+/g,' ').trim()
-const museums=londonData.map((r,i)=>({...r,i,keys:[r.name,r.alias,...(aliases[i]||'').split('|')].filter(Boolean).map(key).filter(Boolean)}))
+const museums=londonData.map((r,i)=>({...r,i,keys:[r.name,r.alias,r.aliases,aliases[i]].flat().filter(v=>typeof v==='string').flatMap(v=>v.split('|')).map(key).filter(Boolean)}))
 function findLocal(q,byArea=false){
  const k=key(q)
  if(!k)return []
