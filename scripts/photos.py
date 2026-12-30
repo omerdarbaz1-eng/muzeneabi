@@ -48,66 +48,47 @@ def collect(item):
         path.write_bytes(data)
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
-queries=dict(enumerate('''Great Court British Museum roof
+queries=dict(enumerate('''Holbein Ambassadors 1533
+Queens House Greenwich Great Hall
+Queens House colonnade
 British Museum reading room exterior
-British Museum Sutton Hoo helmet
-British Museum Lewis chessmen
-British Museum Easter Island Hoa
-Tower Bridge engine rooms
-Tower Bridge glass floor
-Tower Bridge bascules open
-Kew Gardens Temperate House
-Kew Gardens Palm House interior
-Kew Gardens Treetop Walkway
-Kew Gardens Great Pagoda
-Kew Gardens Waterlily House
-Tulip Stairs Greenwich
-Great Hall Queens House Greenwich
-Queens House Greenwich colonnade
-Greenwich Observatory Time Ball
-Greenwich Observatory Meridian line
-Greenwich Observatory Great Equatorial Telescope
-Cutty Sark figurehead
-Cutty Sark copper hull
-Cutty Sark wheel
-Hampton Court Great Hall
-Hampton Court astronomical clock
-Hampton Court maze
-Hampton Court kitchens
-Tower London Traitors Gate
-White Tower London Chapel
-Tower London ravens
-HMS Belfast guns
-HMS Belfast bridge
-HMS Belfast engine room
-Churchill War Rooms cabinet room
-Churchill War Rooms map room
-Churchill War Rooms bedroom
-Eltham Palace entrance hall
-Eltham Palace great hall
-Eltham Palace moat
-Somerset House courtyard fountains
-Somerset House Nelson staircase
-Somerset House river terrace
-National Gallery London Arnolfini Portrait
-Ambassadors Holbein National Gallery
-Fighting Temeraire Turner
-Natural History Museum London ceiling
-Natural History Museum London Darwin statue
-Natural History Museum London escalator
-Victoria Albert Museum courtyard
-Victoria Albert Museum cast courts
-Victoria Albert Museum Morris Room
-Barbican Conservatory London
-Barbican Centre lakeside
-Barbican London highwalk
-Royal Albert Hall London frieze
-Tate Modern switch house
-Tate Modern tanks
-Tate Modern bridge turbine
-National Maritime Museum Nelson ship bottle
-National Maritime Museum Great Map
-National Maritime Museum Greenwich barge'''.splitlines()))
+Cutty Sark underneath
+Tower Bridge engines
+Hampton Court great hall hammerbeam
+Hampton Court Tudor kitchen fireplace
+Royal Observatory Greenwich Octagon Room
+National Maritime Museum roof
+London St Paul cathedral dome interior
+St Paul cathedral west front London
+St Paul cathedral crypt Nelson
+Kensington Palace Sunken Garden
+Kensington Palace Kings Staircase
+Kensington Palace statue Victoria
+Chiswick House dome
+Chiswick House bridge
+Chiswick House cascade
+Chiswick House conservatory
+Wallace Collection courtyard
+HMS Belfast deck
+Churchill War Rooms telephone
+Churchill War Rooms kitchen
+Churchill War Rooms conference
+Somerset House arch London
+Tate Britain staircase
+Tate Britain Duveen
+Tate Britain rotunda
+Greenwich Painted Hall ceiling
+Greenwich Painted Hall lower
+Greenwich Chapel Naval College
+Old Royal Naval College domes
+Imperial War Museum London atrium
+Imperial War Museum London guns
+Imperial War Museum London cupola
+Science Museum London Energy Hall
+Science Museum London Flight gallery
+London Transport Museum interior Covent Garden
+London Transport Museum buses
+London Transport Museum locomotive'''.splitlines(),60))
 def find(item):
     mid,q=item
     time.sleep(.8)
@@ -121,4 +102,4 @@ def find(item):
     except Exception:return None
 with concurrent.futures.ThreadPoolExecutor(3) as pool:
     rows={k:v for k,v in zip(queries,pool.map(find,queries.items())) if v}
-(out/'stops.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+(out/'more-stops.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
