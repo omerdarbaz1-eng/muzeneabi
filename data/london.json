@@ -129,14 +129,26 @@
     "area": "Fitzrovia",
     "district": "Westminster",
     "price": "0",
-    "hours": "Hafta içi 10.00–16.00",
+    "hours": "Pazartesi–cuma 10.00–16.00; son giriş 15.30. Hafta sonu ve resmî tatillerde kapalı. 24 Aralık 2026–3 Ocak 2027 kapalı; 4 Ocak 10.00’da açılır.",
     "about": "Anestezi tarihini anlatan tıbbi aletler",
     "source": "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia/Opening-times",
     "winter": 20270103,
-    "detail": "İlk eter inhalerlerinden modern cihazlara uzanan koleksiyon, ameliyat sırasında solunumu kontrol etmenin nasıl değiştiğini anlatıyor.\n\nAnestezi maskeleri, inhalerler ve tarihî tıbbi cihazlar ameliyatlarda ağrı kontrolünün gelişimini gösterir.",
+    "detail": "Portland Place’deki bu uzmanlık müzesi, ameliyat sırasında ağrının kontrol altına alınmasının tıp tarihini nasıl değiştirdiğini anlatır. Koleksiyonun temeli, A. Charles King’in 1953 yılında Association of Anaesthetists’e bağışladığı tarihî cihazlara dayanır. Günümüzde yaklaşık beş bin nesnenin yanı sıra arşiv ve nadir kitap koleksiyonları bulunur. Müze, 1846’daki halka açık eter anestezisi gösterisinden günümüz uygulamalarına uzanan süreçte anestezinin cerrahi, doğum ve acil tıp açısından önemini ele alır. 18. yüzyıldan kalma koruma altındaki konutun bodrumunda yer alması, büyük hastane müzelerinden farklı, küçük ölçekli bir ziyaret deneyimi sunar.\n\nSergide erken dönem eter ve kloroform uygulamalarına ilişkin cihazlar, solunum desteği ekipmanları ve savaş döneminde kullanılan tıbbi araçlar öne çıkar. Bunlar yalnızca teknolojik gelişmeyi değil, hastaların güvenliğini artırmak için değişen mesleki uygulamaları da anlamaya yardımcı olur. Çekmeceli sergileme üniteleri ve çevrilebilir bilgi panoları, ziyaretçilerin cihazları ve meslek tarihindeki kişileri daha yakından tanımasına olanak sağlar. Kadın anestezi öncülerinden Rupa Bai Furdoonji ve Sister Mary Bernard’ın hikâyeleri de mesleğin farklı ülkelerdeki gelişimini düşünmek için bir başlangıç noktasıdır. Kalıcı serginin yanında geçici sergiler bulunur; arşiv araştırması için önceden iletişime geçilmelidir.",
     "addr": "21 Portland Place, W1B 1PY",
     "id": "anaesthesia-heritage-centre",
-    "building": "Association of Anaesthetists bünyesindeki uzmanlık koleksiyonudur."
+    "building": "James Adam tarafından tasarlanan, 1776–1780 arasında inşa edilen Grade II* koruma statüsündeki konut.",
+    "other": "https://www.artfund.org/explore/museums-and-galleries/anaesthesia-museum",
+    "alias": "Museum of Anaesthesia; Anaesthesia Museum; Anestezi Müzesi",
+    "access": "14 yaş altı ziyaretçiler yetişkin eşliğinde kabul edilir. Büyük gruplar önceden rezervasyon yaptırmalı. Yakın metro: Oxford Circus, Regent’s Park, Great Portland Street.",
+    "researchSources": [
+      "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia/Opening-times",
+      "https://www.artfund.org/explore/museums-and-galleries/anaesthesia-museum",
+      "https://livinglondonhistory.com/a-hidden-museum-dedicated-to-the-history-of-anaesthesia/",
+      "https://medicalmuseums.org/museum/anaesthesia-heritage-centre/visitor"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30",
+    "visitCheckedDate": "2026-12-30"
   },
   {
     "name": "Apsley House",
