@@ -18,27 +18,23 @@ jobs:
           results=[]
           with sync_playwright() as p:
               b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
-              for path in ('embed/',):
-                  t=b.new_page()
-                  row={}
+              codes=json.load(open("embed-check.json"))[0]["codes"]
+              for code in codes:
+                  t=b.new_page(viewport={'width':360,'height':680})
+                  row=dict(code=code)
                   results.append(row)
                   try:
-                      r=t.goto('https://www.instagram.com/omerdarbaz/'+path,wait_until='domcontentloaded',timeout=25000)
+                      r=t.goto('https://www.instagram.com/p/'+code+'/embed/',wait_until='domcontentloaded',timeout=18000)
                       row['status']=r.status
-                      t.wait_for_timeout(4000)
-                      row['title']=t.title()[:90]
+                      t.wait_for_timeout(2000)
                       row['owner']='omerdarbaz' in t.locator('body').inner_text().lower()
                       row['images']=t.locator('img').count()
-                      row['anchors']=t.evaluate("()=>Array.from(document.links,a=>[a.pathname,a.className]).slice(0,16)")
-                      row['elements']=t.evaluate("()=>Array.from(document.images,a=>a.parentElement.parentElement.outerHTML.split('<img')[0].slice(0,160))")
-                      html=t.content().replace('\\','')
-                      row['codes']=re.findall(r'"(?:shortcode|code)":"([a-zA-Z0-9_-]{10,12})"',html)[:12]
-                      row['types']=re.findall(r'"(?:product_type|is_video|media_type)":([^,}]{1,15})',html)[:30]
-                      row['links']=t.evaluate("""()=>Array.from(document.links,a=>[a.pathname,a.parentElement.querySelector('video,svg[aria-label*=Reel]')!==null]).filter(a=>a[0].match(/\/(p|reel)\//)).slice(0,20)""")
-                      row['reels']=list(set(re.findall(r'/omerdarbaz/reel/([\w-]+)/',t.content())))[:20]
-                  except Exception as e:row['error']=str(e)[:140]
+                      row['player']=t.locator('video,.Video,.VideoSprite,.VideoPlayButton').count()
+                      row['play']=t.evaluate("""()=>Array.from(document.querySelectorAll('[aria-label]'),n=>n.ariaLabel).filter(v=>/play|video/i.test(v)).slice(0,4)""")
+                      row['height']=t.evaluate('document.body.scrollHeight')
+                  except Exception as e:row['error']=str(e)[:100]
                   t.close()
-          open('embed-check.json','w').write(json.dumps(results))
+          open('player-check.json','w').write(json.dumps(results))
           PY
-          git add embed-check.json
-          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record public embed compatibility" && git push
+          git add player-check.json
+          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record player checks" && git push
