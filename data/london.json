@@ -27,7 +27,7 @@
     ],
     "photo": {
       "src": "photos/2-willow-road.jpg",
-      "alt": "2 Willow Road · Hampstead",
+      "alt": "2 Willow Road’un yer aldığı bitişik üç ev",
       "width": 960,
       "height": 720,
       "author": "User:Timffl~commonswiki",
@@ -162,7 +162,17 @@
     ],
     "researchChecked": "2026-12-30",
     "hoursCheckedDate": "2026-12-30",
-    "alias": "All Hallows Crypt Museum; Tower Hill Crypt"
+    "alias": "All Hallows Crypt Museum; Tower Hill Crypt",
+    "photo": {
+      "src": "photos/all-hallows-by-the-tower-crypt-museum.jpg",
+      "alt": "All Hallows-by-the-Tower Kilisesi’nin ana nefi",
+      "width": 960,
+      "height": 1059,
+      "author": "Diliff",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:All_Hallows-by-the-Tower_Interior,_London,_UK_-_Diliff.jpg"
+    }
   },
   {
     "name": "Anaesthesia Heritage Centre",
@@ -217,7 +227,17 @@
       "https://www.artfund.org/explore/museums-and-galleries/apsley-house"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/apsley-house.jpg",
+      "alt": "Apsley House · Hyde Park Corner",
+      "width": 960,
+      "height": 692,
+      "author": "Apsley House by Anthony O'Neil",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Apsley_House_-_geograph.org.uk_-_3763141.jpg"
+    }
   },
   {
     "name": "Arsenal Football Club Museum",
@@ -240,7 +260,7 @@
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/arsenal-football-club-museum.jpg",
-      "alt": "Arsenal Football Club Museum · Holloway",
+      "alt": "Arsenal Müzesi ve kulüp arması",
       "width": 960,
       "height": 640,
       "author": "Gael13011",
@@ -268,7 +288,17 @@
       "https://aptstudios.org/"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/art-in-perpetuity-trust.jpg",
+      "alt": "Art in Perpetuity Trust · Deptford",
+      "width": 960,
+      "height": 696,
+      "author": "Valerieg",
+      "license": "Public domain",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Art_in_Perpetuity_Trust1.jpg"
+    }
   },
   {
     "name": "artsdepot",
@@ -458,7 +488,7 @@
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/barbican-centre.jpg",
-      "alt": "Barbican Centre · Barbican Estate",
+      "alt": "Barbican Centre’ın suya bakan terasları",
       "width": 960,
       "height": 625,
       "author": "Daniel Case",
@@ -524,7 +554,7 @@
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/battle-of-britain-bunker.jpg",
-      "alt": "Battle of Britain Bunker · Uxbridge",
+      "alt": "Sığınaktaki harekât odası ve harita masası",
       "width": 960,
       "height": 643,
       "author": "Danielstirland at English Wikipedia",
@@ -651,7 +681,17 @@
       "https://www.visitlondon.com/things-to-do/place/442369-black-cultural-archives"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/black-cultural-archives.jpg",
+      "alt": "Windrush Meydanı’ndan Black Cultural Archives binası",
+      "width": 960,
+      "height": 686,
+      "author": "Eartha78",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Black_Cultural_Archives,_external_from_Windrush_Square,_Brixton.jpg"
+    }
   },
   {
     "name": "Bethlem Museum of the Mind",
@@ -732,7 +772,17 @@
       "https://bostonmanorhouse.org/event/christmas-goblin-trail/"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/boston-manor-house.jpg",
+      "alt": "Boston Manor House · Boston Manor",
+      "width": 960,
+      "height": 553,
+      "author": "P.g.champion",
+      "license": "CC BY-SA 2.0 uk",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Boston_manor_front_2943.jpg"
+    }
   },
   {
     "name": "Bow Street Police Museum",
@@ -904,7 +954,7 @@
     ],
     "photo": {
       "src": "photos/british-museum.jpg",
-      "alt": "British Museum · Bloomsbury",
+      "alt": "British Museum’un sütunlu ana girişi",
       "width": 960,
       "height": 688,
       "author": "Ham",
@@ -986,7 +1036,17 @@
       "https://www.brixtonwindmill.org/all-events/open-days/"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/brixton-windmill.jpg",
+      "alt": "Brixton Yel Değirmeni’nin kanatları",
+      "width": 960,
+      "height": 720,
+      "author": "Secretlondon",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Brixton_Windmill_sept_07.jpg"
+    }
   },
   {
     "name": "Bromley Museum",
@@ -1057,7 +1117,17 @@
       "https://www.soas.ac.uk/soas-library/soas-gallery?mod=article_inline",
       "https://www.soas.ac.uk/about/event/visible-spectrums-ii-unfinished-modernity"
     ],
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2026-12-30",
+    "photo": {
+      "src": "photos/brunei-gallery.jpg",
+      "alt": "SOAS Brunei Gallery’nin Japon çatı bahçesi",
+      "width": 960,
+      "height": 720,
+      "author": "Japanese Roof Garden at the Brunei Gallery, SOAS, University of London by Roger Jones",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Japanese_Roof_Garden_at_the_Brunei_Gallery,_SOAS,_University_of_London_-_geograph.org.uk_-_8048454.jpg"
+    }
   },
   {
     "name": "Brunel Museum",
@@ -1078,7 +1148,17 @@
       "https://thebrunelmuseum.com/visiting-us/",
       "https://thebrunelmuseum.com/brunel-museum-unveils-an-incredible-season-of-winter-events-bringing-hidden-histories-beneath-the-thames-to-life/"
     ],
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2026-12-30",
+    "photo": {
+      "src": "photos/brunel-museum.jpg",
+      "alt": "Brunel Museum’da tünel kalkanını gösteren duvar resmi",
+      "width": 800,
+      "height": 533,
+      "author": "Original uploader was Mrbryanejones (Bryan Jones) at en.wikipedia",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Brunel_museum_mural.jpg"
+    }
   },
   {
     "name": "Buckingham Palace",
@@ -1505,7 +1585,7 @@
     "verifiedDate": "2026-12-29",
     "photo": {
       "src": "photos/churchill-war-rooms.jpg",
-      "alt": "Churchill War Rooms · Whitehall",
+      "alt": "Churchill War Rooms’daki harita odası",
       "width": 960,
       "height": 820,
       "author": "MapRoomCabinetWarRooms20060617_CopyrightKaihsuTai.jpg : Kaihsu Tai derivative work: SilkTork ( talk )",
@@ -1561,7 +1641,17 @@
       "https://cinemamuseum.org.uk/schedule/category/tours/",
       "https://www.visitlondon.com/things-to-do/place/8909143-the-cinema-museum"
     ],
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2026-12-30",
+    "photo": {
+      "src": "photos/cinema-museum.jpg",
+      "alt": "Cinema Museum’un yer aldığı eski Lambeth Workhouse binasının arşiv görüntüsü",
+      "width": 960,
+      "height": 512,
+      "author": "Anonymous Unknown author",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Cinema_Museum_lecture,_Kennington,_Lambeth.jpg"
+    }
   },
   {
     "name": "Clarence House",
@@ -1795,7 +1885,7 @@
     "visitCheckedDate": "2026-12-29",
     "photo": {
       "src": "photos/cutty-sark-museum.jpg",
-      "alt": "Cutty Sark Museum · Greenwich",
+      "alt": "Cutty Sark’ın gövdesi ve direkleri",
       "width": 960,
       "height": 721,
       "author": "Ethan Doyle White",
@@ -1976,7 +2066,17 @@
     "detail": "Heykeltıraş Dora Gordine’in evi, büyük heykellerin üretildiği yüksek tavanlı atölyeler ile yaşam alanlarını birleştiriyor.\n\nHeykel atölyeleri, Gordine’in eserleri ve Rus sanat koleksiyonu öne çıkar.",
     "addr": "SW15 3RN",
     "id": "dorich-house",
-    "building": "1936’da tamamlanan ev Dora Gordine ve Richard Hare için tasarlandı."
+    "building": "1936’da tamamlanan ev Dora Gordine ve Richard Hare için tasarlandı.",
+    "photo": {
+      "src": "photos/dorich-house.jpg",
+      "alt": "Dorich House · Kingston Vale",
+      "width": 960,
+      "height": 768,
+      "author": "Dorich House, Kingston Hill by David Anstiss",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dorich_House,_Kingston_Hill_-_geograph.org.uk_-_3300770.jpg"
+    }
   },
   {
     "name": "Down House",
@@ -2047,7 +2147,17 @@
     "detail": "Elizabeth dönemi tuğla işçiliğini avludan görebilirsin. İçerideki duvar resimleri evin erken dönem süslemelerinden izler taşıyor.\n\nTarihî duvar resimleri, merdivenler ve tuğla işçiliği öne çıkar.",
     "addr": "IG11 9SN",
     "id": "eastbury-manor-house",
-    "building": "1570’lerde tamamlanan Elizabeth dönemi tuğla malikânesidir."
+    "building": "1570’lerde tamamlanan Elizabeth dönemi tuğla malikânesidir.",
+    "photo": {
+      "src": "photos/eastbury-manor-house.jpg",
+      "alt": "Eastbury Manor House · Barking",
+      "width": 960,
+      "height": 720,
+      "author": "Gordon Joly",
+      "license": "CC BY 2.5",
+      "terms": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Eastbury_Manor_House.jpg"
+    }
   },
   {
     "name": "Eltham Palace",
@@ -2083,7 +2193,17 @@
     "source": "https://castlesandmuseums.co.uk/museums/enfield-museum/",
     "detail": "Dugdale Arts Centre’daki koleksiyonda oyuncaklar, fotoğraflar ve yerel üretim örnekleri Enfield’ın büyümesini anlatıyor.\n\nEnfield’ın sanayi geçmişi, gündelik yaşamı ve yerel fotoğrafları koleksiyonun konularıdır.",
     "id": "enfield-museum",
-    "building": "Yerel tarih müzesi Dugdale Arts Centre bünyesinde faaliyet gösterir."
+    "building": "Yerel tarih müzesi Dugdale Arts Centre bünyesinde faaliyet gösterir.",
+    "photo": {
+      "src": "photos/enfield-museum.jpg",
+      "alt": "Enfield Museum · Enfield",
+      "width": 960,
+      "height": 720,
+      "author": "Philafrenzy",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Enfield_Museum_05.JPG"
+    }
   },
   {
     "name": "Estorick Collection of Modern Italian Art",
@@ -2252,7 +2372,17 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/forty-hall-museum",
     "detail": "Londralı tüccar Nicholas Rainton’ın yaptırdığı ev, şehrin dışındaki bir kır malikânesinin nasıl işlediğini gösteriyor.\n\nBüyük salon, tarihî odalar ve çevresindeki park erken modern kır yaşamını anlatır.",
     "id": "forty-hall-museum",
-    "building": "1629–1632 arasında Sir Nicholas Rainton için yaptırılan Jakoben malikânesidir."
+    "building": "1629–1632 arasında Sir Nicholas Rainton için yaptırılan Jakoben malikânesidir.",
+    "photo": {
+      "src": "photos/forty-hall-museum.jpg",
+      "alt": "Forty Hall Museum · Forty Hill",
+      "width": 960,
+      "height": 670,
+      "author": "Mx. Granger",
+      "license": "CC0",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Forty_Hall_1.jpg"
+    }
   },
   {
     "name": "Foundling Museum",
@@ -2327,7 +2457,17 @@
       "https://www.freud.org.uk/visit/",
       "https://www.visitlondon.com/things-to-do/place/169272-freud-museum"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "photo": {
+      "src": "photos/freud-museum.jpg",
+      "alt": "Freud Museum’un bahçeye bakan cephesi",
+      "width": 960,
+      "height": 540,
+      "author": "Garden, Freud Museum London, 20 Maresfield Gardens by Bryn Holmes",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Garden,_Freud_Museum_London,_20_Maresfield_Gardens_-_geograph.org.uk_-_7605189.jpg"
+    }
   },
   {
     "name": "Fulham Palace",
@@ -2408,7 +2548,17 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://www.gardenmuseum.org.uk/visit/"
-    ]
+    ],
+    "photo": {
+      "src": "photos/garden-museum.jpg",
+      "alt": "Garden Museum · Lambeth",
+      "width": 960,
+      "height": 720,
+      "author": "Lambeth Garden Museum by Paul Gillett",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lambeth_Garden_Museum_-_geograph.org.uk_-_3916897.jpg"
+    }
   },
   {
     "name": "Garrick's Temple to Shakespeare",
@@ -2460,7 +2610,17 @@
     "detail": "Clerkenwell’deki eski okul binasında kuyumculuk eğitimiyle sergiler bir arada. Tasarım eskizinden bitmiş takıya uzanan süreci izleyebilirsin.\n\nKuyumculuk, metal işçiliği ve çağdaş takı tasarımı programın temelidir.",
     "addr": "EC1M 5AD",
     "id": "goldsmiths-centre",
-    "building": "2012’de açılan merkez tarihî okul yapısını çağdaş eğitim alanlarıyla birleştirir."
+    "building": "2012’de açılan merkez tarihî okul yapısını çağdaş eğitim alanlarıyla birleştirir.",
+    "photo": {
+      "src": "photos/goldsmiths-centre.jpg",
+      "alt": "Albion Place’in sağ köşesindeki Goldsmiths’ Centre",
+      "width": 960,
+      "height": 720,
+      "author": "Chris Wood",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Albion_Place_in_Clerkenwell_with_Goldsmiths_Centre_and_Janet_Street-Porter_House_(geograph_6029776).jpg"
+    }
   },
   {
     "name": "Golden Hinde",
@@ -2476,7 +2636,17 @@
     "slug": "the-golden-hinde",
     "detail": "Francis Drake’in dünyayı dolaştığı geminin tam ölçekli yeniden yapımı. Alçak güverteler, mürettebatın ne kadar dar bir alanda yaşadığını gösteriyor.\n\nGüverteler ve denizcilik donanımı tarihî gemi yaşamını yorumlar; özgün gemi değildir.",
     "id": "golden-hinde",
-    "building": "1973’te denize indirilen gemi Drake’in 16. yüzyıl gemisinin yeniden yapımıdır."
+    "building": "1973’te denize indirilen gemi Drake’in 16. yüzyıl gemisinin yeniden yapımıdır.",
+    "photo": {
+      "src": "photos/golden-hinde.jpg",
+      "alt": "Golden Hinde gemisinin Londra’daki replikası",
+      "width": 960,
+      "height": 720,
+      "author": "Jose L. Marin",
+      "license": "CC BY 2.5",
+      "terms": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Francis-drake-galleon-southwark-london-uk.jpg"
+    }
   },
   {
     "name": "Gordon Museum of Pathology",
@@ -2551,7 +2721,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/285549-guards-museum-and-guards-toy-soldier-centre",
     "detail": "Beş muhafız piyade alayının üniformalarındaki düğme grupları ve başlık süsleri, törenlerde hangi birliği gördüğünü anlamana yardımcı oluyor.\n\nÜniformalar, madalyalar ve tören geleneğine ilişkin nesneler öne çıkar.",
     "id": "guards-museum",
-    "building": "Wellington Barracks yerleşkesindeki müze muhafız piyade alaylarına ayrılmıştır."
+    "building": "Wellington Barracks yerleşkesindeki müze muhafız piyade alaylarına ayrılmıştır.",
+    "photo": {
+      "src": "photos/guards-museum.jpg",
+      "alt": "Guards Museum’un girişindeki zırhlı araç",
+      "width": 640,
+      "height": 480,
+      "author": "Tarquin Binary",
+      "license": "CC BY 2.5",
+      "terms": "https://creativecommons.org/licenses/by/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Guards_museum_armoured_car_1.jpg"
+    }
   },
   {
     "name": "Guildhall Art Gallery",
@@ -2619,7 +2799,17 @@
     "other": "https://www.artfund.org/explore/museums-and-galleries/hackney-museum",
     "detail": "Göçmenlerin beraberlerinde getirdikleri kişisel eşyalar ve kaydedilmiş anılar, Hackney’nin nüfusunun yüzyıllar içinde nasıl değiştiğini gösteriyor.\n\nGöç hikâyeleri, yerel sanat ve gündelik yaşam nesneleri koleksiyonun merkezindedir.",
     "id": "hackney-museum",
-    "building": "Hackney’nin yerel tarih müzesi Technology and Learning Centre içinde yer alır."
+    "building": "Hackney’nin yerel tarih müzesi Technology and Learning Centre içinde yer alır.",
+    "photo": {
+      "src": "photos/hackney-museum.jpg",
+      "alt": "Hackney Museum · Hackney",
+      "width": 640,
+      "height": 537,
+      "author": "Tarquin Binary",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Hackney_museum.jpg"
+    }
   },
   {
     "name": "Hall Place",
@@ -2689,7 +2879,7 @@
     ],
     "photo": {
       "src": "photos/hampton-court-palace.jpg",
-      "alt": "Hampton Court Palace · Hampton",
+      "alt": "Hampton Court Sarayı’nın batı cephesi",
       "width": 960,
       "height": 582,
       "author": "Tilman2007",
@@ -2842,7 +3032,7 @@
     "building": "1938’de denize indirilen tarihî kruvazör 1971’den beri müze gemisi olarak korunur.",
     "photo": {
       "src": "photos/hms-belfast.jpg",
-      "alt": "HMS Belfast · Southwark",
+      "alt": "Thames üzerinde HMS Belfast",
       "width": 960,
       "height": 581,
       "author": "Alvesgaspar",
@@ -2894,7 +3084,17 @@
     "winter": 20270106,
     "detail": "Carshalton göletlerinin yanındaki ev, Wandle Nehri çevresindeki değirmenlerin ve yerel ailelerin hikâyelerini bir araya getiriyor.\n\nEdward dönemi iç mekânları ve Wandle vadisinin yerel tarihi öne çıkar.",
     "id": "honeywood-museum",
-    "building": "Carshalton’daki tarihî konut farklı dönemlerde genişletildi."
+    "building": "Carshalton’daki tarihî konut farklı dönemlerde genişletildi.",
+    "photo": {
+      "src": "photos/honeywood-museum.jpg",
+      "alt": "Honeywood Museum · Carshalton",
+      "width": 500,
+      "height": 346,
+      "author": "George Rex",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Honeywood,_Carshalton_-_geograph.org.uk_-_316783.jpg"
+    }
   },
   {
     "name": "Honourable Artillery Company Museum",
@@ -2932,7 +3132,17 @@
       "https://www.horniman.ac.uk/about-the-horniman/",
       "https://www.horniman.ac.uk/plan-your-visit/"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "photo": {
+      "src": "photos/horniman-museum-and-gardens.jpg",
+      "alt": "Horniman Museum’un yeşil çatılı CUE binası",
+      "width": 640,
+      "height": 480,
+      "author": "The CUE building, Horniman Museum, Forest Hill by pam fray",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_CUE_building,_Horniman_Museum,_Forest_Hill_-_geograph.org.uk_-_5061265.jpg"
+    }
   },
   {
     "name": "House of Dreams Museum",
@@ -3021,7 +3231,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/45782071-hunterian-museum-the-royal-college-of-surgeons-of-england",
     "detail": "John Hunter’ın anatomi koleksiyonu, cerrahi uygulamaların geçmişini ve insan kalıntılarının nasıl toplandığına ilişkin etik soruları gündeme getiriyor.\n\nAnatomi örnekleri ve cerrahi aletler tıp tarihi ile koleksiyon etiğini birlikte düşündürür.",
     "id": "hunterian-museum",
-    "building": "Royal College of Surgeons bünyesindeki koleksiyon John Hunter’ın 18. yüzyıl çalışmalarına dayanır."
+    "building": "Royal College of Surgeons bünyesindeki koleksiyon John Hunter’ın 18. yüzyıl çalışmalarına dayanır.",
+    "photo": {
+      "src": "photos/hunterian-museum.jpg",
+      "alt": "Hunterian koleksiyonunun 2007 yılındaki sergilenme biçimi",
+      "width": 960,
+      "height": 718,
+      "author": "StoneColdCrazy at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hunterian_Collection.jpg"
+    }
   },
   {
     "name": "ICANDO",
@@ -3122,7 +3342,17 @@
     "winter": 20270101,
     "detail": "The Mall’daki merkezde sergiler, bağımsız film gösterimleri ve tartışmalar aynı programda buluşuyor. Sinema biletleri sergilerden ayrı düzenleniyor.\n\nÇağdaş sanat, deneysel film ve kamusal tartışma programları sunar.",
     "id": "institute-of-contemporary-arts",
-    "building": "1947’de kurulan ICA 1968’de The Mall’daki mekânına taşındı."
+    "building": "1947’de kurulan ICA 1968’de The Mall’daki mekânına taşındı.",
+    "photo": {
+      "src": "photos/institute-of-contemporary-arts.jpg",
+      "alt": "Institute of Contemporary Arts · The Mall",
+      "width": 480,
+      "height": 640,
+      "author": "Photographer: Fin Fahey",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Institute_of_Contemporary_Arts,_London_entrance.jpg"
+    }
   },
   {
     "name": "Islington Museum",
@@ -3186,7 +3416,17 @@
     "jan": true,
     "detail": "III. Edward’ın değerli eşyalarını saklamak için yaptırdığı kule, eski Westminster Sarayı’ndan ayakta kalan az sayıdaki yapıdan biri.\n\nOrta Çağ taş mimarisi ve Westminster’ın tarihine ilişkin sergiler öne çıkar.",
     "id": "jewel-tower",
-    "building": "1365 dolaylarında III. Edward’ın hazinesi için inşa edildi."
+    "building": "1365 dolaylarında III. Edward’ın hazinesi için inşa edildi.",
+    "photo": {
+      "src": "photos/jewel-tower.jpg",
+      "alt": "Jewel Tower · Westminster",
+      "width": 960,
+      "height": 1280,
+      "author": "Jewel Tower at Westminster by David Sankey",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jewel_Tower_at_Westminster_-_geograph.org.uk_-_7271822.jpg"
+    }
   },
   {
     "name": "Jewish Museum London",
@@ -3242,7 +3482,17 @@
     "other": "https://www.museumslondon.org/museum/122/william-morris-society-kelmscott-house-museum",
     "detail": "William Morris’in Hammersmith’te yaşadığı evin eski araba garajı ve bodrumu bugün derneğin sergi alanları. Evin geri kalanı özel konut.\n\nWilliam Morris Society’nin sergileri tasarım, baskı ve Arts and Crafts hareketine odaklanır.",
     "id": "kelmscott-house-museum",
-    "building": "William Morris 1878’den itibaren Thames kıyısındaki bu evde yaşadı."
+    "building": "William Morris 1878’den itibaren Thames kıyısındaki bu evde yaşadı.",
+    "photo": {
+      "src": "photos/kelmscott-house-museum.jpg",
+      "alt": "Kelmscott House Museum · Hammersmith",
+      "width": 960,
+      "height": 1301,
+      "author": "Bernard Burns",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kelmscott_House.JPG"
+    }
   },
   {
     "name": "Kennel Club Dog Art Gallery",
@@ -3279,7 +3529,7 @@
     ],
     "photo": {
       "src": "photos/kensington-palace.jpg",
-      "alt": "Kensington Palace · Kensington Gardens",
+      "alt": "Kensington Sarayı’nın bahçeye bakan güney cephesi",
       "width": 640,
       "height": 480,
       "author": "Colin Smith",
@@ -3326,7 +3576,7 @@
     "building": "1759’a uzanan botanik bahçeleri tarihî kraliyet arazilerinden gelişti.",
     "photo": {
       "src": "photos/kew-gardens.jpg",
-      "alt": "Kew Gardens · Kew",
+      "alt": "Kew Gardens’taki cam Palm House serası",
       "width": 960,
       "height": 543,
       "author": "Diliff",
@@ -3436,7 +3686,17 @@
     "detail": "Thames’in Westminster karşısındaki kıyısında bulunan saray, Canterbury başpiskoposlarının Londra’daki tarihî ikametgâhı.\n\nŞapel ve tarihî salonlar başpiskoposluk tarihini yansıtır; erişim turlara bağlıdır.",
     "addr": "SE1 7JU",
     "id": "lambeth-palace",
-    "building": "Orta Çağ kökenli sarayın Morton’s Tower kapısı 15. yüzyıl sonlarına tarihlenir."
+    "building": "Orta Çağ kökenli sarayın Morton’s Tower kapısı 15. yüzyıl sonlarına tarihlenir.",
+    "photo": {
+      "src": "photos/lambeth-palace.jpg",
+      "alt": "Lambeth Palace’ın giriş yapısı",
+      "width": 960,
+      "height": 1200,
+      "author": "West side of Lambeth Palace Gatehouse, Lambeth Palace Road, London by Robin Stott",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:West_side_of_Lambeth_Palace_Gatehouse,_Lambeth_Palace_Road,_London_-_geograph.org.uk_-_7263127.jpg"
+    }
   },
   {
     "name": "Landmark Arts Centre",
@@ -3581,7 +3841,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/118836-little-holland-house",
     "detail": "Frank Dickinson’ın tasarlayıp inşa ettiği evde mobilyaların, metal işlerinin ve duvar süslemelerinin büyük bölümünü de kendisi yaptı.\n\nEl yapımı mobilyalar ve dekoratif ayrıntılar bütüncül tasarım anlayışını gösterir.",
     "id": "little-holland-house",
-    "building": "Frank Dickinson tarafından 1900’lerin başında tasarlanan Arts and Crafts konutudur."
+    "building": "Frank Dickinson tarafından 1900’lerin başında tasarlanan Arts and Crafts konutudur.",
+    "photo": {
+      "src": "photos/little-holland-house.jpg",
+      "alt": "Little Holland House · Carshalton",
+      "width": 640,
+      "height": 480,
+      "author": "George Rex",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Little_Holland_House,_Carshalton_-_geograph.org.uk_-_317003.jpg"
+    }
   },
   {
     "name": "London Canal Museum",
@@ -3666,7 +3936,7 @@
     "building": "Roma tapınağı Bloomberg’in Londra merkezinin altında yeniden sergilenmektedir.",
     "photo": {
       "src": "photos/london-mithraeum.jpg",
-      "alt": "London Mithraeum · City of London",
+      "alt": "London Mithraeum’da tapınağın taş temelleri",
       "width": 960,
       "height": 720,
       "author": "Gapfall",
@@ -3755,7 +4025,7 @@
     ],
     "photo": {
       "src": "photos/london-transport-museum.jpg",
-      "alt": "London Transport Museum · Covent Garden",
+      "alt": "London Transport Museum’un kemerli pencereleri",
       "width": 960,
       "height": 640,
       "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
@@ -3775,7 +4045,17 @@
     "detail": "Acton’daki depoda ana müzeye sığmayan trenler, tabelalar ve afişler saklanıyor. Açık depo günleri için ayrı bilet almak gerekiyor.\n\nAna Covent Garden müzesinden farklı olarak koleksiyon saklama ve koruma işlevi öne çıkar.",
     "addr": "118–120 Gunnersbury Lane, W3 9BQ",
     "id": "london-transport-museum-depot",
-    "building": "Acton’daki depo 1999’da açıldı."
+    "building": "Acton’daki depo 1999’da açıldı.",
+    "photo": {
+      "src": "photos/london-transport-museum-depot.jpg",
+      "alt": "Acton deposunda bir buharlı lokomotif",
+      "width": 960,
+      "height": 720,
+      "author": "Steam at London Transport Museum's Acton Depot by Gareth James",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Steam_at_London_Transport_Museum%27s_Acton_Depot_-_geograph.org.uk_-_3421897.jpg"
+    }
   },
   {
     "name": "Madame Tussauds London",
@@ -3851,7 +4131,17 @@
     "detail": "City of London belediye başkanının resmî konutundaki Egyptian Hall büyük davetler için kullanılıyor. Turlar binanın resmî programına göre yapılıyor.\n\nEgyptian Hall ve Harold Samuel resim koleksiyonu tarihî iç mekânlarla ilişkilidir.",
     "addr": "EC4N 8BH",
     "id": "mansion-house",
-    "building": "George Dance the Elder tasarımı konut 1752’de tamamlandı."
+    "building": "George Dance the Elder tasarımı konut 1752’de tamamlandı.",
+    "photo": {
+      "src": "photos/mansion-house.jpg",
+      "alt": "Mansion House · City of London",
+      "width": 960,
+      "height": 741,
+      "author": "Michael Gwyther-Jones from London, UK",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mansion_House,_City_of_London_(40478193673).jpg"
+    }
   },
   {
     "name": "Marble Hill House",
@@ -3961,7 +4251,17 @@
     "source": "https://www.moca.london/",
     "detail": "Peckham’daki bağımsız galerinin küçük mekânına özel projeler üretiliyor. Birçok sergi tek bir sanatçının yerleştirmesine ayrılıyor.\n\nMekâna özgü geçici sergiler sunar; kalıcı koleksiyon varsayılmamalıdır.",
     "id": "moca-london",
-    "building": "Peckham’daki bağımsız çağdaş sanat girişimidir."
+    "building": "Peckham’daki bağımsız çağdaş sanat girişimidir.",
+    "photo": {
+      "src": "photos/moca-london.jpg",
+      "alt": "MOCA, London · Peckham Rye",
+      "width": 960,
+      "height": 1280,
+      "author": "Rhagfyr",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:MOCA_Gallery.jpg"
+    }
   },
   {
     "name": "Moco Museum",
@@ -3977,7 +4277,17 @@
     "slug": "moco-museum",
     "detail": "Marble Arch yakınındaki Londra şubesi, popüler kültürle ilişkili modern eserleri dijital ve mekâna yayılan çalışmalarla birlikte sergiliyor.\n\nModern ve çağdaş sanat ile dijital yerleştirmeler kurumun sergi yaklaşımını oluşturur.",
     "id": "moco-museum",
-    "building": "Londra şubesi Marble Arch yakınında 2024’te açıldı."
+    "building": "Londra şubesi Marble Arch yakınında 2024’te açıldı.",
+    "photo": {
+      "src": "photos/moco-museum.jpg",
+      "alt": "Moco Museum’un Marble Arch’taki Londra şubesi",
+      "width": 960,
+      "height": 720,
+      "author": "Matt Brown",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Moco_Museum,_London_1_Marble_Arch_2024-08-14.jpg"
+    }
   },
   {
     "name": "Morley Gallery",
@@ -4056,7 +4366,7 @@
     ],
     "photo": {
       "src": "photos/museum-of-brands.jpg",
-      "alt": "Museum of Brands · Notting Hill",
+      "alt": "Museum of Brands’de ambalaj örnekleri",
       "width": 960,
       "height": 593,
       "author": "Museum of Brands",
@@ -4285,7 +4595,7 @@
     ],
     "photo": {
       "src": "photos/museum-of-the-home.jpg",
-      "alt": "Museum of the Home · Shoreditch",
+      "alt": "Museum of the Home’un bahçeye bakan cephesi",
       "width": 960,
       "height": 640,
       "author": "Cmglee",
@@ -4355,7 +4665,17 @@
     "detail": "Kendi kendine çalan piyanolar ve sinema orgu, ses kaydının yaygınlaşmasından önce müziğin mekanik yollarla nasıl tekrarlandığını gösteriyor.\n\nPiyano ruloları, orkestrionlar ve Wurlitzer orgu mekanik müzik tarihini gösterir.",
     "addr": "TW8 0DU",
     "id": "musical-museum",
-    "building": "1963’te kurulan kurum Brentford’daki mekanik müzik koleksiyonundan gelişti."
+    "building": "1963’te kurulan kurum Brentford’daki mekanik müzik koleksiyonundan gelişti.",
+    "photo": {
+      "src": "photos/musical-museum.jpg",
+      "alt": "Musical Museum · Brentford",
+      "width": 960,
+      "height": 1281,
+      "author": "Jim Linwood",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Musical_Museum,_Brentford,_London..jpg"
+    }
   },
   {
     "name": "National Army Museum",
@@ -4424,7 +4744,7 @@
     ],
     "photo": {
       "src": "photos/national-gallery.jpg",
-      "alt": "National Gallery · Trafalgar Square",
+      "alt": "National Gallery’nin Trafalgar Meydanı’na bakan cephesi",
       "width": 960,
       "height": 509,
       "author": "Diego Delso",
@@ -4532,7 +4852,7 @@
     "researchChecked": "2026-12-30",
     "photo": {
       "src": "photos/natural-history-museum.jpg",
-      "alt": "Natural History Museum · South Kensington",
+      "alt": "Natural History Museum’un iki kule arasındaki kemerli girişi",
       "width": 960,
       "height": 972,
       "author": "Daniel Lu ( User:dllu )",
@@ -4602,7 +4922,17 @@
     "detail": "Harrow School’un eski konuşma salonu okulun resim, baskı ve tarihî nesne koleksiyonuna ayrılmış. Ziyaretler okulun dönem takvimini izliyor.\n\nResimler, baskılar ve antik nesneler okul koleksiyonunu oluşturur; erişim sınırlıdır.",
     "other": "https://www.artfund.org/explore/museums-and-galleries/harrow-school-old-speech-room-gallery",
     "id": "old-speech-room-gallery-and-museum-harrow-school",
-    "building": "Harrow School’un 19. yüzyıl konuşma salonu koleksiyon mekânına dönüştürüldü."
+    "building": "Harrow School’un 19. yüzyıl konuşma salonu koleksiyon mekânına dönüştürüldü.",
+    "photo": {
+      "src": "photos/old-speech-room-gallery-and-museum-harrow-school.jpg",
+      "alt": "Old Speech Room Gallery and Museum, Harrow School · Harrow",
+      "width": 960,
+      "height": 1110,
+      "author": "Old Speech Room and Gallery, Harrow-on-Hill by Jim Osley",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Speech_Room_and_Gallery,_Harrow-on-Hill_-_geograph.org.uk_-_3046903.jpg"
+    }
   },
   {
     "name": "Orleans House Gallery",
@@ -4640,7 +4970,17 @@
     "detail": "Bankacılıkla uğraşan Child ailesinin şehir dışındaki evini Robert Adam yeniden tasarladı. Duvar, halı ve tavan desenlerindeki uyuma dikkat et.\n\nEtruscan Room ve tarihî mobilyalar neoklasik tasarım anlayışını gösterir.",
     "addr": "TW7 4RB",
     "id": "osterley-park-and-house",
-    "building": "Tudor kökenli malikâne 18. yüzyılda Robert Adam tarafından yeniden düzenlendi."
+    "building": "Tudor kökenli malikâne 18. yüzyılda Robert Adam tarafından yeniden düzenlendi.",
+    "photo": {
+      "src": "photos/osterley-park-and-house.jpg",
+      "alt": "Osterley Park and House · Isleworth",
+      "width": 960,
+      "height": 477,
+      "author": "Osterley Park House, London-25June2009.jpg : Jim Linwood derivative work: Snowmanradio ( talk )",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Osterley_Park_House,_London-25June2009-rc.jpg"
+    }
   },
   {
     "name": "Parasol unit foundation for contemporary art",
@@ -4749,7 +5089,17 @@
     "slug": "pitzhanger-manor-and-gallery",
     "detail": "John Soane’un kır evinde aynalar ve renkli camlar gün ışığını beklenmedik yönlere taşıyor. Bitişik galeri ayrı bir sergi programına sahip.\n\nRenkli camlar, aynalar ve klasik mimari ayrıntılar Soane’un tasarım dilini gösterir.",
     "id": "pitzhanger-manor",
-    "building": "John Soane tarafından 1800’lerin başında yeniden tasarlanan kır evidir."
+    "building": "John Soane tarafından 1800’lerin başında yeniden tasarlanan kır evidir.",
+    "photo": {
+      "src": "photos/pitzhanger-manor.jpg",
+      "alt": "Pitzhanger Manor · Ealing",
+      "width": 960,
+      "height": 766,
+      "author": "p.g.champion",
+      "license": "CC BY 2.0 uk",
+      "terms": "https://creativecommons.org/licenses/by/2.0/uk/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Pitz_eastface.JPG"
+    }
   },
   {
     "name": "Polish Institute and Sikorski Museum",
@@ -4803,7 +5153,17 @@
     "detail": "Mail Rail, eskiden mektupları Londra sokaklarının altından taşıyordu. Küçük trenle yapılan yolculuk için ayrılan saat, ana müze girişinden farklı olabiliyor.\n\nPosta kutuları, pullar ve Mail Rail deneyimi posta tarihinin farklı yönlerini anlatır.",
     "addr": "WC1X 0DL",
     "id": "postal-museum",
-    "building": "2017’de açılan müze Mount Pleasant posta altyapısıyla bağlantılıdır."
+    "building": "2017’de açılan müze Mount Pleasant posta altyapısıyla bağlantılıdır.",
+    "photo": {
+      "src": "photos/postal-museum.jpg",
+      "alt": "Londra Postal Museum’un dış oturma alanı",
+      "width": 960,
+      "height": 540,
+      "author": "Outside at the Postal Museum, London by Christine Matthews",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Outside_at_the_Postal_Museum,_London_-_geograph.org.uk_-_5695979.jpg"
+    }
   },
   {
     "name": "Pushkin House",
@@ -4818,7 +5178,17 @@
     "detail": "Bloomsbury’deki bağımsız kültür merkezi Rusya ve çevresine ilişkin sergiler, edebiyat buluşmaları ve tartışmalar düzenliyor.\n\nEdebiyat, sanat ve toplumsal tartışmalara ilişkin değişen etkinlikler düzenler.",
     "addr": "WC1A 2TA",
     "id": "pushkin-house",
-    "building": "1954’te kurulan kültür merkezi Bloomsbury’deki tarihî konutta faaliyet gösterir."
+    "building": "1954’te kurulan kültür merkezi Bloomsbury’deki tarihî konutta faaliyet gösterir.",
+    "photo": {
+      "src": "photos/pushkin-house.jpg",
+      "alt": "Pushkin House · Bloomsbury",
+      "width": 960,
+      "height": 661,
+      "author": "GrindtXX",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pushkin_House_2020.jpg"
+    }
   },
   {
     "name": "Queen Charlotte's Cottage",
@@ -4831,7 +5201,17 @@
     "detail": "Kew Gardens’ın daha sakin bir köşesindeki bu saz çatılı ev, kraliyet ailesinin yürüyüşlerde dinlenmesi ve piknik yapması için kullanılıyordu.\n\nSaz çatı ve tarihî iç dekorasyon saray dışındaki dinlenme kültürünü yansıtır.",
     "addr": "TW9 3AB",
     "id": "queen-charlotte-s-cottage",
-    "building": "18. yüzyılın ikinci yarısında Kew’de kraliyet ailesi için yapılan kır evidir."
+    "building": "18. yüzyılın ikinci yarısında Kew’de kraliyet ailesi için yapılan kır evidir.",
+    "photo": {
+      "src": "photos/queen-charlotte-s-cottage.jpg",
+      "alt": "Queen Charlotte's Cottage · Kew",
+      "width": 960,
+      "height": 720,
+      "author": "Atreides83",
+      "license": "CC BY 4.0",
+      "terms": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Queen_Charlotte%27s_cottage_in_Kew_Gardens.jpg"
+    }
   },
   {
     "name": "Queen Elizabeth's Hunting Lodge",
@@ -4898,7 +5278,17 @@
     "researchSources": [
       "https://www.rmg.co.uk/plan-your-visit/opening-times",
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
-    ]
+    ],
+    "photo": {
+      "src": "photos/queen-s-house.jpg",
+      "alt": "Queen's House · Greenwich",
+      "width": 960,
+      "height": 520,
+      "author": "Bill Bertram",
+      "license": "CC BY-SA 2.5",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Queens_House.jpg"
+    }
   },
   {
     "name": "Queer Britain",
@@ -5008,7 +5398,17 @@
     "detail": "Philip Webb’in William Morris için tasarladığı evde arkadaş çevresinin yaptığı duvar resimleri ve vitraylar, Arts and Crafts hareketinin ilk yıllarını yansıtıyor.",
     "addr": "DA6 8JF",
     "id": "red-house",
-    "building": "1859–1860 yıllarında Philip Webb tarafından tasarlanan konut Arts and Crafts mimarisinin öncülerindendir."
+    "building": "1859–1860 yıllarında Philip Webb tarafından tasarlanan konut Arts and Crafts mimarisinin öncülerindendir.",
+    "photo": {
+      "src": "photos/red-house.jpg",
+      "alt": "Red House · Bexleyheath",
+      "width": 960,
+      "height": 578,
+      "author": "Ethan Doyle White",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Philip_Webb%27s_Red_House_in_Upton.jpg"
+    }
   },
   {
     "name": "Red Mansion Foundation",
@@ -5144,7 +5544,7 @@
     "building": "1822’de kurulan akademinin Marylebone Road yerleşkesinde tarihî çalgı koleksiyonları korunur.",
     "photo": {
       "src": "photos/royal-academy-of-music-museum.jpg",
-      "alt": "Royal Academy of Music Museum · Regent's Park",
+      "alt": "Royal Academy of Music Museum’da yaylı çalgılar galerisi",
       "width": 960,
       "height": 640,
       "author": "Museumworker",
@@ -5168,7 +5568,7 @@
     "building": "Eski Hendon havaalanındaki müze 1972’de açıldı.",
     "photo": {
       "src": "photos/royal-air-force-museum-london.jpg",
-      "alt": "Royal Air Force Museum London · Colindale",
+      "alt": "Royal Air Force Museum London’ın uçak sergi salonu",
       "width": 960,
       "height": 640,
       "author": "The Royal Air Force Museum",
@@ -5192,7 +5592,17 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1"
-    ]
+    ],
+    "photo": {
+      "src": "photos/royal-armouries-tower-of-london.jpg",
+      "alt": "Tower of London içindeki White Tower",
+      "width": 960,
+      "height": 1440,
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_White_Tower_--_2016_--_4679.jpg"
+    }
   },
   {
     "name": "Royal College of Nursing Library and Museum",
@@ -5225,7 +5635,17 @@
       "https://www.rcp.ac.uk/about-us/rcp-museum/"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/royal-college-of-physicians-museum.jpg",
+      "alt": "Royal College of Physicians Museum · Regent's Park",
+      "width": 960,
+      "height": 540,
+      "author": "User:Justinc",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lasdun_Royal_College_of_Physicians_front_Dec_2005.jpg"
+    }
   },
   {
     "name": "Royal Hospital Chelsea Museum",
@@ -5302,7 +5722,17 @@
       "https://www.rmg.co.uk/plan-your-visit/opening-times",
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "photo": {
+      "src": "photos/royal-observatory-greenwich.jpg",
+      "alt": "Greenwich’te Flamsteed House’un kırmızı zaman küresi",
+      "width": 960,
+      "height": 1440,
+      "author": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London,_Greenwich,_Royal_Greenwich_Observatory_--_2016_--_4695.jpg"
+    }
   },
   {
     "name": "Royal Pharmaceutical Society Museum",
@@ -5377,7 +5807,7 @@
     "building": "Bugünkü katedral 1675–1710 arasında inşa edildi.",
     "photo": {
       "src": "photos/st-paul-s-cathedral.jpg",
-      "alt": "St Paul's Cathedral · Ludgate Hill",
+      "alt": "St Paul Katedrali’nin kubbesi ve batı kuleleri",
       "width": 960,
       "height": 659,
       "author": "Mark Fosh",
@@ -5438,7 +5868,7 @@
     ],
     "photo": {
       "src": "photos/science-museum.jpg",
-      "alt": "Science Museum · South Kensington",
+      "alt": "Science Museum’un Exhibition Road cephesi",
       "width": 960,
       "height": 720,
       "author": "Shadowssettle",
@@ -5465,7 +5895,17 @@
       "https://www.serpentinegalleries.org/whats-on/"
     ],
     "id": "serpentine-galleries",
-    "building": "South Gallery 1930’lardan kalma çay köşkünde, North Gallery ise eski barut deposunun dönüştürülmüş yapısında yer alır."
+    "building": "South Gallery 1930’lardan kalma çay köşkünde, North Gallery ise eski barut deposunun dönüştürülmüş yapısında yer alır.",
+    "photo": {
+      "src": "photos/serpentine-galleries.jpg",
+      "alt": "Serpentine Gallery’ye park tarafından bakış",
+      "width": 960,
+      "height": 636,
+      "author": "Txllxt TxllxT",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London_-_Hyde_Park_-_The_Ring_-_View_WNW_on_Serpentine_Gallery.jpg"
+    }
   },
   {
     "name": "Sherlock Holmes Museum",
@@ -5594,7 +6034,7 @@
     "building": "William Chambers tasarımı bugünkü kompleksin inşası 1776’da başladı.",
     "photo": {
       "src": "photos/somerset-house.jpg",
-      "alt": "Somerset House · Strand",
+      "alt": "Somerset House’un iç avlusu",
       "width": 640,
       "height": 447,
       "author": "Anthony O'Neil",
@@ -5681,7 +6121,17 @@
     "slug": "spencer-house",
     "detail": "Green Park’a bakan aristokrat konutunun salonlarında 18. yüzyıl neoklasik süslemeleri, duvar resimleri ve yaldızlı mobilyalar bir arada korunuyor.",
     "id": "spencer-house",
-    "building": "1756–1766 arasında inşa edilen aristokrat konutunun tasarımında John Vardy ve James Stuart rol aldı."
+    "building": "1756–1766 arasında inşa edilen aristokrat konutunun tasarımında John Vardy ve James Stuart rol aldı.",
+    "photo": {
+      "src": "photos/spencer-house.jpg",
+      "alt": "Spencer House · St James's",
+      "width": 960,
+      "height": 703,
+      "author": "Steve Cadman",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Spencer_House.jpg"
+    }
   },
   {
     "name": "Stephens Collection",
@@ -5709,7 +6159,17 @@
     "other": "https://www.ianvisits.co.uk/venues/strawberry-hill/",
     "detail": "Horace Walpole’un sivri kemerler ve vitraylarla düzenlediği ev, Gotik canlanma üslubunun erken örneklerinden. Odaların renkleri de bu teatral etkiyi güçlendiriyor.",
     "id": "strawberry-hill",
-    "building": "Horace Walpole 1747’den itibaren konutu Gotik üslupta yeniden düzenledi."
+    "building": "Horace Walpole 1747’den itibaren konutu Gotik üslupta yeniden düzenledi.",
+    "photo": {
+      "src": "photos/strawberry-hill.jpg",
+      "alt": "Strawberry Hill · Twickenham",
+      "width": 960,
+      "height": 561,
+      "author": "Chiswick Chap",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Strawberry_Hill_House_from_garden_in_2012_after_restoration.jpg"
+    }
   },
   {
     "name": "Studio Voltaire",
@@ -5738,7 +6198,17 @@
     "detail": "Hackney’deki Tudor dönemi evinde tüccarlar, okul öğrencileri ve 1980’lerde binaya yerleşen gruplar farklı izler bırakmış.",
     "addr": "E9 6JQ",
     "id": "sutton-house",
-    "building": "1535 dolaylarında Ralph Sadleir için inşa edilen Tudor konutudur."
+    "building": "1535 dolaylarında Ralph Sadleir için inşa edilen Tudor konutudur.",
+    "photo": {
+      "src": "photos/sutton-house.jpg",
+      "alt": "Sutton House · Hackney",
+      "width": 960,
+      "height": 941,
+      "author": "Ricardalovesmonuments",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sutton_House_London_Part_of_South_Facade.jpg"
+    }
   },
   {
     "name": "Syon House",
@@ -5794,7 +6264,7 @@
     ],
     "photo": {
       "src": "photos/tate-britain.jpg",
-      "alt": "Tate Britain · Millbank",
+      "alt": "Tate Britain’ın sütunlu giriş cephesi",
       "width": 960,
       "height": 699,
       "author": "Tony Hisgett from Birmingham, UK",
@@ -5830,7 +6300,7 @@
     ],
     "photo": {
       "src": "photos/tate-modern.jpg",
-      "alt": "Tate Modern · Bankside",
+      "alt": "Thames kıyısında Tate Modern ve eski elektrik santralinin bacası",
       "width": 960,
       "height": 720,
       "author": "Acabashi",
@@ -5854,7 +6324,7 @@
     "building": "1886’da yapımına başlanan köprü 1894’te açıldı.",
     "photo": {
       "src": "photos/tower-bridge.jpg",
-      "alt": "Tower Bridge · ",
+      "alt": "Gün doğumunda aydınlatılmış Tower Bridge",
       "width": 960,
       "height": 640,
       "author": "Fuzzypiggy",
@@ -5883,7 +6353,7 @@
     ],
     "photo": {
       "src": "photos/tower-of-london.jpg",
-      "alt": "Tower of London · Tower Hill",
+      "alt": "Tower of London’ın surları ve iç avluları",
       "width": 960,
       "height": 623,
       "author": "[Duncan] from Nottingham, UK",
@@ -6163,7 +6633,7 @@
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/victoria-and-albert-museum.jpg",
-      "alt": "Victoria and Albert Museum · South Kensington",
+      "alt": "Victoria and Albert Museum’un kemerli ana girişi",
       "width": 960,
       "height": 927,
       "author": "Diliff",
@@ -6231,7 +6701,7 @@
     "visitCheckedDate": "2026-12-29",
     "photo": {
       "src": "photos/wallace-collection.jpg",
-      "alt": "Wallace Collection · Marylebone",
+      "alt": "Wallace Collection’ın ana giriş kapısı",
       "width": 640,
       "height": 480,
       "author": "Anthony O'Neil",
@@ -6251,7 +6721,17 @@
     "source": "https://walthamstowpumphouse.org.uk/plan-your-visit",
     "detail": "Eski pompa istasyonunda buhar makineleriyle Walthamstow’un ulaşım ve üretim tarihine ait araçlar aynı alanda korunuyor.",
     "id": "walthamstow-pumphouse-museum",
-    "building": "19. yüzyıl sonlarına ait eski kanalizasyon pompa istasyonu sanayi mirası olarak korunur."
+    "building": "19. yüzyıl sonlarına ait eski kanalizasyon pompa istasyonu sanayi mirası olarak korunur.",
+    "photo": {
+      "src": "photos/walthamstow-pumphouse-museum.jpg",
+      "alt": "Walthamstow Pumphouse Museum · Walthamstow",
+      "width": 960,
+      "height": 641,
+      "author": "Walthamstow Pumphouse Museum by N Chadwick",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Walthamstow_Pumphouse_Museum_-_geograph.org.uk_-_7214945.jpg"
+    }
   },
   {
     "name": "Wandle Industrial Museum",
@@ -6265,7 +6745,17 @@
     "other": "https://londonist.com/london/museums-and-galleries/wandle-industrial-museum",
     "detail": "Wandle Nehri’nin akışı değirmenlere güç sağladı. Merton’daki tekstil baskıcılığı ve William Morris’in üretim atölyeleri bu sanayi geçmişinin parçaları.",
     "id": "wandle-industrial-museum",
-    "building": "1983’te kurulan müze Mitcham’daki yerel sanayi tarihine odaklanır."
+    "building": "1983’te kurulan müze Mitcham’daki yerel sanayi tarihine odaklanır.",
+    "photo": {
+      "src": "photos/wandle-industrial-museum.jpg",
+      "alt": "Wandle Industrial Museum · Mitcham",
+      "width": 960,
+      "height": 720,
+      "author": "Matt Brown",
+      "license": "CC BY 2.0",
+      "terms": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wandle_Industrial_Museum.jpg"
+    }
   },
   {
     "name": "Wandsworth Museum",
@@ -6356,7 +6846,17 @@
     "winter": 20270104,
     "detail": "John Wesley’nin evi ve mezarı şapelin hemen yanında. Alt kattaki müze, Metodist hareketin yayılışını mektuplar ve kişisel eşyalarla aktarıyor.",
     "id": "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house",
-    "building": "1778’de açılan şapel ve 1779 tarihli Wesley evi Metodist hareketin tarihî merkezidir."
+    "building": "1778’de açılan şapel ve 1779 tarihli Wesley evi Metodist hareketin tarihî merkezidir.",
+    "photo": {
+      "src": "photos/wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house.jpg",
+      "alt": "Wesley's Chapel, Museum of Methodism and John Wesley's House · ",
+      "width": 960,
+      "height": 1281,
+      "author": "ProfDEH",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Wesley_Chapel_London_(cropped).jpg"
+    }
   },
   {
     "name": "Queen’s Diamond Jubilee Galleries",
@@ -6447,7 +6947,17 @@
     "detail": "Cheam’deki ahşap iskeletli evin eğimli döşemeleri ve eklenen odaları, bir Tudor yapısının yüzyıllar boyunca nasıl değiştirildiğini gösteriyor.",
     "addr": "SM3 8QD",
     "id": "whitehall-historic-house",
-    "building": "1500 dolaylarına tarihlenen ahşap iskeletli Tudor konutudur."
+    "building": "1500 dolaylarına tarihlenen ahşap iskeletli Tudor konutudur.",
+    "photo": {
+      "src": "photos/whitehall-historic-house.jpg",
+      "alt": "Whitehall Historic House · Cheam",
+      "width": 412,
+      "height": 269,
+      "author": "Roger Miller",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Whitehall,_Cheam_-_geograph.org.uk_-_32986.jpg"
+    }
   },
   {
     "name": "Whitewebbs Museum of Transport",
@@ -6549,7 +7059,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/6353-wimbledon-windmill-museum",
     "detail": "Wimbledon Common’daki eski değirmenin içindeki modeller, farklı değirmen türlerinin rüzgâra karşı nasıl döndüğünü gösteriyor.",
     "id": "wimbledon-windmill-museum",
-    "building": "1817 tarihli değirmen Wimbledon Common’ın kırsal üretim geçmişini temsil eder."
+    "building": "1817 tarihli değirmen Wimbledon Common’ın kırsal üretim geçmişini temsil eder.",
+    "photo": {
+      "src": "photos/wimbledon-windmill-museum.jpg",
+      "alt": "Wimbledon Windmill Museum · Wimbledon",
+      "width": 819,
+      "height": 614,
+      "author": "Adrian Robson at English Wikipedia",
+      "license": "Public domain",
+      "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Windmill.jpg"
+    }
   },
   {
     "name": "World Rugby Museum",
@@ -6601,7 +7121,7 @@
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/young-v-a.jpg",
-      "alt": "Young V&A · Bethnal Green",
+      "alt": "Young V&A’in tuğla ve cam cephesi",
       "width": 960,
       "height": 720,
       "author": "Bex Walton",
@@ -6637,7 +7157,17 @@
     ],
     "building": "Stratford’daki Queen Elizabeth Olympic Park çevresinde geliştirilen çağdaş müze binası V&A’nın doğu Londra programının parçasıdır.",
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/v-a-east-museum.jpg",
+      "alt": "V&A East Museum’un iç mekânı, Stratford",
+      "width": 960,
+      "height": 720,
+      "author": "V&A East Museum, Stratford, East London by Alice Webb",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:V%5EA_East_Museum,_Stratford,_East_London_-_geograph.org.uk_-_8416407.jpg"
+    }
   },
   {
     "name": "V&A East Storehouse",
@@ -6661,7 +7191,17 @@
       "https://www.vam.ac.uk/info/va-east-storehouse-visual-story"
     ],
     "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2026-12-30",
+    "photo": {
+      "src": "photos/v-a-east-storehouse.jpg",
+      "alt": "V&A East Storehouse’un açık depo katları",
+      "width": 960,
+      "height": 1280,
+      "author": "mia!",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:V%26A_East_Storehouse_2025-10-02.jpg"
+    }
   },
   {
     "name": "The Charterhouse",
@@ -6675,7 +7215,17 @@
     "detail": "Orta Çağ manastırı daha sonra aristokrat konutu, okul ve yaşlılar için bir yaşam alanı oldu. Müze bu farklı kullanımları kazılardan çıkan nesnelerle anlatıyor.",
     "addr": "EC1M 6AN",
     "id": "the-charterhouse",
-    "building": "1371’de kurulan Kartuz manastırı 1611’de Thomas Sutton’ın hayır kurumuna dönüştürüldü."
+    "building": "1371’de kurulan Kartuz manastırı 1611’de Thomas Sutton’ın hayır kurumuna dönüştürüldü.",
+    "photo": {
+      "src": "photos/the-charterhouse.jpg",
+      "alt": "The Charterhouse · Smithfield",
+      "width": 960,
+      "height": 720,
+      "author": "KJP1",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:London_Charterhouse_-_Entrance_from_Charterhouse_Square.jpg"
+    }
   },
   {
     "name": "The National Archives Kew",
@@ -6688,7 +7238,17 @@
     "detail": "Nüfus sayımları, devlet yazışmaları ve tarihî haritalar burada korunuyor. Sergilere giriş ile özgün belgeleri okuma salonunda incelemek farklı işlemler.",
     "addr": "Bessant Drive, TW9 4DU",
     "id": "the-national-archives-kew",
-    "building": "Kew’deki arşiv binası 1977’de açıldı; devlet kayıtlarının korunması ve araştırılması için tasarlanmıştır."
+    "building": "Kew’deki arşiv binası 1977’de açıldı; devlet kayıtlarının korunması ve araştırılması için tasarlanmıştır.",
+    "photo": {
+      "src": "photos/the-national-archives-kew.jpg",
+      "alt": "The National Archives Kew · Kew",
+      "width": 640,
+      "height": 480,
+      "author": "The National Archives, Kew by Eirian Evans",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:The_National_Archives,_Kew_-_geograph.org.uk_-_2653394.jpg"
+    }
   },
   {
     "name": "The London Archives",

@@ -37,3 +37,19 @@ Yalnız price ve hours desteklenir. Önce deneme yapın. Tek hatalı satır büt
 Kalıcı durum geçmişi [museum-progress dalında](https://github.com/omerdarbaz1-eng/muzeneabi/blob/museum-progress/queue.json) tutulur. Bu dal yalnızca kimlikleri, inceleme durumlarını ve sayıları içerir. Katalog ve kaynak alıntıları bu dala yazılmaz.
 
 queue.json içindeki checks alanı aynı alan adındaki sayfaları, karşılaştırılacak ücretleri ve ortak saat ifadelerini işaretler. review_free_entry_match mevcut ücretsiz kaydıyla örtüşen bir ifadeyi gösterir. Ücretsiz etkinlik veya özel bir ziyaret dönemi söz konusu olabilir. Bu işaretlerin hiçbiri yayın onayı değildir.
+
+## Fotoğraf denetimi
+
+Kalıcı kapaklar data/london.json içindeki photo nesnesinden gelir. Dosya adı photos/<id>.jpg biçimindedir. Mimari duraklar architecture dizisinde ayrı açıklama ve fotoğraf taşır. Her fotoğrafta yazar, lisans, lisans bağlantısı, Commons dosya sayfası, alternatif metin ve boyutlar bulunur. Görseli orijinal kaynak sayfasından doğrulayın. Güncel konumu, şubeyi, fotoğraf tarihini ve yeniden kullanım şartlarını kontrol edin. Geçmiş bir sergi görüntüsünü güncel sergileme kanıtı saymayın.
+
+Adaylar GitHub'daki photo-research dalında tutulur. photo-review/meta.json ve additional.json dosyaları araştırma kayıtlarıdır. Bu dalı main ile birleştirmeyin. Yalnızca onaylanan JPG ve ilgili alanları aktarın. Yeni fotoğrafı olmayan kayıtlar için aşağıdaki komut kuyruk verir.
+
+    jq -r '.[]|select(.photo==null)|.id' data/london.json
+
+Yerel doğrulama için Chrome veya Chromium ve Python Playwright gerekir.
+
+    python scripts/check_photos.py
+    python scripts/browser_photos.py
+    node scripts/test_search.cjs
+
+London search iş akışı dağıtımdan sonra canlı JPG dosyalarını depodaki kopyalarla karşılaştırır.
