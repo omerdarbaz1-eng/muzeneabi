@@ -18,30 +18,8 @@ jobs:
           results=[]
           with sync_playwright() as p:
               b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
-              from pathlib import Path
-              Path("covers").mkdir(exist_ok=True)
-              for item in json.load(open("player-check.json")):
-                  code=item['code']
-                  t=b.new_page()
-                  images=[]
-                  def capture(r):
-                      if r.request.resource_type=='image' and r.status==200:images.append(r)
-                  t.on('response',capture)
-                  t.goto('https://www.instagram.com/p/'+code+'/embed/captioned/', wait_until='domcontentloaded')
-                  t.wait_for_timeout(2500)
-                  body=t.locator('body').inner_text()
-                  if 'omerdarbaz' in body.lower():
-                      results.append([code,body[:240]])
-                      urls=t.evaluate("Array.from(document.images).filter(i=>i.naturalWidth>=300&&i.naturalHeight>=i.naturalWidth).map(i=>i.currentSrc)")
-                      for img in images:
-                          if img.url in urls and img.body().startswith(b'\xff\xd8'):
-                              Path('covers/'+code+'.jpg').write_bytes(img.body())
-                              break
-                  t.close()
-          open('covers/titles.json','w').write(json.dumps(results))
-          PY
-          git add covers
-          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Review six owner video covers for the home page" && git push
+              t=b.new_page(viewport={'width':390,'height':844})
+              t.set_default_timeout(18000)
               for i in range(16):
                   t.goto('https://omerdarbaz1-eng.github.io/muzeneabi/?design='+str(i),wait_until='domcontentloaded')
                   t.wait_for_timeout(3000)
