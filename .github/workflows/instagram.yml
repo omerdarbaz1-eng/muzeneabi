@@ -18,7 +18,7 @@ jobs:
           results=[]
           with sync_playwright() as p:
               b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
-              for path in ('embed/','reels/'):
+              for path in ('embed/',):
                   t=b.new_page()
                   row={}
                   results.append(row)
@@ -29,6 +29,11 @@ jobs:
                       row['title']=t.title()[:90]
                       row['owner']='omerdarbaz' in t.locator('body').inner_text().lower()
                       row['images']=t.locator('img').count()
+                      row['anchors']=t.evaluate("()=>Array.from(document.links,a=>[a.pathname,a.className]).slice(0,16)")
+                      row['elements']=t.evaluate("()=>Array.from(document.images,a=>a.parentElement.parentElement.outerHTML.split('<img')[0].slice(0,160))")
+                      html=t.content().replace('\\','')
+                      row['codes']=re.findall(r'"(?:shortcode|code)":"([a-zA-Z0-9_-]{10,12})"',html)[:12]
+                      row['types']=re.findall(r'"(?:product_type|is_video|media_type)":([^,}]{1,15})',html)[:30]
                       row['links']=t.evaluate("""()=>Array.from(document.links,a=>[a.pathname,a.parentElement.querySelector('video,svg[aria-label*=Reel]')!==null]).filter(a=>a[0].match(/\/(p|reel)\//)).slice(0,20)""")
                       row['reels']=list(set(re.findall(r'/omerdarbaz/reel/([\w-]+)/',t.content())))[:20]
                   except Exception as e:row['error']=str(e)[:140]
