@@ -508,7 +508,51 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Barbican_Lakeside_on_a_summer_evening.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Su seviyesinden Barbican",
+        "text": "Teras boyunca yürürken önce beton balkonlara, sonra sudaki yansımalarına bak. Düz ve keskin çizgilerin suyun hareketiyle nasıl bozulduğunu aynı anda görebileceğin bir nokta bul.",
+        "photo": {
+          "src": "photos/barbican-centre-stop-51.jpg",
+          "width": 960,
+          "height": 1267,
+          "alt": "Lakeside Terrace ve göl",
+          "author": "Lakeside Terrace, Barbican Centre by Jim Osley",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lakeside_Terrace,_Barbican_Centre_-_geograph.org.uk_-_4200545.jpg"
+        }
+      },
+      {
+        "title": "Yükseltilmiş yaya yolları",
+        "text": "Yaya yolunda bir köprüye geldiğinde aşağıdaki sokağın yönünü takip et. Senin yürüdüğün güzergâhın araç yollarından nasıl ayrıldığını ve binaları hangi katta birbirine bağladığını incele.",
+        "photo": {
+          "src": "photos/barbican-centre-stop-52.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "Barbican’daki Speed Highwalk",
+          "author": "Salimfadhley",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Speed_Highwalk,_Barbican_London.jpg"
+        }
+      },
+      {
+        "title": "Betonun içindeki sera",
+        "text": "Sera her gün açık olmayabiliyor. Ziyaret saatine denk gelirsen büyük yaprakların arkasındaki beton taşıyıcıları ara. Dışarıda sert görünen yüzeylerin içeride bitkilerle nasıl çevrelendiğine bak.",
+        "photo": {
+          "src": "photos/barbican-centre-stop-50.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Barbican Conservatory’nin bitkili geçitleri",
+          "author": "Scott Wylie from UK",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Conservatory,_Barbican_Centre,_London._Fujifilm._(51894641727).jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Barnet Museum",
@@ -998,7 +1042,38 @@
     "pass": "National Art Pass ile ücretli sergilerde %50 indirim.",
     "access": "Kalıcı koleksiyon ücretsiz; garantili giriş için ücretsiz saatli bilet önerilir. Rehber köpek kabul edilir; erişilebilir tuvaletler, oturma alanları ve seçili galeriler için büyük puntolu rehberler bulunur. Aile etkinlikleri okul tatillerinde ve seçili hafta sonlarında düzenlenir.",
     "alias": "British Museum; Britanya Müzesi; İngiliz Müzesi",
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2026-12-30",
+    "stops": [
+      {
+        "title": "Büyük Avlu’nun cam çatısı",
+        "text": "Okuma Salonu’nun duvarını takip ederek yarım tur at. Başını kaldırdığında cam üçgenlerin yön değiştirdiğini göreceksin. Dairesel salonla avlunun düz kenarlarını tek bir çatı altında nasıl birleştirirdin?",
+        "photo": {
+          "src": "photos/british-museum-stop-0.jpg",
+          "width": 960,
+          "height": 1350,
+          "alt": "Great Court ve yuvarlak Okuma Salonu",
+          "author": "Andrew Dunn , http://www.andrewdunnphoto.com/",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:British_Museum_Great_Court_roof.jpg"
+        },
+        "history": "Foster + Partners’ın tasarladığı çatı 2000’de açıldı. Eskiden kütüphane depolarıyla dolu olan avlu, bugün müzenin farklı kanatlarına dağılan yolların kesiştiği yer."
+      },
+      {
+        "title": "Okuma Salonu’nun merkezini bul",
+        "text": "Avludan yuvarlak duvarı takip ederken bu fotoğrafı aç. Masaların tek bir merkeze doğru nasıl uzandığına bak. Dışarıdan izlediğin eğri, içeride kitap raflarının ve çalışma sıralarının düzenini belirliyor. İç mekâna giriş için güncel erişim koşullarını kontrol et.",
+        "photo": {
+          "src": "photos/british-museum-stop-103.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Okuma masalarının arşiv görüntüsü",
+          "author": "Bobulous",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:British_Museum_Reading_Room,_reading_desk_F1.jpg"
+        }
+      }
+    ]
   },
   {
     "name": "British Optical Association Museum",
@@ -1629,7 +1704,58 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Chiswick_House_from_SE_(cropped).jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Bahçe köprüsü",
+        "text": "Köprüye gelmeden kıyıdan bir kez durup bak. Sonra köprünün üzerinden suyu iki yönde izle. İlk bakışta manzaranın parçası olan yapının şimdi bir seyir noktasına dönüşmesine dikkat et.",
+        "photo": {
+          "src": "photos/chiswick-house-stop-77.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "Chiswick House bahçelerindeki köprü",
+          "author": "Bridge in Chiswick House Gardens by Peter Trimming",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Bridge_in_Chiswick_House_Gardens_-_geograph.org.uk_-_1787263.jpg"
+        },
+        "guide": "https://chiswickhouseandgardens.org.uk/explore/the-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Kaskadın taş kemerleri",
+        "text": "Su kenarında taş örgüyü ve kemer açıklıklarını ara. Bitkilerin arasından kendiliğinden çıkmış gibi görünen bu köşede insan eliyle kurulmuş simetriyi bul. Su akışı mevsime göre değişebilir.",
+        "photo": {
+          "src": "photos/chiswick-house-stop-78.jpg",
+          "width": 800,
+          "height": 600,
+          "alt": "Bahçedeki yapay çağlayan",
+          "author": "Cascade feature in Chiswick House gardens by David Smith",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cascade_feature_in_Chiswick_House_gardens_-_geograph.org.uk_-_2308158.jpg"
+        },
+        "guide": "https://chiswickhouseandgardens.org.uk/explore/the-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Seranın cam cephesi",
+        "text": "Serayı dışarıdan bir uçtan diğerine takip et. Ortadaki yüksek bölümü ve yanlarda tekrarlanan cam panelleri incele. Bitkiler için ışık toplamakla bahçeye düzenli bir cephe vermek aynı yapıda buluşuyor.",
+        "photo": {
+          "src": "photos/chiswick-house-stop-79.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Chiswick House serası",
+          "author": "Chiswick House conservatory by Mark Percy",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Chiswick_House_conservatory_-_geograph.org.uk_-_7454147.jpg"
+        },
+        "guide": "https://chiswickhouseandgardens.org.uk/explore/the-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ],
+    "openStopArea": "Bu üç durak bahçede. Evin kapalı olduğu dönemde bahçe giriş saatlerini esas al."
   },
   {
     "name": "Churchill War Rooms",
@@ -1661,7 +1787,57 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:MapRoomCabinetWarRoomsTrim.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Harita Odası’nda bilgi akışı",
+        "text": "Önce duvar haritasına, sonra masalardaki telefonlara bak. Bir geminin konumunu bildiren kısa bir mesajın, odadaki herkesin görebildiği bir işarete dönüşene kadar izleyeceği yolu düşün.",
+        "photo": {
+          "src": "photos/churchill-war-rooms-stop-33.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Map Room’daki çalışma masaları",
+          "author": "JRennocks",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Map_Room,_Churchill_War_Rooms.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Toplantı masasındaki görüş açısı",
+        "text": "Masanın kısa kenarından bakan biriyle uzun kenarında oturan birinin aynı duvar haritasını nasıl göreceğini karşılaştır. Harita Odası’nda toplanan bilgilerin burada nasıl tartışılabildiğini hayal et.",
+        "photo": {
+          "src": "photos/churchill-war-rooms-stop-84.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Savaş odalarında toplantı düzeni",
+          "author": "WFan",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20191102_Churchill_War_Rooms_conference_room.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Yeraltında bir mutfak",
+        "text": "Haritaların ardından küçük mutfağa bak. Ocak ile çalışma tezgâhı arasındaki mesafe, yeraltında uzun vardiyalar boyunca sıcak yemek hazırlamak için ayrılan alanı gösteriyor.",
+        "photo": {
+          "src": "photos/churchill-war-rooms-stop-83.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Savaş odalarının mutfağı",
+          "author": "WFan",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20191102_Churchill_War_Rooms_Kitchen.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/churchill-war-rooms",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "City of London Police Museum",
@@ -1973,7 +2149,55 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Northeast_View_of_the_Cutty_Sark_in_Greenwich.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Dümen başından güverte",
+        "text": "Kıç tarafta dümenin arkasından geminin başına doğru bak. Direklerin ve halatların arasından ne kadarını görebiliyorsun? Şimdi aynı görüş alanını yelkenler açılmışken hayal et.",
+        "photo": {
+          "src": "photos/cutty-sark-museum-stop-21.jpg",
+          "width": 960,
+          "height": 639,
+          "alt": "Cutty Sark’ın ahşap dümeni",
+          "author": "www.mgaylard.co.uk and thanks for looking",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_Ships_Wheel-3303.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/cutty-sark",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Pruvadaki yüzler",
+        "text": "Koleksiyon bölümüne erişebildiğinde figürlerden ikisini seç. Yüzlerinin yönünü ve öne doğru eğilen gövdelerini karşılaştır. Bu heykelleri vitrinde karşında dururken değil, suyun üzerinden sana doğru gelirken düşün.",
+        "photo": {
+          "src": "photos/cutty-sark-museum-stop-19.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Cutty Sark’taki gemi başı figürleri",
+          "author": "Cutty Sark figurehead collection by Mark Percy",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cutty_Sark_figurehead_collection_-_geograph.org.uk_-_4147767.jpg"
+        }
+      },
+      {
+        "title": "Geminin altına geç",
+        "text": "Geminin altından bakınca omurganın iki yanında gövdenin ne kadar genişlediğini görebilirsin. Baş tarafa doğru yürüyüp daralan hatları izle. Güverteden bu biçimi fark etmek çok daha zor.",
+        "photo": {
+          "src": "photos/cutty-sark-museum-stop-64.jpg",
+          "width": 960,
+          "height": 641,
+          "alt": "Yükseltilmiş gövdeye alttan bakış",
+          "author": "Nick Richards",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Underneath_the_Cutty_Sark_2012-09-14.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/cutty-sark",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Danson House",
@@ -2268,7 +2492,57 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Eltham_Palace-8242930494.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Işığın toplandığı giriş salonu",
+        "text": "Salonun ortasına yaklaş ve yukarıdaki yuvarlak ışıklığın biçimini aşağıdaki mobilyalarla karşılaştır. Ahşap duvarların eğrisi, kapıların arasındaki geçişi nasıl değiştiriyor?",
+        "photo": {
+          "src": "photos/eltham-palace-stop-35.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Art Deco giriş salonu",
+          "author": "The Entrance Hall at Eltham Palace by Marathon",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Entrance_Hall_at_Eltham_Palace_-_geograph.org.uk_-_7775386.jpg"
+        },
+        "guide": "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Büyük Salon’un ahşap çatısı",
+        "text": "Giriş salonundan sonra burada gözünü duvarlardan çatıya taşı. Bir önceki odada ışık merkezden gelirken bu salonda uzun yan pencerelerin ahşap iskeleti nasıl aydınlattığına bak.",
+        "photo": {
+          "src": "photos/eltham-palace-stop-36.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Orta Çağ’dan kalan Büyük Salon",
+          "author": "The Great Hall at Eltham Palace by Marathon",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Hall_at_Eltham_Palace_-_geograph.org.uk_-_7782602.jpg"
+        },
+        "guide": "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Hendekten saraya bakış",
+        "text": "Bahçede köprüyü yandan görebileceğin bir yer seç. Su yüzeyindeki yansımadan başlayıp kemeri ve taş duvarı takip et. İçerideki modern odalardan sonra eski sarayın sınırlarını en iyi burada okuyabilirsin.",
+        "photo": {
+          "src": "photos/eltham-palace-stop-37.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Saray bahçesindeki köprü ve hendek",
+          "author": "Eltham Palace moat by Marathon",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Eltham_Palace_moat_-_geograph.org.uk_-_5050447.jpg"
+        },
+        "guide": "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Enfield Museum",
@@ -2974,7 +3248,52 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Saat Avlusu’ndaki gökyüzü",
+        "text": "Kadranda önce alıştığın saat rakamlarını, ardından iç içe geçmiş diğer halkaları ara. Sarayda yaşayan birinin gökyüzüyle ilgili hangi bilgileri tek bir bakışta öğrenebileceğini düşün.",
+        "photo": {
+          "src": "photos/hampton-court-palace-stop-23.jpg",
+          "width": 480,
+          "height": 640,
+          "alt": "Anne Boleyn Kapısı’nın astronomik saati",
+          "author": "Hampton Court Palace; Clock Court, Anne Boleyn's Gatehouse and the Astronomical Clock by David Dixon",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_Clock_Court,_Anne_Boleyn%27s_Gatehouse_and_the_Astronomical_Clock_-_geograph.org.uk_-_4434627.jpg"
+        },
+        "history": "1540’ta VIII. Henry için yapılan saat, Thames’teki yüksek su zamanını da gösteriyordu. Saraya nehir yoluyla gidip gelenler için gelgit bilgisi yolculuk planının parçasıydı."
+      },
+      {
+        "title": "Sarayın mutfak avlusu",
+        "text": "Mutfaklara giden yolda çatının üzerindeki bacaları say. İçeri girince ocakların genişliğiyle servis kapılarının boyutunu karşılaştır. Yüzlerce kişiye sıcak yemek yetiştirmek için hangi işleri aynı anda yürütmek gerekirdi?",
+        "photo": {
+          "src": "photos/hampton-court-palace-stop-25.jpg",
+          "width": 640,
+          "height": 426,
+          "alt": "Tudor mutfaklarının tuğla cephesi",
+          "author": "Hampton Court Palace - Kitchens by N Chadwick",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace_-_Kitchens_-_geograph.org.uk_-_5627427.jpg"
+        }
+      },
+      {
+        "title": "Çit labirenti",
+        "text": "Bahçe açıksa ilk yol ayrımında arkana dönüp girişin hâlâ görünüp görünmediğine bak. Aynı yükseklikteki çitler görüşünü kesince küçük bir dönüş bile yön duygunu değiştiriyor.",
+        "photo": {
+          "src": "photos/hampton-court-palace-stop-24.jpg",
+          "width": 640,
+          "height": 480,
+          "alt": "Hampton Court’un bahçe labirenti",
+          "author": "Hampton Court Maze by ad acta",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Maze_-_geograph.org.uk_-_3073687.jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Handel Hendrix House",
@@ -3127,7 +3446,57 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_November_2013-14a.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Güvertedeki top kulesi",
+        "text": "Yandan bakınca ayrı ayrı görünen namluların tek kulede nasıl birleştiğine dikkat et. Güverte boyunca yürürken kulenin dönebilmesi için çevresinde bırakılan alanı bul.",
+        "photo": {
+          "src": "photos/hms-belfast-stop-29.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "HMS Belfast’ın top namluları",
+          "author": "HMS Belfast Guns by Colin Smith",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HMS_Belfast_Guns_-_geograph.org.uk_-_2087301.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/hms-belfast",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Makine dairesinin göstergeleri",
+        "text": "Erişime açık olduğunda göstergelerin önünde dur. Kadranları ve kumanda kollarını gözünle eşleştir. Dışarıyı göremeyen bir görevli geminin hızındaki değişimi hangi işaretlerden anlardı?",
+        "photo": {
+          "src": "photos/hms-belfast-stop-31.jpg",
+          "width": 640,
+          "height": 424,
+          "alt": "Ön makine dairesindeki kontrol paneli",
+          "author": "HMS Belfast - forward engine room by Chris Allen",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HMS_Belfast_-_forward_engine_room_-_geograph.org.uk_-_2633045.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/hms-belfast",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Köprüüstünü kıyıdan bul",
+        "text": "Gemiye binmeden önce kıyıdan üst üste sıralanan güvertelere bak. Gövdenin üstünde yükselen köprüüstünü bul. İçeride dar geçitlerden ilerlerken geminin hangi seviyesinde olduğunu hatırlamak için bu görüntüyü kullan.",
+        "photo": {
+          "src": "photos/hms-belfast-stop-81.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "HMS Belfast’ın üst güverteleri",
+          "author": "View of HMS Belfast from the top deck of the City Cruises vessel \"Millennium Time\" by Robert Lamb",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_HMS_Belfast_from_the_top_deck_of_the_City_Cruises_vessel_%22Millennium_Time%22_-_geograph.org.uk_-_5414320.jpg"
+        },
+        "guide": "https://www.iwm.org.uk/visits/hms-belfast",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Hogarth's House",
@@ -3631,7 +4000,51 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kensington_Palace,_the_South_Front_-_geograph.org.uk_-_287402.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Victoria’nın heykeli",
+        "text": "Heykele yaklaşmadan önce sarayla birlikte görebileceğin bir yerde dur. Uzun cephenin hangi bölümüyle aynı hizada olduğunu bul. Sonra yaklaşıp oturan figürün kıyafetindeki kıvrımlara bak.",
+        "photo": {
+          "src": "photos/kensington-palace-stop-75.jpg",
+          "width": 640,
+          "height": 480,
+          "alt": "Sarayın önündeki Kraliçe Victoria heykeli",
+          "author": "Kensington Palace & statue of Queen Victoria by Graham Hogg",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kensington_Palace_%5E_statue_of_Queen_Victoria_-_geograph.org.uk_-_7843174.jpg"
+        }
+      },
+      {
+        "title": "Kralın Merdiveni",
+        "text": "Basamakları çıkarken duvardaki seyircilerin yüzlerine bak. Gerçek korkuluğun nerede bittiğini, boyayla yapılmış mimarinin nerede başladığını ayırt etmeye çalış. Sahanlığa gelince aynı yüzlere geri dönüp bak.",
+        "photo": {
+          "src": "photos/kensington-palace-stop-74.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "King’s Staircase’in resimli duvarları",
+          "author": "Robert Lamb",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Kings_Staircase_in_Kensington_Palace_(geograph_6333654).jpg"
+        }
+      },
+      {
+        "title": "Çökertilmiş bahçe",
+        "text": "Bahçeyi çevreleyen yoldan havuzun uzun eksenini bul. Suya yansıyan bitkilerle arkadaki sıraları karşılaştır. Mevsimle çiçekler değişse bile bahçenin simetrisini bu çizgiden okuyabilirsin.",
+        "photo": {
+          "src": "photos/kensington-palace-stop-73.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Sunken Garden’ın uzun havuzu",
+          "author": "AndyScott",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Kensington_Palace,_The_Sunken_Garden_2025.jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Kenwood House",
@@ -3678,7 +4091,65 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Palm House’un içinde yukarı bak",
+        "text": "Önce bir palmiye yaprağının ana damarını ucuna kadar izle. Sonra cam çatının demir kaburgalarına bak. Bitkilerle yapının aynı kadraja girdiği yerde seranın yüksekliğini daha iyi hissedeceksin.",
+        "photo": {
+          "src": "photos/kew-gardens-stop-9.jpg",
+          "width": 960,
+          "height": 1440,
+          "alt": "Palmiyeler ve kavisli sera çatısı",
+          "author": "jacquemart",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Palm_House_interior,_Royal_Botanical_Gardens,_Kew_2026-05-20.jpg"
+        }
+      },
+      {
+        "title": "Temperate House’un katmanları",
+        "text": "Seraya girmeden birkaç adım geri çekil. Ortadaki yüksek bölümün iki yana doğru nasıl alçaldığını incele. İçeride Palm House’un nemli tropik ortamıyla buradaki ılıman iklim bitkilerini karşılaştır.",
+        "photo": {
+          "src": "photos/kew-gardens-stop-8.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Ilıman iklim serasının cephesi",
+          "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:At_Royal_Botanic_Gardens,_Kew_2024_513_-_Temperate_House.jpg"
+        }
+      },
+      {
+        "title": "Ağaçların hizasında yürüyüş",
+        "text": "Yürüyüş yolu açıksa zeminden bir ağaç seç ve tepeye çıktığında aynı ağacı yeniden bul. Aşağıdan tek bir kütle gibi duran yaprakların arasında ne kadar boşluk olduğunu yukarıdan görmek daha kolay.",
+        "photo": {
+          "src": "photos/kew-gardens-stop-10.jpg",
+          "width": 960,
+          "height": 540,
+          "alt": "Treetop Walkway ve ağaç tepeleri",
+          "author": "Treetop Walkway, Kew Gardens by Bryn Holmes",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Treetop_Walkway,_Kew_Gardens_-_geograph.org.uk_-_7746351.jpg"
+        }
+      },
+      {
+        "title": "Büyük Pagoda’nın saçakları",
+        "text": "Yapının tabanına gelmeden önce uzaktan katları say. Yaklaştığında gözünü bir köşeye sabitle ve üst üste gelen saçakların yukarı doğru nasıl küçüldüğünü izle. Bu ayrıntıyı görmek için kuleye çıkman gerekmiyor.",
+        "photo": {
+          "src": "photos/kew-gardens-stop-11.jpg",
+          "width": 960,
+          "height": 1171,
+          "alt": "Great Pagoda’nın katları",
+          "author": "Mx. Granger",
+          "license": "CC0",
+          "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Pagoda_at_Kew_Gardens_2.jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Kew Palace",
@@ -4879,7 +5350,10 @@
     },
     "highlight": {
       "image": "art2.png",
-      "source": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg"
+      "source": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg",
+      "guide": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers",
+      "room": "43",
+      "guideCheckedDate": "2026-12-30"
     },
     "visitorNotes": [
       {
@@ -4896,6 +5370,44 @@
         "score": 1,
         "text": "Van Gogh ve Caravaggio tabloları ziyaretçinin favorileri olmuş.",
         "source": "https://www.reddit.com/comments/vnst12/"
+      }
+    ],
+    "stops": [
+      {
+        "title": "Elçiler",
+        "text": "İki adamın ayaklarının önündeki uzun, açık renkli şekle bak. Şimdi tablonun sağ kenarına yaklaşıp yüzeye dar bir açıdan bakmayı dene. Bozulmuş leke bir kafatasına dönüşüyor. Karşıya dönünce raftaki lavtanın kopmuş telini de ara.",
+        "photo": {
+          "src": "photos/national-gallery-stop-101.jpg",
+          "width": 960,
+          "height": 946,
+          "alt": "Hans Holbein, The Ambassadors, 1533",
+          "author": "Hans Holbein the Younger",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg"
+        },
+        "history": "Holbein 1533’te Fransız elçi Jean de Dinteville ile piskopos Georges de Selve’i birlikte resmetti. Ölçüm aletleri ve kitaplarla çevrili bu iki kişinin önündeki kafatası, bilginin ve mevkinin sınırlarını hatırlatıyor. National Gallery eseri 1890’da satın aldı.",
+        "guide": "https://www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors",
+        "guideCheckedDate": "2026-12-30",
+        "room": "4"
+      },
+      {
+        "title": "Temeraire’in son yolculuğu",
+        "text": "Önde duman çıkaran küçük, koyu renkli römorkörü bul. Arkasındaki dev yelkenlinin direkleri ise neredeyse gökyüzünde eriyor. Birinin bacasından çıkan dumanla sağdaki gün batımının suya düşen rengini karşılaştır.",
+        "photo": {
+          "src": "photos/national-gallery-stop-43.jpg",
+          "width": 960,
+          "height": 713,
+          "alt": "J. M. W. Turner, The Fighting Temeraire, 1839",
+          "author": "J. M. W. Turner",
+          "license": "Public domain",
+          "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Fighting_Temeraire,_JMW_Turner,_National_Gallery.jpg"
+        },
+        "history": "Trafalgar’da savaşan Temeraire, 1838’de sökülmek üzere Thames boyunca çekildi. Turner ertesi yıl bu yolculuğu resmederken yelken çağının sonunu bir gün batımıyla yan yana getirdi. Tablo 1856’da sanatçının vasiyetiyle ulusal koleksiyona geçti.",
+        "guide": "https://www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire",
+        "guideCheckedDate": "2026-12-30",
+        "room": "40"
       }
     ]
   },
@@ -4928,7 +5440,42 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:EH1211481_National_Maritime_Museum_10_(cropped).JPG"
-    }
+    },
+    "stops": [
+      {
+        "title": "Şişedeki Nelson gemisi",
+        "text": "Müzenin dışında dev şişeyi bul. İlk bakışta tanıdık bir gemi maketi göreceksin. Yaklaşınca desenli yelkenlere bak. Bir Britanya savaş gemisinin yelkenlerinde bu renkleri görmek sana hangi ticaret yollarını düşündürüyor?",
+        "photo": {
+          "src": "photos/national-maritime-museum-stop-57.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "Yinka Shonibare’nin Nelson’s Ship in a Bottle adlı eseri",
+          "author": "View of Yinka Shonibare's Nelson's Ship in a Bottle by the Brasserie cafe in the National Maritime Museum by Robert Lamb",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Yinka_Shonibare%27s_Nelson%27s_Ship_in_a_Bottle_by_the_Brasserie_cafe_in_the_National_Maritime_Museum_-_geograph.org.uk_-_5182824.jpg"
+        },
+        "history": "Yinka Shonibare, Nelson’ın amiral gemisi HMS Victory’yi örnek aldı. Eser 2010’da Trafalgar Meydanı’nın dördüncü kaidesine yerleştirildi. 2012’de bir bağış kampanyasıyla Greenwich’e taşındı.",
+        "guide": "https://www.rmg.co.uk/national-maritime-museum/attractions/nelsons-ship-bottle",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Yerden bakınca, yukarıdan bakınca",
+        "text": "Ocean Map alanı açıksa İngiltere’den başlayıp bir deniz rotası seç. Kıtaların kıyı çizgileri yerine aralarındaki suyu takip et. Fotoğrafta görülen eski haritayla bugünkü düzen arasında hangi farkları bulabilirsin?",
+        "photo": {
+          "src": "photos/national-maritime-museum-stop-58.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Cam çatılı salondaki dünya haritasının eski düzeni",
+          "author": "Sekarchamdi",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Great_Map_Hall_di_National_Maritime_Museum,_London.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/national-maritime-museum/attractions/great-map",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "National Portrait Gallery",
@@ -5023,6 +5570,40 @@
         "text": "Binayı çok etkileyici bulan bir ziyaretçiye göre sadece Hintze Salonu için bile gitmeye değer.",
         "source": "https://www.reddit.com/comments/1v5hvl5/"
       }
+    ],
+    "stops": [
+      {
+        "title": "Hintze Hall’un botanik tavanı",
+        "text": "Balina iskeletinin üstündeki dikdörtgen panellere bak. Bir yaprağın çerçeveye sığması için nasıl kıvrıldığını seçmeye çalış. Yan yana iki paneli karşılaştırınca tavanı bir bitki albümü gibi okuyabilirsin.",
+        "photo": {
+          "src": "photos/natural-history-museum-stop-44.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Ana salonun boyalı tavan panelleri",
+          "author": "Txllxt TxllxT",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Cromwell_Road_-_Natural_History_Museum_1881_by_Alfred_Waterhouse_-_Central_Hall_-_View_Up_on_the_Painted_Ceiling_I.jpg"
+        },
+        "guide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Merdivendeki Darwin",
+        "text": "Ana merdivene doğru ilerlerken önce heykelin ellerine, sonra yüzüne bak. Sahanlığa çıktığında yönünü tersine çevir. Darwin’in oturduğu yerden ana salonun ve balinanın nasıl göründüğünü keşfet.",
+        "photo": {
+          "src": "photos/natural-history-museum-stop-45.jpg",
+          "width": 960,
+          "height": 1238,
+          "alt": "Charles Darwin’in oturan heykeli",
+          "author": "Julian Herzog ( Website )",
+          "license": "CC BY 4.0",
+          "terms": "https://creativecommons.org/licenses/by/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Charles_Darwin_Natural_History_Museum_London_2020_02.jpg"
+        },
+        "guide": "https://www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html",
+        "guideCheckedDate": "2026-12-30"
+      }
     ]
   },
   {
@@ -5072,7 +5653,56 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "İki kubbenin arasındaki açıklık",
+        "text": "Nehir tarafında iki kubbenin arasına geçip içeriye, Queen’s House yönüne bak. Binaları ayıran boşluğun uzaktaki yapıyı nasıl çerçevelediğini görmek için birkaç adım sağa sola kay.",
+        "photo": {
+          "src": "photos/old-royal-naval-college-stop-92.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Greenwich’teki ikiz kubbeler",
+          "author": "Greenwich: Old Royal Naval College: King William & Queen Mary's Quarter Domes by Nigel Cox",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Greenwich,_Old_Royal_Naval_College,_King_William_%5E_Queen_Mary%27s_Quarter_Domes_-_geograph.org.uk_-_5924793.jpg"
+        }
+      },
+      {
+        "title": "Painted Hall’un tavanı",
+        "text": "Önce gerçek duvarın tavana değdiği sınırı bul. Sonra boyayla çizilmiş sütunları ve açıklıkları takip et. Birkaç adım ilerleyince hangi figürlerin aşağıya doğru uzanıyormuş gibi göründüğüne bak.",
+        "photo": {
+          "src": "photos/old-royal-naval-college-stop-89.jpg",
+          "width": 666,
+          "height": 1000,
+          "alt": "Boyalı Salon’un tavan resimleri",
+          "author": "Painted Hall, Greenwich - Ceiling by John Salmon",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Painted_Hall,_Greenwich_-_Ceiling_-_geograph.org.uk_-_3192578.jpg"
+        },
+        "history": "James Thornhill bu resim programı üzerinde 1707’den 1726’ya kadar çalıştı. Mimari yanılsamalar, salonun üzerinde bir başka mekân açılıyormuş hissi veriyor.",
+        "guide": "https://ornc.org/explore-whats-here/painted-hall/",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Şapelin org cephesi",
+        "text": "Şapel ibadet dışında ziyarete açıksa giriş tarafına dönüp orgun borularını incele. Boruların farklı boylarının üstte oluşturduğu çizgiyi aşağıdaki sütunlarla karşılaştır.",
+        "photo": {
+          "src": "photos/old-royal-naval-college-stop-91.jpg",
+          "width": 480,
+          "height": 640,
+          "alt": "Şapelin galerisi ve org boruları",
+          "author": "Chris Downer",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Greenwich,_Old_Naval_College_chapel_-_organ_-_geograph.org.uk_-_651627.jpg"
+        },
+        "guide": "https://ornc.org/explore-whats-here/chapel/",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Old Speech Room Gallery and Museum, Harrow School",
@@ -5452,7 +6082,42 @@
       "license": "CC BY-SA 2.5",
       "terms": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Queens_House.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Lale Merdiveni’nin boşluğu",
+        "text": "Merdivenin altından yukarı bak. Gözün ortada bir taşıyıcı ararken basamaklar açık bir boşluğun çevresinde dönüyor. Korkuluktaki mavi çiçekleri takip ederek sarmalın daraldığı noktayı bul.",
+        "photo": {
+          "src": "photos/queen-s-house-stop-13.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Tulip Stairs’in alttan görünüşü",
+          "author": "Michael Coppins",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Greenwich_Queens_House,_Tulip_Stairs.jpg"
+        },
+        "history": "Inigo Jones’un merdiveninde basamakların bir ucu duvara girer, diğer ucu alttaki basamaktan destek alır. Böylece ortada görüşü kesen bir sütuna ihtiyaç kalmaz.",
+        "guide": "https://www.rmg.co.uk/queens-house/attractions/tulip-stairs",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Sütunların arasından bak",
+        "text": "Geçidin bir ucunda durup sütunların daralarak tek bir noktaya doğru nasıl sıralandığını izle. Bir adım yana kayınca bu kez aralarından görünen çim alanlar birer resim çerçevesine dönüşüyor.",
+        "photo": {
+          "src": "photos/queen-s-house-stop-62.jpg",
+          "width": 640,
+          "height": 480,
+          "alt": "Queen’s House’un sütunlu geçidi",
+          "author": "Chris Gunns",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Colonnade,_Queens_House_-_geograph.org.uk_-_1070850.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/queens-house",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Queer Britain",
@@ -5896,7 +6561,56 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:London,_Greenwich,_Royal_Greenwich_Observatory_--_2016_--_4695.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Kırmızı zaman küresi",
+        "text": "Avludan yukarı bakıp direğin üzerindeki kırmızı küreyi bul. Bir zamanlar Thames’teki bir geminin güvertesinden bu küçük işareti izlediğini düşün. Ses yerine gözle görülen bir zaman sinyali kullanmanın ne avantajı olurdu?",
+        "photo": {
+          "src": "photos/royal-observatory-greenwich-stop-16.jpg",
+          "width": 960,
+          "height": 639,
+          "alt": "Flamsteed House üzerindeki küre",
+          "author": "Time ball hoisted, Old Royal Greenwich Observatory by Jim Barton",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Time_ball_hoisted,_Old_Royal_Greenwich_Observatory_-_geograph.org.uk_-_3780605.jpg"
+        },
+        "history": "1833’te kurulan sistemde kürenin düşmeye başladığı an, gemicilerin deniz kronometrelerini kontrol edebileceği bir saat işaretiydi. Denizde boylam hesabı için doğru zaman bilgisi gerekiyordu."
+      },
+      {
+        "title": "Meridyenin doğrultusu",
+        "text": "Çizginin iki yanına basıp fotoğraf çektikten sonra çizgi boyunca gözlem binasına doğru bak. Bir dünya haritasındaki sıfır boylamının neden belirli bir gözlem aletinin konumundan geçtiğini burada düşünebilirsin.",
+        "photo": {
+          "src": "photos/royal-observatory-greenwich-stop-17.jpg",
+          "width": 960,
+          "height": 1445,
+          "alt": "Greenwich’teki tarihî başlangıç meridyeni",
+          "author": "The Prime Meridian line at the Greenwich Royal Observatory by Chris Gorringe",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Prime_Meridian_line_at_the_Greenwich_Royal_Observatory_-_geograph.org.uk_-_8156662.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/royal-observatory",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Sekizgen odanın pencereleri",
+        "text": "Zaman küresinin hemen altındaki pencere dizisini izle. Binanın köşesini dönerken aynı yükseklikteki pencerelerin farklı yönlere açıldığını göreceksin. Gökyüzünü tarayan biri için geniş bir görüş alanının neden önemli olduğunu düşün.",
+        "photo": {
+          "src": "photos/royal-observatory-greenwich-stop-68.jpg",
+          "width": 960,
+          "height": 1450,
+          "alt": "Flamsteed House’un üst katı",
+          "author": "Txllxt TxllxT",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Greenwich_-_Royal_Observatory_-_View_NW_on_Octagon_Room_%26_Time_Ball.jpg"
+        },
+        "guide": "https://www.rmg.co.uk/royal-observatory",
+        "guideCheckedDate": "2026-12-30"
+      }
+    ]
   },
   {
     "name": "Royal Pharmaceutical Society Museum",
@@ -5978,7 +6692,53 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Batı cephesinden başla",
+        "text": "Merdivenlerin karşısından iki kule arasındaki üçgen alınlığı bul. Yaklaştıkça arkadaki kubbenin ne kadarının gözden kaybolduğunu izle. İçeri girdiğinde yeniden karşına çıkacak büyüklüğü bu açıdan tahmin etmek zor.",
+        "photo": {
+          "src": "photos/st-paul-s-cathedral-stop-71.jpg",
+          "width": 640,
+          "height": 480,
+          "alt": "St Paul Katedrali’nin batı cephesi",
+          "author": "London: west front of St. Paul’s Cathedral by night by Chris Downer",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London,_west_front_of_St._Paul%E2%80%99s_Cathedral_by_night_-_geograph.org.uk_-_2748113.jpg"
+        }
+      },
+      {
+        "title": "Kubbenin tam altı",
+        "text": "Orta nef ile yan kolların kesiştiği noktadan yukarı bak. Alt sıradaki kemerlerden başlayarak dairesel halkaları ve resimli dilimleri merkeze kadar takip et. Kareye yakın bir zeminden kubbeye geçişi bulmaya çalış.",
+        "photo": {
+          "src": "photos/st-paul-s-cathedral-stop-70.jpg",
+          "width": 960,
+          "height": 961,
+          "alt": "St Paul kubbesinin iç yüzeyi",
+          "author": "Diliff",
+          "license": "CC BY-SA 3.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Cathedral_Interior_Dome_3,_London,_UK_-_Diliff.jpg"
+        },
+        "guide": "https://www.stpauls.co.uk/visit",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Nelson’ın mezarı",
+        "text": "Kripta bölümüne geçince yukarıdaki aydınlık kubbeyle buradaki alçak tavan arasındaki farkı hisset. Amiral Nelson’ın mezarını bulduğunda büyük taş kütlenin merkezde nasıl konumlandığına bak.",
+        "photo": {
+          "src": "photos/st-paul-s-cathedral-stop-72.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "Kriptadaki koyu renkli lahit",
+          "author": "View of Nelson's grave in the Crypt of St. Paul's Cathedral by Robert Lamb",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_Nelson%27s_grave_in_the_Crypt_of_St._Paul%27s_Cathedral_-_geograph.org.uk_-_5192184.jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Salvation Army International Heritage Centre",
@@ -6051,6 +6811,40 @@
         "score": 352,
         "text": "Power Up bölümünde bir gencin küçük oğluna oyun öğretmesi, bir ebeveynin geziden en güzel hatırası olmuş.",
         "source": "https://www.reddit.com/comments/18txhwi/"
+      }
+    ],
+    "stops": [
+      {
+        "title": "Energy Hall’daki büyük çark",
+        "text": "Çarkın merkezinden dışarı doğru bakıp bağlantı kolunu bul. Düz bir çizgide gidip gelen bir pistonun hareketi nasıl dönmeye çevriliyor? Makine duruyor olsa bile kolun izleyeceği yolu gözünle çizebilirsin.",
+        "photo": {
+          "src": "photos/science-museum-stop-96.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Enerji salonunda volan ve bağlantı kolları",
+          "author": "Txllxt TxllxT",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Exhibition_Road_-_The_Science_Museum_1919-28_by_Sir_Richard_Allison_-_%27Energy_Hall%27_I.jpg"
+        },
+        "guide": "https://www.sciencemuseum.org.uk/see-and-do/energy-hall",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Flight galerisinde kanatların altı",
+        "text": "İlk uçağın burnuna değil kanadının altına bak. İki kanadı birbirine bağlayan payandaları seç. Sonra salonda başka bir uçak bul ve aynı desteğin orada da dışarıdan görünüp görünmediğini karşılaştır.",
+        "photo": {
+          "src": "photos/science-museum-stop-97.jpg",
+          "width": 960,
+          "height": 723,
+          "alt": "Uçuş galerisindeki asılı uçaklar",
+          "author": "The wub",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Flight_gallery,_Science_Museum,_London.jpg"
+        },
+        "guide": "https://www.sciencemuseum.org.uk/see-and-do/flight",
+        "guideCheckedDate": "2026-12-30"
       }
     ]
   },
@@ -6238,7 +7032,37 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Avluyu iki açıdan incele",
+        "text": "Önce giriş kemerinin altında durup karşı cephenin çerçeveye nasıl oturduğuna bak. Avlunun ortasına ilerlediğinde yan kanatların da aynı pencere ritmini sürdürdüğünü fark edeceksin. Etkinlik düzeni görüşü değiştirebilir.",
+        "photo": {
+          "src": "photos/somerset-house-stop-38.jpg",
+          "width": 640,
+          "height": 479,
+          "alt": "Somerset House’un iç avlusu",
+          "author": "R Sones",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Courtyard_and_fountains,_Somerset_House,_Strand_WC2_-_geograph.org.uk_-_1283504.jpg"
+        }
+      },
+      {
+        "title": "Nelson Merdiveni’nin kıvrımı",
+        "text": "Merdivenin bulunduğu kanat ziyarete açıksa boşluğun altından yukarı bak. Korkulukların üst üste binen kıvrımlarını izle. Avlunun düz çizgilerinden sonra burada aynı yapının çok farklı bir yüzüyle karşılaşıyorsun.",
+        "photo": {
+          "src": "photos/somerset-house-stop-39.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "Nelson Stair’in aşağıdan görünüşü",
+          "author": "traveljunction",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Nelson_Stair,_a_historic_staircase_at_Somerset_House,_London,_England_(16602332975).jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Soseki Museum in London",
@@ -6468,7 +7292,37 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tate_Britain_(5822081512)_(2).jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Rotundanın ışığı",
+        "text": "Salonların kesiştiği noktada yukarı bak. Cam bölmelerin daireler hâlinde nasıl küçüldüğünü incele. Sonra gözünü aşağı indirip ışığın hangi kemerlere ve duvarlara ulaştığını takip et.",
+        "photo": {
+          "src": "photos/tate-britain-stop-88.jpg",
+          "width": 960,
+          "height": 1440,
+          "alt": "Tate Britain’ın kubbeli merkezi",
+          "author": "Txllxt TxllxT",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Tate_Britain_1897_by_Sidney_R._J._Smith_-_Rotunda,_Glass_Dome_02.jpg"
+        }
+      },
+      {
+        "title": "Merdivendeki tekrar",
+        "text": "İlk basamakta korkuluğun tek bir açıklığını seç. Dönerken aynı şekillerin üst üste binip nasıl koyulaştığını izle. Kubbedeki düzenli geometrinin bu kez merdivenin eğrisine uyduğunu fark edeceksin.",
+        "photo": {
+          "src": "photos/tate-britain-stop-86.jpg",
+          "width": 960,
+          "height": 857,
+          "alt": "Merdiven korkuluğunun geometrik deseni",
+          "author": "Tony Hisgett from Birmingham, UK",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tate_Britain_Staircase_(33942231680).jpg"
+        }
+      }
+    ]
   },
   {
     "name": "Tate Modern",
@@ -6522,6 +7376,37 @@
         "text": "Cumartesi akşamı giden bir ziyaretçi, geç kapanış sayesinde 19.00 ile 21.00 arasında gezebilmiş.",
         "source": "https://www.reddit.com/comments/1usl84g/"
       }
+    ],
+    "stops": [
+      {
+        "title": "Tuğla cephenin delikleri",
+        "text": "Ek binaya uzaktan bakınca cephenin kıvrıldığı yerleri bul. Yaklaştıkça tek renkli görünen yüzeyin aralıklı örülmüş tuğlalardan oluştuğunu fark edeceksin. Eski santralin duvarlarıyla arasındaki farkı karşılaştır.",
+        "photo": {
+          "src": "photos/tate-modern-stop-54.jpg",
+          "width": 480,
+          "height": 640,
+          "alt": "Eski adı Switch House olan ek bina",
+          "author": "Tate Modern Switch House by Mr Ignavy",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tate_Modern_Switch_House_-_geograph.org.uk_-_5651568.jpg"
+        }
+      },
+      {
+        "title": "Eski yakıt tankları",
+        "text": "The Tanks ziyarete açıksa duvarların eğrisini takip et. Türbin Salonu’ndaki uzun görüş çizgisi burada kayboluyor. Fotoğraf geçmiş bir yerleştirmeyi gösteriyor, güncel program değişebilir.",
+        "photo": {
+          "src": "photos/tate-modern-stop-55.jpg",
+          "width": 960,
+          "height": 721,
+          "alt": "The Tanks’te geçmiş bir yerleştirme",
+          "author": "J c",
+          "license": "CC BY 2.0",
+          "terms": "https://creativecommons.org/licenses/by/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Tanks,_Tate_Modern.jpg"
+        },
+        "history": "Santral çalışırken bu hacimler yakıt depolamak için kullanılıyordu. Bugün aynı beton yüzeyler hareketli görüntü ve performans için kullanılan mekânları çevreliyor."
+      }
     ]
   },
   {
@@ -6546,7 +7431,54 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg"
-    }
+    },
+    "stops": [
+      {
+        "title": "Ayaklarının altındaki Londra",
+        "text": "Üst geçitte önce yandaki pencereden Thames’e, sonra camın içinden aşağıdaki yola bak. Aynı köprüde araçların geçtiği tabliye ile yayaların bulunduğu seviyeyi tek bakışta karşılaştırabilirsin.",
+        "photo": {
+          "src": "photos/tower-bridge-stop-6.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "Üst geçidin cam zemininden yol",
+          "author": "View through Glass Floor, Tower Bridge, London by Christine Matthews",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_through_Glass_Floor,_Tower_Bridge,_London_-_geograph.org.uk_-_5020044.jpg"
+        }
+      },
+      {
+        "title": "Köprünün iki kanadı",
+        "text": "Açılışı kıyıdan izlemek istiyorsan önce köprünün kaldırma takvimine bak. Kanatların ortada ayrıldığı noktayı bul, sonra kulelerin dibindeki dönüş eksenlerini takip et. Her ziyarette açılışa denk gelmek mümkün değil.",
+        "photo": {
+          "src": "photos/tower-bridge-stop-7.jpg",
+          "width": 960,
+          "height": 643,
+          "alt": "Kanatlar açıkken Thames manzarası",
+          "author": "View of the Monument through the open bascules of Tower Bridge by Robert Lamb",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Monument_through_the_open_bascules_of_Tower_Bridge_-_geograph.org.uk_-_4070109.jpg"
+        },
+        "guide": "https://www.towerbridge.org.uk/lift-times",
+        "guideCheckedDate": "2026-12-30"
+      },
+      {
+        "title": "Makine dairelerinin bacası",
+        "text": "Güney kulesinden çıktıktan sonra tuğla yapının yüksek bacasını ara. İçerideki eski buhar makinelerini gezerken az önce gördüğün iki dev kanadı kaldırmak için gereken gücü düşün.",
+        "photo": {
+          "src": "photos/tower-bridge-stop-5.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "Güney kıyısındaki makine daireleri",
+          "author": "Tower Bridge Engine Rooms by Stephen Armstrong",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_Engine_Rooms_-_geograph.org.uk_-_2497091.jpg"
+        },
+        "history": "Köprü 1894’te açıldığında buhar makineleri suyu basınç altında tutan hidrolik sistemi besliyordu. Enerjinin önceden depolanması, gemi geldiğinde kazanların ısınmasını beklemeden kanatların açılmasını sağlıyordu."
+      }
+    ]
   },
   {
     "name": "Tower of London",
@@ -6581,6 +7513,52 @@
         "score": 42,
         "text": "2012’de gezen bir ziyaretçi kaleyi çok etkileyici bulmuş.",
         "source": "https://www.reddit.com/comments/1eb44mg/"
+      }
+    ],
+    "stops": [
+      {
+        "title": "Nehirden kaleye açılan kapı",
+        "text": "Kapının taş kemerine değil önce altındaki suya bak. Bugün yürüdüğün kale yolunu, Thames’ten bir tekneyle içeri giren kişinin gördüğü açıyla karşılaştır.",
+        "photo": {
+          "src": "photos/tower-of-london-stop-26.jpg",
+          "width": 960,
+          "height": 1440,
+          "alt": "Traitors’ Gate’in su kemeri",
+          "author": "Dietmar Rabich",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London,_Tower_of_London,_Traitors%27_Gate_--_2016_--_4652.jpg"
+        },
+        "history": "Bu geçit başlangıçta kraliyet ailesine nehirden ulaşım sağlıyordu. Daha sonra mahkûmların da bu yoldan getirilmesi kapının bugün bilinen adına kaynaklık etti."
+      },
+      {
+        "title": "White Tower’ın içindeki şapel",
+        "text": "Şapel ziyarete açıksa sütunların kalınlığına ve yuvarlak kemerlerin tekrarına bak. Dışarıdan köşeli bir savunma kulesi gördüğün yerde içeride yarım daire biçimli bir mekânla karşılaşacaksın.",
+        "photo": {
+          "src": "photos/tower-of-london-stop-27.jpg",
+          "width": 960,
+          "height": 1280,
+          "alt": "St John Şapeli’nin taş kemerleri",
+          "author": "Oleg Yunakov",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Interior_view_of_St_John%27s_Chapel_inside_the_White_Tower_at_the_Tower_of_London.jpg"
+        }
+      },
+      {
+        "title": "Kalenin kuzgunları",
+        "text": "Avluda kuzgunlara denk gelirsen gagalarının kalınlığını ve boyunlarındaki kabarık tüyleri uzaktan incele. Fotoğraftaki kuşlar geçmiş bir tarihe ait. Bugün aynı kuşları görmen gerekmiyor.",
+        "photo": {
+          "src": "photos/tower-of-london-stop-28.jpg",
+          "width": 960,
+          "height": 960,
+          "alt": "Kuzgunlardan ikisi, 2016",
+          "author": "© User:Colin / Wikimedia Commons",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jubilee_and_Munin,_Ravens,_Tower_of_London_2016-04-30.jpg"
+        },
+        "history": "Bir rivayete göre kuzgunlar kaleyi terk ederse krallık da çöker. Bu hikâye, kalenin gerçek hayvanlarıyla kuşaktan kuşağa aktarılan efsanesini birbirine bağlıyor."
       }
     ]
   },
@@ -6879,6 +7857,51 @@
         "score": 40,
         "text": "Yan tarafta okuyan bir öğrenci, derslere mola vermek istediğinde en çok bu müzeye gidiyormuş.",
         "source": "https://www.reddit.com/comments/p359qx/"
+      }
+    ],
+    "stops": [
+      {
+        "title": "Döküm salonlarında ölçek",
+        "text": "Traianus Sütunu’nun kopyasını ararken önce yüksekliğine bak. Sonra kabartmalarda tek bir insan figürü seç. Roma’daki anıtı uzaktan izleyen birinin zor göreceği ayrıntıları burada nasıl inceleyebildiğine dikkat et.",
+        "photo": {
+          "src": "photos/victoria-and-albert-museum-stop-48.jpg",
+          "width": 960,
+          "height": 1275,
+          "alt": "V&A’nın Cast Courts salonlarından biri",
+          "author": "Sourabh.biswas003",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:PXL_20231218_163251432_Victoria_and_Albert_Museum_Art_piece_Ruddock_Family_Cast_Court_02.jpg"
+        },
+        "history": "Sütunun kopyası salona iki parça hâlinde yerleştirildi. Döküm koleksiyonları, farklı ülkelerdeki anıtları Londra’da yan yana incelemeye imkân veriyordu."
+      },
+      {
+        "title": "Morris Odası’nda desenler",
+        "text": "Kafe bölümünde Morris Room’a uğra. Masaların üzerinden başını kaldırıp aydınlatma elemanlarının çevresindeki süslemelere bak. Bir motif seç ve odanın başka neresinde tekrarlandığını bul.",
+        "photo": {
+          "src": "photos/victoria-and-albert-museum-stop-49.jpg",
+          "width": 960,
+          "height": 640,
+          "alt": "William Morris’in tasarladığı kafe odası",
+          "author": "Txllxt TxllxT",
+          "license": "CC BY-SA 4.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:London_-_Cromwell_Gardens_-_Victoria_%26_Albert_Museum_1909_Aston_Webb_-_Caf%C3%A9_-_The_Morris_Room_designed_by_William_Morris_I.jpg"
+        }
+      },
+      {
+        "title": "Avludan müzeye geri bak",
+        "text": "İç avluya çıktığında kırmızı tuğlalı cephedeki kemerleri izle. Galerilerde tek tek gördüğün süslemelerin bir binanın bütün yüzeyinde nasıl kullanıldığını burada karşılaştırabilirsin.",
+        "photo": {
+          "src": "photos/victoria-and-albert-museum-stop-47.jpg",
+          "width": 960,
+          "height": 720,
+          "alt": "South Kensington’daki iç avlu",
+          "author": "Courtyard, Victoria & Albert Museum by Bryn Holmes",
+          "license": "CC BY-SA 2.0",
+          "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Courtyard,_Victoria_%5E_Albert_Museum_-_geograph.org.uk_-_7427933.jpg"
+        }
       }
     ]
   },

@@ -48,9 +48,9 @@ def test(browser, base):
     page.press('#q','Enter')
     page.wait_for_url('**/#museum/british-museum')
     assert frame.count()==0
-    assert 'Rosetta' in page.locator('.feature').inner_text()
+    assert 'Rosetta' in page.locator('.feature').first.inner_text()
     page.reload()
-    page.locator('.feature').wait_for()
+    page.locator('.feature').first.wait_for()
     assert frame.count()==0
     page.click('#home')
     assert selected()==second

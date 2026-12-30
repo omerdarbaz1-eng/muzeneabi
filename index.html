@@ -7,6 +7,9 @@ figure{margin:0;min-width:0}figure img{display:block;background:#f5f1eb;height:2
 figcaption{text-align:center;font:italic 15px/1.4 Georgia,serif;margin:7px 0 0}
 figcaption a{color:#60564c;text-decoration:none}figcaption a:hover{text-decoration:underline}
 .feature{display:grid;grid-template-columns:42% 1fr;gap:20px;align-items:center}
+.feature h4{font: bold 22px/1.2 Georgia,serif;margin:0 0 10px}
+.feature .room{display:block;margin-top:12px;font-size:13px}
+.feature div>a{display:inline-block;margin-top:10px;font-size:14px}
 .feature p,.opinions p{margin:0 0 6px}.feature details{margin-top:14px;font-size:14px}
 .feature summary{font-weight:600;color:#782e40;margin-bottom:8px}
 #works{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
@@ -200,7 +203,7 @@ function localShow(r){
  (r.access?'<p class="access">'+esc(r.access)+'</p>':'')+(r.pass?'<p><b>National Art Pass</b> · '+esc(r.pass)+'</p>':'')+
  '<div class="references">'+sources.join(' · ')+'</div><small>29 Aralık 2026 · Londra saati · Özel günlerde saat ve ücretler değişebilir.</small></article>'+intro+
  (event?'<article><h3>Önümüzdeki 7 gün</h3>'+link(event[2],event[0])+'<p>'+trDate(event[1])+' tarihine kadar · Ziyaret günlerinde</p>'+(r.eventNote?'<p>'+esc(r.eventNote)+'</p>':'')+'</article>':'')+
- (archive(r)?'':gallery(r))
+ (archive(r)&&!r.openStopArea?'':gallery(r))
  for(const img of out.querySelectorAll('.museum-photo img'))img.addEventListener('error',()=>img.closest('figure').remove(),{once:true})
  if(!archive(r))enrich(r,token)
 }
@@ -217,7 +220,7 @@ async function enrich(r,t){
  if(t===seq&&page.extract)$('bio').insertAdjacentHTML('beforeend','<details><summary>Daha fazla bilgi</summary><p>'+esc(page.extract)+'</p>'+link(page.fullurl,'Vikipedi')+'</details>')
  }).catch(()=>{})
  loadFacts(id,t)
- if(!r.architecture?.length)loadWorks(id,t)
+ if(!r.stops?.length&&!r.architecture?.length)loadWorks(id,t)
  }catch{emptyGallery(t)}
 }
 if(typeof location!=="undefined"&&location.hash.startsWith("#museum/")){

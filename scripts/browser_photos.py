@@ -28,7 +28,18 @@ def check(browser, base, width):
       let count=0
       for(const r of museums){
         localShow(r)
-        const expected=[r,...(r.architecture||[])].filter(x=>x.photo)
+        if(r.stops?.length){
+          const features=out.querySelectorAll('.gallery .feature')
+          if(features.length!==r.stops.length+Number(Boolean(r.highlight)))throw Error('Missing feature '+r.id)
+          for(const [j,stop] of r.stops.entries()){
+            const section=features[j+Number(Boolean(r.highlight))]
+            if(section.querySelector('h4').textContent!==stop.title ||
+              !section.textContent.includes(stop.text) ||
+              (stop.guide && !Array.from(section.querySelectorAll('a')).some(a=>a.href===stop.guide)) ||
+              (stop.room && !section.textContent.includes('Salon '+stop.room)))throw Error('Wrong stop '+r.id)
+          }
+        }
+        const expected=[r,...(r.stops||r.architecture||[])].filter(x=>x.photo)
         const images=[...out.querySelectorAll('.museum-photo img')]
         if(images.length!==expected.length)throw Error(r.id)
         for(const [i,img] of images.entries()){

@@ -21,7 +21,14 @@ def check(item):
 
 if __name__ == '__main__':
     rows = json.loads(Path('data/london.json').read_text())
-    photos = [(r["id"], item["photo"]) for r in rows for item in [r]+r.get("architecture",[]) if item.get("photo")]
+    for row in rows:
+        stops = row.get('stops', [])
+        assert len({s['photo']['source'] for s in stops}) == len(stops), row['id']
+        for stop in stops:
+            assert stop['title'].strip() and stop['text'].strip(), row['id']
+            if 'room' in stop:
+                assert stop['guide'].startswith('https://') and stop['guideCheckedDate']
+    photos = [(r["id"], item["photo"]) for r in rows for item in [r]+r.get("stops",r.get("architecture",[])) if item.get("photo")]
     with ThreadPoolExecutor(5) as pool:
         files = set(pool.map(check, photos))
     assert 'photos/design-museum.jpg' in files
