@@ -48,29 +48,18 @@ def collect(item):
         path.write_bytes(data)
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
-rows=json.load(open('data/london.json'))
-rows.sort(key=lambda r:r['id']!='design-museum')
-def read(f):
-    return json.loads(f.read_text()) if f.exists() else {}
-names=read(out/'names.json')
-meta=read(out/'meta.json')
+queries={'cartoon-museum':'Cartoon Museum London Wells','horniman-museum-and-gardens':'Horniman Museum building','lambeth-palace':'Lambeth Palace London','garden-museum':'Garden Museum Lambeth','brunei-gallery':'Brunei Gallery','freud-museum':'Freud Museum London','postal-museum':'Postal Museum London','serpentine-galleries':'Serpentine Gallery London','london-transport-museum-depot':'Acton Depot','moco-museum':'Moco London','fan-museum':'Fan Museum Greenwich','dorich-house':'Dorich House','hogarth-s-house':'Hogarth House Chiswick','royal-observatory-greenwich':'Royal Observatory Greenwich','science-gallery-london':'Science Gallery London','little-holland-house':'Little Holland House Carshalton','jewel-tower':'Jewel Tower Westminster','goldsmiths-centre':'Goldsmiths Centre Clerkenwell','honeywood-museum':'Honeywood Carshalton','queen-charlotte-s-cottage':'Queen Charlotte Cottage Kew','walthamstow-pumphouse-museum':'Walthamstow Pumphouse','anaesthesia-heritage-centre':'Anaesthetists Portland','wandle-industrial-museum':'Wandle Industrial Museum','stephens-collection':'Avenue House Finchley','fusiliers-museum':'Fusiliers Tower London','royal-armouries-tower-of-london':'White Tower London','royal-hospital-chelsea-museum':'Royal Hospital Chelsea','royal-pharmaceutical-society-museum':'Royal Pharmaceutical Society London',}
+def find(item):
+    mid,q=item
+    time.sleep(.8)
+    try:
+        query=dict(action='query',list='search',srsearch=' '.join('intitle:'+s for s in q.split()),srnamespace=6,srlimit=10,format='json')
+        hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
+        candidates=[h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
+        for name in candidates[:3]:
+            result=collect(('venue-'+mid,name))
+            if isinstance(result,dict):return result
+    except Exception:return None
 with concurrent.futures.ThreadPoolExecutor(3) as pool:
-    todo=[r for r in rows if r['id'] not in names]
-    for row,name in zip(todo,pool.map(discover,todo)):names[row['id']]=name
-    todo=[item for item in names.items() if not isinstance(meta.get(item[0]),dict)]
-    for (mid,name),result in zip(todo,pool.map(collect,todo)):
-        if result:meta[mid]=result
-for filename,d in [('names',names),('meta',meta)]:
-    (out/(filename+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2))
-choices=read(out/'choices.json')
-picks={k:0 for k in 'all-hallows-by-the-tower-crypt-museum apsley-house art-in-perpetuity-trust black-cultural-archives brixton-windmill enfield-museum mansion-house moca-london musical-museum old-speech-room-gallery-and-museum-harrow-school spencer-house wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house whitehall-historic-house v-a-east-storehouse'.split()}
-picks.update({'sutton-house':1,'v-a-east-museum':4,'the-national-archives-kew':3,'fusiliers-museum':1})
-titles={'cinema-museum':'Cinema Museum (London)','fan-museum':'Fan Museum, Greenwich','forty-hall-museum':'Forty Hall','freud-museum':'Freud Museum','garden-museum':'Garden Museum','golden-hinde':'Golden Hinde (1973)','horniman-museum-and-gardens':'Horniman Museum','hunterian-museum':'Hunterian Museum (London)','kelmscott-house-museum':'Kelmscott House','little-holland-house':'Little Holland House, Sutton','london-transport-museum-depot':'London Transport Museum Depot','magic-circle-museum':'The Magic Circle (organisation)','osterley-park-and-house':'Osterley Park','postal-museum':'The Postal Museum, London','pushkin-house':'Pushkin House, London','queen-charlotte-s-cottage':"Queen Charlotte's Cottage",'red-house':'Red House, Bexleyheath','strawberry-hill':'Strawberry Hill House','valentines-mansion':'Valentines Mansion','wimbledon-windmill-museum':'Wimbledon Windmill','the-charterhouse':'London Charterhouse','brunei-gallery':'Brunei Gallery, SOAS','royal-observatory-greenwich':'Royal Observatory, Greenwich','lambeth-palace':'Lambeth Palace','boston-manor-house':'Boston Manor House','royal-college-of-physicians-museum':'Royal College of Physicians','jewel-tower':'Jewel Tower','london-sewing-machine-museum':'London Sewing Machine Museum','dorich-house':'Dorich House Museum','the-showroom':'The Showroom (gallery)','serpentine-galleries':'Serpentine Gallery'}
-with concurrent.futures.ThreadPoolExecutor(3) as pool:
-    selected={k:choices[k][i] for k,i in picks.items()}
-    for k,v in zip(titles,pool.map(discover,[dict(name=n) for n in titles.values()])):
-        if v.lower().endswith(('.jpg','.jpeg')):selected[k]=v
-    new={}
-    for k,result in zip(selected,pool.map(collect,[('extra-'+k,n) for k,n in selected.items()])):
-        if result:new[k]=result
-(out/'additional.json').write_text(json.dumps(new,ensure_ascii=False,indent=2))
+    rows={k:v for k,v in zip(queries,pool.map(find,queries.items())) if v}
+(out/'venues.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
