@@ -48,20 +48,64 @@ def collect(item):
         path.write_bytes(data)
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
-def image(item):
-    try:return load(item)
+queries=dict(enumerate('''Sherlock Holmes Museum sitting
+Sherlock Holmes Museum study
+Sherlock Holmes Museum fireplace
+Sherlock Holmes Museum violin
+Sherlock Holmes Museum bedroom
+Sherlock Holmes Museum London Watson
+Sherlock Holmes Museum door
+Sherlock Holmes Baker Street plaque
+Sherlock Holmes Museum London interior
+Sherlock Holmes Museum London stairs
+Museum London Docklands gallery
+Museum London Docklands Sailortown
+Museum London Docklands sugar
+Museum London Docklands warehouse
+Museum London Docklands interior
+West India Quay cranes
+West India Quay warehouses
+Museum Docklands London model
+Museum Docklands London dock
+London Transport Museum horse
+London Transport Museum tram
+London Transport Museum Routemaster
+London Transport Museum steam
+London Transport Museum Covent Garden roof
+London Transport Museum Covent Garden interior
+Imperial War Museum London Spitfire
+Imperial War Museum London V2
+Imperial War Museum London Harrier
+Imperial War Museum London gun
+Imperial War Museum London atrium
+Imperial War Museum London Berlin Wall
+Imperial War Museum London dome
+Imperial War Museum Lambeth
+IWM London atrium
+IWM London guns
+National Portrait Gallery London entrance
+National Portrait Gallery London busts
+National Portrait Gallery London hall
+National Portrait Gallery London interior
+National Portrait Gallery London staircase
+National Portrait Gallery London doors
+National Portrait Gallery London facade
+National Portrait Gallery St Martin
+Chandos portrait Shakespeare
+Elizabeth Ditchley portrait
+Jane Austen Cassandra Austen
+Tudor NPG Henry VII'''.splitlines(),120))
+def find(item):
+    mid,q=item
+    time.sleep(.8)
+    try:
+        query=dict(action='query',list='search',srsearch=' '.join('intitle:'+s for s in q.split()),srnamespace=6,srlimit=10,format='json')
+        hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
+        candidates=[h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
+        for name in candidates[:3]:
+            result=collect(('stop-'+str(mid),name))
+            if isinstance(result,dict):return result
     except Exception:return None
-def load(item):
-    i,title=item
-    soup=BeautifulSoup(get('https://en.wikipedia.org/wiki/'+title).content,'html.parser')
-    for img in soup.select('table.infobox img,figure img'):
-        url=img.get('src','')
-        if '/commons/thumb/' not in url:continue
-        name=urllib.parse.unquote(url.split('/')[-2])
-        if not name.lower().endswith(('.jpg','.jpeg')):continue
-        result=collect(('stop-'+str(i),name))
-        if isinstance(result,dict):return result
-with concurrent.futures.ThreadPoolExecutor(2) as pool:
-    items=list(enumerate(['The_Ambassadors_(Holbein)','Queen_Elizabeth_II_Great_Court','British_Museum_Reading_Room','Great_Equatorial_Telescope','The_Tulip_Stairs','Prince_Frederick%27s_Barge','Nelson%27s_Ship_in_a_Bottle','The_Great_Wave_off_Kanagawa','The_Fighting_Temeraire'],101))
-    results={i:v for (i,n),v in zip(items,pool.map(image,items)) if v}
-(out/'art.json').write_text(json.dumps(results))
+with concurrent.futures.ThreadPoolExecutor(3) as pool:
+    rows={k:v for k,v in zip(queries,pool.map(find,queries.items())) if v}
+(out/'five.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
