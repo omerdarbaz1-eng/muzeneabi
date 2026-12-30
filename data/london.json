@@ -107,14 +107,22 @@
     "name": "All Hallows-by-the-Tower Crypt Museum",
     "area": "Tower",
     "district": "City of London",
-    "addr": "EC3R 5BJ",
+    "addr": "Byward Street, London EC3R 5BJ",
     "price": "0",
-    "hours": "Hafta içi 08.00–17.00, cumartesi 10.00–17.00, pazar 12.30–17.00. Kilise saatleri",
+    "hours": "Kilise ziyaret saatleri: pazartesi–cuma 08.00–17.00, cumartesi 10.00–17.00, pazar 12.30–17.00. Resmî tatillerde kapalı; özel ayin ve etkinliklerde geçici kapanış olabilir. Mahzen için ayrı saat yayımlanmamış.",
     "about": "Kilisenin mahzenindeki Roma ve Sakson dönemi buluntuları",
     "source": "https://ahbtt.org.uk/visit/",
-    "detail": "Mahzende Roma döneminden bir döşeme parçası korunuyor. Bugünkü kilisenin altında Londra’nın çok daha eski sokak seviyesini görebilirsin.\n\nMahzendeki Roma döşemesi ve tarihî kilise kalıntıları Londra’nın farklı dönemlerini bir araya getirir.",
+    "detail": "Tower Hill’deki All Hallows kilisesinin altındaki müze, Londra’nın farklı tarihsel katmanlarını aynı mekânda bir araya getirir. Mahzenin bir bölümü Sakson dönemindeki kiliseye aittir. Burada ikinci yüzyılın sonlarına tarihlenen bir Roma konutunun mozaik döşemesinden kalan parça, Roma ve Sakson dönemlerine ait buluntular, kilise eşyaları ve tarihî kayıtlar görülebilir. Döşeme, bugünkü şehrin altında kalan Roma Londrası’nın gündelik yaşamına ilişkin somut bir izdir.\n\nOn altıncı yüzyıla kadar uzanan kilise defterleri, William Penn’in vaftizi ve John Quincy Adams’ın evliliği gibi olayları belgeler. Talbot House maketi ise kilisenin eski din görevlisi Tubby Clayton’ın çalışmalarını anlatır. Koleksiyonun dikkat çekici bir başka parçası, Ernest Shackleton’ın son Antarktika seferinde kullandığı Quest gemisinin gözcü sepetidir. Kilisenin güney yan koridorunda sergilenen bu nesne, 2021–2022 anma sergileri için İrlanda ve Güney Georgia’ya götürüldükten sonra 2023’te geri dönmüştür. Ziyaret sırasında mahzenle birlikte kilisenin üst bölümünü de incelemek, arkeoloji, denizcilik ve toplumsal tarih arasındaki bağlantıları görmeye yardımcı olur.",
     "id": "all-hallows-by-the-tower-crypt-museum",
-    "building": "Kökeni Sakson dönemine uzanan kilise savaş hasarından sonra yeniden inşa edildi."
+    "building": "Kökeni Sakson dönemine uzanan kilise savaş hasarından sonra yeniden inşa edildi.",
+    "access": "Beş kişiden büyük gruplar önceden rezervasyon yaptırmalı. Gönüllü rehberler çoğu hafta içi 10.30–13.30 ve 14.00–16.00 arasında bulunur; 15.30’dan önce gelinmesi önerilir.",
+    "researchSources": [
+      "https://ahbtt.org.uk/visit/",
+      "https://ahbtt.org.uk/visit/crypt/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30",
+    "alias": "All Hallows Crypt Museum; Tower Hill Crypt"
   },
   {
     "name": "Anaesthesia Heritage Centre",
