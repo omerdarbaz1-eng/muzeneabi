@@ -18,30 +18,27 @@ jobs:
           results=[]
           with sync_playwright() as p:
               b=p.chromium.launch(executable_path=shutil.which('google-chrome'))
-              t=b.new_page(viewport={'width':390,'height':844})
-              t.set_default_timeout(12000)
-              for i in range(12):
-                  t.goto('https://omerdarbaz1-eng.github.io/muzeneabi/?check='+str(i),wait_until='domcontentloaded')
-                  t.wait_for_timeout(3000)
-                  if t.locator('#home-videos iframe').count():break
-                  t.wait_for_timeout(5000)
-              for i in range(2):
-                  row={}
-                  results.append(row)
-                  try:
-                      frame=t.frame_locator('#home-videos iframe')
-                      row['src']=t.locator('#home-videos iframe').get_attribute('src')
-                      play=frame.locator('[aria-label="Play"]').first
-                      play.wait_for()
-                      row['owner']='omerdarbaz' in frame.locator('body').inner_text().lower()
-                      row['height']=frame.locator('body').evaluate('el=>el.scrollHeight')
-                      if i==0:
-                          t.locator('#home-videos iframe').click(position=dict(x=170,y=320))
-                          t.wait_for_timeout(7000)
-                          row['playing']=frame.locator('video').evaluate_all('els=>els.some(v=>v.currentTime>0)')
-                  except Exception as e:row['error']=str(e)[:150]
-                  if not i:t.reload(wait_until='domcontentloaded')
-          open('playing-check.json','w').write(json.dumps(results))
+              from pathlib import Path
+              Path("covers").mkdir(exist_ok=True)
+              for item in json.load(open("player-check.json")):
+                  code=item['code']
+                  t=b.new_page()
+                  images=[]
+                  def capture(r):
+                      if r.request.resource_type=='image' and r.status==200:images.append(r)
+                  t.on('response',capture)
+                  t.goto('https://www.instagram.com/p/'+code+'/embed/captioned/', wait_until='domcontentloaded')
+                  t.wait_for_timeout(2500)
+                  body=t.locator('body').inner_text()
+                  if 'omerdarbaz' in body.lower():
+                      results.append([code,body[:240]])
+                      urls=t.evaluate("Array.from(document.images).filter(i=>i.naturalWidth>=300&&i.naturalHeight>=i.naturalWidth).map(i=>i.currentSrc)")
+                      for img in images:
+                          if img.url in urls and img.body().startswith(b'\xff\xd8'):
+                              Path('covers/'+code+'.jpg').write_bytes(img.body())
+                              break
+                  t.close()
+          open('covers/titles.json','w').write(json.dumps(results))
           PY
-          git add playing-check.json
-          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record live rotation checks" && git push
+          git add covers
+          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Review six owner video covers for the home page" && git push
