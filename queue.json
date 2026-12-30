@@ -23,10 +23,10 @@
       "no_matching_signal"
     ],
     "cartoon-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "charles-dickens-museum": [
-      "no_matching_signal"
+      "check_price_proposal"
     ],
     "churchill-war-rooms": [
       "need_other_domain"
@@ -35,13 +35,14 @@
       "need_other_domain"
     ],
     "courtauld-gallery": [
-      "need_other_domain"
+      "check_price_proposal"
     ],
     "crime-museum": [
       "no_matching_signal"
     ],
     "crofton-roman-villa": [
-      "need_other_domain"
+      "check_price_proposal",
+      "review_adult_price_overlap"
     ],
     "crossness-pumping-station": [
       "review_price_context",
@@ -610,10 +611,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 73,
+    "compare_sources": 76,
     "missing_primary": 21,
     "no_evidence": 34,
-    "primary_only": 119
+    "primary_only": 116
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -627,7 +628,7 @@
     "bromley-museum": "missing_primary",
     "campbell-works": "no_evidence",
     "canada-house-gallery": "compare_sources",
-    "cartoon-museum": "primary_only",
+    "cartoon-museum": "compare_sources",
     "centre-for-recent-drawing": "missing_primary",
     "charles-dickens-museum": "compare_sources",
     "chelsea-fc-museum": "missing_primary",
@@ -635,9 +636,9 @@
     "city-of-london-police-museum": "missing_primary",
     "clarence-house": "no_evidence",
     "clink-prison-museum": "primary_only",
-    "courtauld-gallery": "primary_only",
+    "courtauld-gallery": "compare_sources",
     "crime-museum": "compare_sources",
-    "crofton-roman-villa": "primary_only",
+    "crofton-roman-villa": "compare_sources",
     "crossness-pumping-station": "compare_sources",
     "crystal-palace-museum": "no_evidence",
     "cubitt-gallery": "compare_sources",
