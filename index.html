@@ -30,7 +30,7 @@ main:has(#home-videos:not([hidden])) #q{border:0;outline:0;background:transparen
 #home-videos{border-top:1px solid #d8cdbf;padding-top:20px}
 #home-videos .bar,.turns,.preview,.play,.dialog-actions{display:flex;align-items:center}
 #home-videos .bar,.dialog-actions{justify-content:space-between}
-.bar .kicker{margin:0}
+.bar .kicker{margin:0 10px 0 0;text-wrap:balance}.turns{flex:none}
 .turns{gap:8px;font-size:13px;color:#6b6057;font-variant-numeric:tabular-nums}
 .turns span{margin-right:6px}
 .turns button,.dialog-actions button{padding:0;border-radius:50%;width:40px;height:40px;background:transparent;display:grid;place-items:center}
@@ -64,7 +64,7 @@ main:has(#home-videos:not([hidden])) #q{border:0;outline:0;background:transparen
  main:has(#home-videos:not([hidden])) header{background-position:right 19px}
  .preview strong{font-size:21px}
 }
-</style><main><header><span id="city">Londra</span><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" aria-label="Müze ara" required placeholder="Müze ara"><button>Ara</button></form><section id="home-videos" aria-label="Müze videoları" hidden></section><div id="out" aria-live="polite"></div></main><dialog id="player" aria-label="Video"></dialog><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
+</style><main><header><span id="city">Londra</span><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" aria-label="Müze ara" required placeholder="Müze ara"><button>Ara</button></form><section id="home-videos" aria-label="İngiltere ile ilgili videolar" hidden></section><div id="out" aria-live="polite"></div></main><dialog id="player" aria-label="Video"></dialog><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
 $('home').onclick=e=>{

@@ -68,7 +68,7 @@ window.homeVideos = (() => {
     try { localStorage.setItem(storageKey, last) } catch {}
     const bar = document.createElement('div')
     bar.className = 'bar'
-    bar.innerHTML = '<span class="kicker">Kısa videolar</span>'
+    bar.innerHTML = '<span class="kicker">İngiltere ile ilgili videolar</span>'
     if (videos.length > 1) {
       const nav = document.createElement('div')
       nav.className = 'turns'
