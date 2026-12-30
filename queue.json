@@ -45,17 +45,16 @@
     ],
     "crossness-pumping-station": [
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "cubitt-gallery": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "cuming-museum": [
       "need_other_domain"
     ],
     "cutty-sark-museum": [
-      "review_price_context",
-      "need_other_domain"
+      "review_price_context"
     ],
     "danson-house": [
       "check_price_proposal"
@@ -611,10 +610,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 71,
-    "missing_primary": 20,
-    "no_evidence": 35,
-    "primary_only": 121
+    "compare_sources": 73,
+    "missing_primary": 21,
+    "no_evidence": 34,
+    "primary_only": 119
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -633,15 +632,15 @@
     "charles-dickens-museum": "compare_sources",
     "chelsea-fc-museum": "missing_primary",
     "churchill-war-rooms": "primary_only",
-    "city-of-london-police-museum": "no_evidence",
+    "city-of-london-police-museum": "missing_primary",
     "clarence-house": "no_evidence",
     "clink-prison-museum": "primary_only",
     "courtauld-gallery": "primary_only",
     "crime-museum": "compare_sources",
     "crofton-roman-villa": "primary_only",
-    "crossness-pumping-station": "primary_only",
+    "crossness-pumping-station": "compare_sources",
     "crystal-palace-museum": "no_evidence",
-    "cubitt-gallery": "primary_only",
+    "cubitt-gallery": "compare_sources",
     "cuming-museum": "primary_only",
     "cutty-sark-museum": "compare_sources",
     "danson-house": "compare_sources",
