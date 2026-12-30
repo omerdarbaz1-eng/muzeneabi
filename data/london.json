@@ -727,43 +727,66 @@
     "name": "British Optical Association Museum",
     "area": "Charing Cross",
     "district": "Westminster",
-    "addr": "WC2N 5NG",
+    "addr": "42 Craven Street, WC2N 5NG",
     "price": "Müze ücretsiz, kapsamlı tur £10",
-    "hours": "Hafta içi randevuyla",
+    "hours": "Pazartesi–cuma 10.00–16.00 (son randevu). 23 Aralık–4 Ocak dahil kapalı; 8 Ocak sabahı ve 12 Ocak da ziyaret yok.",
     "about": "Gözlüklerin ve optik aletlerin tarihi",
     "source": "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit",
     "other": "https://www.ianvisits.co.uk/venues/british-optical-association-museum/",
-    "detail": "Eski gözlük çerçeveleri ve görme testleri, gözlüklerin tıbbi bir araçtan kişisel bir aksesuara dönüşümünü anlatıyor.\n\nGözlükler, optik aletler ve görme muayenesi cihazları görme biliminin tarihini gösterir.",
+    "detail": "1901’de kurulan müze, görme sağlığı ve optometri tarihini Craven Street’teki Gürcü dönemi konutunda anlatır. Giles Room’da göz muayene araçları, lensler, göz hastalıkları ve protezler; Sutcliffe Room’da tarihî gözlükler, monokllar, dürbünler ve diğer optik araçlar bulunur.\n\nKoleksiyon, gözlüklerin tıbbi bir araç olmanın yanında moda ve tasarım nesnesi olarak gelişimini de gösterir. Genişletilmiş turda tarihî baskılar, görme testi tabloları ve meslek kurumunun toplantı odaları görülebilir; odaların erişimi kurumun çalışma programına bağlıdır.",
     "id": "british-optical-association-museum",
-    "building": "1901’de kurulan optik tarih koleksiyonu College of Optometrists bünyesindedir."
+    "building": "1901’de kurulan optik tarih koleksiyonu College of Optometrists bünyesindedir.",
+    "access": "Tüm ziyaretler önceden rezervasyonlu rehberli turla. Standart tur ücretsiz, yaklaşık bir saat; toplantı odaları dahil tur £10. 16 yaş altı yetişkin eşliğinde.",
+    "alias": "BOA Museum; MusEYEum; Optik Müzesi",
+    "researchSources": [
+      "https://www.college-optometrists.org/the-british-optical-association-museum/visiting",
+      "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "British Red Cross Museum and Archives",
     "area": "Moorgate",
     "district": "City of London",
     "price": "0",
-    "hours": "Araştırmacılar için randevuyla",
+    "hours": "Pazartesi–cuma 09.00–18.00; araştırma ziyaretleri önceden randevuyla.",
     "about": "Britanya Kızılhaçı’nın insani yardım arşivi",
     "source": "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
     "other": "https://www.ianvisits.co.uk/venues/british-red-cross-museum-and-archives/",
-    "detail": "Gönüllülerin günlükleri, üniformalar ve yardım malzemeleri, savaş ve afet dönemlerinde sahada yürütülen çalışmaları belgeliyor.\n\nÜniformalar, yardım malzemeleri ve kişisel belgeler insani yardımın tarihini anlatır; arşiv erişimi normal müze ziyaretinden farklıdır.",
-    "addr": "EC2Y 9AL",
+    "detail": "British Red Cross merkezindeki müze, gönüllü insani yardımın tarihini belgeler. Arşiv koleksiyonları iki dünya savaşında görev yapan gönüllüler, ilk yardım eğitimi, afetlere müdahale ve bağış kampanyaları hakkında araştırma olanağı sunar.\n\nLondon’s Screen Archives kataloğunda kurumun yaklaşık 500 hareketli görüntü kaydı tanımlanır. Bunlar savaş ve doğal afetlerde yardım çalışmalarını, yerel sağlık hizmetlerini ve bağış toplama faaliyetlerini kapsar. Arşiv malzemelerinin tamamı sergide değildir; araştırma için ayrıca randevu alınmalıdır.",
+    "addr": "44 Moorfields, EC2Y 9AL",
     "id": "british-red-cross-museum-and-archives",
-    "building": "British Red Cross’un 1870’e uzanan kurumsal tarihini belgeleyen uzmanlık koleksiyonudur."
+    "building": "British Red Cross’un 1870’e uzanan kurumsal tarihini belgeleyen uzmanlık koleksiyonudur.",
+    "access": "Müze ücretsiz ve rezervasyonsuz; ana girişte resepsiyona kayıt gerekir. Tekerlekli sandalye erişimi var. Okul grupları ve rehberli turlar önceden iletişime geçmeli.",
+    "researchSources": [
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
+      "https://www.londonsscreenarchives.org.uk/browse/collections/collection/65"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Brixton Windmill",
     "area": "Brixton",
     "district": "Lambeth",
-    "price": "Tura göre",
-    "hours": "Seçili açık günlerde",
+    "price": "5",
+    "hours": "Mart–ekim aylarında genellikle ikinci hafta sonu. 2026 sezonu bitti; 2027 tarihleri henüz açıklanmadı.",
     "about": "Brixton’ın un üretimi ve yel değirmeni",
     "source": "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
     "other": "https://www.visitlondon.com/things-to-do/place/281846-brixton-windmill",
-    "detail": "1816’da yapılan değirmen, çevresi binalarla dolup rüzgârı kesilince farklı güç kaynaklarıyla da çalıştırıldı.\n\nDeğirmen taşları ve tarihî mekanizmalar tahılın una dönüşmesini anlatır; iç mekân erişimi rehberli turlara bağlı olabilir.",
-    "addr": "SW2 5DA",
+    "detail": "Brixton’daki değirmen, kent içinde un üretiminin geçmişini çalışan mekanizmalarıyla gösterir. Orijinal rüzgâr gücüyle çalışan taşların yanı sıra Ashby ailesinin 1902’de kurduğu, önce buharla çalışan daha küçük değirmen taşları da görülebilir. Bu ikinci sistem günümüzde elektrikle çalıştırılır ve gönüllüler tarafından un üretiminde kullanılır.\n\nRehberli turda farklı enerji kaynaklarının aynı yapıda bıraktığı izleri karşılaştırmak mümkündür. Dar merdivenleri nedeniyle üst katlara erişim sınırlıdır; eğitim merkezindeki video ve zemin kattaki panolar alternatif bir deneyim sunar.",
+    "addr": "Windmill Gardens, Blenheim Gardens, SW2 5DA",
     "id": "brixton-windmill",
-    "building": "1816’da inşa edilen yel değirmeni Ashby ailesinin un üretimiyle ilişkilidir."
+    "building": "1816’da inşa edilen yel değirmeni Ashby ailesinin un üretimiyle ilişkilidir.",
+    "access": "30 dakikalık tam tur £5 ve rezervasyonlu; kısa turlar açık günlerde rezervasyonsuz. Zemin kat ve eğitim merkezi tekerlekli sandalye erişimine uygun. 1,2 metreden kısa çocuklar değirmene alınmaz; 14 yaş altı yetişkin eşliğinde.",
+    "researchSources": [
+      "https://www.brixtonwindmill.org/visit/plan-your-visit/",
+      "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
+      "https://www.brixtonwindmill.org/all-events/open-days/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Bromley Museum",
@@ -815,15 +838,22 @@
     "name": "Brunel Museum",
     "area": "Rotherhithe",
     "district": "Southwark",
-    "addr": "SE16 4LF",
+    "addr": "Railway Avenue, Rotherhithe, SE16 4LF",
     "price": "10",
     "hours": "Cuma–pazartesi 10.30–15.30, son giriş 15.00",
     "about": "Thames Tüneli’nin yapımı ve Brunel ailesi",
     "source": "https://thebrunelmuseum.com/visiting-us/find-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/225133-brunel-museum-and-engine-house-rotherhithe",
-    "detail": "Rotherhithe’taki yuvarlak kuyu, nehir yatağının altından geçen tünele inen yayalar için bir zamanlar giriş görevi görüyordu.\n\nMarc ve Isambard Kingdom Brunel’in mühendislik mirası anlatılır.",
+    "detail": "Müze, Thames Nehri’nin altından geçen tarihî tünelin yapımını iki ayrı mekânda anlatır: eski makine binası ve tünelin eski yaya giriş şaftı. Marc Brunel ve ekibinin nehir altında yürüttüğü mühendislik çalışmaları, Londra’nın ulaşım tarihindeki önemli dönüşümlerden biridir.\n\nMakine binasındaki yeni etkileşimli Caisson sergisi, nehir altında inşaatın teknik zorluklarını anlamaya yardımcı olur. Ziyaretçiler Rotherhithe istasyonuna Wapping yönünden trenle gelirlerse tarihî tünelden de geçmiş olurlar. Müze yaklaşık 45 dakikalık bir ziyaret önerir.",
     "id": "brunel-museum",
-    "building": "Thames Tunnel 1843’te açıldı; müze eski makine dairesi ve giriş kuyusuyla ilişkilidir."
+    "building": "Thames Tunnel 1843’te açıldı; müze eski makine dairesi ve giriş kuyusuyla ilişkilidir.",
+    "pass": "National Art Pass ile ücretsiz giriş",
+    "access": "16 yaş altı ücretsiz; indirimli £7, SE16 ve SE8 sakinleri £2,50. Tesis tamamen erişilebilir değil. Hafta sonu 12.30 rehberli turu için ön rezervasyon önerilir.",
+    "researchSources": [
+      "https://thebrunelmuseum.com/visiting-us/",
+      "https://thebrunelmuseum.com/brunel-museum-unveils-an-incredible-season-of-winter-events-bringing-hidden-histories-beneath-the-thames-to-life/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Buckingham Palace",
@@ -858,13 +888,19 @@
     "area": "Hampstead",
     "district": "Camden",
     "price": "0",
-    "hours": "Çarşamba ve perşembe 10.00–16.00, hafta sonu ayrıca açık",
+    "hours": "Çarşamba, perşembe, cuma ve pazar 10.00–16.00; cumartesi müze kapalı. 21 Aralık–19 Ocak kapalı, 20 Ocak 2027 açılır. Kafe 30 Aralık'ta yeniden açıldı.",
     "about": "Hampstead’in yerel tarihi ve sanatçıları",
     "source": "https://www.burghhouse.org.uk/",
     "detail": "1704 tarihli ev, Hampstead’in kaplıca bölgesi olduğu dönemden kalma. Yerel koleksiyon mahallenin sanatçı ve yazar çevrelerine de uzanıyor.\n\nHampstead’in yerel tarihine ilişkin resimler, belgeler ve gündelik nesneler öne çıkar.",
     "addr": "NW3 1LT",
     "id": "burgh-house-hampstead-museum",
-    "building": "1704 tarihli Queen Anne üslubundaki konut bugün kültür merkezidir."
+    "building": "1704 tarihli Queen Anne üslubundaki konut bugün kültür merkezidir.",
+    "access": "Erişilebilir tuvalet ve bebek bakım alanı ana katta. Otopark yok. Kafe saatleri müzeden farklıdır.",
+    "researchSources": [
+      "https://www.burghhouse.org.uk/visit/visit"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Camden Arts Centre",
@@ -872,7 +908,7 @@
     "district": "Camden",
     "addr": "NW3 6DG",
     "price": "0",
-    "hours": "Çarşamba–pazar 11.00–18.00",
+    "hours": "Çarşamba–pazar 11.00–18.00; 31 Aralık ve 1 Ocak kapalı, 2 Ocak 2027 açılır.",
     "about": "Eski kütüphanede çağdaş sanat",
     "source": "https://camdenartcentre.org/come-visit-us",
     "other": "https://www.ianvisits.co.uk/venues/camden-arts-centre/",
@@ -881,7 +917,20 @@
     "eve": true,
     "detail": "Finchley Road’daki yapı uzun süre halk kütüphanesiydi. Bugün sergilerin yanında sanatçıların çalışabildiği atölyelere de ev sahipliği yapıyor.\n\nÇağdaş sanat sergileri ve seramik atölyeleri merkezin karakterini oluşturur.",
     "id": "camden-arts-centre",
-    "building": "1897’de açılan eski Hampstead kütüphanesi 1960’larda sanat merkezine dönüştü."
+    "building": "1897’de açılan eski Hampstead kütüphanesi 1960’larda sanat merkezine dönüştü.",
+    "access": "Arkwright Road girişinden basamaksız erişim, galeri katına asansör. Hafta sonu kafe ve mağaza 10.00’da açılır.",
+    "event": [
+      "Liz Larner: A hard line to bend",
+      20270117,
+      "https://camdenartcentre.org/whats-on/a-hard-line-to-bend"
+    ],
+    "eventNote": "Heykeltıraşın malzeme, biçim ve ekoloji üzerine çalışmalarını bir araya getiren ücretsiz sergi.",
+    "researchSources": [
+      "https://camdenartcentre.org/come-visit-us",
+      "https://camdenartcentre.org/whats-on/a-hard-line-to-bend"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Camden Arts Projects",
