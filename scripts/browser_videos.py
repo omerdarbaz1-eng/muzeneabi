@@ -72,9 +72,14 @@ def test(browser, base):
             frame.wait_for(state='detached')
             page.click('[aria-label="Sonraki video"]')
         assert len(set(seen))==len(videos)
-        assert selected()==seen[0]
+        assert selected()!=seen[-1]
         page.click('[aria-label="Önceki video"]')
         assert selected()==seen[-1]
+        upcoming=[]
+        for _ in videos:
+            page.reload()
+            upcoming.append(selected())
+        assert len(set(upcoming))==len(videos) and upcoming[0]!=seen[-1]
         print(len(seen),'unique configured embeds cycled')
     assert not errors,errors
     page.close()

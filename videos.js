@@ -2,7 +2,7 @@
 window.homeVideos = (() => {
   const panel = document.getElementById('home-videos')
   const storageKey = 'muzeneabi:last-video'
-  let videos, active = false, last = ''
+  let videos, active = false, rotation
 
   function parse(value) {
     try {
@@ -60,12 +60,44 @@ window.homeVideos = (() => {
 
   function next(step=1) {
     if (!active || !videos?.length) return
-    try { last = localStorage.getItem(storageKey) || last } catch {}
-    const previous = videos.findIndex(v => v.href === last)
-    const index = previous < 0 ? 0 : (previous + step + videos.length) % videos.length
-    const item = videos[index]
-    last = item.href
-    try { localStorage.setItem(storageKey, last) } catch {}
+    const ids = videos.map(v => v.href)
+    const key = storageKey + ':shuffle'
+    let last
+    try {
+      last = localStorage.getItem(storageKey)
+      rotation = JSON.parse(localStorage.getItem(key)) || rotation
+    } catch {}
+    if (!Array.isArray(rotation?.ids) || rotation.ids.join() !== ids.join() ||
+        !Array.isArray(rotation.order) || !Number.isInteger(rotation.cursor)) {
+      rotation = {ids, order:[], cursor:-1}
+    }
+    const {order} = rotation
+    if (step < 0 && rotation.cursor > 0) {
+      rotation.cursor--
+    } else {
+      if (rotation.cursor+1 >= order.length) {
+        const batch = ids.slice()
+        for (let i=batch.length-1; i>0; i--) {
+          const j = Math.floor(Math.random()*(i+1))
+          ;[batch[i],batch[j]] = [batch[j],batch[i]]
+        }
+        if (batch.length>1 && batch[0]===(order.at(-1) || last)) {
+          batch.push(batch.shift())
+        }
+        if (order.length >= 2*ids.length) {
+          order.splice(0,ids.length)
+          rotation.cursor -= ids.length
+        }
+        order.push(...batch)
+      }
+      rotation.cursor++
+    }
+    const index = rotation.cursor % videos.length
+    const item = videos.find(v=>v.href===order[rotation.cursor]) || videos[0]
+    try {
+      localStorage.setItem(storageKey,item.href)
+      localStorage.setItem(key,JSON.stringify(rotation))
+    } catch {}
     const bar = document.createElement('div')
     bar.className = 'bar'
     bar.innerHTML = '<span class="kicker">İngiltere ile ilgili videolar</span>'
@@ -77,6 +109,7 @@ window.homeVideos = (() => {
       nav.append(count)
       for (const delta of [-1,1]) {
         const button = document.createElement('button')
+        button.disabled = delta < 0 && rotation.cursor === 0
         button.setAttribute('aria-label', delta===1 ? 'Sonraki video' : 'Önceki video')
         button.innerHTML = '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>'
         if (delta===-1) button.firstChild.style.transform='rotate(180deg)'
