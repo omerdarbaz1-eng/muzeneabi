@@ -1,6 +1,7 @@
 """Produce a stable per-ID review queue without publishing source claims."""
 import json
 import os
+from propose_updates import host
 from collections import Counter
 from pathlib import Path
 from batch import save
@@ -21,16 +22,52 @@ def checkpoint(records):
         queue[r['id']] = status
     return queue
 
+def comparisons(audit, review, proposals):
+    """Screen supporting pages without treating domain counts as verification."""
+    candidates = {c['id']: c for c in review['candidates']}
+    flagged = {p['id'] for p in proposals}
+    reasons = {r['id']: r['reasons'] for r in review['review']}
+    result = {}
+    for row in audit['records']:
+        mid = row['id']
+        primary = host(row['official_source'])
+        domains = {host(s['url']) for s in row['sources']
+                   if s['status']=='fetched' and s.get('evidence')}
+        if primary not in domains:
+            continue
+        signals = candidates[mid]['signals']
+        shared = [s['value'] for s in signals
+                  if primary in s['hosts'] and s['multiple_hosts']]
+        tags = []
+        if mid in flagged:
+            tags.append('check_price_proposal')
+        if 'Conflicting or multiple price mentions' in reasons.get(mid, []):
+            tags.append('review_price_context')
+        if len(domains)<2:
+            tags.append('need_other_domain')
+        elif not shared:
+            tags.append('no_matching_signal')
+        if 'free admission' in shared and row['current_price']=='0':
+            tags.append('review_free_entry_match')
+        if any(v.startswith('hours mention ') for v in shared):
+            tags.append('review_hours_overlap')
+        if any(v.startswith('adult price mention ') for v in shared):
+            tags.append('review_adult_price_overlap')
+        result[mid] = tags or ['review_manually']
+    return result
+
 if __name__=='__main__':
     audit = json.loads(Path('museum-audit.json').read_text())
     queue = checkpoint(audit['records'])
     counts = Counter(queue.values())
     proposals = json.loads(Path('museum-proposals.json').read_text())
+    review = json.loads(Path("museum-review.json").read_text())
+    checks = comparisons(audit, review, proposals)
     metrics = '-'.join(f'{key}-{counts[key]}' for key in
                        ('no_evidence','missing_primary','primary_only','compare_sources'))
     metrics += f'-proposals-{len(proposals)}'
     print(metrics)
-    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, queue=queue))
+    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, queue=queue, checks=checks))
     if 'GITHUB_OUTPUT' in os.environ:
         with open(os.environ['GITHUB_OUTPUT'],'a') as output:
             print('metrics='+metrics,file=output)

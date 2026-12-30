@@ -35,3 +35,5 @@ Resmî kurum ve bağımsız ikinci kaynağı açıp şube, geçerlilik dönemi, 
 Yalnız price ve hours desteklenir. Önce deneme yapın. Tek hatalı satır bütün yazımı durdurur. Kaynak tarihi en fazla yedi günlük olmalıdır. Git farkını kontrol edip inceleme kaydını PROGRESS.md'ye ekleyin. Diğer içerik alanları ayrıca editoryal inceleme gerektirir.
 
 Kalıcı durum geçmişi [museum-progress dalında](https://github.com/omerdarbaz1-eng/muzeneabi/blob/museum-progress/queue.json) tutulur. Bu dal yalnızca kimlikleri, inceleme durumlarını ve sayıları içerir. Katalog ve kaynak alıntıları bu dala yazılmaz.
+
+queue.json içindeki checks alanı aynı alan adındaki sayfaları, karşılaştırılacak ücretleri ve ortak saat ifadelerini işaretler. review_free_entry_match mevcut ücretsiz kaydıyla örtüşen bir ifadeyi gösterir. Ücretsiz etkinlik veya özel bir ziyaret dönemi söz konusu olabilir. Bu işaretlerin hiçbiri yayın onayı değildir.

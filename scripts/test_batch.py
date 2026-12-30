@@ -35,3 +35,18 @@ class BatchTests(unittest.TestCase):
             pages[0] = original
         with self.assertRaises(ValueError):
             validate_evidence(rows,[dict(u,sources=urls[1:])],audit)
+
+    def test_shared_signals_require_primary(self):
+        from checkpoint import comparisons
+        pages = [dict(url='https://'+domain,status='fetched',evidence=['Free entry'])
+                 for domain in ('a.example','b.example','c.example')]
+        audit = dict(records=[dict(id='m',official_source=pages[0]['url'],
+                                   current_price='0',sources=pages)])
+        signal = dict(value='free admission',multiple_hosts=True,hosts=['b.example','c.example'])
+        review = dict(candidates=[dict(id='m',signals=[signal])],review=[])
+        self.assertEqual(comparisons(audit,review,[])['m'],['no_matching_signal'])
+        signal['hosts'].append('a.example')
+        self.assertEqual(comparisons(audit,review,[])['m'],['review_free_entry_match'])
+        pages[1:] = [pages[0]]
+        signal['multiple_hosts'] = False
+        self.assertEqual(comparisons(audit,review,[])['m'],['need_other_domain'])
