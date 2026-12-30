@@ -48,58 +48,17 @@ def collect(item):
         path.write_bytes(data)
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
-queries=dict(enumerate('''Holbein Ambassadors 1533
-Queens House Greenwich Great Hall
-Queens House colonnade
-British Museum reading room exterior
-Cutty Sark underneath
-Tower Bridge engines
-Hampton Court great hall hammerbeam
-Hampton Court Tudor kitchen fireplace
-Royal Observatory Greenwich Octagon Room
-National Maritime Museum roof
-London St Paul cathedral dome interior
-St Paul cathedral west front London
-St Paul cathedral crypt Nelson
-Kensington Palace Sunken Garden
-Kensington Palace Kings Staircase
-Kensington Palace statue Victoria
-Chiswick House dome
-Chiswick House bridge
-Chiswick House cascade
-Chiswick House conservatory
-Wallace Collection courtyard
-HMS Belfast deck
-Churchill War Rooms telephone
-Churchill War Rooms kitchen
-Churchill War Rooms conference
-Somerset House arch London
-Tate Britain staircase
-Tate Britain Duveen
-Tate Britain rotunda
-Greenwich Painted Hall ceiling
-Greenwich Painted Hall lower
-Greenwich Chapel Naval College
-Old Royal Naval College domes
-Imperial War Museum London atrium
-Imperial War Museum London guns
-Imperial War Museum London cupola
-Science Museum London Energy Hall
-Science Museum London Flight gallery
-London Transport Museum interior Covent Garden
-London Transport Museum buses
-London Transport Museum locomotive'''.splitlines(),60))
-def find(item):
-    mid,q=item
-    time.sleep(.8)
-    try:
-        query=dict(action='query',list='search',srsearch=' '.join('intitle:'+s for s in q.split()),srnamespace=6,srlimit=10,format='json')
-        hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
-        candidates=[h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
-        for name in candidates[:3]:
-            result=collect(('stop-'+str(mid),name))
-            if isinstance(result,dict):return result
-    except Exception:return None
-with concurrent.futures.ThreadPoolExecutor(3) as pool:
-    rows={k:v for k,v in zip(queries,pool.map(find,queries.items())) if v}
-(out/'more-stops.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+def image(item):
+    i,title=item
+    soup=BeautifulSoup(get('https://en.wikipedia.org/wiki/'+title).content,'html.parser')
+    for img in soup.select('table.infobox img,figure img'):
+        url=img.get('src','')
+        if '/commons/thumb/' not in url:continue
+        name=urllib.parse.unquote(url.split('/')[-2])
+        if not name.lower().endswith(('.jpg','.jpeg')):continue
+        result=collect(('stop-'+str(i),name))
+        if isinstance(result,dict):return result
+with concurrent.futures.ThreadPoolExecutor(2) as pool:
+    items=list(enumerate(['The_Ambassadors_(Holbein)','Queen_Elizabeth_II_Great_Court','British_Museum_Reading_Room','Great_Equatorial_Telescope','The_Tulip_Stairs','Prince_Frederick%27s_Barge','Nelson%27s_Ship_in_a_Bottle','The_Great_Wave_off_Kanagawa','The_Fighting_Temeraire'],101))
+    results={i:v for (i,n),v in zip(items,pool.map(image,items)) if v}
+(out/'art.json').write_text(json.dumps(results))
