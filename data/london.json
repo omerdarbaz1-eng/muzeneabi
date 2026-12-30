@@ -154,55 +154,94 @@
     "name": "Apsley House",
     "area": "Hyde Park Corner",
     "district": "Westminster",
-    "addr": "W1J 7NT",
+    "addr": "149 Piccadilly, Hyde Park Corner, W1J 7NT",
     "price": "12.32",
-    "hours": "Seçili günlerde 11.00–17.00",
+    "hours": "24 Aralık–1 Ocak kapalı; 2–3 Ocak 11.00–17.00. Kışın hafta sonu ağırlıklı açılır; tarih bazlı resmî takvimi kontrol edin.",
     "about": "Wellington Dükü’nün evi ve resim koleksiyonu",
     "source": "https://www.english-heritage.org.uk/visit/places/apsley-house/prices-and-opening-times",
     "other": "https://www.visitlondon.com/things-to-do/place/9974-english-heritage-apsley-house-the-wellington-museum",
-    "detail": "Hyde Park Corner’daki evin Waterloo Galerisi, askerî zaferlerin ardından düzenlenen ziyafetlerin de mekânıydı.\n\nWaterloo Galerisi, Velázquez’in eserleri ve Wellington’a sunulan diplomatik hediyeler koleksiyonun önemli parçalarıdır.",
+    "detail": "Hyde Park Corner’daki Apsley House, Napolyon savaşlarının ardından Wellington Dükü’nün siyasi ve toplumsal konumunu yansıtan bir konuttur. Robert Adam’ın tasarladığı yapı, dükün 1819–1829 arasındaki düzenlemeleriyle genişletildi. Waterloo Galerisi ve yemek salonu, Avrupa hükümdarlarının ve devletlerinin sunduğu hediyelerle donatıldı. Bu iç mekânlar askerî başarıların diplomatik ve kültürel temsile nasıl dönüştüğünü gösterir.\n\nVelázquez, Rubens, Goya, Titian ve Bruegel’in temsil edildiği resim koleksiyonu, konutu sanat tarihi açısından da önemli kılar. Ziyaret sırasında tabloların tarihî mobilyalar ve diplomatik hediyelerle birlikte nasıl sergilendiğine dikkat edilebilir. 14 Mart 2027’ye kadar duyurulan Soldierly Splendour sergisi Wellington’ın beş askerî üniformasını bir araya getirir.",
     "id": "apsley-house",
-    "building": "Robert Adam tarafından 1770’lerde tasarlanan konut daha sonra Wellington Dükü tarafından genişletildi."
+    "building": "Robert Adam tarafından 1770’lerde tasarlanan konut daha sonra Wellington Dükü tarafından genişletildi.",
+    "pass": "National Art Pass ile ücretsiz giriş; Art Fund üzerinden rezervasyon kodu alın.",
+    "access": "Önceden çevrimiçi bilet daha ucuz; aynı gün giriş de mümkün. £12.32 bağışsız ön satış yetişkin başlangıç fiyatı.",
+    "alias": "Wellington Museum; Wellington Dükü Evi",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/apsley-house/",
+      "https://www.english-heritage.org.uk/visit/places/apsley-house/prices-and-opening-times",
+      "https://www.artfund.org/explore/museums-and-galleries/apsley-house"
+    ],
+    "event": [
+      "Soldierly Splendour",
+      20270314,
+      "https://www.artfund.org/explore/museums-and-galleries/apsley-house"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Arsenal Football Club Museum",
     "area": "Holloway",
     "district": "Islington",
     "price": "10",
-    "hours": "Pazartesi–cumartesi 09.30–18.00, pazar 10.00–16.00. Maç günlerinde değişir",
+    "hours": "Yıl boyunca haftanın yedi günü açık; Noel günü kapalı. Maç ve stadyum etkinliklerinde saatler değişebilir; ziyaret öncesi resmî takvime bakın.",
     "about": "Arsenal’in kupaları ve kulüp tarihi",
     "source": "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only",
     "detail": "Eski Highbury stadından hatıralar, kulübün Woolwich’te başlayan tarihini günümüzdeki Emirates Stadyumu’na bağlıyor.\n\nKupalar, formalar ve futbolculara ait hatıralar kulübün sportif geçmişini belgeler.",
     "addr": "Emirates Stadium, N5 1GB",
     "id": "arsenal-football-club-museum",
-    "building": "Emirates Stadium kompleksindeki müze kulübün Woolwich ve Highbury dönemlerini de anlatır."
+    "building": "Emirates Stadium kompleksindeki müze kulübün Woolwich ve Highbury dönemlerini de anlatır.",
+    "researchSources": [
+      "https://help.arsenal.com/support/solutions/articles/101000584157-stadium-tour-and-museum-opening-hours",
+      "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only"
+    ],
+    "alias": "Arsenal Museum; Emirates Stadium Museum",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Art in Perpetuity Trust",
     "area": "Deptford",
     "district": "Lewisham",
-    "addr": "SE8 4SA",
+    "addr": "6 Creekside, Harold Wharf, Deptford, SE8 4SA",
     "price": "0",
     "hours": "Sergi döneminde perşembe–pazar 12.00–17.00",
     "about": "Deptford’daki sanatçı atölyeleri ve çağdaş sanat galerisi",
-    "source": "https://aptstudios.org/contact",
-    "detail": "Sanatçıların kurduğu A.P.T, Deptford Creek kıyısındaki eski bir sanayi yapısında üretim ve sergilemeyi bir araya getiriyor.\n\nKalıcı müze koleksiyonundan ziyade değişen çağdaş sanat sergileri ve sanatçı üretimleri öne çıkar.",
+    "source": "https://aptstudios.org/visitus",
+    "detail": "1995 yılında bir grup sanatçının Deptford’daki eski bir depo binasında kurduğu Art in Perpetuity Trust, sanat üretiminin sürdürülebilir çalışma alanlarına ihtiyaç duyduğu fikrinden doğdu. Bugün 42 sanatçı atölyesi, çağdaş sanat galerisi, heykel üretim avlusu ve açık hava performans alanıyla faaliyet gösterir. Resim, heykel ve disiplinlerarası çalışmalar aynı yerleşkede üretilir.\n\nGaleri, kalıcı bir müze koleksiyonu yerine küratörlü sergiler ve sanatçıların geliştirdiği projeler sunar. Bu nedenle belirli bir eseri görmek isteyen ziyaretçilerin güncel sergi programına bakması gerekir. Deptford Creek kıyısındaki endüstriyel çevre ile sanat üretiminin ilişkisi, ziyaretin önemli bir parçasıdır. Atölyelerin varlığı her zaman halka açık oldukları anlamına gelmez.",
     "id": "art-in-perpetuity-trust",
-    "building": "1995’te kurulan sanatçı girişimi Deptford’daki eski endüstriyel mekânı atölye ve galeri olarak kullanır."
+    "building": "1995’te kurulan sanatçı girişimi Deptford’daki eski endüstriyel mekânı atölye ve galeri olarak kullanır.",
+    "access": "Galeri basamaksız, erişilebilir tuvalet mevcut. Deptford Bridge DLR yaklaşık 4 dakika yürüyüş.",
+    "alias": "APT Gallery; A.P.T. Gallery and Studios",
+    "researchSources": [
+      "https://aptstudios.org/visitus",
+      "https://aptstudios.org/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "artsdepot",
     "area": "Finchley",
     "district": "Barnet",
-    "addr": "N12 0GA",
+    "addr": "5 Nether Street, Tally Ho Corner, North Finchley, N12 0GA",
     "price": "Sergiye göre",
-    "hours": "Etkinlik takvimine bağlı",
+    "hours": "30–31 Aralık 10.00–17.00; 1 Ocak kapalı; 2 Ocak 10.00–17.00; 3 Ocak 10.00–16.30. Bunlar bina saatleridir; sergiler ve gösteriler ayrı takvime bağlıdır.",
     "about": "North Finchley’de çağdaş sanat sergileri",
     "source": "https://www.artsdepot.co.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/246488-artsdepot",
     "detail": "Merkezdeki Apthorp Gallery, tiyatro ve dans salonlarıyla aynı binada. Sergiler değiştiği için ziyareti güncel programa göre planlamak gerekiyor.\n\nGörsel sanat sergileri, tiyatro ve performans programları birlikte değerlendirilmelidir; kalıcı koleksiyonlu klasik bir müze değildir.",
     "id": "artsdepot",
-    "building": "North Finchley’de 2004’te açılan çok amaçlı sanat merkezidir."
+    "building": "North Finchley’de 2004’te açılan çok amaçlı sanat merkezidir.",
+    "access": "Ortak alanlar ve küçük çocuklara yönelik Playdepot ücretsiz. Etkinlik biletleri çevrimiçi, telefonla veya gişeden alınabilir. Erişilebilir tuvalet ve bebek bakım alanı mevcut.",
+    "alias": "Arts Depot; Apthorp Gallery",
+    "researchSources": [
+      "https://www.artsdepot.co.uk/visit/",
+      "https://www.visitlondon.com/things-to-do/place/246488-artsdepot",
+      "https://www.barnet.gov.uk/directories/public-toilets/artsdepot-north-finchley"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Baden-Powell House Exhibition",
@@ -314,15 +353,24 @@
     "name": "Barnet Museum",
     "area": "Barnet",
     "district": "Barnet",
-    "addr": "EN5 4BE",
+    "addr": "31 Wood Street, Barnet, EN5 4BE",
     "price": "0",
-    "hours": "Salı–perşembe 14.30–16.30, cumartesi 10.30–16.30",
+    "hours": "19 Aralık–4 Ocak kapalı; 5 Ocak 2027 yeniden açılır. Salı–perşembe ve pazar 14.30–16.30; cumartesi 10.30–16.00 (ziyaret sayfasının bir bölümünde 16.30 yazıyor). Pazartesi ve cuma kapalı.",
     "about": "Barnet’in yerel tarihi ve 1471 Muharebesi",
     "source": "https://www.barnetmuseum.co.uk/visit-us.html",
     "other": "https://www.visitlondon.com/things-to-do/place/239064-barnet-museum",
-    "detail": "Güller Savaşı sırasında York ve Lancaster taraftarlarının karşılaştığı Barnet’in hikâyesi, yerel ailelerin gündelik eşyalarıyla birlikte anlatılıyor.\n\n1471 Barnet Muharebesi ve yerel gündelik yaşam koleksiyonları başlıca konulardır.",
+    "detail": "Gönüllüler tarafından işletilen Barnet Museum, Chipping Barnet, East Barnet, New Barnet ve Hadley çevresinin tarihine odaklanır. Tunç Çağı’ndan günümüze uzanan koleksiyon, yerel yaşamın farklı dönemlerini nesneler, fotoğraflar, belgeler ve haritalarla anlatır. 1471 Barnet Muharebesi, Güller Savaşı’nın yerel tarih üzerindeki etkisini anlamak için önemli bir başlangıç noktasıdır.\n\nSergilerde iki dünya savaşı, ev yaşamı, dükkânlar, kıyafetler, çocukluk ve spor gibi temalar yer alır. Yerel ailelerden gelen bağışlarla gelişen koleksiyon, büyük ulusal müzelerde daha az görünür olan gündelik hayatı belgelemeye imkân verir. Aile tarihi araştıranlar için arşiv ayrıca değerlidir. Çocuklar için ücretsiz bilgi yarışmaları sunulur.",
     "id": "barnet-museum",
-    "building": "Yerel tarih koleksiyonlarını tarihî bir konut içinde sunan müze Barnet’in geçmişine odaklanır."
+    "building": "Yerel tarih koleksiyonlarını tarihî bir konut içinde sunan müze Barnet’in geçmişine odaklanır.",
+    "access": "Ücretsiz giriş. Üç katta merdivenli sergiler, ücretsiz çocuk bilgi yarışmaları, mağaza ve araştırma arşivi. Ziyaretçi tuvaleti yok; gruplar önceden iletişime geçebilir.",
+    "alias": "Barnet Local History Museum",
+    "researchSources": [
+      "https://www.barnetmuseum.co.uk/",
+      "https://www.barnetmuseum.co.uk/visit-us.html",
+      "https://www.barnetmuseum.co.uk/about-barnet-museum.html"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Battle of Britain Bunker",
@@ -343,14 +391,22 @@
     "name": "Ben Uri Gallery, The London Jewish Museum of Art",
     "area": "St John's Wood",
     "district": "Westminster",
-    "addr": "NW8 0RH",
+    "addr": "108a Boundary Road, St John’s Wood, NW8 0RH",
     "price": "0",
-    "hours": "Çarşamba–cuma 10.00–17.30",
+    "hours": "Sergi arası kapalı; 21 Ocak 2027’de Josef Herman sergisiyle açılması duyuruldu. Sergi döneminde çarşamba–cuma 10.00–17.30.",
     "about": "Britanya’da göç, Yahudi kimliği ve görsel sanatlar",
     "source": "https://benuri.org/visit-us/",
     "detail": "1915’te Londra’nın East End bölgesinde kurulan Ben Uri, göç eden sanatçıların Britanya sanatına katkılarını koleksiyon ve araştırma projeleriyle belgeliyor.\n\nGöç, kimlik ve Britanya sanatına katkı temaları David Bomberg ve diğer sanatçıların eserleri üzerinden incelenebilir; teşhir değişkendir.",
     "id": "ben-uri-gallery-the-london-jewish-museum-of-art",
-    "building": "1915’te kurulan sanat topluluğunun kökenleri Londra’nın Yahudi göçmen çevrelerine dayanır."
+    "building": "1915’te kurulan sanat topluluğunun kökenleri Londra’nın Yahudi göçmen çevrelerine dayanır.",
+    "access": "Giriş rampası mevcut; alt kata inemeyen ziyaretçiler için giriş katında eserleri gösteren ekran bulunur.",
+    "alias": "Ben Uri Gallery and Museum; Ben Uri Yahudi Sanat Müzesi",
+    "researchSources": [
+      "https://benuri.org/visit-us/",
+      "https://benuri.org/faq/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Benjamin Franklin House",
