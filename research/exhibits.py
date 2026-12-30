@@ -4,26 +4,27 @@ from audit_museums import fetch,AGENT
 from urllib.robotparser import RobotFileParser
 from urllib.parse import urlsplit
 from urllib.error import HTTPError
-urls={
- 96:'www.sciencemuseum.org.uk/see-and-do/energy-hall',97:'www.sciencemuseum.org.uk/see-and-do/flight',
- 59:'www.rmg.co.uk/national-maritime-museum/attractions/prince-fredericks-barge',
- 58:'www.rmg.co.uk/national-maritime-museum/attractions/great-map',
- 99:'www.ltmuseum.co.uk/visit/museum-guide',100:'www.ltmuseum.co.uk/visit/museum',
- 75:'www.hrp.org.uk/kensington-palace/whats-on/the-kings-staircase/',
- 73:'www.hrp.org.uk/kensington-palace/whats-on/the-sunken-garden/',
- 89:'ornc.org/explore-whats-here/painted-hall/',
- 91:'ornc.org/explore-whats-here/chapel/',
- 70:'www.stpauls.co.uk/visit',
- 21:'www.rmg.co.uk/cutty-sark',17:'www.rmg.co.uk/royal-observatory',
- 62:'www.rmg.co.uk/queens-house',77:'chiswickhouseandgardens.org.uk/explore/the-gardens/',
- 8:'www.kew.org/kew-gardens/whats-in-the-gardens/temperate-house',
- 19:'www.rmg.co.uk/cutty-sark/attractions/figureheads',
- 9:'www.kew.org/kew-gardens/whats-in-the-gardens/palm-house',
- 42:'www.nationalgallery.org.uk/paintings/hans-holbein-the-younger-the-ambassadors',
- 43:'www.nationalgallery.org.uk/paintings/joseph-mallord-william-turner-the-fighting-temeraire',
- 60:'www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers',
- 45:'www.nhm.ac.uk/visit/galleries-and-museum-map/hintze-hall.html',
- 48:'www.vam.ac.uk/collections/cast-courts'}
+urls=dict(enumerate('''www.ltmuseum.co.uk/visit
+www.ltmuseum.co.uk/visit/museum-guide
+www.ltmuseum.co.uk/visit/museum
+www.iwm.org.uk/visits/iwm-london
+www.iwm.org.uk/events/witnesses-to-war
+www.iwm.org.uk/history/10-must-see-objects-at-iwm-london
+www.sherlock-holmes.co.uk/
+www.sherlock-holmes.co.uk/plan-your-visit/access-information/
+www.sherlock-holmes.co.uk/about-the-museum/
+www.londonmuseum.org.uk/docklands/
+www.londonmuseum.org.uk/docklands/visit/
+www.londonmuseum.org.uk/docklands/permanent-galleries/
+www.londonmuseum.org.uk/docklands/permanent-galleries/sailortown/
+www.londonmuseum.org.uk/docklands/permanent-galleries/london-sugar-slavery/
+www.npg.org.uk/visit/
+www.npg.org.uk/collections/search/portrait/mw11574/William-Shakespeare
+www.npg.org.uk/collections/search/portrait/mw00230/Jane-Austen
+www.npg.org.uk/collections/search/portrait/mw02079/Queen-Elizabeth-I-The-Ditchley-portrait
+www.npg.org.uk/collections/search/portrait/mw03078/King-Henry-VII
+www.npg.org.uk/visit/building/
+www.npg.org.uk/visit/plan-your-visit'''.splitlines()))
 def check(host):
     robots=RobotFileParser()
     try:
@@ -41,7 +42,7 @@ def check(host):
             time.sleep(1)
             soup=BeautifulSoup(fetch(url),'html.parser')
             text=' '.join(soup.stripped_strings)
-            out[n]=[url,soup.title.get_text(strip=True)[:90],re.findall(r'(?i)(?:not on display|on display|room [0-9]{1,3}|bequeathed|bought|acquired|purchased|given by|bequest|closed for|closed until|on loan|not currently)[^|]{0,42}',text)[:10]]
+            out[n]=[url,soup.title.get_text(strip=True)[:90],re.findall(r'(?i)(?:not on display|on display|room [0-9]{1,3}|sitting room|fireplace|Watson|warehouse|sailortown|sugar|spitfire|harrier|rocket|atrium|guns|omnibus|locomotive|bus |staircase|entrance|on view|closed for|closed until|on loan|not currently)[^|]{0,42}',text)[:15]]
         except Exception:pass
     return out
 with concurrent.futures.ThreadPoolExecutor(6) as pool:
