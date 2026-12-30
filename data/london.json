@@ -341,9 +341,9 @@
     "name": "Barbican Centre",
     "area": "Barbican Estate",
     "district": "City of London",
-    "addr": "EC2Y 8DS",
+    "addr": "Silk Street, EC2Y 8DS",
     "price": "Sergiye göre",
-    "hours": "Sergi takvimine bağlı",
+    "hours": "Bina: hafta içi 08.00–23.00, hafta sonu 09.00–23.00, resmî tatiller 11.00–23.00. Ana galeri: pazartesi kapalı; perşembe 11.00–20.00, diğer açık günler 11.00–18.00; son giriş bir saat önce. 1 Ocak galeri 12.00–18.00. The Curve: salı–pazar 11.00–19.00.",
     "about": "Barbican’ın Brütalist mimarisi içinde modern ve çağdaş sanat",
     "source": "https://www.barbican.org.uk/your-visit/general-info/opening-hours",
     "pass": "Sergilerde %50 indirim",
@@ -355,7 +355,17 @@
       "https://www.barbican.org.uk/whats-on/2026/event/robert-ryman-the-real-thing"
     ],
     "id": "barbican-centre",
-    "building": "Chamberlin, Powell and Bon tarafından tasarlanan Brutalist sanat merkezi 1982’de açıldı."
+    "building": "Chamberlin, Powell and Bon tarafından tasarlanan Brutalist sanat merkezi 1982’de açıldı.",
+    "access": "Fuayeler ücretsiz; sergiler ayrı ücretli olabilir. Kış bahçesi ücretsiz saatli biletle, yalnızca ilan edilen günlerde. Asansörler, rampalar ve erişilebilir tuvaletler mevcut.",
+    "alias": "Barbican Art Gallery; The Curve; Barbican Arts Centre",
+    "researchSources": [
+      "https://www.barbican.org.uk/your-visit/general-info/opening-hours",
+      "https://www.visitlondon.com/things-to-do/place/281325-barbican",
+      "https://www.artfund.org/explore/museums-and-galleries/barbican-art-gallery",
+      "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Barnet Museum",
@@ -474,30 +484,47 @@
     "name": "Black Cultural Archives",
     "area": "Brixton",
     "district": "Lambeth",
-    "addr": "SW2 1EF",
+    "addr": "1 Windrush Square, Brixton, SW2 1EF",
     "price": "Programa göre",
-    "hours": "Rezervasyonlu etkinlik ve araştırma günleri",
+    "hours": "Randevusuz ziyaret henüz mümkün değil. Okuma salonu randevuyla çarşamba 12.00–17.00, perşembe ve cuma 11.00–17.00. Açık günler etkinlik takviminde duyurulur.",
     "about": "Britanya’daki siyah toplulukların arşivleri",
     "source": "https://blackculturalarchives.org/",
     "other": "https://www.visitlondon.com/things-to-do/place/442369-black-cultural-archives",
     "detail": "Brixton’daki merkez, kişisel mektuplar ve sözlü tarih kayıtları üzerinden göç, örgütlenme ve ırkçılıkla mücadele deneyimlerini aktarıyor.\n\nSergiler, fotoğraflar ve arşiv belgeleri Britanya’daki Siyah toplulukların tarihini görünür kılar; arşiv erişimi sergi ziyaretinden farklı olabilir.",
     "id": "black-cultural-archives",
-    "building": "1981’de kurulan arşiv 2014’te Windrush Square’deki Raleigh Hall merkezine taşındı."
+    "building": "1981’de kurulan arşiv 2014’te Windrush Square’deki Raleigh Hall merkezine taşındı.",
+    "access": "Arşiv randevusu için archives@bcaheritage.org.uk adresine yazılmalı. Yakın metro Brixton.",
+    "alias": "BCA; Siyah Kültür Arşivleri",
+    "researchSources": [
+      "https://blackculturalarchives.org/",
+      "https://blackculturalarchives.org/collections",
+      "https://www.visitlondon.com/things-to-do/place/442369-black-cultural-archives"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Bethlem Museum of the Mind",
     "area": "Beckenham",
     "district": "Bromley",
-    "addr": "BR3 3BX",
+    "addr": "Bethlem Royal Hospital, Monks Orchard Road, Beckenham, BR3 3BX",
     "price": "0",
-    "hours": "Çarşamba–cumartesi 09.30–17.00",
+    "hours": "Çarşamba–cumartesi 09.30–17.00; son giriş 16.30. Pazartesi ve salı yalnızca önceden rezervasyonlu gruplar. 25 Aralık–1 Ocak kapalı, 2 Ocak 2027 açık.",
     "about": "Bethlem’de ruh sağlığı tarihine sanatçıların bakışı",
     "source": "https://museumofthemind.org.uk/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/442382-bethlem-museum-of-the-mind-and-gallery",
     "winter": 20270101,
     "detail": "Hastanenin eski idare binasında hasta kayıtları ve sanat eserleri yan yana yer alıyor. Böylece tanıların yanında hastaların kendi anlatılarına da yer açılıyor.\n\nHastaların ürettiği sanat eserleri ve ruh sağlığı tarihine ilişkin nesneler müzenin merkezindedir.",
     "id": "bethlem-museum-of-the-mind",
-    "building": "Bethlem Royal Hospital’ın Beckenham kampüsündeki Art Deco idare binasında yer alır."
+    "building": "Bethlem Royal Hospital’ın Beckenham kampüsündeki Art Deco idare binasında yer alır.",
+    "access": "Ücretsiz, bireysel ziyaret için rezervasyon gerekmez. Çocuklar yetişkin eşliğinde kabul edilir.",
+    "alias": "Bethlem Royal Hospital Museum; Museum of the Mind",
+    "researchSources": [
+      "https://museumofthemind.org.uk/visit",
+      "https://museumofthemind.org.uk/contact"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Borough Road Gallery",
@@ -518,13 +545,27 @@
     "district": "Hounslow",
     "addr": "TW8 9JX",
     "price": "0",
-    "hours": "Salı–pazar, mevsime göre 12.00–16.00 veya 17.00",
+    "hours": "Salı–pazar ve resmî tatil pazartesileri 12.00–17.00. 25 Aralık–1 Ocak kapalı; 2 Ocak 2027 yeniden açılır.",
     "about": "Brentford’da 17. yüzyıl malikânesi",
     "source": "https://bostonmanorhouse.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/433208-boston-manor-house",
-    "detail": "1623’te inşa edilen evin bezemeli alçı tavanları, dönemin zengin ailelerinin evlerini nasıl süslediklerini gösteriyor.\n\nBezemeli alçı tavanlar, dönem odaları ve evin restorasyonuna ilişkin ayrıntılar öne çıkar.",
+    "detail": "1623’te Lady Mary Reade için inşa edilen Boston Manor House, Brentford’daki Jacobean döneminden kalma tarihî konutlardan biridir. 1670’lerden 1920’lere kadar Clitherow ailesine ait olan ev, beş yıllık restorasyonun ardından Temmuz 2023’te yeniden ziyarete açıldı. Restorasyonda her oda tek bir döneme zorlanmak yerine günümüze ulaşan tarihsel izler doğrultusunda düzenlendi.\n\nÖzgün süslü alçı tavanlar ve farklı yüzyılların iç mekânları, konutun değişen kullanımını anlamak için önemlidir. İki topluluk sergi galerisi tarihî odaları tamamlar. Çevresindeki park, göl ve sedir ağaçları ziyaretin açık hava bölümünü oluşturur.",
     "id": "boston-manor-house",
-    "building": "1623 tarihli Jakoben malikânesi tarihî parkın içinde yer alır."
+    "building": "1623 tarihli Jakoben malikânesi tarihî parkın içinde yer alır.",
+    "access": "Ücretsiz giriş. 3 Ocak tarihine kadar çocuklar için ücretsiz Christmas Goblin Trail etkinliği.",
+    "event": [
+      "Christmas Goblin Trail",
+      20270103,
+      "https://bostonmanorhouse.org/event/christmas-goblin-trail/"
+    ],
+    "researchSources": [
+      "https://bostonmanorhouse.org/visit-us/",
+      "https://bostonmanorhouse.org/about/",
+      "https://www.hounslow.gov.uk/historichouses",
+      "https://bostonmanorhouse.org/event/christmas-goblin-trail/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Bow Street Police Museum",
@@ -532,29 +573,45 @@
     "area": "Covent Garden",
     "district": "Westminster",
     "price": "8",
-    "hours": "Cuma–pazar 11.00–16.30, son giriş 16.00",
+    "hours": "Cuma–pazar 11.00–16.30; son giriş 16.00. 29–31 Ocak 2027 sergi kurulumu nedeniyle kapalı. Bazı okul tatili perşembeleri açık.",
     "about": "Eski karakolda polis ve adalet tarihi",
     "source": "https://bowstreetmuseum.org.uk/visit/tickets/",
     "other": "https://www.ianvisits.co.uk/venues/bow-street-police-museum/",
-    "pass": "Girişte %50 indirim",
+    "pass": "National Art Pass ile £4",
     "slug": "bow-street-police-museum",
     "detail": "Eski hücrelerde, Bow Street Runners adıyla bilinen görevlilerden modern polis teşkilatına geçiş anlatılıyor.\n\nKorunan hücreler ve polislik tarihine ilişkin nesneler Londra’daki adalet kurumlarının gelişimini anlatır.",
-    "addr": "WC2E 7AW",
+    "addr": "28 Bow Street, WC2E 7AW",
     "id": "bow-street-police-museum",
-    "building": "Eski Bow Street polis karakolu ve mahkeme kompleksinin bir bölümünde 2021’de açıldı."
+    "building": "Eski Bow Street polis karakolu ve mahkeme kompleksinin bir bölümünde 2021’de açıldı.",
+    "access": "Saatli giriş; yer varsa gişeden bilet alınabilir. 12 yaş altı ve refakatçiler ücretsiz ancak bilet sayısına eklenmeli. Erişilebilir tuvalet mevcut. Ortalama ziyaret 45–60 dakika.",
+    "researchSources": [
+      "https://bowstreetmuseum.org.uk/visit/tickets/",
+      "https://bowstreetmuseum.org.uk/visit/plan-your-visit/",
+      "https://bowstreetmuseum.org.uk/visit/facilities/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Brent Museum",
     "area": "Willesden",
     "district": "Brent",
-    "addr": "NW10 2SF",
+    "addr": "The Library at Willesden Green, 2. kat, 95 High Road, NW10 2SF",
     "price": "0",
-    "hours": "Willesden Green Kütüphanesi saatlerinde",
+    "hours": "Pazartesi–cuma 10.30–20.00, cumartesi 10.30–17.00, pazar 12.00–17.00. Geçici sergi alanı kurulum sırasında kapanabilir. Arşiv ayrı saatlerde ve randevuyla.",
     "about": "Brent’in gündelik hayatı ve göç tarihi",
     "source": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
-    "detail": "Willesden Green Kütüphanesi’ndeki koleksiyon, Wembley’deki büyük etkinliklerle mahalle sakinlerinin aile hikâyelerini buluşturuyor.\n\nMahalle yaşamı, göç ve Wembley’nin toplumsal tarihi fotoğraf ve nesnelerle anlatılır.",
+    "detail": "Willesden Green Kütüphanesi’nin ikinci katındaki müze, Brent ilçesinin çalışma hayatı, ev yaşamı ve toplumsal değişimini belgeler. Yaklaşık 1850’den günümüze uzanan on binden fazla nesne, video ve sözlü tarih kaydı yerel deneyimleri görünür kılar.\n\nGeçici sergiler depodaki nesneleri, yeni edinimleri ve ödünç eserleri bir araya getirir. Arşivde tarihî haritalar, okul kayıtları, fotoğraflar, belediye belgeleri ve 1870’e kadar uzanan yerel gazeteler bulunur. Müze ile arşivin ziyaret koşulları farklıdır.",
     "id": "brent-museum",
-    "building": "Willesden Green’deki kütüphane ve kültür merkezi bünyesinde yerel tarih koleksiyonlarını sunar."
+    "building": "Willesden Green’deki kütüphane ve kültür merkezi bünyesinde yerel tarih koleksiyonlarını sunar.",
+    "access": "Sokaktan düz giriş, otomatik kapı ve asansör mevcut. Arşiv randevusu en az bir hafta önce istenmeli. Yakın metro Willesden Green.",
+    "alias": "Brent Museum and Archives; Grange Museum",
+    "researchSources": [
+      "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
+      "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "British Airways Heritage Centre",
