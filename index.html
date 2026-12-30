@@ -18,7 +18,12 @@ figcaption a{color:#60564c;text-decoration:none}figcaption a:hover{text-decorati
 #bio p,.visit p{margin:8px 0}#building h3{font-size:16px;margin:18px 0 6px}
 .access{background:#f7f3eb;border-radius:10px;padding:12px;font-size:15px}
 .references{font-size:14px;margin-top:12px}
-</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><div id="out" aria-live="polite"></div></main><script src="gallery.js"></script><script id="app-source" type="text/plain">
+#home-videos{width:min(100%,360px);margin:22px auto;background:white;padding:10px;border-radius:18px}
+#home-videos iframe{display:block;width:100%;border:0;border-radius:12px;aspect-ratio:9/16;background:#f7f3eb}
+#home-videos .instagram{height:clamp(530px,155vw,620px)}
+#home-videos div{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;padding:10px 2px 0;font-size:14px}
+#home-videos button{padding:10px}
+</style><main><header><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" required placeholder="Hangi müzeyi merak ediyorsun?"><button>Ara</button></form><section id="home-videos" aria-label="Müze videoları" hidden></section><div id="out" aria-live="polite"></div></main><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
 $('home').onclick=e=>{
@@ -27,6 +32,7 @@ $('home').onclick=e=>{
  $('q').value=''
  if(location.hash.startsWith("#museum/"))history.replaceState(null,"",location.pathname+location.search)
  out.replaceChildren()
+ globalThis.homeVideos?.show()
  window.scrollTo(0,0)
  $('q').focus({preventScroll:true})
 };
@@ -97,6 +103,7 @@ const worldSearch=$('search').onsubmit
 $('search').onsubmit=e=>{
  e.preventDefault()
  if(typeof location!=='undefined'&&location.hash.startsWith('#museum/'))history.replaceState(null,'',location.pathname+location.search)
+ globalThis.homeVideos?.hide()
  const q=$('q').value.trim(),hits=findLocal(q)
  if(!hits.length){++seq;out.textContent='Londra kataloğunda eşleşen müze bulunamadı.';return}
  if(hits[0].score===100&&hits[1]?.score!==100)return localShow(hits[0].r)
@@ -138,6 +145,7 @@ function museumPhoto(r,lazy=false){
  return '<figure class="museum-photo"><a href="'+esc(p.src)+'" target="_blank" rel="noopener"><img src="'+esc(p.src)+'" width="'+p.width+'" height="'+p.height+'" '+(lazy?'loading="lazy"':'fetchpriority="high"')+' alt="'+esc(p.alt)+'"></a><figcaption>'+esc(p.alt)+' · '+link(p.source,p.author)+' · '+link(p.terms,p.license)+'</figcaption></figure>'
 }
 function localShow(r){
+ globalThis.homeVideos?.hide()
  if(r.id&&location.protocol.startsWith('http'))history.replaceState(null,'','#museum/'+r.id)
  const token=++seq,n=dayNumber()
  const address=[127,146,147,149,166,167,209,291].includes(r.i)?r.addr:[...new Set([r.addr,r.area,r.district,'London'].filter(Boolean))].join(', ')
@@ -174,7 +182,8 @@ async function enrich(r,t){
 if(typeof location!=="undefined"&&location.hash.startsWith("#museum/")){
  const entry=museums.find(r=>r.id===location.hash.slice(8))
  if(entry){$('q').value=entry.name;localShow(entry)}
-}
+ else globalThis.homeVideos?.show()
+}else globalThis.homeVideos?.show()
 </script><script>
 (async function(){
 try{const response=await fetch('data/london.json',{cache:'no-cache'});if(!response.ok)throw Error();const records=await response.json();if(!Array.isArray(records)||!records.length)throw Error();window.londonData=records;}

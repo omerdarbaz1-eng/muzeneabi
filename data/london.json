@@ -423,7 +423,20 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Bankside_Gallery_(1).jpg"
-    }
+    },
+    "highlight": {
+      "image": "artbank.png",
+      "source": "https://www.banksidegallery.com/",
+      "title": "Bankside Gallery · Sergi salonu",
+      "description": "Bir suluboyanın en açık bölümüne yakından bak. Beyazlık boyadan mı geliyor, yoksa ressam kâğıdı boş mu bırakmış? Sonra aynı etkiyi bir baskıda ara."
+    },
+    "visitorNotes": [
+      {
+        "score": 9,
+        "text": "Londra’da 500 sterlinin altında özgün bir eser arayanlara Tate Modern’in hemen yanındaki bu galeri önerilmiş.",
+        "source": "https://www.reddit.com/comments/1qr8oq0/"
+      }
+    ]
   },
   {
     "name": "Banqueting House, Whitehall",
@@ -961,7 +974,23 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG"
-    }
+    },
+    "highlight": {
+      "image": "art0.png",
+      "source": "https://britishonlinearchives.com/posts/category/notable-days/795/225-years-since-the-rosetta-stone-was-found-in-egypt-by-napoleonic-forces"
+    },
+    "visitorNotes": [
+      {
+        "score": 1691,
+        "text": "Dünyanın dört bir yanından gelen eserlere bu kadar yakından bakabilmek ziyaretin en etkileyici yanıymış.",
+        "source": "https://www.reddit.com/comments/1jp2tsw/"
+      },
+      {
+        "score": 51,
+        "text": "Temmuzda pazartesi sabahı girişte sıra yokmuş ama içerisi okul gruplarıyla doluymuş. Ziyaretçi sonbaharı öneriyor.",
+        "source": "https://www.reddit.com/comments/1usl84g/"
+      }
+    ]
   },
   {
     "name": "British Optical Association Museum",
@@ -1461,7 +1490,18 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_Museum_London.jpg"
-    }
+    },
+    "highlight": {
+      "image": "art1.png",
+      "source": "https://dickensmuseum.com/products/curator-led-tour-london-home-dickens"
+    },
+    "visitorNotes": [
+      {
+        "score": 3,
+        "text": "Annesiyle birlikte Dickens’ın evini gezen bir ziyaretçi müzeyi beğenmiş.",
+        "source": "https://www.reddit.com/comments/1wxxl4s/"
+      }
+    ]
   },
   {
     "name": "Chelsea Physic Garden",
@@ -2024,6 +2064,13 @@
           "terms": "https://creativecommons.org/licenses/by-sa/2.0",
           "source": "https://commons.wikimedia.org/wiki/File:The_Old_Commonwealth_Institute.jpg"
         }
+      }
+    ],
+    "visitorNotes": [
+      {
+        "score": 1309,
+        "text": "Geçmişteki Tim Burton sergisinde en çok çizimler, kostümler ve film dekorları beğenilmiş.",
+        "source": "https://www.reddit.com/comments/1h26ogd/"
       }
     ]
   },
@@ -3288,7 +3335,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_War_Museum,_London_(geograph_4108048).jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 93,
+        "text": "İkinci Dünya Savaşı üzerine pek çok yer gezen bir ziyaretçiyi en çok burası tatmin etmiş.",
+        "source": "https://www.reddit.com/comments/1do51y8/"
+      }
+    ]
   },
   {
     "name": "Inns of Court & City Yeomanry Museum",
@@ -3803,7 +3857,23 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Leighton,_Londres,_Inglaterra,_2022-11-26,_DD_40.jpg"
-    }
+    },
+    "highlight": {
+      "image": "artar.png",
+      "source": "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house"
+    },
+    "visitorNotes": [
+      {
+        "score": 3,
+        "text": "Leighton House, ziyaretçinin çok sevdiği müzelerden biri.",
+        "source": "https://www.reddit.com/comments/1j49gdf/"
+      },
+      {
+        "score": 2,
+        "text": "Londra’da pek bilinmeyen, keşfetmeye değer bir ev olarak öneriliyor.",
+        "source": "https://www.reddit.com/comments/1j49gdf/"
+      }
+    ]
   },
   {
     "name": "Museum of Freemasonry",
@@ -3943,7 +4013,14 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_Mithraeum.jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 5,
+        "text": "Tapınağın taşındıktan sonra yeniden kurulan hâli bir ziyaretçiye çok etkileyici ve aslına sadık gelmiş.",
+        "source": "https://www.reddit.com/comments/1u5ya05/"
+      }
+    ]
   },
   {
     "name": "London Motorcycle Museum",
@@ -4032,7 +4109,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_Transport_Museum_(42206944281).jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 110,
+        "text": "Londra’nın eski troleybüs ağının ne kadar geniş olduğunu görmek ziyaretçiyi şaşırtmış.",
+        "source": "https://www.reddit.com/comments/1xrq8xh/"
+      }
+    ]
   },
   {
     "name": "London Transport Museum Depot",
@@ -4751,7 +4835,28 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG"
-    }
+    },
+    "highlight": {
+      "image": "art2.png",
+      "source": "https://commons.wikimedia.org/wiki/File%3AVincent_van_Gogh_-_Sunflowers_%281888%2C_National_Gallery_London%29.jpg"
+    },
+    "visitorNotes": [
+      {
+        "score": 17,
+        "text": "Arnolfini Portresi’nde ışığın en küçük ayrıntılara kadar işlenmesi özellikle dikkat çekmiş.",
+        "source": "https://www.reddit.com/comments/1oheqdu/"
+      },
+      {
+        "score": 8,
+        "text": "Londra’daki kalıcı koleksiyonlar arasında ziyaretçinin ilk tercihi burası.",
+        "source": "https://www.reddit.com/comments/1xcg3cf/"
+      },
+      {
+        "score": 1,
+        "text": "Van Gogh ve Caravaggio tabloları ziyaretçinin favorileri olmuş.",
+        "source": "https://www.reddit.com/comments/vnst12/"
+      }
+    ]
   },
   {
     "name": "National Maritime Museum",
@@ -4859,7 +4964,25 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_front_facade_2025_dllu.jpg"
-    }
+    },
+    "highlight": {
+      "image": "art4.png",
+      "source": "https://www.nhm.ac.uk/discover/news/2017/july/museum-unveils-hope-the-blue-whale-skeleton.html",
+      "title": "Hope · Mavi balina iskeleti",
+      "description": "Hintze Salonu’nda merdivenlere çıkıp iskelete yandan bak. Omurganın kıvrımı, balinanın dalış anını nasıl canlandırıyor?"
+    },
+    "visitorNotes": [
+      {
+        "score": 1253,
+        "text": "Hintze Salonu’nu fotoğraflayan ziyaretçi burada her gün vakit geçirebileceğini söylüyor.",
+        "source": "https://www.reddit.com/comments/ox8018/"
+      },
+      {
+        "score": 55,
+        "text": "Binayı çok etkileyici bulan bir ziyaretçiye göre sadece Hintze Salonu için bile gitmeye değer.",
+        "source": "https://www.reddit.com/comments/1v5hvl5/"
+      }
+    ]
   },
   {
     "name": "Old Operating Theatre Museum and Herb Garret",
@@ -5875,7 +5998,20 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Science_Museum,_Exhibition_Road_(cropped).jpg"
-    }
+    },
+    "highlight": {
+      "image": "art8.png",
+      "source": "https://www.esa.int/ESA_Multimedia/Images/2019/05/Soyuz_descent_module_at_the_Science_Museum_in_London",
+      "title": "Soyuz TMA-19M · Dönüş kapsülü",
+      "description": "Kapsülün yüzeyinde atmosfere dönüş sırasında oluşan yanık izlerini ara."
+    },
+    "visitorNotes": [
+      {
+        "score": 352,
+        "text": "Power Up bölümünde bir gencin küçük oğluna oyun öğretmesi, bir ebeveynin geziden en güzel hatırası olmuş.",
+        "source": "https://www.reddit.com/comments/18txhwi/"
+      }
+    ]
   },
   {
     "name": "Serpentine Galleries",
@@ -5934,7 +6070,14 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:221B_Baker_Street,_London_-_Sherlock_Holmes_Museum.jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 821,
+        "text": "Bir Sherlock Holmes hayranı, tatilinde özellikle Baker Street’e uğramış ve geziden çok keyif almış.",
+        "source": "https://www.reddit.com/comments/1wfq5cf/"
+      }
+    ]
   },
   {
     "name": "Shirley Windmill",
@@ -6015,7 +6158,20 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Sir_John_Soane_Museum_(13952611347).jpg"
-    }
+    },
+    "highlight": {
+      "image": "art7.png",
+      "source": "https://www.soane.org/features/soane-finalist-art-fund-museum-year-2017",
+      "title": "Kubbenin altındaki galeri",
+      "description": "Tepeden süzülen ışığın heykellerin yüzlerinde bıraktığı gölgelere bak."
+    },
+    "visitorNotes": [
+      {
+        "score": 133,
+        "text": "Ziyaretçi, koleksiyonu mum ışığında görmek için Soane Lates akşamlarını öneriyor.",
+        "source": "https://www.reddit.com/comments/1ksnf4t/"
+      }
+    ]
   },
   {
     "name": "Somerset House",
@@ -6307,7 +6463,25 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg"
-    }
+    },
+    "highlight": {
+      "image": "art5.png",
+      "source": "https://www.frieze.com/gallery/tate-modern",
+      "title": "Türbin Salonu",
+      "description": "Rampadan aşağı inerken üst kattaki insanlara bak. Eski elektrik santralinin ölçeğini en iyi buradan hissedebilirsin."
+    },
+    "visitorNotes": [
+      {
+        "score": 155,
+        "text": "Bölgede eskiden yaşayan birine göre müze nehir kıyısını canlandırmış. Koleksiyonun büyük bölümünün ücretsiz olması da hoşuna gitmiş.",
+        "source": "https://www.reddit.com/comments/1ji69gt/"
+      },
+      {
+        "score": 51,
+        "text": "Cumartesi akşamı giden bir ziyaretçi, geç kapanış sayesinde 19.00 ile 21.00 arasında gezebilmiş.",
+        "source": "https://www.reddit.com/comments/1usl84g/"
+      }
+    ]
   },
   {
     "name": "Tower Bridge",
@@ -6360,7 +6534,14 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 42,
+        "text": "2012’de gezen bir ziyaretçi kaleyi çok etkileyici bulmuş.",
+        "source": "https://www.reddit.com/comments/1eb44mg/"
+      }
+    ]
   },
   {
     "name": "Twinings Museum",
@@ -6640,7 +6821,25 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert_Museum_Entrance,_London,_UK_-_Diliff.jpg"
-    }
+    },
+    "highlight": {
+      "image": "art6.png",
+      "source": "https://www.londonartroundup.com/reviews/why-i-like-it-dale-chihuly-chandelier",
+      "title": "Dale Chihuly · Rotunda avizesi",
+      "description": "Avizenin altından yukarı bak. Kıvrımlı cam parçalarının arkasında kubbenin düzenli çizgilerini takip et."
+    },
+    "visitorNotes": [
+      {
+        "score": 194,
+        "text": "Japonya koleksiyonunda eksiksiz bir Baby, the Stars Shine Bright kıyafeti bulmak ziyaretçiyi şaşırtmış.",
+        "source": "https://www.reddit.com/comments/1n3kqub/"
+      },
+      {
+        "score": 40,
+        "text": "Yan tarafta okuyan bir öğrenci, derslere mola vermek istediğinde en çok bu müzeye gidiyormuş.",
+        "source": "https://www.reddit.com/comments/p359qx/"
+      }
+    ]
   },
   {
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
@@ -6708,7 +6907,23 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Front_entrance_to_the_Wallace_Collection,_Manchester_Square_-_geograph.org.uk_-_1600012.jpg"
-    }
+    },
+    "highlight": {
+      "image": "art3.png",
+      "source": "https://www.homesandantiques.com/antiques/collecting-guides-antiques/art/famous-frans-hals-painting-featured-in-london-museum"
+    },
+    "visitorNotes": [
+      {
+        "score": 526,
+        "text": "Zırhlar ve tablolar çok etkileyiciymiş. Avludaki restoran dışında müze oldukça sakinmiş.",
+        "source": "https://www.reddit.com/comments/1tq5l8u/"
+      },
+      {
+        "score": 251,
+        "text": "Silah ve zırh koleksiyonu o kadar geniş ki ziyaretçi fotoğraflarında ancak küçük bir kısmını gösterebilmiş.",
+        "source": "https://www.reddit.com/comments/1gdyrl1/"
+      }
+    ]
   },
   {
     "name": "Walthamstow Pumphouse Museum",
@@ -7201,7 +7416,14 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:V%26A_East_Storehouse_2025-10-02.jpg"
-    }
+    },
+    "visitorNotes": [
+      {
+        "score": 108,
+        "text": "Bir ziyaretçinin dikkatini gardırobun üzerindeki Mısır motifleri ve mavi hiyeroglifler çekmiş.",
+        "source": "https://www.reddit.com/comments/1lyve5p/"
+      }
+    ]
   },
   {
     "name": "The Charterhouse",

@@ -8,6 +8,9 @@ on:
       - scripts/check_photos.py
       - scripts/browser_photos.py
       - gallery.js
+      - videos.js
+      - data/videos.json
+      - scripts/browser_videos.py
       - data/london.json
       - scripts/test_search.cjs
       - .github/workflows/search.yml
@@ -24,6 +27,7 @@ jobs:
       - run: python scripts/check_photos.py
       - run: python -m pip install playwright==1.56.0
       - run: python scripts/browser_photos.py
+      - run: python scripts/browser_videos.py
       - name: Check deployed London search
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
@@ -33,6 +37,9 @@ jobs:
             if curl -fsS --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/live/index.html &&
                curl -fsS --max-time 15 "$base/data/london.json?check=$GITHUB_SHA-$attempt" -o /tmp/live/data/london.json &&
                cmp index.html /tmp/live/index.html && cmp data/london.json /tmp/live/data/london.json; then
+              for file in videos.js gallery.js data/videos.json; do
+                curl -fsS --max-time 20 "$base/$file?check=$GITHUB_SHA" | cmp "$file" -
+              done
               python scripts/check_photos.py "$base"
               cd /tmp/live
               node "$GITHUB_WORKSPACE/scripts/test_search.cjs"
