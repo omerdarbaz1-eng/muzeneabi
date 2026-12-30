@@ -7,7 +7,14 @@
     "description": "Design Museum (2)",
     "attribution": "Anthony O'Neil"
   },
-  "2-willow-road": "Public domain User:Timffl~commonswiki",
+  "2-willow-road": {
+    "author": "User:Timffl~commonswiki",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:1_2_3_Willow_Road_Hampstead_London_20050924.JPG",
+    "description": "2 Willow Road , Hampstead, London, UK. Example of 1930s Modernist architecture. Photo taken 24th September 2005 by myself using Panasonic FZ20 camera. Adjusted a little for dynamic range (cloudy day so still dull).",
+    "attribution": ""
+  },
   "7-hammersmith-terrace": {
     "author": "Zmoore6161",
     "license": "CC BY-SA 4.0",
@@ -49,5 +56,1522 @@
     "description": "Artsdepot, North Finchley",
     "attribution": ""
   },
-  "baden-powell-house-exhibition": "CC BY-SA 3.0 "
+  "baden-powell-house-exhibition": "CC BY-SA 3.0 ",
+  "bank-of-england-museum": {
+    "author": "Adrian Pingstone",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg",
+    "description": "The Bank of England in Threadneedle Street , London.",
+    "attribution": ""
+  },
+  "bankside-gallery": {
+    "author": "the wub",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bankside_Gallery_(1).jpg",
+    "description": "The Bankside Gallery , London, home to the Royal Watercolour Society and the Royal Society of Painter Printmakers .",
+    "attribution": ""
+  },
+  "banqueting-house-whitehall": {
+    "author": "en:User:ChrisO",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Banqueting_House_London.jpg",
+    "description": "Banqueting House, London",
+    "attribution": ""
+  },
+  "barbican-centre": {
+    "author": "Daniel Case",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barbican_Lakeside_on_a_summer_evening.jpg",
+    "description": "Barbican Lakeside on a summer evening, after Day 2 of Wikimania 2014",
+    "attribution": ""
+  },
+  "barnet-museum": {
+    "author": "Lucas Kendall",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Barnet_Museum.jpg",
+    "description": "Barnet Museum is located on Wood Street in Barnet, London.",
+    "attribution": ""
+  },
+  "battle-of-britain-bunker": {
+    "author": "Danielstirland at English Wikipedia",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Plotting_Table.jpg",
+    "description": "Preserved No.11 Group Operations Room in the \"Battle of Britain Bunker\" at RAF RAF Uxbridge.",
+    "attribution": ""
+  },
+  "ben-uri-gallery-the-london-jewish-museum-of-art": {
+    "author": "Benuricw",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:BU_Gallery_Exterior_2015_(1).jpg",
+    "description": "Gallery Frontage during 2015 Exhibition Refiguring the 50s",
+    "attribution": ""
+  },
+  "benjamin-franklin-house": {
+    "author": "Ridiculopathy",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_House,_36_Craven_Street,_London.jpg",
+    "description": "Benjamin Franklin House, 36 Craven Street, London",
+    "attribution": ""
+  },
+  "bentley-priory-museum": {
+    "author": "Gme7 at English Wikipedia",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:OfficersMessBentley.JPG",
+    "description": "My own picture of front of raf bentley priory",
+    "attribution": ""
+  },
+  "bethlem-museum-of-the-mind": {
+    "author": "surprise truck",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bethlem_Museum_of_the_Mind_(16818918262).jpg",
+    "description": "Bethlem Museum of the Mind",
+    "attribution": ""
+  },
+  "borough-road-gallery": {
+    "author": "Stephen Craven",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:South_Bank_University_buildings_-_geograph.org.uk_-_1750189.jpg",
+    "description": "London South Bank University buildings. The main University entrance on Borough Road, Southwark, London , England .",
+    "attribution": "Stephen Craven"
+  },
+  "boston-manor-house": "CC BY-SA 2.0 uk P.g.champion",
+  "bow-street-police-museum": {
+    "author": "Hsq7278",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance,_Bow_Street_Police_Museum.jpg",
+    "description": "Entrance, Bow Street Police Museum, Covent Garden area of London",
+    "attribution": ""
+  },
+  "brent-museum": {
+    "author": "Ian Rob",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Willesden_Green_New_Library_(geograph_4725627).jpg",
+    "description": "Willesden Green New Library",
+    "attribution": "Ian Rob"
+  },
+  "british-library": {
+    "author": "fsse8info from UK",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:British_library_(2825447785).jpg",
+    "description": "british library",
+    "attribution": ""
+  },
+  "british-museum": {
+    "author": "Ham",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:British_Museum_from_NE_2.JPG",
+    "description": "Façade of the British Museum",
+    "attribution": ""
+  },
+  "british-optical-association-museum": {
+    "author": "Philafrenzy",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Craven_Street_British_Optical_Association_Museum.JPG",
+    "description": "Craven Street",
+    "attribution": ""
+  },
+  "bruce-castle-museum": {
+    "author": "The wub",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruce_Castle_front_2024-02-24_(2).jpg",
+    "description": "Front of Bruce Castle, Tottenham, London",
+    "attribution": ""
+  },
+  "brunel-museum": "CC BY-SA 2.5 Original uploader was Mrbryanejones (Bryan Jones) at en.wikipedia",
+  "buckingham-palace": {
+    "author": "Julian Herzog ( Website )",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Buckingham_Palace_London_Morning_2020_01_(cropped).jpg",
+    "description": "East Front of Buckingham Palace",
+    "attribution": ""
+  },
+  "the-building-centre": {
+    "author": "Mikepj28",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:TBC_0238_-_Perspective_Fixed.jpg",
+    "description": "The Building Centre, May 2022 by Chris Jackson",
+    "attribution": ""
+  },
+  "burgh-house-hampstead-museum": {
+    "author": "ceridwen",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burgh_House_in_New_End_Square_-_geograph.org.uk_-_674944.jpg",
+    "description": "Burgh House in New End Square This beautiful old house, built in 1704, has a fascinating history having passed through many hands including the first physician of the Hampstead Wells spa, an upholsterer who was fined for",
+    "attribution": "ceridwen"
+  },
+  "camden-arts-centre": {
+    "author": "Oxyman",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Camden_arts_centre_-_geograph.org.uk_-_711125.jpg",
+    "description": "Camden arts centre",
+    "attribution": "Oxyman"
+  },
+  "campbell-works": {
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Campbell_Works.jpg",
+    "description": "Campbell Works, London.",
+    "attribution": ""
+  },
+  "canada-house-gallery": {
+    "author": "James F.",
+    "license": "CC BY 1.0",
+    "terms": "https://creativecommons.org/licenses/by/1.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Canada_House.jpg",
+    "description": "Canada House, Trafalgar Square , London .",
+    "attribution": ""
+  },
+  "carlyle-s-house": {
+    "author": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Thomas_Carlyle_House_-_24_Cheyne_Row_Chelsea_London_SW3_5HL.jpg",
+    "description": "Thomas Carlyle House - Thomas Carlyle lived at 24 Cheyne Row 1834 - 1881",
+    "attribution": ""
+  },
+  "cartoon-museum": {
+    "author": "alexander williams",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cartoon_Museum_Interior.jpg",
+    "description": "Cartoon Museum Interior, including \"Spitting Image\" puppet of Roy Hattersley MP",
+    "attribution": ""
+  },
+  "charles-dickens-museum": {
+    "author": "Dickens Museum",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_Museum_London.jpg",
+    "description": "Charles Dickens Museum London, 48 and 49 Doughty Street.",
+    "attribution": ""
+  },
+  "chelsea-physic-garden": {
+    "author": "Elisa.rolle",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:II_Chelsea_Physic_Garden,_London,_UK.jpg",
+    "description": "Image originally published in Queer Places: Retracing the Steps of LGBTQ people around the World Authored by Elisa Rolle",
+    "attribution": ""
+  },
+  "chisenhale-gallery": {
+    "author": "Reading Tom",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chisehale_Gallery.jpg",
+    "description": "Chisehale Gallery, Chisenhale Arts Place, Chisenhale Road, London Borough of Tower Hamlets, London, United Kingdom",
+    "attribution": ""
+  },
+  "chiswick-house": {
+    "author": "Michael Coppins",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chiswick_House_from_SE_(cropped).jpg",
+    "description": "Chiswick House Wikidata has entry Chiswick House (Q1074877) with data related to this item.",
+    "attribution": ""
+  },
+  "churchill-war-rooms": {
+    "author": "MapRoomCabinetWarRooms20060617_CopyrightKaihsuTai.jpg : Kaihsu Tai derivative work: SilkTork ( talk )",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:MapRoomCabinetWarRoomsTrim.jpg",
+    "description": "The Map Room in the Churchill Museum and Cabinet War Rooms",
+    "attribution": ""
+  },
+  "city-of-london-police-museum": {
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:City_of_London_Police_Museum_-_Joy_of_Museums.jpg",
+    "description": "City of London Police Museum - Joy of Museums, for information see: www.joyofmuseums.com",
+    "attribution": ""
+  },
+  "clarence-house": {
+    "author": "ChrisO",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Clarence_house.jpg",
+    "description": "Clarence House , London . The building glimpsed on the left is Lancaster House . The brick building on the right is St James's Palace which adjoins Clarence House.",
+    "attribution": ""
+  },
+  "clink-prison-museum": {
+    "author": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Clink_Prison_Museum,_Soho_Wharf,_Clink_Street,_London,_United_Kingdom.JPG",
+    "description": "The Clink Prison - blue plaque",
+    "attribution": ""
+  },
+  "courtauld-gallery": {
+    "author": "Photograph by Mike Peel ( www.mikepeel.net ).",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Coultauld_Galleries.jpg",
+    "description": "Courtauld Galleries.",
+    "attribution": "Photograph by Mike Peel ( www.mikepeel.net )."
+  },
+  "crime-museum": {
+    "author": "régine debatty",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crime_Museum_at_NSY_(Broadway).jpg",
+    "description": "The Metropolitan Police's Crime Museum as displayed at New Scotland Yard on Broadway from 1967 to 2016",
+    "attribution": ""
+  },
+  "crofton-roman-villa": {
+    "author": "Ian Capper",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crofton_Roman_Villa_-_geograph.org.uk_-_612839.jpg",
+    "description": "Crofton Roman Villa In this building, situated close to Orpington Station, are the remains of a roman villa.  These were discovered in 1926, but only properly excavated in 1988 - see http://cka.moon-demon.co.uk/villa.htm",
+    "attribution": "Ian Capper"
+  },
+  "crossness-pumping-station": {
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Crossness_Pumping_Station.JPG",
+    "description": "Exterior of Crossness Pumping Station , near to Thamesmead in south-east London. This image includes the western side of the building, with the Beam Engine House in the centre, the Triple Expansion Engine House to the le",
+    "attribution": "Ethan Doyle White"
+  },
+  "cubitt-gallery": {
+    "author": "hahnchen at Wikimedia Commons (must include link if medium allows)",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cubitt_Gallery_%26_Studios.jpg",
+    "description": "Cubitt Gallery & Studio , Islington. The Cubitt Gallery and Studios are an artist-run space. Originally founded in 1991 in Kings Cross, they moved to their current location in Angel Mews in 2000.",
+    "attribution": ""
+  },
+  "cuming-museum": {
+    "author": "Secretlondon",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Southwark_vestry_hall.jpg",
+    "description": "Newington Vestry Hall (1865) / Southwark Town Hall (1900) - former Town Hall of the Metropolitan Borough of Southwark. Walworth Road, Southwark, London. Taken by C Ford, 29th February 04.",
+    "attribution": ""
+  },
+  "cutty-sark-museum": {
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Northeast_View_of_the_Cutty_Sark_in_Greenwich.jpg",
+    "description": "A view of the Cutty Sark in Greenwich from the north-east",
+    "attribution": ""
+  },
+  "danson-house": {
+    "author": "Doyle of London",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:North_Face_of_Danson_House_(01).jpg",
+    "description": "The north face of Danson House in Danson Park, Bexleyheath.",
+    "attribution": ""
+  },
+  "dennis-severs-house": {
+    "author": "ceridwen",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:18_Folgate_Street_-_geograph.org.uk_-_819517.jpg",
+    "description": "18 Folgate Street Better known as Dennis Severs' House, after the former resident (died 1999) who devised a unique re-creation of the past within these walls. With the emphasis upon atmosphere rather than authenticity, D",
+    "attribution": "ceridwen"
+  },
+  "dr-johnson-s-house": {
+    "author": "Jim Linwood",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dr._Johnson%27s_House.jpg",
+    "description": "Dr. Johnson's House in the City of London",
+    "attribution": ""
+  },
+  "dorich-house": {
+    "author": "Stephencdickson .",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Guadaloupe_Head_by_Dora_Gordine,_1928,_Tate_Modern.jpg",
+    "description": "Guadaloupe Head by Dora Gordine , 1928, Tate Modern .",
+    "attribution": ""
+  },
+  "down-house": {
+    "author": "Anthonyeatworld at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Down_House.jpg",
+    "description": "My own photograph of Down House .",
+    "attribution": "Anthonyeatworld at the English Wikipedia"
+  },
+  "dulwich-picture-gallery": {
+    "author": "Poliphilo",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Dulwich_Picture_Gallery,_main_entrance.JPG",
+    "description": "Dulwich Picture Gallery, main entrance",
+    "attribution": ""
+  },
+  "eastbury-manor-house": "CC BY 2.5 Gordon Joly",
+  "eltham-palace": {
+    "author": "[Duncan ]",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Eltham_Palace-8242930494.jpg",
+    "description": "Eltham Palace. The original palace goes back to medieval times, but what you can see here is largely the restoration by Stephen and Virginia Courtauld, in the 1930s, including the gardens, from where this photo was taken",
+    "attribution": ""
+  },
+  "estorick-collection-of-modern-italian-art": {
+    "author": "Luke McKernan",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Estorick_Collection.jpg",
+    "description": "Estorick Collection of Modern Italian Art, Canonbury Square, Islington, London",
+    "attribution": ""
+  },
+  "faraday-museum": {
+    "author": "Thomas Hosmer Shepherd (1793-1864)",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Institution_Shepherd_TH.jpg",
+    "description": "Painting of the Royal Institution of Great Britain (in London, England)",
+    "attribution": ""
+  },
+  "fashion-and-textile-museum": {
+    "author": "Ewan Munro from London, UK",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fashion_and_Textile_Museum,_Bermondsey,_SE1_(3612012652).jpg",
+    "description": "A very colourful museum indeed. Address: 83 Bermondsey Street. Owner: ( website ). Links: Randomness Guide to London",
+    "attribution": ""
+  },
+  "fenton-house": {
+    "author": "Brian Adamson",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fenton_House_-_Adamson.jpg",
+    "description": "Fenton House, Hampstead, London.",
+    "attribution": ""
+  },
+  "alexander-fleming-laboratory-museum": {
+    "author": "Enric likes Funk ;)",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Mary%27s_Hospital.jpg",
+    "description": "The Clarence Memorial Wing at St Mary's Hospital",
+    "attribution": ""
+  },
+  "florence-nightingale-museum": {
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_Museum_-_Joy_of_Museums.jpg",
+    "description": "Florence Nightingale Museum in London",
+    "attribution": ""
+  },
+  "foundling-museum": {
+    "author": "Alan Stanton",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Foundling_Museum_-Brunswick_Square_-London_-15July2009.jpg",
+    "description": "Foundling Museum in Brunswick Square, London, England.",
+    "attribution": ""
+  },
+  "francis-skaryna-belarusian-library-and-museum": {
+    "author": "Aleksandrs Čaičics",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Belarusian_library_London.jpg",
+    "description": "Francis Skaryna Belarusian Library and Museum building in London, UK",
+    "attribution": ""
+  },
+  "fulham-palace": {
+    "author": "Michael Coppins",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fulham_Palace.jpg",
+    "description": "Fulham Palace Wikidata has entry Fulham Palace (Q5507927) with data related to this item.",
+    "attribution": ""
+  },
+  "garden-museum": {
+    "author": "Nicolaprice",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Captain_bligh_tomb_garden_museum.jpg",
+    "description": "The tombs of Captain Bligh and John Tradescant in the Sackler Garden at the Garden Museum",
+    "attribution": ""
+  },
+  "garrick-s-temple-to-shakespeare": {
+    "author": "Johan Zoffany",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Zoffany-Garricks_Temple.jpg",
+    "description": "David Garrick (1717-79) and his Wife by his Temple to Shakespeare at Hampton, c.1762",
+    "attribution": ""
+  },
+  "gasworks-gallery": {
+    "author": "Jwslubbock",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gasworks_Gallery.jpg",
+    "description": "Gasworks Gallery",
+    "attribution": ""
+  },
+  "golden-hinde": "CC BY 2.5 Jose L. Marin",
+  "gordon-museum-of-pathology": {
+    "author": "User:Flaming Ferrari in English Wikipedia",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Guys_campus_kcl_2.jpg",
+    "description": "Guy's Campus",
+    "attribution": ""
+  },
+  "grant-museum-of-zoology-and-comparative-anatomy": {
+    "author": "DAVID HOLT from London, England",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grant_Museum_of_Zoology_(9201048849).jpg",
+    "description": "London 169 Grant Museum of Zoology",
+    "attribution": ""
+  },
+  "guards-museum": "CC BY 2.5 Tarquin Binary",
+  "guildhall-art-gallery": {
+    "author": "Elias Gayles from USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Guildhall_Art_Gallery_(14186022081).jpg",
+    "description": "Guildhall Art Gallery 2.0",
+    "attribution": ""
+  },
+  "gunnersbury-park-museum": {
+    "author": "Peter Maggs at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Large_Mansion_at_Gunnersbury_ed.JPG",
+    "description": "Photograph taken by me for use in Wikipedia",
+    "attribution": "Peter Maggs at the English-language Wikipedia"
+  },
+  "hackney-museum": "CC BY-SA 2.5 Tarquin Binary",
+  "hall-place": {
+    "author": "Wellingwebsite at English Wikipedia Later versions were uploaded by P Ingerson at en.wikipedia .",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:HallPlace.jpg",
+    "description": "en:Hall Place near en:Bexley , en:London .  This picture shows the contrast betwen the 16th-century stone half of Hall Place, and the 17th-century brick half. This replaces the previous picture, which was poor quality an",
+    "attribution": ""
+  },
+  "ham-house": {
+    "author": "Stevekeiretsu",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ham_House,_London.jpg",
+    "description": "Ham House Wikidata has entry Ham House (Q1572552) with data related to this item.",
+    "attribution": ""
+  },
+  "hampton-court-palace": {
+    "author": "Tilman2007",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Palace,_West_Front_Richmond_upon_Thames_1193127_20230823_0050.jpg",
+    "description": "Hampton Court Palace, West Front, Richmond upon Thames",
+    "attribution": ""
+  },
+  "handel-hendrix-house": {
+    "author": "HandelandHendrix",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Handel_Hendrix_House_May_2023_(cropped).jpg",
+    "description": "Handel Hendrix House May 2023. 23 and 25 Brook Street, Mayfair, London.",
+    "attribution": ""
+  },
+  "headstone-manor-museum": {
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Headstone_Manor_manor_house.jpg",
+    "description": "Manor house at Headstone Manor , London.",
+    "attribution": ""
+  },
+  "havering-museum": {
+    "author": "Mx. Granger",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Havering_Museum_1.jpg",
+    "description": "Havering Museum , Romford, London.",
+    "attribution": ""
+  },
+  "hayward-gallery": {
+    "author": "The original uploader was MykReeve at English Wikipedia .",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Hayward-gallery-london_I.jpg",
+    "description": "Hayward Gallery, London. Photograph taken by Michael Reeve, 24 April 2004.",
+    "attribution": ""
+  },
+  "heath-robinson-museum": {
+    "author": "Sharonpink2",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Heath_Robinson_Museum_exterior_2_by_Tom_Fish.jpg",
+    "description": "Exterior of the building",
+    "attribution": ""
+  },
+  "hms-belfast": {
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_November_2013-14a.jpg",
+    "description": "HMS Belfast (C35), London",
+    "attribution": ""
+  },
+  "hogarth-s-house": "Public domain ",
+  "honeywood-museum": "CC BY-SA 2.5 G.Rogers ( Rodge500 )",
+  "honourable-artillery-company-museum": {
+    "author": "Peter Thwaite : https://www.geograph.org.uk/profile/28736",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Armoury_House_Finsbury_Geograph_2199375.jpg",
+    "description": "Armoury House, Finsbury, London, the headquarters of the Honourable Artillery Company (HAC). Seen through the Artillery Field's southern gates at the north end of Finsbury Street EC2.",
+    "attribution": "Peter Thwaite"
+  },
+  "house-of-dreams-museum": {
+    "author": "No Swan So Fine",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:House_of_Dreams,_42_Melbourne_Grove,_East_Dulwich,_2018_(1).jpg",
+    "description": "House of Dreams, 42 Melbourne Grove, East Dulwich, 2018",
+    "attribution": ""
+  },
+  "quentin-blake-centre-for-illustration": {
+    "author": "Matt Brown",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Quentin_Blake_Centre_for_Illustration_sign_2026-06-02.jpg",
+    "description": "Quentin Blake Centre for Illustration",
+    "attribution": ""
+  },
+  "household-cavalry-museum": {
+    "author": "Doyle of London",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horse_Guards_(West_Face_-_01).jpg",
+    "description": "The west face of Horse Guards in the City of Westminster, a Grade I listed building in the City of Westminster.",
+    "attribution": ""
+  },
+  "imperial-war-museum-london": {
+    "author": "Peter Trimming",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Imperial_War_Museum,_London_(geograph_4108048).jpg",
+    "description": "Imperial War Museum, London",
+    "attribution": "Peter Trimming"
+  },
+  "inns-of-court-city-yeomanry-museum": {
+    "author": "No machine-readable author provided. Edward assumed (based on copyright claims).",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:68_Signal_Squadron_-_10_Stone_Building_1.jpg",
+    "description": "68 Signal Squadron Squadron Headquarters, 10 Stone Buildings, Lincoln's Inn , London WC2A 3TG Photo taken by User:Edward on 19 March 2006 with a Casio EX-S600 .",
+    "attribution": ""
+  },
+  "institute-of-archaeology-collections": {
+    "author": "LordHarris at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:UCL_Institute_of_Archaeology.jpg",
+    "description": "This a photo of the Institute of Archaeology at University College London .",
+    "attribution": "LordHarris at English Wikipedia"
+  },
+  "institute-of-contemporary-arts": "CC BY-SA 2.5 Photographer: Fin Fahey",
+  "islington-museum": {
+    "author": "Stephen McKay",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Islington_Museum_and_Finsbury_Library_-_geograph.org.uk_-_1311637.jpg",
+    "description": "Islington Museum and Finsbury Library The library is upstairs and the museum - which first opened in May 2008 - is below. See http://www.islington.gov.uk/leisure/LocalHistory/IslingtonMuseum/ for more details.",
+    "attribution": "Stephen McKay"
+  },
+  "jack-the-ripper-museum": {
+    "author": "Mike Prior",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jack_the_Ripper_Museum.jpg",
+    "description": "Front of the Jack the Ripper Museum.",
+    "attribution": ""
+  },
+  "jewel-tower": {
+    "author": "No machine-readable author provided. Lonpicman~commonswiki assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jewel_Tower.jpg",
+    "description": "Photo taken by lonpicman\nJewel Tower\nOld Palace Yard London",
+    "attribution": ""
+  },
+  "jewish-museum-london": {
+    "author": "Graham Hale",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jewish_Museum_London.jpg",
+    "description": "Front of the Jewish Museum London, in George Street , Camden , London",
+    "attribution": "Graham Hale"
+  },
+  "keats-house": {
+    "author": "Cj1340 ( talk )",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Keats_House.jpg",
+    "description": "House in Hampstead occupied by poet John Keats and now a museum next the Heath branch Public Library on the right",
+    "attribution": ""
+  },
+  "kensington-palace": {
+    "author": "Colin Smith",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kensington_Palace,_the_South_Front_-_geograph.org.uk_-_287402.jpg",
+    "description": "Kensington Palace, the South Front The palace was formerly known as Nottingham House. It was bought from the Earl of Nottingham by William and Mary in 1689 for £18,000.",
+    "attribution": "Colin Smith"
+  },
+  "kenwood-house": {
+    "author": "MrsEllacott",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kenwood_House_2.jpg",
+    "description": "Kenwood House Wikidata has entry Kenwood House (Q764804) with data related to this item.",
+    "attribution": ""
+  },
+  "kew-gardens": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kew_Gardens_Palm_House,_London_-_July_2009.jpg",
+    "description": "A view across the gardens to the Palm House in Kew Gardens , in London, England. This is a 4 segment panoramic image. Visible in the foreground of the palm house are some of the replicas of the Queen's Beasts : the Yale ",
+    "attribution": ""
+  },
+  "kew-palace": {
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Dutch_House_at_Kew_Palace.jpg",
+    "description": "The Dutch House at Kew Palace in southwest London.",
+    "attribution": "User:Ethan Doyle White"
+  },
+  "kingston-museum": {
+    "author": "Zoopraxiscope",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Kingston_Museum.jpg",
+    "description": "Exterior of Kingston Museum",
+    "attribution": ""
+  },
+  "kirkaldy-testing-museum": {
+    "author": "Lars Plougmann on Flickr (with cropping and editing by me, Smallbones)",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Facts_not_Opinions_cropped.jpg",
+    "description": "Famous \"FACTS NOT OPINIONS\" motto at the Kirkaldy Testing Works - now Kirkaldy Testing Museum - at 99 Southwark, London south and a bit east of the Blackfriars Bridge (334 yards from the Blackfriars metro if you can beli",
+    "attribution": ""
+  },
+  "lambeth-palace": "CC BY-SA 3.0 ",
+  "landmark-arts-centre": {
+    "author": "Stevekeiretsu",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Landmark_arts_centre.jpg",
+    "description": "St Alban's Church, Teddington Wikidata has entry St Alban's Church, Teddington (Q15979294) with data related to this item.",
+    "attribution": ""
+  },
+  "langdon-down-museum-of-learning-disability": {
+    "author": "Dennis Turner",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Normansfield_Hospital_-_geograph.org.uk_-_819136.jpg",
+    "description": "Normansfield Hospital The near derelict former hospital building where Doctor Langdon Down conducted the pioneering research into the syndrome which is now known as Down's Syndrome. On the right of the picture is the res",
+    "attribution": "Dennis Turner"
+  },
+  "leighton-house-museum": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Casa_de_Leighton,_Londres,_Inglaterra,_2022-11-26,_DD_40.jpg",
+    "description": "Leighton House, London, England",
+    "attribution": "Diego Delso"
+  },
+  "museum-of-freemasonry": {
+    "author": "Barry W Hughes/Museum of Freemasonry",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Library_and_Museum_of_Freemasonry_-_Museum_North_Gallery_throne_2018.jpg",
+    "description": "Museum of Freemasonry, North Gallery with Three Centuries of English Freemasonry exhibition, 2018",
+    "attribution": ""
+  },
+  "little-holland-house": {
+    "author": "Unknown author Unknown author",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:LittleHollandHouse_Kensington_1860%27s.jpg",
+    "description": "1860's painting of Little Holland House, Kensington, Middlesex, dower house of Holland House.",
+    "attribution": ""
+  },
+  "london-canal-museum": {
+    "author": "Oxyman",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Canal_Museum_TQ3083.jpg",
+    "description": "London Canal Museum , 12-13 New Wharf Road, Kings Cross, London",
+    "attribution": "Oxyman"
+  },
+  "london-film-museum": {
+    "author": "cezzie901",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Film_Museum_-_Charlie_Chaplin_(5755426112).jpg",
+    "description": "Statue of Charlie Chaplin displayed at the London Film Museum .",
+    "attribution": ""
+  },
+  "london-fire-brigade-museum": {
+    "author": "Spudgun67",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Winchester_House_(94_Southwark_Bridge_Road_SE1).JPG",
+    "description": "Part of London Fire Brigade Museum, establishes location of English Heritage Blue Plaque commemorating Sir Eyre Massey Shaw",
+    "attribution": ""
+  },
+  "london-mithraeum": {
+    "author": "Gapfall",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Mithraeum.jpg",
+    "description": "London Mithraeum at the Bloomberg Space.",
+    "attribution": ""
+  },
+  "london-motorcycle-museum": {
+    "author": "London Motorcycle Museum",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Motorcycle_Museum_motorcycles.jpg",
+    "description": "London Motorcycle Museum - view from entrance ramp",
+    "attribution": ""
+  },
+  "london-museum-of-water-steam": {
+    "author": "Neil Theasby",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Standpipe_Tower_(geograph_6069796).jpg",
+    "description": "The Standpipe Tower. In spite of appearances, this 200 foot tower is not a chimney stack; it houses two systems of vertical pipes through which water was pumped before it entered the mains water supply. The brick tower, ",
+    "attribution": "Neil Theasby"
+  },
+  "london-transport-museum": {
+    "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Transport_Museum_(42206944281).jpg",
+    "description": "London Transport Museum",
+    "attribution": ""
+  },
+  "london-transport-museum-depot": {
+    "author": "Wei-Te Wong from Taipei City, Taiwan, Republic of China",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Transport_Museum_(42206944281).jpg",
+    "description": "London Transport Museum",
+    "attribution": ""
+  },
+  "madame-tussauds-london": {
+    "author": "self-made",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:WaxMuseumMadameTussaudsLondon.JPG",
+    "description": "Wax Museum of Madame Tussauds, London",
+    "attribution": "I, Citizen59"
+  },
+  "mall-galleries": {
+    "author": "Acather96",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Mall_Galleries.JPG",
+    "description": "The entrance to the Mall Galleries in London",
+    "attribution": ""
+  },
+  "marble-hill-house": {
+    "author": "Jim Linwood from London",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:North_Face_Of_Marble_Hill_House,_Twickenham_-_London._(22144628490).jpg",
+    "description": "North Face Of Marble Hill House, Twickenham - London.",
+    "attribution": ""
+  },
+  "markfield-beam-engine-and-museum": {
+    "author": "Chris Allen",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Markfield_Road_Pumping_Station_-_geograph.org.uk_-_1617805.jpg",
+    "description": "Markfield Road Pumping Station",
+    "attribution": "Chris Allen"
+  },
+  "mcc-museum": {
+    "author": "Yorkspotter",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lords-Cricket-Ground-Pavilion-06-08-2017.jpg",
+    "description": "The Pavilion at Lord's Cricket ground, 6 August 2017",
+    "attribution": ""
+  },
+  "media-space": {
+    "author": "Lord Belbury",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Media_Space.jpg",
+    "description": "The Media Space at the London Science Museum.",
+    "attribution": ""
+  },
+  "moco-museum": {
+    "author": "BGCopy",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MocoMuseumAmsterdamTHEONE.jpg",
+    "description": "This an exterior shot of Moco Museum in Amsterdam, the Netherlands.",
+    "attribution": ""
+  },
+  "museum-of-brands": {
+    "author": "Museum of Brands",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Brands_1950s_displays.jpg",
+    "description": "1950s Packaging at the Museum of Brands",
+    "attribution": ""
+  },
+  "museum-of-croydon": {
+    "author": "Lord Belbury",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Croydon_exhibit.jpg",
+    "description": "Exhibit at the Museum of Croydon, 1960-1979.",
+    "attribution": ""
+  },
+  "museum-of-immigration-and-diversity": {
+    "author": "Nangpa uk",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:19_Princelet_Street,_Spitalfields,_London.jpg",
+    "description": "19 Princelet Street, Spitalfields, London",
+    "attribution": ""
+  },
+  "london-museum-docklands": {
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_London_Docklands_-_Joy_of_Museums_(cropped).jpg",
+    "description": "The Museum of London Docklands in east London.",
+    "attribution": ""
+  },
+  "museum-of-richmond": {
+    "author": "Robert Smith",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Hall,_Richmond,_London.jpg",
+    "description": "Old Town Hall, Richmond, London",
+    "attribution": ""
+  },
+  "museum-of-the-home": {
+    "author": "Cmglee",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cmglee_London_Geffrye_Museum_garden.jpg",
+    "description": "Rear garden of the Geffrye Museum in July 2016.",
+    "attribution": ""
+  },
+  "museum-of-the-order-of-st-john": {
+    "author": "Jim Linwood",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_John%27s_Gate,_Clerkenwell_-_London..jpg",
+    "description": "St John's Gate is one of the few tangible remains from Clerkenwell's monastic past, it was built in 1504 by Prior Thomas Docwra as the south entrance to the inner precinct of the Priory of the Knights of Saint John - the",
+    "attribution": ""
+  },
+  "museum-of-wimbledon": {
+    "author": "No Swan So Fine",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Wimbledon.jpg",
+    "description": "The Museum of Wimbledon at 22 Ridgway, Wimbledon, London, SW19 4QN.",
+    "attribution": ""
+  },
+  "national-army-museum": {
+    "author": "Joyofmuseums",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Army_Museum_-_Joy_of_Museums.jpg",
+    "description": "National Army Museum - Joy of Museums, for information see: www.joyofmuseums.com",
+    "attribution": ""
+  },
+  "national-gallery": {
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galer%C3%ADa_Nacional,_Londres,_Inglaterra,_2014-08-07,_DD_036.JPG",
+    "description": "National Gallery, London, England This is a photo of listed building number 1066236 .",
+    "attribution": "Diego Delso"
+  },
+  "national-maritime-museum": {
+    "author": "Katie Chan",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EH1211481_National_Maritime_Museum_10_(cropped).JPG",
+    "description": "National Maritime Museum",
+    "attribution": ""
+  },
+  "national-portrait-gallery": {
+    "author": "No Swan So Fine",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:National_Portrait_Gallery,_London,_June_2023_34.jpg",
+    "description": "National Portrait Gallery, London, June 2023",
+    "attribution": ""
+  },
+  "natural-history-museum": {
+    "author": "Daniel Lu ( User:dllu )",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Natural_History_Museum_London_front_facade_2025_dllu.jpg",
+    "description": "Front facade of the Natural History Museum on Cromwell Road, South Kensington, London, a Victorian Romanesque design by Alfred Waterhouse (opened 1881). Photographed in 2025.",
+    "attribution": ""
+  },
+  "old-operating-theatre-museum-and-herb-garret": {
+    "author": "The original uploader was MykReeve at English Wikipedia .",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Old-op-the-lond.jpg",
+    "description": "Old Operating Theatre Interior, London. Photograph by Michael Reeve, 31 May 2004.",
+    "attribution": ""
+  },
+  "old-royal-naval-college": {
+    "author": "Dmitry Tonkonog",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Naval_College_Greenwich_view_from_the_Thames.jpg",
+    "description": "Royal Naval College in Greenwich, view from the Island Gardens",
+    "attribution": ""
+  },
+  "orleans-house-gallery": {
+    "author": "Matt Brown from London, England",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orleans_House_Gallery_(16944530880).jpg",
+    "description": "Orleans House gallery",
+    "attribution": ""
+  },
+  "parasol-unit-foundation-for-contemporary-art": {
+    "author": "Parasol unit",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parasol_unit_exterior.jpg",
+    "description": "Parasol unit exterior",
+    "attribution": ""
+  },
+  "peckham-platform": {
+    "author": "Patterncutter",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Peckham_Platform_small.jpeg",
+    "description": "Photograph of the Peckham Platform art gallery in London",
+    "attribution": ""
+  },
+  "petrie-museum-of-egyptian-archaeology": {
+    "author": "w:User:LordHarris",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Petrie_Museum_of_Egyptian_Archaeology.jpg",
+    "description": "Muzeum Petriego w Londynie",
+    "attribution": ""
+  },
+  "the-photographers-gallery": {
+    "author": "The wub",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Photographers%27_Gallery,_London.jpg",
+    "description": "The Photographers' Gallery, London, just off Oxford Street",
+    "attribution": ""
+  },
+  "pitzhanger-manor": "CC BY 2.0 uk p.g.champion",
+  "polish-institute-and-sikorski-museum": {
+    "author": "Kerim44",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:IPMS.jpg",
+    "description": "Instytut Polski i Muzeum im. gen. Sikorskiego w Londynie - wejście.",
+    "attribution": ""
+  },
+  "pollock-s-toy-museum": {
+    "author": "R Sones",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pollock%27s_Toy_Museum,_Scala_Street_W1_-_geograph.org.uk_-_1568357.jpg",
+    "description": "Pollock's Toy Museum, Scala Street W1",
+    "attribution": "R Sones"
+  },
+  "postal-museum": {
+    "author": "AgnosticPreachersKid . Original uploader was AgnosticPreachersKid at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Postal_Square_Building.jpg",
+    "description": "The Postal Square Building at 2 Massachusetts Avenue, NE in Washington, D.C. The building is listed on the National Register of Historic Places.",
+    "attribution": "AgnosticPreachersKid at English Wikipedia"
+  },
+  "pushkin-house": {
+    "author": "Lite",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Pushkinsky_dom.jpg",
+    "description": "en:Pushkin House in St. Petersburg",
+    "attribution": "I, Lite"
+  },
+  "queen-elizabeth-s-hunting-lodge": {
+    "author": "Ethan Doyle White",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Queen_Elizabeth%27s_Hunting_Lodge_exterior.JPG",
+    "description": "Exterior of Queen Elizabeth's Hunting Lodge from the north of the building. Located in the London Borough of Waltham Forest .",
+    "attribution": "User:Ethan Doyle White"
+  },
+  "king-s-gallery": {
+    "author": "Matt Brown",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_King%27s_Gallery_2024-06-27.jpg",
+    "description": "The King's Gallery",
+    "attribution": ""
+  },
+  "queen-s-house": "CC BY-SA 2.5 Bill Bertram",
+  "queer-britain": {
+    "author": "LittleT889",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Queer_Britain.jpg",
+    "description": "Queer Britain",
+    "attribution": ""
+  },
+  "ragged-school-museum": {
+    "author": "Paul the Archivist",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ragged_School_Museum,_Copperfield_Rd_01.jpg",
+    "description": "46 And 48, Copperfield Road E3 Wikidata has entry 46 And 48, Copperfield Road E3 (Q26318794) with data related to this item.",
+    "attribution": ""
+  },
+  "rainham-hall": {
+    "author": "ㇹヮィㇳ",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rainham_Hall.jpg",
+    "description": "Rainham Hall, a 1729 Georgian property operated by the National Trust",
+    "attribution": ""
+  },
+  "ranger-s-house-wernher-collection": {
+    "author": "Katie Chan",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:EH1218679_The_Ranger%27s_House.JPG",
+    "description": "The Ranger's House",
+    "attribution": ""
+  },
+  "riverside-gallery": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Richmond_Riverside,_London_-_Sept_2008.jpg",
+    "description": "A 10 segment panoramic image of the Thames Riverside of Richmond, London, England. Taken by myself with a Canon 5D and 24-105mm f/4L IS lens.",
+    "attribution": ""
+  },
+  "royal-academy-of-arts": {
+    "author": "amandabhslater",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Academy.jpg",
+    "description": "Sunday afternoon in Piccadilly",
+    "attribution": ""
+  },
+  "royal-academy-of-music-museum": {
+    "author": "Museumworker",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Full_Strings_gallery.jpg",
+    "description": "Full view of string gallery in the Royal Academy of Music Museum",
+    "attribution": ""
+  },
+  "royal-air-force-museum-london": {
+    "author": "The Royal Air Force Museum",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Raf-first-100-years_credit-jigsaw.jpg",
+    "description": "RAF Stories: the first 100 years of the RAF. This is one of the three new exhibitions of the Royal Air Force Museum in London. On the left is the Sea King helicopter",
+    "attribution": ""
+  },
+  "royal-london-hospital-archives-and-museum": {
+    "author": "Matt From London",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_London_Hospital_redevelopment.jpg",
+    "description": "Royal London Hospital redevelopment.",
+    "attribution": ""
+  },
+  "royal-mews": {
+    "author": "Thomas Nugent",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Royal_Mews_(geograph_2321013).jpg",
+    "description": "The Royal Mews",
+    "attribution": "Thomas Nugent"
+  },
+  "royal-observatory-greenwich": "CC BY-SA 3.0 ",
+  "royal-pharmaceutical-society-museum": {
+    "author": "Kieran Casey-McEvoy",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RPSheadquarters.jpg",
+    "description": "Headquarters of the Royal Pharmaceutical Society",
+    "attribution": ""
+  },
+  "saatchi-gallery": {
+    "author": "Jack Gavigan",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SaatchiGallery.jpg",
+    "description": "The Saatchi Gallery at the former Duke of York's Headquarters in Chelsea, London, UK",
+    "attribution": ""
+  },
+  "st-bartholomew-s-hospital-museum": {
+    "author": "w:User:DisillusionedBitterAndKnackered",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Barts-main-entrance.jpg",
+    "description": "Image of Barts main entrance, the Henry VIII Gate",
+    "attribution": ""
+  },
+  "st-paul-s-cathedral": {
+    "author": "Mark Fosh",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:St_Pauls_aerial_(cropped).jpg",
+    "description": "An aerial view of St Paul's Cathedral .",
+    "attribution": ""
+  },
+  "science-gallery-london": {
+    "author": "Infoeco",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Science_Gallery_Dublin_on_Pearse_Street_at_Night.jpg",
+    "description": "Science Gallery Dublin on Pearse Street at Night",
+    "attribution": ""
+  },
+  "science-museum": {
+    "author": "Shadowssettle",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Science_Museum,_Exhibition_Road_(cropped).jpg",
+    "description": "The Science Museum, London, as seen from Exhibition Road",
+    "attribution": ""
+  },
+  "serpentine-galleries": {
+    "author": "Hingston Studio",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SERPENTINE_REGULAR_BLACK_RGB.jpg",
+    "description": "Serpentine Galleries logo, 2020",
+    "attribution": ""
+  },
+  "sherlock-holmes-museum": {
+    "author": "Jordan 1972 ( talk )",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:221B_Baker_Street,_London_-_Sherlock_Holmes_Museum.jpg",
+    "description": "Photo showing the address as 221B beside the location of the Sherlock Holmes Museum in London England",
+    "attribution": ""
+  },
+  "shirley-windmill": {
+    "author": "Philip Talmage",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shirley_Windmill.jpg",
+    "description": "Shirley Windmill in Post Mill Close, off Upper Shirley Road, Croydon , Greater London . Croydon's only windmill. Built in the mid 1850's to replace an earlier post mill which was destroyed by fire in 1854, it worked unti",
+    "attribution": "Philip Talmage"
+  },
+  "sir-john-soane-s-museum": {
+    "author": "Tony Hisgett from Birmingham, UK",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sir_John_Soane_Museum_(13952611347).jpg",
+    "description": "Sir John Soane Museum",
+    "attribution": ""
+  },
+  "somerset-house": {
+    "author": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_courtyard_of_Somerset_House,_Strand,_London_-_geograph.org.uk_-_1601172.jpg",
+    "description": "The courtyard of Somerset House, Strand, London At Christmas, this space has sometimes been used as a temporary ice rink for the public.",
+    "attribution": "Anthony O'Neil"
+  },
+  "south-london-gallery": {
+    "author": "Stephen Richards",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Passmore_Edwards_South_London_Art_Gallery,_Peckham_Road_-_geograph.org.uk_-_1441923.jpg",
+    "description": "Passmore Edwards South London Art Gallery, Peckham Road A splendidly ebullient Baroque facade, with hardly an unadorned inch anywhere. By Maurice Adams, 1896-98. There are caryatids in the projecting porch, round windows",
+    "attribution": "Stephen Richards"
+  },
+  "southside-house": {
+    "author": "David Anstiss",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Southside_House_geograph_3298503.jpg",
+    "description": "Southside House, Wimbledon, a Grade II* listed mansion in England.",
+    "attribution": "David Anstiss"
+  },
+  "studio-voltaire": {
+    "author": "Raph_PH",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:LaetitiaSadierVoltaire150717-15.jpg",
+    "description": "Performance of Laetitia Sadier and Basch in Studio Voltaire in July 2017.",
+    "attribution": ""
+  },
+  "syon-house": {
+    "author": "ChristianSW",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Syon_House_2018-06.jpg",
+    "description": "Syon House, London Borough of Hounslow",
+    "attribution": ""
+  },
+  "tate-britain": {
+    "author": "Tony Hisgett from Birmingham, UK",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tate_Britain_(5822081512)_(2).jpg",
+    "description": "Tate Britain",
+    "attribution": ""
+  },
+  "tate-modern": {
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tate_Modern_-_Bankside_Power_Station.jpg",
+    "description": "Tate Modern from close to Blackfriars Bridge on the River Thames at the northwest. Camera : Canon PowerShot SX60 HS . Software : file lens-corrected and optimized with DxO PhotoLab Elite and Viewpoint 3, and further opti",
+    "attribution": ""
+  },
+  "tower-bridge": {
+    "author": "Fuzzypiggy",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_at_Dawn.jpg",
+    "description": "Tower Bridge : pre-dawn light over London's most iconic landmark.",
+    "attribution": ""
+  },
+  "tower-of-london": {
+    "author": "[Duncan] from Nottingham, UK",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tower_of_London_from_the_Shard_(8515883950).jpg",
+    "description": "Tower of London , Another London landmark seen from the city's tallest building.",
+    "attribution": ""
+  },
+  "twinings-museum": {
+    "author": "Gryffindor",
+    "license": "Public domain",
+    "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Twinings_London_April_2006_088.jpg",
+    "description": "Twinings shop at 216 Strand , London . Thomas Twining (1675-1741) founded the House of Twining by purchasing the original \"Tom's Coffee House\" at the back of the site at the Strand in 1706, where he introduced tea. In 17",
+    "attribution": ""
+  },
+  "twickenham-museum": {
+    "author": "Jim Linwood from London",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Twickenham_Museum_-_London._(19977475534).jpg",
+    "description": "Twickenham Museum - London.",
+    "attribution": ""
+  },
+  "two-temple-place": {
+    "author": "Tony Hisgett from Birmingham, UK",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Former_Astor_Estate_Office_2_(6086928430).jpg",
+    "description": "Former Astor Estate Office, now known as Two Temple Place",
+    "attribution": ""
+  },
+  "upminster-tithe-barn-museum-of-nostalgia": {
+    "author": "MRSC",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Upminster_Tithe_Barn_2025_northern_elevation.jpg",
+    "description": "Northern elevation after rethatching",
+    "attribution": ""
+  },
+  "upminster-windmill": {
+    "author": "Michael Roots",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Upminster_mill_150912.JPG",
+    "description": "Upminster Windmill",
+    "attribution": ""
+  },
+  "valence-house-museum": {
+    "author": "Gordon Joly",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valence_House_Museum_2010.jpg",
+    "description": "Valence House Museum, London Borough of Barking and Dagenham",
+    "attribution": ""
+  },
+  "valentines-mansion": {
+    "author": "Ewan Munro from London, UK",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valentines_Park,_London_Borough_of_Redbridge,_IG1_(4163243333).jpg",
+    "description": "Entering the park from Cranbrook Road in the north, walking towards the ornamental pond. Photo taken November 2009. Owner: London Borough of Redbridge.",
+    "attribution": ""
+  },
+  "vestry-house-museum": {
+    "author": "Mike Quinn",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Courtyard_of_the_Vestry_House_Museum_-_geograph.org.uk_-_900047.jpg",
+    "description": "Courtyard of the Vestry House Museum. See 900038 and 900062 .",
+    "attribution": "Mike Quinn"
+  },
+  "victoria-and-albert-museum": {
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Victoria_%26_Albert_Museum_Entrance,_London,_UK_-_Diliff.jpg",
+    "description": "The southern entrance of the Victoria and Albert Museum in London, England.",
+    "attribution": ""
+  },
+  "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history": {
+    "author": "Jwslubbock",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Viktor_Wynd_Museum_cabinet_of_curiosities_26.jpg",
+    "description": "The interior of the Viktor Wynd Museum.",
+    "attribution": ""
+  },
+  "wallace-collection": {
+    "author": "Anthony O'Neil",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_entrance_to_the_Wallace_Collection,_Manchester_Square_-_geograph.org.uk_-_1600012.jpg",
+    "description": "Front entrance to the Wallace Collection, Manchester Square Lord Hertford was an extremely wealthy collector of (mainly) French art and artifacts, with an eye for exquisite quality. His collection - which legally can nei",
+    "attribution": "Anthony O'Neil"
+  },
+  "wandsworth-museum": {
+    "author": "Edwardx",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wandsworth_Museum,_Sep_2014_01.jpg",
+    "description": "Wandsworth Museum, Sep 2014",
+    "attribution": ""
+  },
+  "wellcome-collection": {
+    "author": "David Samuel, User:Hellodavey1902",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Wellcome_Building.jpg",
+    "description": "The Wellcome Collection @ The Wellcome Building, Euston Road, London.",
+    "attribution": ""
+  },
+  "wellington-arch": {
+    "author": "Ermell",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Wellington_Arch_P1130942.jpg",
+    "description": "Wellington Arch in London",
+    "attribution": ""
+  },
+  "whitechapel-gallery": {
+    "author": "GrindtXX",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Whitechapel_Gallery_2020_(3)_-_Copy.jpg",
+    "description": "Whitechapel Gallery, Whitechapel High Street, London Borough of Tower Hamlets, London E1, England.",
+    "attribution": ""
+  },
+  "wiener-holocaust-library": {
+    "author": "Philafrenzy",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wiener_Library_02.JPG",
+    "description": "Wiener Library",
+    "attribution": ""
+  },
+  "william-morris-gallery": {
+    "author": "WeeJeeVee",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:20231231_London_Walthamstow_09b.jpg",
+    "description": "William Morris gallery, Walthamstow",
+    "attribution": ""
+  },
+  "wimbledon-lawn-tennis-museum": {
+    "author": "ozziebackpacker",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Lawn_Tennis_Museum_(485259229).jpg",
+    "description": "Wimbledon Lawn Tennis Museum",
+    "attribution": ""
+  },
+  "world-rugby-museum": {
+    "author": "Algernon Rutter",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sport_of_Empire_and_the_World_Gallery.jpg",
+    "description": "Sport of Empire and the World Gallery",
+    "attribution": ""
+  },
+  "young-v-a": {
+    "author": "Bex Walton",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Young_V%26A_2026-06-06.jpg",
+    "description": "Young V&A",
+    "attribution": ""
+  },
+  "the-london-archives": {
+    "author": "GrindtXX",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:London_Archives_front_2025.jpg",
+    "description": "Main building and front entrance of the London Archives, 40 Northampton Road, Clerkenwell, London EC1: formerly the Temple Press print works, built 1939.",
+    "attribution": ""
+  },
+  "billingsgate-roman-house-and-baths": {
+    "author": "Carla Brain",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Billingsgate_Bath_House,_23_September_2018_(13)_(43208506210).jpg",
+    "description": "Billingsgate Bath House, 23 September 2018. The D-shaped room on the right of the picture with the remains of a hypocaust visible is the hot room ( caldarium ), and the D-shaped room in the background is the warm room ( ",
+    "attribution": ""
+  },
+  "thames-police-museum": {
+    "author": "Wayland Smith",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wapping_Police_Jetty_-_geograph.org.uk_-_3333022.jpg",
+    "description": "Wapping Police Jetty",
+    "attribution": "Wapping Police Jetty by Wayland Smith"
+  }
 }
