@@ -33,3 +33,5 @@ Resmî kurum ve bağımsız ikinci kaynağı açıp şube, geçerlilik dönemi, 
     git diff -- data/london.json
 
 Yalnız price ve hours desteklenir. Önce deneme yapın. Tek hatalı satır bütün yazımı durdurur. Kaynak tarihi en fazla yedi günlük olmalıdır. Git farkını kontrol edip inceleme kaydını PROGRESS.md'ye ekleyin. Diğer içerik alanları ayrıca editoryal inceleme gerektirir.
+
+Kalıcı durum geçmişi [museum-progress dalında](https://github.com/omerdarbaz1-eng/muzeneabi/blob/museum-progress/queue.json) tutulur. Bu dal yalnızca kimlikleri, inceleme durumlarını ve sayıları içerir. Katalog ve kaynak alıntıları bu dala yazılmaz.

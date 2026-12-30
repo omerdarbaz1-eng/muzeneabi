@@ -54,3 +54,26 @@ jobs:
             museum-proposals.json
             museum-queue.json
           retention-days: 90
+  persist:
+    needs: audit
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: museum-progress
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: museum-audit-*
+          merge-multiple: true
+          path: report
+      - name: Keep only review statuses in dedicated history
+        run: |
+          jq -S '{counts,queue}' report/museum-queue.json > queue.json
+          git add -- queue.json
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Review queue from run $GITHUB_RUN_ID"
+            git push origin HEAD:refs/heads/museum-progress
+          fi
