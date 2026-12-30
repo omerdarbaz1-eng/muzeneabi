@@ -1,9 +1,9 @@
 {
   "counts": {
-    "compare_sources": 73,
-    "missing_primary": 21,
-    "no_evidence": 36,
-    "primary_only": 123
+    "compare_sources": 75,
+    "missing_primary": 22,
+    "no_evidence": 35,
+    "primary_only": 121
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -20,14 +20,14 @@
     "camden-arts-projects": "compare_sources",
     "campbell-works": "no_evidence",
     "canada-house-gallery": "compare_sources",
-    "carlyle-s-house": "primary_only",
+    "carlyle-s-house": "compare_sources",
     "cartoon-museum": "primary_only",
     "centre-for-recent-drawing": "missing_primary",
     "charles-dickens-museum": "compare_sources",
     "chelsea-fc-museum": "missing_primary",
-    "chisenhale-gallery": "no_evidence",
+    "chisenhale-gallery": "missing_primary",
     "churchill-war-rooms": "primary_only",
-    "cinema-museum": "primary_only",
+    "cinema-museum": "compare_sources",
     "city-of-london-police-museum": "no_evidence",
     "clarence-house": "no_evidence",
     "clink-prison-museum": "primary_only",
