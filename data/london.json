@@ -1174,9 +1174,13 @@
     "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır.",
     "visitVerification": "source-checked",
     "researchSources": [
-      "https://museumdata.uk/museums/q26482037/"
+      "https://museumdata.uk/museums/q26482037/",
+      "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-visitor-information",
+      "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-resources"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "Eski Priory müzesi kapalı. Koleksiyon araştırmaları için Bromley Central Library, High Street, BR1 1EX, ikinci kat (asansör mevcut); pazartesi–cuma 09.30–19.00, cumartesi 09.30–17.00. Bu saatler eski müzeye ait değildir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Bruce Castle Museum",
@@ -1315,9 +1319,9 @@
     "source": "https://buildingcentre.co.uk/",
     "other": "https://www.ianvisits.co.uk/venues/the-building-centre/",
     "detail": "Store Street’teki merkez, mimari çizimleri gerçek malzeme örnekleriyle bir araya getirerek tasarım kararlarının binalara nasıl yansıdığını gösteriyor.\n\nMalzeme örnekleri ve mimari sergiler yapı teknolojisini açıklar.",
-    "addr": "WC1E 7BT",
+    "addr": "26 Store Street, WC1E 7BT",
     "id": "the-building-centre",
-    "building": "1931’de kurulan merkez mimarlık ve yapı sektörüne odaklanır.",
+    "building": "1914 tarihli yapı; kurum 1931’de kuruldu.",
     "photo": {
       "src": "photos/the-building-centre.jpg",
       "alt": "The Building Centre · Bloomsbury",
@@ -1327,7 +1331,13 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:TBC_0238_-_Perspective_Fixed.jpg"
-    }
+    },
+    "access": "Sergiler ücretsiz, bazı etkinlikler ücretli. Erişilebilir tuvalet mevcut. Goodge Street yakınında. Cumartesi saatleri kaynaklarda farklı; önceden kontrol edilmeli.",
+    "researchSources": [
+      "https://programme.openhouse.org.uk/listings/6536",
+      "https://www.ianvisits.co.uk/venues/the-building-centre/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Burgh House & Hampstead Museum",
@@ -1541,7 +1551,7 @@
     "name": "Centre for Recent Drawing",
     "area": "",
     "district": "Islington",
-    "addr": "N1 1SB",
+    "addr": "2–4 Highbury Station Road, N1 1SB",
     "price": "Sergiye göre",
     "hours": "Randevu ve sergi günlerinde",
     "about": "Çağdaş çizim sanatı",
@@ -1549,7 +1559,14 @@
     "other": "https://en.wikipedia.org/wiki/Centre_for_Recent_Drawing",
     "detail": "C4RD adıyla da bilinen merkez, çizimi bir hazırlık aşamasının ötesinde başlı başına bir sanat pratiği olarak ele alıyor.\n\nGeçici projelerde çizginin farklı malzeme ve anlatım biçimleri incelenir.",
     "id": "centre-for-recent-drawing",
-    "building": "Bağımsız sanat girişimi çağdaş çizim pratiğine odaklanır."
+    "building": "Bağımsız sanat girişimi çağdaş çizim pratiğine odaklanır.",
+    "alias": "C4RD; Centre for Recent Drawing",
+    "access": "Highbury & Islington istasyonuna yakın. Son duyurulan sergi 16 Mayıs 2026’da sona erdi; yeni sergi takvimi doğrulanmadı.",
+    "researchSources": [
+      "https://c4rd.org.uk/",
+      "https://www.whitechapelgallery.org/first-thursdays/galleries/centre-for-recent-drawing/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Charles Dickens Museum",
@@ -1843,11 +1860,11 @@
     "name": "City of London Police Museum",
     "area": "City of London",
     "district": "City of London",
-    "price": "0",
-    "hours": "Guildhall Library saatlerine bağlı",
+    "price": "Halka açık bilet satışı yok.",
+    "hours": "Kapalı; yeniden açılış tarihi açıklanmadı.",
     "about": "City of London polis teşkilatının tarihi",
     "source": "https://www.visitlondon.com/things-to-do/place/45635905-city-of-london-police-museum",
-    "detail": "Guildhall’daki koleksiyon, Londra’nın finans bölgesinde çalışan polis teşkilatının tarihini üniformalar ve soruşturma kayıtlarıyla anlatıyor.\n\nÜniformalar ve tarihî belgeler Square Mile’ın polislik geçmişini anlatır.",
+    "detail": "City of London polis teşkilatının tarihini anlatan koleksiyon, 2016’da Guildhall kompleksindeki yeni müzeye taşındı. Pandemi sırasında sergi kapatıldı ve koleksiyon depoya alındı. 2025 tarihli belediye komitesi belgelerinde koleksiyonun güvenli depoda olduğu ve yeni mekân seçeneklerinin değerlendirildiği belirtiliyor.\n\nEski müzede üniformalar, haberleşme araçları ve Square Mile’ın polislik tarihine ilişkin belgeler bulunuyordu. Günümüzde bu koleksiyon Guildhall Library’nin normal ziyaret saatlerinde gezilemiyor.",
     "addr": "EC2V 7HH",
     "id": "city-of-london-police-museum",
     "building": "Koleksiyon City of London polis teşkilatının tarihine ayrılmıştır.",
@@ -1860,7 +1877,13 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:City_of_London_Police_Museum_-_Joy_of_Museums.jpg"
-    }
+    },
+    "researchSources": [
+      "https://democracy.cityoflondon.gov.uk/documents/g24929/Public%2Breports%2Bpack%2B10th-Feb-2025%2B11.00%2BCulture%2BHeritage%2Band%2BLibraries%2BCommittee.pdf",
+      "https://www.visitlondon.com/things-to-do/place/45635905-city-of-london-police-museum",
+      "https://www.capcollections.org.uk/business-directory/city-of-london-police-museum/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Cinema Museum",
@@ -2053,13 +2076,13 @@
     "name": "Crossness Pumping Station",
     "area": "Crossness",
     "district": "Bexley",
-    "addr": "SE2 9AQ",
-    "price": "Etkinliğe göre",
+    "addr": "Bazalgette Way, London SE2 9AQ",
+    "price": "20.37",
     "hours": "Seçili açık günlerde",
     "about": "Viktorya döneminin buharlı atık su pompaları",
     "source": "https://crossness.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/199271-crossness-pumping-station",
-    "pass": "Girişte %50 indirim",
+    "pass": "Standart bilette %50 indirim; özel turlar hariç.",
     "slug": "crossness-pumping-station",
     "detail": "Londra’nın kanalizasyon sistemi için kurulan istasyonda dev buhar makineleri, renkli dökme demir sütunlarla çevrili.\n\nSüslü dökme demir mimari ve tarihî buhar makineleri endüstri mirasının örnekleridir.",
     "id": "crossness-pumping-station",
@@ -2073,22 +2096,36 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Crossness_Pumping_Station.JPG"
-    }
+    },
+    "access": "Seçili açık gün ve turlar için bilet alınır. Yetişkin £20.37, 5–17 yaş £7.19, 5 yaş altı ve refakatçi ücretsiz; özel etkinlik fiyatları değişebilir.",
+    "researchSources": [
+      "https://crossness.org.uk/visit/",
+      "https://crossness.org.uk/contact/",
+      "https://www.artfund.org/explore/museums-and-galleries/crossness-pumping-station"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Crystal Palace Museum",
     "area": "Crystal Palace",
     "district": "Bromley",
     "price": "0",
-    "hours": "Cuma ve pazar 11.00–16.00",
+    "hours": "21 Aralık–7 Ocak kapalı; 8 Ocak 2027 yeniden açılır. Güncel ziyaret takviminde cuma ve pazar 10.00–16.00; diğer resmî sayfada açılış 11.00 olarak belirtiliyor.",
     "about": "Crystal Palace’ın mimarisi ve sergi tarihi",
     "source": "https://www.crystalpalacepark.org.uk/crystal-palace-museum-reopens-zwy4",
     "other": "https://www.visitlondon.com/things-to-do/place/198405-crystal-palace-museum",
     "winter": 20270107,
-    "detail": "1851 Büyük Sergisi’nin ardından Sydenham’a taşınan cam sarayın maket ve fotoğrafları, 1936 yangınında kaybolan yapıyı tanıtıyor.\n\nFotoğraflar, maketler ve kurtarılan parçalar 1936’da yanan sarayı belgeler.",
-    "addr": "SE19 2BA",
+    "detail": "1990’da gönüllüler tarafından kurulan müze, 1851 Büyük Sergisi için Hyde Park’ta inşa edilen Crystal Palace ile daha sonra Sydenham’da kurulan sarayın tarihini anlatır. 2025 yangınının ardından yaklaşık bir yıl kapalı kalan müze, Crystal Palace Park Trust yönetiminde yeniden açıldı.\n\nTarihî fotoğraflar, büyük ölçekli mimari maketler ve seramikler, artık ayakta olmayan yapının boyutlarını ve kullanımını anlamaya yardımcı olur. Parkın kendisi de bu tarihsel çevrenin parçasıdır.",
+    "addr": "Anerley Hill, SE19 2BA",
     "id": "crystal-palace-museum",
-    "building": "Sydenham’daki Crystal Palace’ın tarihine ayrılan müze eski mühendislik okulu yapısıyla ilişkilidir."
+    "building": "Sydenham’daki Crystal Palace’ın tarihine ayrılan müze eski mühendislik okulu yapısıyla ilişkilidir.",
+    "access": "Ücretsiz, rezervasyonsuz. Dik merdiven nedeniyle tekerlekli sandalye erişimi yok. Tuvalet ve bebek bakım alanı var.",
+    "researchSources": [
+      "https://www.crystalpalacepark.org.uk/visit-opening-times-69nb",
+      "https://www.crystalpalacepark.org.uk/explore-museum-b51d",
+      "https://www.crystalpalacepark.org.uk/crystal-palace-museum-reopens-zwy4"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Cubitt Gallery",
@@ -2096,14 +2133,20 @@
     "district": "Islington",
     "addr": "N1 9HH",
     "price": "0",
-    "hours": "Sergi döneminde perşembe–pazar 12.00–18.00",
+    "hours": "Eski Angel Mews mekânının kira sözleşmesi Ekim 2026 sonrasında yenilenmedi. Yeni ziyaret mekânı ve saatleri doğrulanmadı.",
     "about": "Sanatçıların yönettiği sergi alanı",
     "source": "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education",
     "pass": "Mağazada %10 indirim",
     "slug": "cubitt-gallery-studios-and-education",
     "detail": "Sanatçıların yönettiği Cubitt’te küratörler belirli dönemlerde değişiyor. Bu yüzden her sergi dizisi farklı bir araştırma konusuna odaklanabiliyor.\n\nKüratöryel program değişkendir; kalıcı eser listesi yerine güncel sergiler önemlidir.",
     "id": "cubitt-gallery",
-    "building": "1991’de kurulan sanatçı girişimi atölye ve sergi faaliyetlerini birleştirir."
+    "building": "1991’de kurulan sanatçı girişimi atölye ve sergi faaliyetlerini birleştirir.",
+    "access": "Eski adrese gitmeden önce Cubitt Artists’in güncel programını kontrol edin.",
+    "researchSources": [
+      "https://www.cubittartists.org.uk/listing/",
+      "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Cuming Museum",
@@ -2118,9 +2161,12 @@
     "id": "cuming-museum",
     "building": "1906’da açılan müzenin tarihî binası 2013 yangınından etkilendi.",
     "researchSources": [
-      "https://www.southwark.gov.uk/local-history-and-heritage/southwark-heritage-centre"
+      "https://www.southwark.gov.uk/local-history-and-heritage/southwark-heritage-centre",
+      "https://www.southwark.gov.uk/planning-environment-and-building-control/current-and-future-development/elephant-and-castle-7"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "Koleksiyondan seçkiler Southwark Heritage Centre ve Walworth Library içindeki Story of Southwark kalıcı galerisinde ve dönemsel sergilerde görülebilir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Cutty Sark Museum",
@@ -2137,7 +2183,9 @@
     "researchSources": [
       "https://www.visitgreenwich.org.uk/socsea24/experience-maritime-greenwich",
       "https://www.rmg.co.uk/plan-your-visit/opening-times",
-      "https://www.rmg.co.uk/plan-your-visit/tickets-prices"
+      "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
+      "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=cst&cg=rmg",
+      "https://www.artfund.org/explore/museums-and-galleries/cutty-sark"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -2197,7 +2245,10 @@
         "guide": "https://www.rmg.co.uk/cutty-sark",
         "guideCheckedDate": "2026-12-30"
       }
-    ]
+    ],
+    "pass": "National Art Pass ile %50 indirim.",
+    "access": "Saatli ön rezervasyon önerilir. Gemide aynı anda en fazla üç tekerlekli sandalye kabul edilebilir. 3 Şubat 2027’den itibaren 5–6 hafta sürecek asansör yenilemesi sırasında Lower Hold kapalı, Tween Deck basamaksız erişime kapalı olacaktır. Sesli rehber ve aile etkinlikleri mevcut. Bilet fiyatları resmî sayfalarda farklı; tarihli rezervasyon fiyatı esas alınmalı.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Danson House",
