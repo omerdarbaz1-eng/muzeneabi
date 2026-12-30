@@ -42,3 +42,22 @@ jobs:
           PY
           git add covers
           git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Review six owner video covers for the home page" && git push
+              for i in range(16):
+                  t.goto('https://omerdarbaz1-eng.github.io/muzeneabi/?design='+str(i),wait_until='domcontentloaded')
+                  t.wait_for_timeout(3000)
+                  if t.locator('.preview').count():break
+                  t.wait_for_timeout(5000)
+              assert t.locator('iframe').count()==0
+              t.locator('.preview').click()
+              frame=t.frame_locator('#player iframe')
+              frame.locator('[aria-label="Play"]').first.wait_for()
+              t.locator('#player iframe').click(position=dict(x=170,y=320))
+              t.wait_for_timeout(6000)
+              results.append({'playing':frame.locator('video').evaluate_all('els=>els.some(v=>v.currentTime>0)')})
+              t.locator('#player button').click()
+              t.locator('iframe').wait_for(state='detached')
+              results.append({'closed':True})
+          open('design-check.json','w').write(json.dumps(results))
+          PY
+          git add design-check.json
+          git -c user.name=embed-test -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Record live modal behavior" && git push
