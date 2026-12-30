@@ -48,7 +48,66 @@ def collect(item):
         path.write_bytes(data)
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
-queries={'cartoon-museum':'Cartoon Museum London Wells','horniman-museum-and-gardens':'Horniman Museum building','lambeth-palace':'Lambeth Palace London','garden-museum':'Garden Museum Lambeth','brunei-gallery':'Brunei Gallery','freud-museum':'Freud Museum London','postal-museum':'Postal Museum London','serpentine-galleries':'Serpentine Gallery London','london-transport-museum-depot':'Acton Depot','moco-museum':'Moco London','fan-museum':'Fan Museum Greenwich','dorich-house':'Dorich House','hogarth-s-house':'Hogarth House Chiswick','royal-observatory-greenwich':'Royal Observatory Greenwich','science-gallery-london':'Science Gallery London','little-holland-house':'Little Holland House Carshalton','jewel-tower':'Jewel Tower Westminster','goldsmiths-centre':'Goldsmiths Centre Clerkenwell','honeywood-museum':'Honeywood Carshalton','queen-charlotte-s-cottage':'Queen Charlotte Cottage Kew','walthamstow-pumphouse-museum':'Walthamstow Pumphouse','anaesthesia-heritage-centre':'Anaesthetists Portland','wandle-industrial-museum':'Wandle Industrial Museum','stephens-collection':'Avenue House Finchley','fusiliers-museum':'Fusiliers Tower London','royal-armouries-tower-of-london':'White Tower London','royal-hospital-chelsea-museum':'Royal Hospital Chelsea','royal-pharmaceutical-society-museum':'Royal Pharmaceutical Society London',}
+queries=dict(enumerate('''Great Court British Museum roof
+British Museum reading room exterior
+British Museum Sutton Hoo helmet
+British Museum Lewis chessmen
+British Museum Easter Island Hoa
+Tower Bridge engine rooms
+Tower Bridge glass floor
+Tower Bridge bascules open
+Kew Gardens Temperate House
+Kew Gardens Palm House interior
+Kew Gardens Treetop Walkway
+Kew Gardens Great Pagoda
+Kew Gardens Waterlily House
+Tulip Stairs Greenwich
+Great Hall Queens House Greenwich
+Queens House Greenwich colonnade
+Greenwich Observatory Time Ball
+Greenwich Observatory Meridian line
+Greenwich Observatory Great Equatorial Telescope
+Cutty Sark figurehead
+Cutty Sark copper hull
+Cutty Sark wheel
+Hampton Court Great Hall
+Hampton Court astronomical clock
+Hampton Court maze
+Hampton Court kitchens
+Tower London Traitors Gate
+White Tower London Chapel
+Tower London ravens
+HMS Belfast guns
+HMS Belfast bridge
+HMS Belfast engine room
+Churchill War Rooms cabinet room
+Churchill War Rooms map room
+Churchill War Rooms bedroom
+Eltham Palace entrance hall
+Eltham Palace great hall
+Eltham Palace moat
+Somerset House courtyard fountains
+Somerset House Nelson staircase
+Somerset House river terrace
+National Gallery London Arnolfini Portrait
+Ambassadors Holbein National Gallery
+Fighting Temeraire Turner
+Natural History Museum London ceiling
+Natural History Museum London Darwin statue
+Natural History Museum London escalator
+Victoria Albert Museum courtyard
+Victoria Albert Museum cast courts
+Victoria Albert Museum Morris Room
+Barbican Conservatory London
+Barbican Centre lakeside
+Barbican London highwalk
+Royal Albert Hall London frieze
+Tate Modern switch house
+Tate Modern tanks
+Tate Modern bridge turbine
+National Maritime Museum Nelson ship bottle
+National Maritime Museum Great Map
+National Maritime Museum Greenwich barge'''.splitlines()))
 def find(item):
     mid,q=item
     time.sleep(.8)
@@ -57,9 +116,9 @@ def find(item):
         hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
         candidates=[h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
         for name in candidates[:3]:
-            result=collect(('venue-'+mid,name))
+            result=collect(('stop-'+str(mid),name))
             if isinstance(result,dict):return result
     except Exception:return None
 with concurrent.futures.ThreadPoolExecutor(3) as pool:
     rows={k:v for k,v in zip(queries,pool.map(find,queries.items())) if v}
-(out/'venues.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+(out/'stops.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
