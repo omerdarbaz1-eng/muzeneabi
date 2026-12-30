@@ -963,7 +963,11 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/free-museums-in-London",
-      "https://londoncityplanner.com/london-opening-hours/"
+      "https://londoncityplanner.com/london-opening-hours/",
+      "https://www.britishmuseum.org/sites/default/files/2023-12/Sensory-needs-visits-to-the-British_Museum.pdf",
+      "https://www.visitlondon.com/things-to-do/place/285709-british-museum",
+      "https://www.artfund.org/explore/museums-and-galleries/british-museum",
+      "https://www.britishmuseum.org/sites/default/files/2024-10/British_Museum_confirms_two_major_exhibitions_for_spring_2025.pdf"
     ],
     "photo": {
       "src": "photos/british-museum.jpg",
@@ -990,7 +994,11 @@
         "text": "Temmuzda pazartesi sabahı girişte sıra yokmuş ama içerisi okul gruplarıyla doluymuş. Ziyaretçi sonbaharı öneriyor.",
         "source": "https://www.reddit.com/comments/1usl84g/"
       }
-    ]
+    ],
+    "pass": "National Art Pass ile ücretli sergilerde %50 indirim.",
+    "access": "Kalıcı koleksiyon ücretsiz; garantili giriş için ücretsiz saatli bilet önerilir. Rehber köpek kabul edilir; erişilebilir tuvaletler, oturma alanları ve seçili galeriler için büyük puntolu rehberler bulunur. Aile etkinlikleri okul tatillerinde ve seçili hafta sonlarında düzenlenir.",
+    "alias": "British Museum; Britanya Müzesi; İngiliz Müzesi",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "British Optical Association Museum",
@@ -1338,12 +1346,12 @@
     "name": "Campbell Works",
     "area": "Stoke Newington",
     "district": "Hackney",
-    "addr": "N16 6UN",
+    "addr": "27 Belfast Road, London N16 6UN",
     "price": "Sergiye göre",
     "hours": "Randevu ve sergi günlerinde",
     "about": "Çağdaş sanatçıların bağımsız sergileri",
     "source": "https://campbell.works/contact/",
-    "detail": "Stoke Newington’daki küçük mekânda sergiler, sanatçıların uzun süreli araştırma ve iş birlikleriyle şekilleniyor.\n\nSergi ve araştırma projeleri programa bağlıdır; kalıcı teşhir varsayılmamalıdır.",
+    "detail": "Neil Taylor ve Harriet Murray’nin ortak sanat pratiğinden doğan Campbell Works, sanatçıların yönettiği bir galeri ve proje mekânıdır. İkilinin 2002’den itibaren geliştirdiği katılımcı projeler, sanat üretimini mahalle sakinleri, okullar ve kamusal alanlarla ilişkilendirir.\n\nZemin kattaki Room Four galerisi geçici sergiler ve yeni çalışmalar için kullanılır. Kalıcı koleksiyon yerine sanatçılarla geliştirilen projeler öne çıkar; ziyaret için güncel programı kontrol etmek gerekir.",
     "id": "campbell-works",
     "building": "Stoke Newington’daki bağımsız sanatçı girişimidir.",
     "photo": {
@@ -1355,15 +1363,21 @@
       "license": "CC0",
       "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Campbell_Works.jpg"
-    }
+    },
+    "researchSources": [
+      "https://campbell.works/about/",
+      "https://campbell.works/contact/",
+      "https://campbell.works/"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Canada House Gallery",
     "area": "Trafalgar Square",
     "district": "Westminster",
-    "addr": "SW1Y 5BJ",
+    "addr": "Pall Mall girişi, Canada House, Trafalgar Square, London SW1Y 5BJ",
     "price": "0",
-    "hours": "Sergi döneminde pazartesi–cumartesi 11.00–17.45",
+    "hours": "Sergi döneminde pazartesi–cumartesi 11.00–17.45; tatil saatleri ayrıca teyit edilmeli.",
     "about": "Kanadalı sanatçılar ve kültürel ilişkiler",
     "source": "https://culturecanada.co.uk/contact/",
     "other": "https://www.ianvisits.co.uk/venues/canada-house-gallery/",
@@ -1379,7 +1393,22 @@
       "license": "CC BY 1.0",
       "terms": "https://creativecommons.org/licenses/by/1.0",
       "source": "https://commons.wikimedia.org/wiki/File:Canada_House.jpg"
-    }
+    },
+    "access": "Ücretsiz, rezervasyon gerekmez. Galeri giriş katındadır; güvenlik kapısından geçilir. Diplomatik binanın diğer bölümleri randevuya tabidir.",
+    "event": [
+      "Looking the World in the Face",
+      20270501,
+      "https://culturecanada.co.uk/canada-gallery/"
+    ],
+    "eventNote": "Kanada’nın görsel kültürüne yerli halklardan ve ırksallaştırılmış topluluklardan sanatçıların katkılarını ele alan sergi.",
+    "researchSources": [
+      "https://culturecanada.co.uk/contact/",
+      "https://culturecanada.co.uk/canada-gallery/",
+      "https://www.ianvisits.co.uk/venues/canada-house-gallery/",
+      "https://programme.openhouse.org.uk/listings/2783"
+    ],
+    "alias": "Canada Gallery; Kanada Evi Galerisi",
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Carlyle's House",
@@ -1698,7 +1727,7 @@
     "area": "Pall Mall",
     "district": "Westminster",
     "price": "Sezonluk bilet",
-    "hours": "Seçili tur günlerinde",
+    "hours": "Şu anda ziyaretçilere kapalı; yeniden açılış tarihi açıklanmadı.",
     "about": "Kraliyet ailesinin yaşadığı tarihî konut",
     "source": "https://www.rct.uk/visit/clarence-house",
     "other": "https://www.visitlondon.com/things-to-do/place/1043920-clarence-house",
@@ -1715,19 +1744,24 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Clarence_house.jpg"
-    }
+    },
+    "access": "Royal Collection Trust şu anda ziyaret kabul edilmediğini bildiriyor.",
+    "researchSources": [
+      "https://www.rct.uk/visit/clarence-house"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "Clink Prison Museum",
     "area": "Southwark",
     "district": "Southwark",
     "price": "10",
-    "hours": "Hafta içi 10.00–18.00, hafta sonu saatleri değişir",
+    "hours": "Her gün 10.00–18.00; son giriş 17.30. 25 Aralık kapalı.",
     "about": "Southwark’ta hapishane tarihinin canlandırılması",
     "source": "https://www.clink.co.uk/plan-your-visit.html",
     "other": "https://www.visitlondon.com/things-to-do/place/442416-clink-prison-museum",
     "detail": "Southwark’taki eski hapishanenin yerinde kurulan müze, borçluların ve dinî nedenlerle tutuklananların koşullarını canlandırmalarla ele alıyor.\n\nBugünkü müze canlandırmalar üzerinden tarihî hapishane yaşamını yorumlar.",
-    "addr": "SE1 9DG",
+    "addr": "1 Clink Street, London SE1 9DG",
     "id": "clink-prison-museum",
     "building": "Southwark’taki tarihî Clink hapishanesi Winchester piskoposlarının yetki alanındaydı.",
     "photo": {
@@ -1739,7 +1773,14 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Clink_Prison_Museum,_Soho_Wharf,_Clink_Street,_London,_United_Kingdom.JPG"
-    }
+    },
+    "access": "Yetişkin £10, 16 yaş altı ve indirimli £8, aile (2 yetişkin, 2 çocuk) £29. Tekerlekli sandalye erişimi yok. Yakın metro London Bridge.",
+    "alias": "The Clink; Clink Hapishane Müzesi",
+    "researchSources": [
+      "https://www.clink.co.uk/plan-your-visit.html",
+      "https://www.visitlondon.com/things-to-do/place/442416-clink-prison-museum"
+    ],
+    "researchChecked": "2026-12-30"
   },
   {
     "name": "The Clockworks",
