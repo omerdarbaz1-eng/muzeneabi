@@ -47,3 +47,4 @@ def check(host):
 with concurrent.futures.ThreadPoolExecutor(6) as pool:
     data={k:v for d in pool.map(check,{v.split('/')[0] for v in urls.values()}) for k,v in d.items()}
 open('research/guides.json','w').write(json.dumps(data))
+

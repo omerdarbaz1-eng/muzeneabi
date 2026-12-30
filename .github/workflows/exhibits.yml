@@ -13,5 +13,5 @@ jobs:
       - run: python -m pip install beautifulsoup4
       - run: PYTHONPATH=scripts python research/exhibits.py
       - run: |
-          git add research/status.json
+          git add research/guides.json
           git -c user.name=github-actions -c user.email=github-actions[bot]@users.noreply.github.com commit -m 'Save display and official page checks' && git push
