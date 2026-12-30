@@ -145,7 +145,14 @@
     "description": "London South Bank University buildings. The main University entrance on Borough Road, Southwark, London , England .",
     "attribution": "Stephen Craven"
   },
-  "boston-manor-house": "CC BY-SA 2.0 uk P.g.champion",
+  "boston-manor-house": {
+    "author": "P.g.champion",
+    "license": "CC BY-SA 2.0 uk",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Boston_manor_front_2943.jpg",
+    "description": "Boston Manor House is a Grade I listed Jacobean manor house in Boston Manor Road, Brentford, TW8 9JX. United Kingdom. Tel: +44 020 8583 4463. Building currently owned by the London Borough of Hounslow.",
+    "attribution": ""
+  },
   "bow-street-police-museum": {
     "author": "Hsq7278",
     "license": "CC BY-SA 4.0",
@@ -194,7 +201,14 @@
     "description": "Front of Bruce Castle, Tottenham, London",
     "attribution": ""
   },
-  "brunel-museum": "CC BY-SA 2.5 Original uploader was Mrbryanejones (Bryan Jones) at en.wikipedia",
+  "brunel-museum": {
+    "author": "Original uploader was Mrbryanejones (Bryan Jones) at en.wikipedia",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Brunel_museum_mural.jpg",
+    "description": "Showing the new mural of the tunnel shield painted on the Rotherhithe Shaft by local children.",
+    "attribution": ""
+  },
   "buckingham-palace": {
     "author": "Julian Herzog ( Website )",
     "license": "CC BY 4.0",
@@ -427,7 +441,14 @@
     "description": "Dulwich Picture Gallery, main entrance",
     "attribution": ""
   },
-  "eastbury-manor-house": "CC BY 2.5 Gordon Joly",
+  "eastbury-manor-house": {
+    "author": "Gordon Joly",
+    "license": "CC BY 2.5",
+    "terms": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastbury_Manor_House.jpg",
+    "description": "Eastbury Manor House, Barking, UK",
+    "attribution": ""
+  },
   "eltham-palace": {
     "author": "[Duncan ]",
     "license": "CC BY 2.0",
@@ -532,7 +553,14 @@
     "description": "Gasworks Gallery",
     "attribution": ""
   },
-  "golden-hinde": "CC BY 2.5 Jose L. Marin",
+  "golden-hinde": {
+    "author": "Jose L. Marin",
+    "license": "CC BY 2.5",
+    "terms": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Francis-drake-galleon-southwark-london-uk.jpg",
+    "description": "Replica of the Elizabethan galleon, The Golden Hind, captained by Francis Drake in 16th Century, Southwark, London, UK",
+    "attribution": ""
+  },
   "gordon-museum-of-pathology": {
     "author": "User:Flaming Ferrari in English Wikipedia",
     "license": "Public domain",
@@ -549,7 +577,14 @@
     "description": "London 169 Grant Museum of Zoology",
     "attribution": ""
   },
-  "guards-museum": "CC BY 2.5 Tarquin Binary",
+  "guards-museum": {
+    "author": "Tarquin Binary",
+    "license": "CC BY 2.5",
+    "terms": "https://creativecommons.org/licenses/by/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Guards_museum_armoured_car_1.jpg",
+    "description": "Armoured car at entrance to the Guards Museum, Birdcage Walk, Westminster, London. 14 January 2006. Photographer: Fin Fahey.",
+    "attribution": ""
+  },
   "guildhall-art-gallery": {
     "author": "Elias Gayles from USA",
     "license": "CC BY 2.0",
@@ -566,7 +601,14 @@
     "description": "Photograph taken by me for use in Wikipedia",
     "attribution": "Peter Maggs at the English-language Wikipedia"
   },
-  "hackney-museum": "CC BY-SA 2.5 Tarquin Binary",
+  "hackney-museum": {
+    "author": "Tarquin Binary",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackney_museum.jpg",
+    "description": "Hackney Technology and Learning Centre (includes Hackney Museum and Central Library), Hackney, London. 20 October 2005. Photographer: Fin Fahey.",
+    "attribution": ""
+  },
   "hall-place": {
     "author": "Wellingwebsite at English Wikipedia Later versions were uploaded by P Ingerson at en.wikipedia .",
     "license": "Public domain",
@@ -640,7 +682,14 @@
     "attribution": ""
   },
   "hogarth-s-house": "Public domain ",
-  "honeywood-museum": "CC BY-SA 2.5 G.Rogers ( Rodge500 )",
+  "honeywood-museum": {
+    "author": "G.Rogers ( Rodge500 )",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Carshalton_2007.jpg",
+    "description": "Carshalton 2007. View of All Saints Church, part of the Greyhound Hotel, and Upper Pond. See also",
+    "attribution": ""
+  },
   "honourable-artillery-company-museum": {
     "author": "Peter Thwaite : https://www.geograph.org.uk/profile/28736",
     "license": "CC BY-SA 2.0",
@@ -697,7 +746,14 @@
     "description": "This a photo of the Institute of Archaeology at University College London .",
     "attribution": "LordHarris at English Wikipedia"
   },
-  "institute-of-contemporary-arts": "CC BY-SA 2.5 Photographer: Fin Fahey",
+  "institute-of-contemporary-arts": {
+    "author": "Photographer: Fin Fahey",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Institute_of_Contemporary_Arts,_London_entrance.jpg",
+    "description": "Institute of Contemporary Arts , The Mall, Westminster, London.",
+    "attribution": ""
+  },
   "islington-museum": {
     "author": "Stephen McKay",
     "license": "CC BY-SA 2.0",
@@ -1107,7 +1163,14 @@
     "description": "The Photographers' Gallery, London, just off Oxford Street",
     "attribution": ""
   },
-  "pitzhanger-manor": "CC BY 2.0 uk p.g.champion",
+  "pitzhanger-manor": {
+    "author": "p.g.champion",
+    "license": "CC BY 2.0 uk",
+    "terms": "https://creativecommons.org/licenses/by/2.0/uk/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Pitz_eastface.JPG",
+    "description": "Pitzhanger Manor, Walpole Park, Ealing, London W5, UK. looking north west, at east face of house.",
+    "attribution": ""
+  },
   "polish-institute-and-sikorski-museum": {
     "author": "Kerim44",
     "license": "CC BY 3.0",
@@ -1156,7 +1219,14 @@
     "description": "The King's Gallery",
     "attribution": ""
   },
-  "queen-s-house": "CC BY-SA 2.5 Bill Bertram",
+  "queen-s-house": {
+    "author": "Bill Bertram",
+    "license": "CC BY-SA 2.5",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Queens_House.jpg",
+    "description": "Queen's House in Greenwich, South East London, United Kingdom.",
+    "attribution": ""
+  },
   "queer-britain": {
     "author": "LittleT889",
     "license": "CC0",
