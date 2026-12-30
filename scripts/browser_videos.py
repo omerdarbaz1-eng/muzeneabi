@@ -3,6 +3,8 @@ from http.server import ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
 import shutil
+import json
+from pathlib import Path
 from browser_photos import Quiet
 
 
@@ -48,6 +50,16 @@ def test(browser, base):
     page.reload()
     page.wait_for_load_state('networkidle')
     assert not page.locator('#home-videos').is_visible()
+    videos.extend(json.loads(Path('data/videos.json').read_text()))
+    if len(videos)>1:
+        page.reload()
+        seen=[]
+        for _ in videos:
+            seen.append(frame.get_attribute('src'))
+            page.click('#home-videos button')
+        assert len(set(seen))==len(videos)
+        assert frame.get_attribute('src')==seen[0]
+        print(len(seen),'unique configured embeds cycled')
     assert not errors,errors
     page.close()
     print('Video rotation and British Museum navigation passed')
