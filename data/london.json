@@ -1531,7 +1531,7 @@
     "name": "Cartoon Museum",
     "area": "Fitzrovia",
     "district": "Camden",
-    "addr": "W1A 3AE",
+    "addr": "63 Wells Street, Fitzrovia, W1A 3AE",
     "price": "Yetişkin £12; 60 yaş üstü ve engelli £8; öğrenci £5; 18 yaş altı ücretsiz.",
     "hours": "Sal–Cmt 10.30–17.30; Paz 12.00–16.00; ayın son perşembesi 20.00’ye kadar. 21 Aralık 2026–13 Ocak 2027 kapalı.",
     "about": "Britanya’da karikatür ve çizgi roman tarihi",
@@ -1541,11 +1541,17 @@
     "detail": "Siyasi hicivden çocuk dergilerine uzanan koleksiyonda orijinal çizimlerle basılı sayfalar arasındaki farkları inceleyebilirsin.\n\nBritanya karikatürü, çizgi roman ve siyasi hiciv örnekleri dönüşümlü sergilenir.",
     "id": "cartoon-museum",
     "building": "2006’da açılan müze 2019’da Wells Street’e taşındı.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "pass": "Ücretsiz",
     "researchSources": [
-      "https://www.cartoonmuseum.org/visit-us/"
-    ]
+      "https://www.cartoonmuseum.org/visit-us/",
+      "https://www.cartoonmuseum.org/visit-us",
+      "https://www.visitlondon.com/things-to-do/place/284589-the-cartoon-museum",
+      "https://mylondondays.co.uk/places/cartoon-museum"
+    ],
+    "alias": "Cartoon Museum;Karikatür Müzesi;Çizgi Roman Müzesi",
+    "access": "Tekerlekli sandalye erişimine uygun; 16 yaş altı yetişkinle gelmeli. Biletler önceden veya girişte alınabilir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Centre for Recent Drawing",
@@ -1598,10 +1604,13 @@
       "https://www.collections.dickensmuseum.com/object-dh105",
       "https://dickensmuseum.com/collections/london-literary-house-tours",
       "https://dickensmuseum.com/pages/admissions",
-      "https://www.visitlondon.com/things-to-do/place/26616-the-charles-dickens-museum"
+      "https://www.visitlondon.com/things-to-do/place/26616-the-charles-dickens-museum",
+      "https://dickensmuseum.com/pages/accessibility-details",
+      "https://dickensmuseum.com/pages/christmas-opening-hours",
+      "https://www.artfund.org/explore/museums-and-galleries/charles-dickens-museum"
     ],
-    "researchChecked": "2026-12-29",
-    "visitCheckedDate": "2026-12-29",
+    "researchChecked": "2026-12-31",
+    "visitCheckedDate": "2026-12-31",
     "photo": {
       "src": "photos/charles-dickens-museum.jpg",
       "alt": "Charles Dickens Museum · Bloomsbury",
@@ -1622,7 +1631,9 @@
         "text": "Annesiyle birlikte Dickens’ın evini gezen bir ziyaretçi müzeyi beğenmiş.",
         "source": "https://www.reddit.com/comments/1wxxl4s/"
       }
-    ]
+    ],
+    "access": "Asansörle çoğu kata erişilebilir; çatı katındaki çocuk ve hizmetçi odaları hariç. Büyük elektrikli sandalyeler için önceden danışın. Bebek arabaları vestiyere bırakılır. Refakatçi ücretsiz.",
+    "alias": "Dickens Museum;Charles Dickens Evi;48 Doughty Street"
   },
   {
     "name": "Chelsea Physic Garden",
@@ -1793,7 +1804,7 @@
       "https://www.iwm.org.uk/file-download/download/public/2704",
       "https://tickets.iwm.org.uk/event-tickets/72926?branches.branchID=2995&catID=68418"
     ],
-    "researchChecked": "2026-12-29",
+    "researchChecked": "2026-12-31",
     "verifiedDate": "2026-12-29",
     "photo": {
       "src": "photos/churchill-war-rooms.jpg",
@@ -1854,7 +1865,10 @@
         "guide": "https://www.iwm.org.uk/visits/churchill-war-rooms",
         "guideCheckedDate": "2026-12-30"
       }
-    ]
+    ],
+    "alias": "Churchill War Rooms;Cabinet War Rooms;Churchill Savaş Odaları",
+    "visitVerification": "Resmî bilet sayfasında 31 Mart 2027’ye kadar fiyatlar ve açılış saatleri doğrulandı. Güncel basamaksız erişim durumu ayrıca teyit edilmeli.",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "City of London Police Museum",
@@ -1999,9 +2013,9 @@
     "name": "Courtauld Gallery",
     "area": "Strand",
     "district": "Westminster",
-    "addr": "WC2R 0RN",
+    "addr": "Somerset House, Strand, WC2R 0RN",
     "price": "Kalıcı koleksiyon £14 (bağışlı £16); 18 yaş ve altı ve öğrenciler ücretsiz.",
-    "hours": "Her gün 10.00–18.00; son giriş 17.15. 31 Aralık 15.00’te kapanır; 1 Ocak 12.00’de açılır.",
+    "hours": "Her gün 10.00–18.00; son giriş 17.15. 31 Aralık 10.00–15.00 (son giriş 14.00); 1 Ocak 12.00–18.00. 2–5 Ocak 19.00, 6–10 Ocak 20.00’ye kadar açık.",
     "about": "Somerset House’da empresyonist ve postempresyonist resimler",
     "source": "https://courtauld.ac.uk/gallery/plan-your-visit/",
     "pass": "Kalıcı koleksiyon ücretsiz",
@@ -2016,9 +2030,12 @@
     "building": "1932’de kurulan Courtauld Institute’un galerisi bugün tarihî Somerset House kompleksindedir.",
     "researchSources": [
       "https://courtauld.ac.uk/gallery/the-collection/",
-      "https://courtauld.ac.uk/gallery/plan-your-visit/"
+      "https://courtauld.ac.uk/gallery/plan-your-visit/",
+      "https://courtauld.ac.uk/whats-on/permanent-collection-display/",
+      "https://www.artfund.org/explore/museums-and-galleries/courtauld-gallery",
+      "https://www.ianvisits.co.uk/articles/courtauld-opens-late-for-final-week-of-salman-toor-exhibition-94693/"
     ],
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "photo": {
       "src": "photos/courtauld-gallery.jpg",
       "alt": "Courtauld Gallery · Strand",
@@ -2028,7 +2045,10 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Coultauld_Galleries.jpg"
-    }
+    },
+    "access": "Asansör mevcut; aileler için etkinlik ve keşif materyalleri sunuluyor.",
+    "alias": "The Courtauld;Courtauld Institute;Somerset House;Courtauld Galerisi",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Crime Museum",
@@ -2057,7 +2077,7 @@
     "about": "Roma villasının arkeolojik kalıntıları",
     "source": "https://www.bromley.gov.uk/local-history-heritage/crofton-roman-villa",
     "other": "https://www.visitlondon.com/things-to-do/place/442398-crofton-roman-villa",
-    "detail": "Orpington İstasyonu yakınındaki kalıntılarda, sıcak havanın döşemenin altında dolaştığı Roma ısıtma sisteminin izleri görülebiliyor.\n\nHypocaust ısıtma sistemi ve döşeme kalıntıları Roma konut yaşamını gösterir.",
+    "detail": "Orpington tren istasyonunun yanındaki villa yaklaşık MS 140–400 arasında büyük bir tarım arazisinin merkeziydi. Koruma yapısı içindeki on odanın kalıntıları, Roma döneminde kırsal konut yaşamını anlamaya yardımcı olur. Döşeme kalıntıları ve hypocaust adı verilen yerden ısıtma sisteminin izleri özellikle dikkat çekicidir.\n\n2026’da tamamlanan 1,1 milyon sterlinlik yenileme, yeni açıklama panoları, duvar resimleri ve etkileşimli eğitim masalarıyla villanın Roma döneminden yirminci yüzyıldaki yeniden keşfine uzanan hikâyesini anlatıyor. Ocak 2027’den itibaren haftalık halk ziyaretleri planlanıyor; kesin günler ve ücret henüz açıklanmadı.",
     "addr": "Crofton Road, BR6 8AF",
     "id": "crofton-roman-villa",
     "building": "Orpington’daki Roma villası kalıntıları koruyucu bir yapı içinde sergilenir.",
@@ -2070,7 +2090,15 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Crofton_Roman_Villa_-_geograph.org.uk_-_612839.jpg"
-    }
+    },
+    "access": "Yenilemede erişilebilir tuvalet ve etkileşimli eğitim alanları eklendi. Ocak 2027’den itibaren okul ziyaretleri rezervasyonla yapılabilir.",
+    "alias": "Crofton Roman Villa;Orpington Roma Villası;Roma Villası",
+    "researchSources": [
+      "https://www.bromley.gov.uk/local-history-heritage/crofton-roman-villa",
+      "https://www.bromleyonline.co.uk/crofton-roman-villa-reopens-january-2027/"
+    ],
+    "researchChecked": "2026-12-31",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Crossness Pumping Station",
