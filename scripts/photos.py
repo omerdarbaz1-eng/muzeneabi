@@ -49,6 +49,9 @@ def collect(item):
         return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
 def image(item):
+    try:return load(item)
+    except Exception:return None
+def load(item):
     i,title=item
     soup=BeautifulSoup(get('https://en.wikipedia.org/wiki/'+title).content,'html.parser')
     for img in soup.select('table.infobox img,figure img'):
