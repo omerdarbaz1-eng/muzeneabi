@@ -320,14 +320,22 @@
     "area": "Whitehall",
     "district": "Westminster",
     "price": "10",
-    "hours": "Yalnızca ilan edilen tarihlerde",
+    "hours": "Halka açık ziyaret dönemi 24 Temmuz–5 Eylül 2027; diğer tarihlerde özel programlar. Ön rezervasyon önerilir.",
     "about": "Rubens’in tavan resimlerini barındıran kraliyet salonu",
     "source": "https://www.hrp.org.uk/banqueting-house/visit/tickets-and-prices/",
     "other": "https://www.ianvisits.co.uk/venues/banqueting-house-whitehall/",
-    "detail": "Inigo Jones’un tasarladığı yapı, Whitehall Sarayı’ndan günümüze kalan bölümlerden biri. I. Charles 1649’da bu salonun hemen dışında idam edildi.\n\nRubens’in tavan resimleri Stuart hanedanının kraliyet temsilini anlamak için önemlidir.",
-    "addr": "SW1A 2ER",
+    "detail": "Inigo Jones’un 1622’de I. James için tamamladığı salon, 1698 yangınında büyük ölçüde yok olan Whitehall Sarayı’nın ayakta kalan bütünlüklü yapısıdır. Klasik mimarisi ve kraliyet eğlencelerine ayrılmış geniş salonu Stuart saray kültürünü anlamaya yardımcı olur. I. Charles 1649’da yapının dışında idam edildi.\n\nPeter Paul Rubens’in 1630’larda hazırladığı dokuz tavan resmi I. James’in hükümdarlığını yüceltir. Resimler tasarlandıkları mekânda korunmaları bakımından önemlidir. Ana salonun yanı sıra tonozlu alt mekân da saray eğlencelerinin tarihini anlatır. 2026’daki yenileme çalışmalarıyla ana salona asansör erişimi sağlandı.",
+    "addr": "Whitehall, London SW1A 2ER",
     "id": "banqueting-house-whitehall",
-    "building": "Inigo Jones’un tasarladığı salon 1622’de tamamlandı."
+    "building": "Inigo Jones’un tasarladığı salon 1622’de tamamlandı.",
+    "access": "2026’da eklenen asansörle ana salona basamaksız erişim. 5–15 yaş ücretsiz; yetişkin £10.",
+    "researchSources": [
+      "https://www.hrp.org.uk/banqueting-house/",
+      "https://www.visitlondon.com/blog/banqueting-house-london-summer-opening",
+      "https://www.hrp.org.uk/media-and-press/press-release-2026/banqueting-house-reopens-with-step-free-access-to-rubens-ceiling/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Barbican Centre",
@@ -377,15 +385,23 @@
     "area": "Uxbridge",
     "district": "Hillingdon",
     "price": "14",
-    "hours": "Her gün 10.00–16.30. Sığınak turu saatli",
+    "hours": "Ziyaretçi merkezi her gün 10.00–16.30, son giriş 15.30. Sığınak yalnızca saatli rehberli turla; ön rezervasyon önerilir.",
     "about": "Britanya Muharebesi’nin yönetildiği yeraltı harekât merkezi",
     "source": "https://battleofbritainbunker.co.uk/",
     "pass": "Girişte %50 indirim",
     "slug": "battle-of-britain-bunker",
     "detail": "Yer seviyesinin altındaki harekât odasında büyük bir harita masası var. Görevliler uçakların konumunu bu masa üzerinde güncelliyordu.\n\nKorunan harekât odası ve ziyaretçi merkezindeki sergiler hava savunmasının tarihini açıklar.",
-    "addr": "Wren Avenue, UB10 0BE",
+    "addr": "Wren Avenue, Uxbridge, UB10 0GG (ziyaretçi navigasyonu)",
     "id": "battle-of-britain-bunker",
-    "building": "1939’da tamamlanan yeraltı merkezi RAF’ın 11 Group harekât yönetimi için kullanıldı."
+    "building": "1939’da tamamlanan yeraltı merkezi RAF’ın 11 Group harekât yönetimi için kullanıldı.",
+    "access": "Merkez basamaksız, asansör ve erişilebilir tuvalet mevcut. Tarihî sığınağa merdivenle inilir, asansör yok; erişilebilir salonda sanal tur sunulur. 16 yaş altı ücretsiz. Merkez tek başına £8; sığınak dahil £14. Art Fund fiyatı farklı gösteriyor.",
+    "researchSources": [
+      "https://battleofbritainbunker.co.uk/",
+      "https://battleofbritainbunker.co.uk/aboutaccessibility/",
+      "https://www.artfund.org/explore/museums-and-galleries/battle-of-britain-bunker"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Ben Uri Gallery, The London Jewish Museum of Art",
@@ -410,33 +426,49 @@
   },
   {
     "name": "Benjamin Franklin House",
-    "area": "",
+    "area": "Charing Cross",
     "district": "Westminster",
-    "addr": "WC2N 5NF",
+    "addr": "36 Craven Street, London WC2N 5NF",
     "price": "10+",
-    "hours": "Çarşamba, perşembe, cumartesi ve pazar 11.00–17.00. Tur türüne göre değişir",
+    "hours": "Çarşamba, perşembe, cumartesi ve pazar serbest ziyaret; cuma mimari tur. Resmî sayfalarda son giriş saatleri farklı olduğundan bilet takvimini esas alın. Pazartesi ve salı kapalı.",
     "about": "Benjamin Franklin’in Londra yılları",
     "source": "https://benjaminfranklinhouse.org/visit/buy-tickets/",
     "other": "https://www.visitlondon.com/things-to-do/place/442418-benjamin-franklin-house",
     "pass": "Girişte %50 indirim",
     "slug": "benjamin-franklin-house",
-    "detail": "Franklin burada Britanya ile Amerikan kolonileri arasındaki görüşmelerde görev yaptığı yıllarda yaşadı. Evin bodrumu bir dönem anatomi çalışmalarında kullanıldı.\n\nTarihî odalar ve yorumlayıcı ziyaret deneyimi Franklin’in bilimsel ve diplomatik çalışmalarını anlatır.",
+    "detail": "1757–1775 arasında Benjamin Franklin’in Londra’daki yaşamına ev sahipliği yapan Craven Street konutu, onun günümüze ulaşan tek evidir. Yaklaşık 1730’da inşa edilen yapının özgün döşemeleri, duvar panelleri ve merdiveni Gürcü dönemi konut mimarisini anlamaya imkân verir. Franklin burada bilimsel çalışmalarını ve Amerikan kolonileriyle ilgili diplomatik faaliyetlerini sürdürdü. Müze 17 Ocak 2006’da, doğumunun 300. yıldönümünde açıldı.\n\nFranklin ile ilişkili bilimsel aletler, mektuplar ve baskı araçları koleksiyonun temalarını oluşturur. William Hewson’ın anatomi okuluyla ilişkilendirilen ve evin altında bulunan insan kalıntıları da yapının başka bir tarihsel katmanını gösterir. Serbest ziyaret ve mimari tur seçenekleri farklı deneyimler sunar; belirli nesnelerin teşhiri değişebilir.",
     "id": "benjamin-franklin-house",
-    "building": "18. yüzyıl başlarından kalma Craven Street evi Franklin’in 1757–1775 arasındaki Londra yaşamıyla ilişkilidir."
+    "building": "18. yüzyıl başlarından kalma Craven Street evi Franklin’in 1757–1775 arasındaki Londra yaşamıyla ilişkilidir.",
+    "access": "Beş katlı tarihî evde asansör ve tekerlekli sandalye erişimi yok; merdivenler eğimli. Refakatçi ücretsiz; rehber köpek kabul edilir. 11 yaş ve altı ücretsiz. Serbest ziyaret £10, mimari tur £14.",
+    "researchSources": [
+      "https://benjaminfranklinhouse.org/visit/",
+      "https://benjaminfranklinhouse.org/visit/buy-tickets/",
+      "https://www.artfund.org/explore/museums-and-galleries/benjamin-franklin-house",
+      "https://programme.openhouse.org.uk/listings/2347"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Bentley Priory Museum",
     "area": "Stanmore",
     "district": "Harrow",
-    "price": "8.50",
-    "hours": "Çarşamba, cuma ve cumartesi 10.00–16.00, mart–eylül 17.00’ye kadar. Yıl sonunda ara verir",
+    "price": "9.50",
+    "hours": "20 Aralık–12 Ocak kapalı; 13 Ocak 2027 yeniden açılır. Çarşamba, cuma, cumartesi ve resmî tatil pazartesileri; ekim–şubat 10.00–16.00, mart–eylül 10.00–17.00. Son giriş kapanıştan bir saat önce.",
     "about": "Kraliyet Hava Kuvvetleri’nin eski karargâhı",
     "source": "https://bentleypriorymuseum.org.uk/visit-us/opening-hours-admission/",
     "other": "https://www.visitlondon.com/things-to-do/place/32599618-bentley-priory-museum",
     "detail": "İkinci Dünya Savaşı sırasında Hugh Dowding’in avcı uçaklarını yönettiği merkezdi. Sergi, radar bilgisinin pilotlara nasıl ulaştığını izliyor.\n\nDowding’in çalışma ortamı ve tarihî sergiler Britanya Muharebesi’nin kurumsal tarihini anlatır.",
     "addr": "HA7 3FB",
     "id": "bentley-priory-museum",
-    "building": "18. yüzyıl malikânesi daha sonra RAF Fighter Command karargâhı olarak kullanıldı."
+    "building": "18. yüzyıl malikânesi daha sonra RAF Fighter Command karargâhı olarak kullanıldı.",
+    "access": "Genel giriş için rezervasyon şart değil. Basamaksız galeriler, asansör, erişilebilir tuvalet, ödünç tekerlekli sandalye ve ücretsiz refakatçi girişi. 0–5 yaş ücretsiz, 6–16 yaş £5.",
+    "researchSources": [
+      "https://bentleypriorymuseum.org.uk/visit-us/opening-hours-admission/",
+      "https://bentleypriorymuseum.org.uk/visit-us/access/"
+    ],
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Black Cultural Archives",
