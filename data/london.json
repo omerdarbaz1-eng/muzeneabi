@@ -857,17 +857,26 @@
   },
   {
     "name": "Buckingham Palace",
-    "area": "",
+    "area": "Westminster",
     "district": "Westminster",
-    "price": "35+",
-    "hours": "Yaz sezonunda saatli biletle",
+    "price": "35",
+    "hours": "8 Temmuz–31 Ağustos 2027 her gün 09.30–19.30 (son giriş 17.15); 1–26 Eylül perşembe–pazartesi 09.30–18.30 (son giriş 16.15). Kışın yalnız seçili özel turlar.",
     "about": "Buckingham Sarayı’nın devlet salonları",
     "source": "https://tickets.rct.uk/product/11/9068",
     "other": "https://www.visitlondon.com/things-to-do/place/427311-buckingham-palace",
     "detail": "Devlet salonları resmî kabuller için hâlâ kullanılıyor. Taht Salonu ile Beyaz Kabul Salonu farklı tören biçimleri için düzenlenmiş.\n\nDevlet salonlarında kraliyet koleksiyonundan tablolar ve mobilyalar bulunur; erişim mevsimseldir.",
     "addr": "Buckingham Palace, SW1A 1AA",
     "id": "buckingham-palace",
-    "building": "1703 tarihli Buckingham House zamanla genişletilerek kraliyet sarayına dönüştü."
+    "building": "1703 tarihli Buckingham House zamanla genişletilerek kraliyet sarayına dönüştü.",
+    "access": "Yaz sezonu yetişkin ön satış £35, gişe £39; 5–17 yaş ve engelli ziyaretçi ön satış £17.50, refakatçi ve 5 yaş altı ücretsiz. Saatli bilet önerilir. Kış özel turu £100.",
+    "researchSources": [
+      "https://www.rct.uk/visit/buckingham-palace",
+      "https://media.rct.uk/sites/default/files/2026-12/08-12-2026%20Opening%20times%20and%20closure%20list.pdf",
+      "https://www.visitlondon.com/things-to-do/event/27250576-buckingham-palace-tour-summer-opening"
+    ],
+    "alias": "Buckingham Sarayı; State Rooms",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "The Building Centre",
@@ -1060,15 +1069,24 @@
     "name": "Chelsea Physic Garden",
     "area": "Chelsea",
     "district": "Kensington and Chelsea",
-    "price": "Mevsime göre",
-    "hours": "Kışın ara verir. Açık sezonda pazar–cuma",
+    "price": "10",
+    "hours": "Kış tatili nedeniyle kapalı; 30 Ocak 2027 yeniden açılır. Açık sezonda pazar–cuma; günlük saatler sezon takvimine bağlı.",
     "about": "Şifalı bitkiler ve eczacılık tarihi",
     "source": "https://www.chelseaphysicgarden.co.uk/visit/opening-times-and-tickets/?sfnsn=scwspmo",
     "other": "https://www.visitlondon.com/things-to-do/place/213179-chelsea-physic-garden",
     "detail": "Eczacılar 1673’te burada bitki yetiştirmeye başladı. Thames’e yakın, duvarlarla çevrili bahçe soğuğa hassas türler için korunak sağlıyor.\n\nTıbbi bitkiler, seralar ve ekonomik botanik koleksiyonları öne çıkar.",
-    "addr": "SW3 4HS",
+    "addr": "66 Royal Hospital Road, London SW3 4HS",
     "id": "chelsea-physic-garden",
-    "building": "1673’te eczacılar tarafından kurulan tarihî botanik bahçesidir."
+    "building": "1673’te eczacılar tarafından kurulan tarihî botanik bahçesidir.",
+    "access": "Yetişkin £10 (bağışlı £11), 5–25 yaş £5 (bağışlı £6.50), 5 yaş altı ücretsiz. Çevrimiçi veya gişeden bilet alınabilir.",
+    "researchSources": [
+      "https://www.chelseaphysicgarden.co.uk/",
+      "https://www.chelseaphysicgarden.co.uk/visit/opening-times-and-tickets/",
+      "https://chelseaheritagequarter.co.uk/visit-us/"
+    ],
+    "alias": "Chelsea Botanik Bahçesi; Chelsea Şifalı Bitkiler Bahçesi",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Chisenhale Gallery",
@@ -1088,14 +1106,25 @@
     "area": "Chiswick",
     "district": "Hounslow",
     "price": "13.50",
-    "hours": "Ev mevsimlik, bahçe ayrı gezilir",
+    "hours": "Ev 2027 yaz başına kadar genel ziyarete kapalı. Bahçeler ücretsiz, her gün 07.00’den gün batımına kadar; aralık 17.00, ocak 18.00 kapanış.",
     "about": "Palladio’dan esinlenen villa ve peyzaj bahçeleri",
     "source": "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/",
     "other": "https://www.visitlondon.com/things-to-do/place/282253-chiswick-house-and-grounds",
-    "detail": "Lord Burlington’ın İtalya’daki Palladio villalarından esinlenerek yaptırdığı evin sekizgen salonu, bahçenin uzun görüş hatlarıyla bağlantılı.\n\nKubbe salonu, klasik heykeller ve peyzaj bahçesi birlikte değerlendirilmelidir.",
-    "addr": "W4 2RP",
+    "detail": "Richard Boyle ve William Kent’in 1725–1738 dolaylarında biçimlendirdiği Chiswick House, İtalyan klasik mimarisinin Britanya’da yeniden yorumlanmasının önemli örneklerinden biridir. Villa, geniş peyzaj düzenlemesiyle birlikte İngiliz bahçe tasarımının gelişiminde etkili oldu. Yapı zaman içinde farklı amaçlarla kullanıldı; 1892–1928 arasında bir ruh sağlığı kurumu olarak da hizmet verdi.\n\nEvin içindeki tarihî tablolar, kadife kaplı odalar, bezemeli tavanlar ve Kent’in tasarladığı mobilyalar mimariyle birlikte okunabilir. Bahçede klasik heykeller, küçük tapınaklar ve tarihî kamelya koleksiyonuyla tanınan sera bulunur. Black Chiswick through History projesi ise mülkün geçmişini siyah Britanyalıların ve farklı toplulukların deneyimleri üzerinden yeniden değerlendiren bir araştırma girişimidir. Ev yazın gezilebilirken bahçeler yıl boyunca açıktır.",
+    "addr": "Burlington Lane, Chiswick, London W4 2RP",
     "id": "chiswick-house",
-    "building": "Lord Burlington’ın 1720’lerde yaptırdığı villa Palladio mimarisinden etkilenmiştir."
+    "building": "Lord Burlington’ın 1720’lerde yaptırdığı villa Palladio mimarisinden etkilenmiştir.",
+    "pass": "National Art Pass ile eve ücretsiz giriş.",
+    "access": "Ev yetişkin £13.50, çocuk £6.50, aile (1 yetişkin 3 çocuk) £18.50. Bahçeler ücretsiz. Ev için özel kapanış takvimi kontrol edilmeli.",
+    "researchSources": [
+      "https://chiswickhouseandgardens.org.uk/plan-your-visit/visit-chiswick-house/",
+      "https://chiswickhouseandgardens.org.uk/plan-your-visit/opening-times-and-prices/",
+      "https://www.english-heritage.org.uk/visit/places/chiswick-house",
+      "https://www.artfund.org/explore/museums-and-galleries/chiswick-house"
+    ],
+    "alias": "Chiswick House and Gardens; Chiswick Evi ve Bahçeleri",
+    "researchChecked": "2026-12-30",
+    "hoursCheckedDate": "2026-12-30"
   },
   {
     "name": "Churchill War Rooms",
