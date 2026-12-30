@@ -40,13 +40,13 @@ def collect(item):
             return BeautifulSoup(meta.get(k,{}).get('value',''),'html.parser').get_text(' ',strip=True)
         license=field('LicenseShortName')
         author=field('Artist')
-        if not re.fullmatch('CC (BY|BY-SA) [1234]\.0|CC0',license) or not author or len(author)>140:raise ValueError(license+' '+author[:80])
+        if not re.fullmatch('CC (BY|BY-SA) [1234]\.0|CC0|Public domain',license) or not author or len(author)>140:raise ValueError(license+' '+author[:80])
         url=info.get('thumburl',info['url'])
         if urllib.parse.urlsplit(url).hostname not in ['upload.wikimedia.org','thumb.wikimedia.org']:raise ValueError(url)
         data=get(url).content
         if not data.startswith(b'\xff\xd8') or len(data)>1500000:raise ValueError('format/size')
         path.write_bytes(data)
-        return dict(author=author,license=license,terms=field('LicenseUrl'),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
+        return dict(author=author,license=license,terms=field("LicenseUrl") or ("https://creativecommons.org/publicdomain/mark/1.0/" if license=="Public domain" else ""),source=info['descriptionurl'],description=field('ImageDescription')[:220],attribution=field('Attribution')[:200])
     except Exception as e:return str(e)[:180]
 rows=json.load(open('data/london.json'))
 rows.sort(key=lambda r:r['id']!='design-museum')
@@ -55,7 +55,7 @@ def read(f):
 names=read(out/'names.json')
 meta=read(out/'meta.json')
 with concurrent.futures.ThreadPoolExecutor(3) as pool:
-    todo=[r for r in rows[:12] if r['id'] not in names]
+    todo=[r for r in rows if r['id'] not in names]
     for row,name in zip(todo,pool.map(discover,todo)):names[row['id']]=name
     todo=[item for item in names.items() if not isinstance(meta.get(item[0]),dict)]
     for (mid,name),result in zip(todo,pool.map(collect,todo)):
