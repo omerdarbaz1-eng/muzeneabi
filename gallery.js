@@ -37,6 +37,10 @@ function figure(src,title,url){
  return '<figure><img src="'+esc(src)+'" alt="'+esc(title)+'"><figcaption>'+link(url,title)+'</figcaption></figure>'
 }
 function gallery(r={}){
+ if(r.architecture?.length){
+  const stops=r.architecture.map(stop=>'<section class="feature">'+museumPhoto(stop,true)+'<div><h4>'+esc(stop.title)+'</h4><p>'+esc(stop.text)+'</p></div></section>').join('')
+  return '<article class="gallery"><h3>Görmeden çıkma</h3>'+stops+'</article>'+opinions(r.i)
+ }
  const f=featured[r.i]
  let html=''
  if(f){

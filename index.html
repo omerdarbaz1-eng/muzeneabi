@@ -1,5 +1,5 @@
 <!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#782e40"><link rel="manifest" href="manifest.json"><title>Müze ne abi?</title><style>*{box-sizing:border-box}body{margin:0;background:#f7f3eb;color:#292521;font:16px/1.6 system-ui}main{max-width:720px;margin:auto;padding:24px}h1{font: bold 48px Georgia;letter-spacing:-2px;margin:24px 0 0}h2,h3{line-height:1.25}button,a{color:#782e40}button,input{font:inherit;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white}button{cursor:pointer;font-weight:bold}form{display:flex;gap:8px;margin:24px 0}input{min-width:0;flex:1}article{background:white;padding:20px;border-radius:18px;margin:16px 0}img{width:100%;max-height:380px;object-fit:contain;border-radius:12px}a{overflow-wrap:anywhere}small{color:#655d55}.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.actions>a{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:bold;padding:12px;border:1px solid #cbbfb3;border-radius:12px;background:white;text-decoration:none;min-height:50px}.actions>a:hover,.actions>button:hover{background:#f7f3eb}.actions>a:focus-visible,.actions>button:focus-visible{outline:2px solid #782e40;outline-offset:2px}summary{cursor:pointer}select,#filter{font:inherit;background:white;padding:12px;border:1px solid #cbbfb3;border-radius:12px;width:100%;margin:4px 0}.row{display:block;width:100%;text-align:left;margin:8px 0}.row small{display:block;font-weight:400}.checks label{display:block;margin:12px 0}.today{color:#782e40;font-weight:700}article{overflow-wrap:anywhere}#photo img{margin-top:16px}
-.museum-photo{margin:14px 0 0}
+.museum-photo{margin:14px 0 10px}.gallery .feature+.feature{margin-top:24px;border-top:1px solid #eee5dc;padding-top:12px}
 .museum-photo img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;background:#f7f3eb}
 .museum-photo figcaption{font-size:12px;line-height:1.45;color:#655d55;margin-top:6px;overflow-wrap:anywhere}
 .museum-photo a{padding:0;background:none;border:none}#works{margin-top:12px}#london{color:white;background:#782e40}button:hover{background:#fcf6f1}@media(max-width:490px){main{padding:16px}h1{font-size:42px}.actions>a{flex:1;padding:9px;font-size:14px}article{padding:16px}}article>h3:first-child{margin:0 0 16px}
@@ -96,6 +96,7 @@ function cards(el,rows){
 const worldSearch=$('search').onsubmit
 $('search').onsubmit=e=>{
  e.preventDefault()
+ if(typeof location!=='undefined'&&location.hash.startsWith('#museum/'))history.replaceState(null,'',location.pathname+location.search)
  const q=$('q').value.trim(),hits=findLocal(q)
  if(!hits.length){++seq;out.textContent='Londra kataloğunda eşleşen müze bulunamadı.';return}
  if(hits[0].score===100&&hits[1]?.score!==100)return localShow(hits[0].r)
@@ -131,12 +132,13 @@ function today(r,n=dayNumber()){
  if((d===5&&[29,182,262].includes(i))||([5,6].includes(d)&&[184,248].includes(i))||([4,6].includes(d)&&[283,284].includes(i)))times=times.slice(0,6)+s.match(/(\d\d\.\d\d)’/)[1]
  return 'Haftalık programa göre bugün '+times
 }
-function museumPhoto(r){
+function museumPhoto(r,lazy=false){
  const p=r.photo
  if(!p)return ''
- return '<figure class="museum-photo"><a href="'+esc(p.src)+'" target="_blank" rel="noopener"><img src="'+esc(p.src)+'" width="'+p.width+'" height="'+p.height+'" fetchpriority="high" alt="'+esc(p.alt)+'"></a><figcaption>'+esc(p.alt)+' · '+link(p.source,p.author)+' · '+link(p.terms,p.license)+'</figcaption></figure>'
+ return '<figure class="museum-photo"><a href="'+esc(p.src)+'" target="_blank" rel="noopener"><img src="'+esc(p.src)+'" width="'+p.width+'" height="'+p.height+'" '+(lazy?'loading="lazy"':'fetchpriority="high"')+' alt="'+esc(p.alt)+'"></a><figcaption>'+esc(p.alt)+' · '+link(p.source,p.author)+' · '+link(p.terms,p.license)+'</figcaption></figure>'
 }
 function localShow(r){
+ if(r.id&&location.protocol.startsWith('http'))history.replaceState(null,'','#museum/'+r.id)
  const token=++seq,n=dayNumber()
  const address=[127,146,147,149,166,167,209,291].includes(r.i)?r.addr:[...new Set([r.addr,r.area,r.district,'London'].filter(Boolean))].join(', ')
  const place=r.name+', '+address,status=today(r),event=r.event&&n>=20261229&&n<=r.event[1]?r.event:null
@@ -150,8 +152,7 @@ function localShow(r){
  '<div class="references">'+sources.join(' · ')+'</div><small>29 Aralık 2026 · Londra saati · Özel günlerde saat ve ücretler değişebilir.</small></article>'+intro+
  (event?'<article><h3>Önümüzdeki 7 gün</h3>'+link(event[2],event[0])+'<p>'+trDate(event[1])+' tarihine kadar · Ziyaret günlerinde</p>'+(r.eventNote?'<p>'+esc(r.eventNote)+'</p>':'')+'</article>':'')+
  (archive(r)?'':gallery(r))
- const cover=out.querySelector('.museum-photo img')
- if(cover)cover.addEventListener('error',()=>cover.closest('figure').remove(),{once:true})
+ for(const img of out.querySelectorAll('.museum-photo img'))img.addEventListener('error',()=>img.closest('figure').remove(),{once:true})
  if(!archive(r))enrich(r,token)
 }
 async function enrich(r,t){
@@ -167,12 +168,12 @@ async function enrich(r,t){
  if(t===seq&&page.extract)$('bio').insertAdjacentHTML('beforeend','<details><summary>Daha fazla bilgi</summary><p>'+esc(page.extract)+'</p>'+link(page.fullurl,'Vikipedi')+'</details>')
  }).catch(()=>{})
  loadFacts(id,t)
- loadWorks(id,t)
+ if(!r.architecture?.length)loadWorks(id,t)
  }catch{emptyGallery(t)}
 }
 if(typeof location!=="undefined"&&location.hash.startsWith("#museum/")){
  const entry=museums.find(r=>r.id===location.hash.slice(8))
- if(entry){$("q").value=entry.name;localShow(entry)}
+ if(entry){$('q').value=entry.name;localShow(entry)}
 }
 </script><script>
 (async function(){

@@ -5,10 +5,10 @@ import json
 import sys
 from urllib.request import urlopen
 
-def check(row):
-    photo = row['photo']
+def check(item):
+    mid, photo = item
     src = photo['src']
-    assert src == f"photos/{row['id']}.jpg", src
+    assert Path(src).parent == Path("photos") and Path(src).stem.startswith(mid), src
     assert photo['source'].startswith('https://commons.wikimedia.org/wiki/File:'), src
     assert photo['terms'].startswith('https://creativecommons.org/'), src
     assert all(photo[k] for k in ('license','alt','author','width','height')), src
@@ -21,8 +21,9 @@ def check(row):
 
 if __name__ == '__main__':
     rows = json.loads(Path('data/london.json').read_text())
+    photos = [(r["id"], item["photo"]) for r in rows for item in [r]+r.get("architecture",[]) if item.get("photo")]
     with ThreadPoolExecutor(5) as pool:
-        files = set(pool.map(check,[r for r in rows if r.get('photo')]))
+        files = set(pool.map(check, photos))
     assert 'photos/design-museum.jpg' in files
     assert files == set(map(str,Path('photos').glob('*.jpg')))
-    print(len(files),'covers checked')
+    print(len(files),'images checked')
