@@ -17,3 +17,8 @@
 - Codex kredileri tek tek veri girmek yerine tekrar kullanılabilir otomasyon geliştirmek için kullanılmalıdır.
 - Haftalık GitHub Actions kaynak denetimi `scripts/audit_museums.py` ile çalışır; rapor kanıtları insan incelemesi gerektirir. Doğrulanmamış fiyat ve saatler otomatik yayımlanmaz.
 - Ücretli API ekleme; kaynak erişim kurallarına uy; mevcut JSON ve yayın adresini koru.
+
+## İçerik ve arama kalite kuralları
+- Müze açıklamaları kuruluş, bina, koleksiyon, kültürel önem ve ziyaret deneyimini kapsamalı; yeterli kaynak varsa 250–350 kelime hedeflenmeli, dolgu yapılmamalıdır.
+- Görmeden çıkma önerileri rastgele seçilmemeli; gerçekten anlamlı 3–5 eser hedeflenmeli, daha azı yeterliyse liste zorlanmamalıdır. Her öneri neden önemli olduğunu, tarihini, üreticisini ve biliniyorsa edinilme hikâyesini açıklamalıdır. Sergilenme durumu doğrulanmalı; koleksiyonsuz müzelerde mimari veya deneyim önerilebilir.
+- Arama Türkçe/İngilizce adları, eski adları, kısaltmaları, semt ve konu etiketlerini desteklemeli; Türkçe karakter normalizasyonu ve yazım hatası toleransı sağlanmalı, tam eşleşmeler öncelikli olmalıdır. Alternatif adlar merkezi JSON'da tutulmalıdır.
