@@ -1,0 +1,35 @@
+name: London search
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - index.html
+      - data/london.json
+      - scripts/test_search.cjs
+      - .github/workflows/search.yml
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+      - run: node scripts/test_search.cjs
+      - name: Check deployed London search
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          base=https://omerdarbaz1-eng.github.io/muzeneabi
+          mkdir -p /tmp/live/data
+          for attempt in {1..15}; do
+            if curl -fsS --max-time 15 "$base/?check=$GITHUB_SHA-$attempt" -o /tmp/live/index.html &&
+               curl -fsS --max-time 15 "$base/data/london.json?check=$GITHUB_SHA-$attempt" -o /tmp/live/data/london.json &&
+               cmp index.html /tmp/live/index.html && cmp data/london.json /tmp/live/data/london.json; then
+              cd /tmp/live
+              node "$GITHUB_WORKSPACE/scripts/test_search.cjs"
+              exit 0
+            fi
+            sleep 15
+          done
+          exit 1
