@@ -40,7 +40,7 @@ def collect(item):
             return BeautifulSoup(meta.get(k,{}).get('value',''),'html.parser').get_text(' ',strip=True)
         license=field('LicenseShortName')
         author=field('Artist')
-        if not re.fullmatch('CC (BY|BY-SA) [1234]\.0|CC0|Public domain',license) or not author or len(author)>140:raise ValueError(license+' '+author[:80])
+        if not re.fullmatch('CC (BY|BY-SA) [1234]\.[05]( uk)?|CC0|Public domain',license) or not author or len(author)>140:raise ValueError(license+' '+author[:80])
         url=info.get('thumburl',info['url'])
         if urllib.parse.urlsplit(url).hostname not in ['upload.wikimedia.org','thumb.wikimedia.org']:raise ValueError(url)
         data=get(url).content
@@ -62,16 +62,20 @@ with concurrent.futures.ThreadPoolExecutor(3) as pool:
         if result:meta[mid]=result
 for filename,d in [('names',names),('meta',meta)]:
     (out/(filename+'.json')).write_text(json.dumps(d,ensure_ascii=False,indent=2))
-# Gather additional, separately reviewed museum interiors.
-extra=read(out/'interiors.json')
-for title in ['Design Museum','Commonwealth Institute']:
-    soup=BeautifulSoup(get('https://en.wikipedia.org/wiki/'+title.replace(' ','_')).content,'html.parser')
-    for img in soup.select('img'):
-        src=img.get('src','')
-        if '/commons/thumb/' not in src:continue
-        filename=urllib.parse.unquote(src.split('/')[-2])
-        if not re.search(r'\.jpe?g$',filename,re.I) or filename in names.values():continue
-        mid='detail-'+str(len(extra))
-        entry=collect((mid,filename))
-        if entry:extra[mid]=entry
-(out/'interiors.json').write_text(json.dumps(extra,ensure_ascii=False,indent=2))
+def search(row):
+    mid=row['id']
+    time.sleep(1)
+    aliases={'london-transport-museum-depot':'Acton depot','design-museum':'Design Museum Kensington','queen-s-house':"Queen's House Greenwich",'postal-museum':'Postal Museum London','science-gallery-london':'Science Gallery London','v-a-east-storehouse':'V&A East Storehouse','v-a-east-museum':'V&A East Museum','freud-museum':'Freud Museum London','brunei-gallery':'Brunei Gallery SOAS','all-hallows-by-the-tower-crypt-museum':'All Hallows by the Tower','queen-s-diamond-jubilee-galleries':'Westminster Abbey triforium','london-museum':'London Museum Smithfield'}
+    q=aliases.get(mid,row['name'])
+    try:
+        query=dict(action='query',list='search',srsearch=q+' London filetype:bitmap',srnamespace=6,srlimit=6,format='json')
+        hits=get('https://commons.wikimedia.org/w/api.php',params=query).json()['query']['search']
+        return [h['title'][5:] for h in hits if h['title'].lower().endswith(('.jpg','.jpeg'))]
+    except Exception as e:return []
+missing=read(Path('scripts/missing-photos.json'))
+todo=[r for r in rows if r['id'] in missing and not isinstance(meta.get(r['id']),dict)]
+choices=read(out/'choices.json')
+with concurrent.futures.ThreadPoolExecutor(2) as pool:
+    for row,result in zip(todo,pool.map(search,todo)):
+        choices[row['id']]=result
+(out/'choices.json').write_text(json.dumps(choices,ensure_ascii=False,indent=2))
