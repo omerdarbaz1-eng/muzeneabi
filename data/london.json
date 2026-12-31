@@ -6607,7 +6607,7 @@
     "source": "https://www.musicalmuseum.co.uk/visit-us",
     "other": "https://www.visitlondon.com/things-to-do/place/484298-musical-museum",
     "detail": "Kendi kendine çalan piyanolar ve sinema orgu, ses kaydının yaygınlaşmasından önce müziğin mekanik yollarla nasıl tekrarlandığını gösteriyor.\n\nPiyano ruloları, orkestrionlar ve Wurlitzer orgu mekanik müzik tarihini gösterir.",
-    "addr": "TW8 0DU",
+    "addr": "399 High Street, Brentford, London TW8 0DU",
     "id": "musical-museum",
     "building": "1963’te kurulan kurum Brentford’daki mekanik müzik koleksiyonundan gelişti.",
     "photo": {
@@ -6623,9 +6623,11 @@
     "alias": "Brentford Musical Museum; Mechanical Music Museum",
     "visitVerification": "Genel bilet girişte alınır; rehberli turlar 10.30, 12.30, 14.30, etkinliklere göre değişebilir.",
     "researchSources": [
-      "https://www.musicalmuseum.co.uk/visit-us"
+      "https://www.musicalmuseum.co.uk/visit-us",
+      "https://www.musicalmuseum.co.uk/contact"
     ],
-    "visitCheckedDate": "2026-12-31"
+    "visitCheckedDate": "2026-12-31",
+    "access": "Kew Bridge tren istasyonundan yaklaşık beş dakika yürüyüş; Gunnersbury üzerinden 237 veya 267 numaralı otobüs."
   },
   {
     "name": "National Army Museum",
@@ -7426,7 +7428,7 @@
     "name": "Pitzhanger Manor",
     "area": "Ealing",
     "district": "Ealing",
-    "addr": "W5 5EQ",
+    "addr": "Ealing Green, London W5 5EQ",
     "price": "15",
     "hours": "Çarşamba–pazar",
     "about": "John Soane’un Ealing’deki kır evi ve galeri",
@@ -7453,10 +7455,12 @@
     "researchSources": [
       "https://www.pitzhanger.org.uk/visit/ticket-information/",
       "https://www.pitzhanger.org.uk/visit/plan-your-visit/",
-      "https://www.visitlondon.com/things-to-do/place/84622-pitzhanger-manor-house-and-gallery"
+      "https://www.visitlondon.com/things-to-do/place/84622-pitzhanger-manor-house-and-gallery",
+      "https://www.pitzhanger.org.uk/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/pitzhanger-manor-and-gallery"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Son giriş için kapanıştan en az yarım saat önce gelmen öneriliyor. Sırt çantaları önde taşınıyor. Galeri girişinde ücretsiz dolaplar var."
+    "access": "Son giriş için kapanıştan en az yarım saat önce gelmen öneriliyor. Sırt çantaları önde taşınıyor. Galeri girişinde ücretsiz dolaplar var. Kurum erişilebilir olduğunu belirtiyor; özel grup turları rezervasyon gerektiriyor."
   },
   {
     "name": "Polish Institute and Sikorski Museum",
@@ -7845,7 +7849,7 @@
     "source": "https://www.nationaltrust.org.uk/visit/london/rainham-hall/booking-your-visit-to-rainham-hall",
     "other": "https://www.ianvisits.co.uk/venues/rainham-hall/",
     "detail": "Deniz ticaretiyle uğraşan John Harle, Rainham Hall’u 1729’da yaptırdı. Evin köy merkezindeki konumu, Thames üzerinden yürüyen ticaretin kıyıdan içerideki yerleşimlere kadar nasıl uzandığını düşünmek için iyi bir başlangıç.\n\nEvi yalnızca ilk sahibinin yaşadığı dönem üzerinden okumak zorunda değilsin. Yüzyıllar boyunca burada farklı insanlar yaşadı. Odaları gezerken aynı mekânın başka bir ailenin elinde hangi işe yarayabileceğini düşün. Rainham istasyonuyla ev arasındaki kısa yürüyüş, çevreyi de tanımaya fırsat veriyor.",
-    "addr": "RM13 9YN",
+    "addr": "The Broadway, Rainham, Havering, London RM13 9YN",
     "id": "rainham-hall",
     "building": "1729 tarihli Gürcü dönemi tüccar konutu National Trust tarafından korunur.",
     "photo": {
@@ -7863,16 +7867,17 @@
     ],
     "researchSources": [
       "https://www.nationaltrust.org.uk/visit/london/rainham-hall/booking-your-visit-to-rainham-hall",
-      "https://www.ianvisits.co.uk/venues/rainham-hall/"
+      "https://www.ianvisits.co.uk/venues/rainham-hall/",
+      "https://www.nationaltrust.org.uk/visit/london/rainham-hall"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Ev için iki hafta önceden rezervasyon açılıyor. Aynı gün yer bulunabiliyor. Engelli ziyaretçinin gerekli refakatçisi için ücretsiz bilet ayrılabiliyor."
+    "access": "Ev için iki hafta önceden rezervasyon açılıyor. Aynı gün yer bulunabiliyor. Engelli ziyaretçinin gerekli refakatçisi için ücretsiz bilet ayrılabiliyor. Rainham tren istasyonundan yaklaşık iki dakika yürüyüş."
   },
   {
     "name": "Ranger's House (Wernher Collection)",
     "area": "Greenwich",
     "district": "Greenwich",
-    "addr": "SE10 8QX",
+    "addr": "Chesterfield Walk, Blackheath, London SE10 8QX",
     "price": "10+",
     "hours": "Yalnızca ilan edilen tarihlerde açık.",
     "about": "Julius Wernher’in resim, mücevher ve dekoratif sanat koleksiyonu",
@@ -7895,10 +7900,12 @@
     ],
     "researchSources": [
       "https://www.english-heritage.org.uk/visit/places/rangers-house-the-wernher-collection/prices-and-opening-times/",
-      "https://www.visitlondon.com/things-to-do/place/735333-english-heritage-the-wernher-collection-at-ranger-s-house"
+      "https://www.visitlondon.com/things-to-do/place/735333-english-heritage-the-wernher-collection-at-ranger-s-house",
+      "https://www.english-heritage.org.uk/visit/places/rangers-house-the-wernher-collection/",
+      "https://www.royalgreenwich.gov.uk/directory_record/3859/rangers_house"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Üst katlara asansörle erişim yok. Hareket kısıtlılığı olan ziyaretçiler için üst katlara ulaşım mümkün olmayabilir."
+    "access": "Üst katlara asansörle erişim yok. Hareket kısıtlılığı olan ziyaretçiler için üst katlara ulaşım mümkün olmayabilir. İç merdiven asansörü hizmet dışı; hareket kısıtlılığı olan ziyaretçiler için yalnızca giriş katı erişilebilir. 2027 ziyaret tarihleri henüz açıklanmamış."
   },
   {
     "name": "Red House",
