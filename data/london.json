@@ -2966,11 +2966,11 @@
     "area": "North Finchley",
     "district": "Barnet",
     "price": "0",
-    "hours": "R",
+    "hours": "Randevuyla ziyaret; açık günlerin düzeni konusunda kurumun iki sayfası çelişiyor, kesin tarih e-postayla teyit edilmeli.",
     "about": "Belarusça kitaplar ve göçmen toplulukların arşivleri",
     "source": "https://skaryna.org/contact/",
     "detail": "Sürgündeki Belarus topluluğunun topladığı nadir kitaplar, haritalar ve süreli yayınlar Britanya’daki Belarus tarihini araştırmak için bir araya getirildi.\n\nNadir yayınlar ve tarihî haritalar araştırma koleksiyonunun temelini oluşturur; erişim önceden teyit edilmelidir.",
-    "addr": "Holden Avenue, N12 8HY",
+    "addr": "37 Holden Road, London N12 8HS",
     "id": "francis-skaryna-belarusian-library-and-museum",
     "building": "1971’de açılan uzmanlık kütüphanesi Belarus diasporasının kültürel mirasını korur.",
     "photo": {
@@ -2982,7 +2982,14 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Belarusian_library_London.jpg"
-    }
+    },
+    "access": "library@skaryna.org.uk üzerinden randevu alınabilir. Bina tekerlekli sandalye erişimine uygun değil.",
+    "researchSources": [
+      "https://skaryna.org/contact/",
+      "https://skaryna.org/about-us/",
+      "https://reeca.creeca.wisc.edu/online/directory/slavic_directory.html"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Freud Museum",
@@ -3056,18 +3063,24 @@
     "name": "Fusiliers Museum",
     "area": "Tower Hill",
     "district": "Tower Hamlets",
-    "addr": "EC3N 4AB",
+    "addr": "Tower of London, London EC3N 4AB",
     "price": "Tower of London biletine dahil: yetişkin £38, 5–17 yaş £19.",
     "hours": "Tower of London ziyaret programına bağlı; 1 Ocak kapalı. Müze içi geçici kapanışlar olabilir.",
     "about": "Royal Fusiliers alayının üniformaları ve madalyaları",
     "source": "https://www.fusiliermuseumlondon.org/visit-us",
     "detail": "Londra Kulesi içindeki müze, birliğin askerî seferlerini askerlerin mektupları, madalyaları ve kişisel eşyalarıyla anlatıyor.\n\nAlay tarihini madalyalar, portreler ve kişisel belgeler üzerinden incelemek mümkündür.",
     "id": "fusiliers-museum",
-    "building": "Tower of London içindeki tarihî subay binasında yer alır.",
+    "building": "Tower of London’daki tarihî subay binasında yer alır; halka 9 Kasım 1962’de açıldı.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1"
-    ]
+      "https://www.hrp.org.uk/tower-of-london/visit/tickets-and-prices/?gad=1",
+      "https://www.fusiliermuseumlondon.org/visit-us",
+      "https://www.fusiliermuseumlondon.org/about-us",
+      "https://www.hrp.org.uk/tower-of-london/whats-on/the-fusilier-museum/",
+      "https://www.armymuseums.org.uk/listing/the-fusilier-museum-london/"
+    ],
+    "access": "Müze için ayrı ücret yok; Tower of London bileti gerekir. Müze tekerlekli sandalye erişimine uygun değil. Grup turları önceden düzenlenebilir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Galton Collection",
@@ -3084,9 +3097,12 @@
     "visitVerification": "source-checked",
     "researchSources": [
       "https://www.ucl.ac.uk/engage/prejudice-in-power/resources-about-eugenics/ucls-collections-relation-eugenics",
-      "https://profjoecain.net/galton-collection-university-college-london-ucl/"
+      "https://profjoecain.net/galton-collection-university-college-london-ucl/",
+      "https://www.ucl.ac.uk/library/collections/digital-collections/special-collections-digital-collections/galton-papers"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "access": "UCL Special Collections arşiv belgeleri ücretsiz okuyucu kaydı ve randevuyla incelenebilir; nesne koleksiyonu için aynı erişim koşulları varsayılmamalıdır.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Garden Museum",
@@ -3126,20 +3142,28 @@
     "area": "Hampton",
     "district": "Richmond upon Thames",
     "price": "0",
-    "hours": "Sezonda pazar 14.00–17.00",
+    "hours": "4 Nisan–31 Ekim 2027 pazarları 14.00–17.00; bahçe yıl boyunca her gün açık, gece kapalı.",
     "about": "David Garrick’in Shakespeare anısına yaptırdığı yapı",
     "source": "https://garrickstemple.org.uk/",
     "other": "https://londonist.com/london/architecture/how-to-visit-garrick-s-temple-to-shakespeare",
     "detail": "Oyuncu David Garrick, Shakespeare’e duyduğu hayranlığı Thames kıyısındaki bu küçük tapınakla ifade etti. Yapı 1756’da tamamlandı.\n\nShakespeare anısına oluşturulan mekân ve nehir kıyısındaki konumu önemlidir.",
-    "addr": "TW12 2EN",
+    "addr": "Hampton Court Road, Hampton, London TW12 2EN",
     "id": "garrick-s-temple-to-shakespeare",
-    "building": "1756 tarihli klasik üsluptaki küçük tapınak David Garrick’in girişimidir."
+    "building": "1756 tarihli klasik üsluptaki küçük tapınak David Garrick’in girişimidir.",
+    "access": "Sergi ücretsiz; özel grup ziyaretleri düzenlenebilir. Tapınağın girişinde basamaklar bulunur.",
+    "researchSources": [
+      "https://garrickstemple.org.uk/",
+      "https://garrickstemple.org.uk/history/",
+      "https://www.ianvisits.co.uk/venues/garricks-temple-to-shakespeare/",
+      "https://www.richmond.gov.uk/services/parks_and_open_spaces/find_a_park/garricks_lawn"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Gasworks Gallery",
     "area": "Kennington",
     "district": "Lambeth",
-    "addr": "SE11 5RH",
+    "addr": "155 Vauxhall Street, London SE11 5RH",
     "price": "0",
     "hours": "Sergi döneminde çarşamba–pazar 12.00–18.00",
     "about": "Uluslararası sanatçıların atölyeleri ve güncel sanat",
@@ -3156,7 +3180,13 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Gasworks_Gallery.jpg"
-    }
+    },
+    "pass": "Mağazada %10 indirim",
+    "researchSources": [
+      "https://www.artfund.org/explore/museums-and-galleries/gasworks",
+      "https://www.newexhibitions.com/uploads/6a7483d49bc6a.pdf"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Goldsmiths' Centre",
@@ -3243,12 +3273,14 @@
     "about": "UCL’nin hayvan iskeletleri ve karşılaştırmalı anatomi koleksiyonu",
     "source": "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology",
     "detail": "Öğretim koleksiyonunda soyu tükenmiş türlerin kalıntıları da bulunuyor. Micrarium bölümünde küçük canlılar arkadan aydınlatılan lamlar üzerinde görülebiliyor.\n\nQuagga iskeleti ve Tazmanya kaplanı örnekleri nesli tükenmiş türlerin tarihini anlatır.",
-    "addr": "WC1E 6DE",
+    "addr": "Rockefeller Building, 21 University Street, London WC1E 6DE",
     "id": "grant-museum-of-zoology-and-comparative-anatomy",
     "building": "Robert Edmond Grant tarafından 1828’de kurulan UCL öğretim koleksiyonudur.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology"
+      "https://www.ucl.ac.uk/engage/museums-collections/grant-museum-zoology/visit-grant-museum-zoology",
+      "https://www.artfund.org/explore/museums-and-galleries/grant-museum-of-zoology",
+      "https://discoverbloomsbury.com/places/grant/"
     ],
     "photo": {
       "src": "photos/grant-museum-of-zoology-and-comparative-anatomy.jpg",
@@ -3259,7 +3291,9 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Grant_Museum_of_Zoology_(9201048849).jpg"
-    }
+    },
+    "access": "Bireysel ziyaret ücretsiz ve rezervasyonsuz; araştırma ve 10 veya daha fazla kişilik gruplar için randevu gerekli. Bebek bakım alanı ve 30 dakikalık sesli tur mevcut.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Discover Greenwich",
@@ -3320,12 +3354,14 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "guildhall-art-gallery-and-londons-roman-amphitheatre",
     "detail": "Galerinin alt katında, 1988’deki kazılarda ortaya çıkarılan Roma amfitiyatrosunun giriş kalıntıları korunuyor.\n\nViktorya dönemi resimleri ve Roma amfitiyatrosu kalıntıları iki farklı tarihsel katman sunar.",
-    "addr": "EC2V 5AE",
+    "addr": "Guildhall Yard, London EC2V 5AE",
     "id": "guildhall-art-gallery",
     "building": "Mevcut galeri binası 1999’da açıldı.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery"
+      "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/guildhall-art-gallery/visit-guildhall-art-gallery",
+      "https://programme.openhouse.org.uk/listings/1405",
+      "https://onecitylondon.com/directory/guildhall-art-gallery/"
     ],
     "photo": {
       "src": "photos/guildhall-art-gallery.jpg",
@@ -3336,7 +3372,9 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Guildhall_Art_Gallery_(14186022081).jpg"
-    }
+    },
+    "access": "Ücretsiz giriş; rezervasyon önerilir, kapıda giriş de mümkün. Basamaksız erişim, asansör ve aile etkinlikleri mevcut. Salı–pazar 12.15 ve 13.15 ücretsiz rehberli turlar (özel kapanışlar hariç).",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Gunnersbury Park Museum",
@@ -5535,7 +5573,7 @@
     "name": "Museum of the Home",
     "area": "Shoreditch",
     "district": "Hackney",
-    "addr": "E2 8EA",
+    "addr": "136 Kingsland Road, London E2 8EA",
     "price": "0",
     "hours": "Salı–pazar ve resmî tatil pazartesileri 10.00–17.00; normal pazartesi kapalı. 1 Ocak 2027 kapalı.",
     "about": "Dönem odalarıyla Londra’da ev yaşamının değişimi",
@@ -5554,7 +5592,8 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://museumofthehome.org.uk/plan-your-visit/",
-      "https://museumofthehome.digitickets.co.uk/faqs"
+      "https://museumofthehome.digitickets.co.uk/faqs",
+      "https://www.artfund.org/explore/museums-and-galleries/museum-of-the-home"
     ],
     "photo": {
       "src": "photos/museum-of-the-home.jpg",
@@ -5565,7 +5604,9 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Cmglee_London_Geffrye_Museum_garden.jpg"
-    }
+    },
+    "access": "Tüm galerilere basamaksız erişim var. Aileler yemek odasını kullanabilir; Kingsland Road Gardens’da piknik yapılabilir. Dönem bahçeleri 16.30’da kapanır.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Museum of the Order of St John",
