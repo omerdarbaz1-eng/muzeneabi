@@ -44,7 +44,7 @@
     ],
     "autograph": [
       "review_closure",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "baden-powell-house-exhibition": [
       "review_closure",
@@ -98,8 +98,10 @@
       "need_other_domain"
     ],
     "billingsgate-roman-house-and-baths": [
+      "review_closure",
+      "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "black-cultural-archives": [
       "source_unavailable",
@@ -151,7 +153,7 @@
       "no_matching_signal"
     ],
     "british-vintage-wireless-and-television-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "brixton-windmill": [
       "source_unavailable",
@@ -509,7 +511,7 @@
     ],
     "house-of-dreams-museum": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "household-cavalry-museum": [
       "review_closure",
@@ -530,6 +532,7 @@
     ],
     "inns-of-court-city-yeomanry-museum": [
       "review_closure",
+      "source_unavailable",
       "need_other_domain"
     ],
     "institute-of-archaeology-collections": [
@@ -612,7 +615,7 @@
     ],
     "landmark-arts-centre": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "langdon-down-museum-of-learning-disability": [
       "review_closure",
@@ -683,10 +686,12 @@
       "need_primary_evidence"
     ],
     "madame-tussauds-london": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "magic-circle-museum": [
+      "source_unavailable",
       "need_primary_evidence"
     ],
     "mall-galleries": [
@@ -714,7 +719,7 @@
       "review_adult_price_overlap"
     ],
     "media-space": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "merton-heritage-centre": [
       "review_closure",
@@ -722,7 +727,7 @@
     ],
     "migration-museum": [
       "review_closure",
-      "need_other_domain"
+      "need_primary_evidence"
     ],
     "moca-london": [
       "need_other_domain"
@@ -737,6 +742,7 @@
       "need_other_domain"
     ],
     "museum-of-army-music": [
+      "review_closure",
       "need_primary_evidence"
     ],
     "museum-of-asian-music": [
@@ -749,6 +755,7 @@
       "no_matching_signal"
     ],
     "museum-of-comedy": [
+      "review_closure",
       "source_unavailable",
       "need_other_domain"
     ],
@@ -805,17 +812,17 @@
     "national-army-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "national-gallery": [
       "review_closure",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "national-maritime-museum": [
       "review_closure",
       "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "national-portrait-gallery": [
       "source_unavailable",
@@ -833,7 +840,8 @@
     ],
     "old-royal-naval-college": [
       "review_closure",
-      "need_other_domain"
+      "review_price_context",
+      "no_matching_signal"
     ],
     "old-speech-room-gallery-and-museum-harrow-school": [
       "review_closure",
@@ -843,19 +851,22 @@
     "orleans-house-gallery": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "osterley-park-and-house": [
+      "review_closure",
       "source_unavailable",
-      "need_primary_evidence"
+      "need_other_domain"
     ],
     "paradox-museum-london": [
+      "review_closure",
+      "source_unavailable",
       "need_other_domain"
     ],
     "parasol-unit-foundation-for-contemporary-art": [
       "review_closure",
       "source_unavailable",
-      "no_matching_signal"
+      "need_primary_evidence"
     ],
     "peckham-platform": [
       "need_other_domain"
@@ -867,14 +878,16 @@
     ],
     "pitzhanger-manor": [
       "review_closure",
+      "source_unavailable",
       "review_price_context",
       "no_matching_signal"
     ],
     "polish-institute-and-sikorski-museum": [
       "review_closure",
-      "no_matching_signal"
+      "review_hours_overlap"
     ],
     "pollock-s-toy-museum": [
+      "source_unavailable",
       "need_other_domain"
     ],
     "postal-museum": [
@@ -882,6 +895,7 @@
       "need_primary_evidence"
     ],
     "pushkin-house": [
+      "review_closure",
       "need_primary_evidence"
     ],
     "queen-charlotte-s-cottage": [
@@ -900,6 +914,7 @@
     ],
     "queen-s-house": [
       "review_closure",
+      "source_unavailable",
       "review_price_context",
       "no_matching_signal"
     ],
@@ -920,34 +935,36 @@
       "need_primary_evidence"
     ],
     "ranger-s-house-wernher-collection": [
+      "source_unavailable",
       "need_other_domain"
     ],
     "rcm-museum-of-music": [
       "review_closure",
+      "source_unavailable",
       "need_other_domain"
     ],
     "red-house": [
       "need_primary_evidence"
     ],
     "red-mansion-foundation": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "redbridge-museum": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "riverside-gallery": [
-      "review_closure",
-      "need_other_domain"
+      "review_closure"
     ],
     "rose-theatre-exhibition": [
       "review_closure",
+      "review_price_context",
       "no_matching_signal"
     ],
     "royal-academy-of-arts": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "royal-academy-of-music-museum": [
       "no_matching_signal"
@@ -955,15 +972,16 @@
     "royal-air-force-museum-london": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "royal-armouries-tower-of-london": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "royal-college-of-nursing-library-and-museum": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "royal-college-of-physicians-museum": [
       "review_closure",
@@ -972,7 +990,7 @@
     "royal-hospital-chelsea-museum": [
       "review_closure",
       "source_unavailable",
-      "need_primary_evidence"
+      "no_matching_signal"
     ],
     "royal-london-hospital-archives-and-museum": [
       "review_closure",
@@ -988,6 +1006,7 @@
       "need_primary_evidence"
     ],
     "royal-pharmaceutical-society-museum": [
+      "review_closure",
       "source_unavailable",
       "need_other_domain"
     ],
@@ -998,7 +1017,7 @@
     ],
     "salvation-army-international-heritage-centre": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "sambourne-house": [
       "review_closure",
@@ -1008,7 +1027,7 @@
     ],
     "science-gallery-london": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "science-museum": [
       "review_closure",
@@ -1056,12 +1075,13 @@
       "no_matching_signal"
     ],
     "southwark-heritage-centre-and-walworth-library": [
-      "need_other_domain"
+      "review_closure",
+      "no_matching_signal"
     ],
     "spencer-house": [
       "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "st-bartholomew-s-hospital-museum": [
       "need_other_domain"
@@ -1074,10 +1094,11 @@
     "stephens-collection": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "strawberry-hill": [
       "review_closure",
+      "review_price_context",
       "no_matching_signal"
     ],
     "studio-voltaire": [
@@ -1090,7 +1111,7 @@
     "syon-house": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "tate-britain": [
       "review_closure",
@@ -1124,6 +1145,7 @@
       "need_other_domain"
     ],
     "the-national-archives-kew": [
+      "source_unavailable",
       "need_other_domain"
     ],
     "the-photographers-gallery": [
@@ -1138,7 +1160,7 @@
       "review_closure",
       "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "tower-bridge": [
       "review_closure",
@@ -1146,10 +1168,12 @@
       "need_other_domain"
     ],
     "tower-of-london": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "twickenham-museum": [
+      "review_closure",
       "no_matching_signal"
     ],
     "twinings-museum": [
@@ -1159,7 +1183,7 @@
       "review_closure",
       "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "review_adult_price_overlap"
     ],
     "two-temple-place": [
       "source_unavailable",
@@ -1167,6 +1191,7 @@
     ],
     "ucl-geology-collections": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "upminster-tithe-barn-museum-of-nostalgia": [
@@ -1176,7 +1201,7 @@
     "upminster-windmill": [
       "review_closure",
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "v-a-east-museum": [
       "review_closure",
@@ -1196,16 +1221,16 @@
     "valence-house-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "valentines-mansion": [
       "source_unavailable",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "vestry-house-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "victoria-and-albert-museum": [
       "review_closure",
@@ -1216,10 +1241,12 @@
     ],
     "wallace-collection": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "walthamstow-pumphouse-museum": [
-      "need_other_domain"
+      "review_closure",
+      "no_matching_signal"
     ],
     "wandle-industrial-museum": [
       "review_closure",
@@ -1231,7 +1258,8 @@
     ],
     "wellcome-collection": [
       "review_closure",
-      "review_free_entry_match"
+      "review_free_entry_match",
+      "review_hours_overlap"
     ],
     "wellington-arch": [
       "review_closure",
@@ -1252,10 +1280,10 @@
       "need_primary_evidence"
     ],
     "whitechapel-gallery": [
-      "review_closure",
-      "need_other_domain"
+      "review_closure"
     ],
     "whitehall-historic-house": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -1266,12 +1294,13 @@
       "need_other_domain"
     ],
     "wiener-holocaust-library": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "william-morris-gallery": [
       "review_closure",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "wimbledon-lawn-tennis-museum": [
       "source_unavailable",
@@ -1292,144 +1321,12 @@
     ]
   },
   "counts": {
-    "compare_sources": 160,
-    "missing_primary": 37,
-    "no_evidence": 28,
-    "primary_only": 71
+    "compare_sources": 201,
+    "missing_primary": 47,
+    "no_evidence": 18,
+    "primary_only": 30
   },
-  "first_pass": [
-    "honourable-artillery-company-museum",
-    "house-of-dreams-museum",
-    "quentin-blake-centre-for-illustration",
-    "icando",
-    "inns-of-court-city-yeomanry-museum",
-    "l-13-light-industrial-workshop",
-    "landmark-arts-centre",
-    "lethaby-gallery",
-    "london-film-museum",
-    "london-fire-brigade-museum",
-    "london-motorcycle-museum",
-    "madame-tussauds-london",
-    "magic-circle-museum",
-    "media-space",
-    "merton-heritage-centre",
-    "moca-london",
-    "museum-of-army-music",
-    "museum-of-asian-music",
-    "museum-of-comedy",
-    "museum-of-domestic-design-and-architecture",
-    "museum-of-immigration-and-diversity",
-    "museum-of-life-sciences",
-    "national-army-museum",
-    "national-gallery",
-    "national-maritime-museum",
-    "national-portrait-gallery",
-    "old-operating-theatre-museum-and-herb-garret",
-    "old-royal-naval-college",
-    "old-speech-room-gallery-and-museum-harrow-school",
-    "orleans-house-gallery",
-    "osterley-park-and-house",
-    "parasol-unit-foundation-for-contemporary-art",
-    "peckham-platform",
-    "petrie-museum-of-egyptian-archaeology",
-    "the-photographers-gallery",
-    "pitzhanger-manor",
-    "polish-institute-and-sikorski-museum",
-    "pollock-s-toy-museum",
-    "postal-museum",
-    "pushkin-house",
-    "queen-charlotte-s-cottage",
-    "queen-elizabeth-s-hunting-lodge",
-    "king-s-gallery",
-    "queen-s-house",
-    "queer-britain",
-    "ragged-school-museum",
-    "rainham-hall",
-    "ranger-s-house-wernher-collection",
-    "red-house",
-    "red-mansion-foundation",
-    "redbridge-museum",
-    "rcm-museum-of-music",
-    "riverside-gallery",
-    "autograph",
-    "rose-theatre-exhibition",
-    "royal-academy-of-arts",
-    "royal-academy-of-music-museum",
-    "royal-air-force-museum-london",
-    "royal-armouries-tower-of-london",
-    "royal-college-of-nursing-library-and-museum",
-    "royal-hospital-chelsea-museum",
-    "royal-london-hospital-archives-and-museum",
-    "royal-mews",
-    "royal-observatory-greenwich",
-    "royal-pharmaceutical-society-museum",
-    "saatchi-gallery",
-    "st-bartholomew-s-hospital-museum",
-    "st-paul-s-cathedral",
-    "salvation-army-international-heritage-centre",
-    "science-gallery-london",
-    "science-museum",
-    "serpentine-galleries",
-    "sherlock-holmes-museum",
-    "shirley-windmill",
-    "the-showroom",
-    "sir-john-soane-s-museum",
-    "somerset-house",
-    "soseki-museum-in-london",
-    "south-london-gallery",
-    "southside-house",
-    "spencer-house",
-    "stephens-collection",
-    "strawberry-hill",
-    "studio-voltaire",
-    "sutton-house",
-    "syon-house",
-    "tate-britain",
-    "tate-modern",
-    "tower-bridge",
-    "tower-of-london",
-    "twinings-museum",
-    "twist-museum",
-    "twickenham-museum",
-    "two-temple-place",
-    "ucl-geology-collections",
-    "upminster-tithe-barn-museum-of-nostalgia",
-    "upminster-windmill",
-    "vagina-museum",
-    "valence-house-museum",
-    "valentines-mansion",
-    "vestry-house-museum",
-    "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history",
-    "wallace-collection",
-    "walthamstow-pumphouse-museum",
-    "wandle-industrial-museum",
-    "wandsworth-museum",
-    "wellcome-collection",
-    "wellington-arch",
-    "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house",
-    "queen-s-diamond-jubilee-galleries",
-    "westminster-dragoons-museum",
-    "white-lodge-museum-and-ballet-resource-centre",
-    "whitechapel-gallery",
-    "whitehall-historic-house",
-    "whitewebbs-museum-of-transport",
-    "wiener-holocaust-library",
-    "william-morris-gallery",
-    "wimbledon-lawn-tennis-museum",
-    "wimbledon-windmill-museum",
-    "world-rugby-museum",
-    "the-charterhouse",
-    "the-national-archives-kew",
-    "the-london-archives",
-    "museum-of-youth-culture",
-    "paradox-museum-london",
-    "billingsgate-roman-house-and-baths",
-    "migration-museum",
-    "british-vintage-wireless-and-television-museum",
-    "thames-police-museum",
-    "southwark-heritage-centre-and-walworth-library",
-    "chelsea-fc-museum"
-  ],
+  "first_pass": [],
   "queue": {
     "2-willow-road": "compare_sources",
     "575-wandsworth-road": "missing_primary",
@@ -1441,7 +1338,7 @@
     "arsenal-football-club-museum": "compare_sources",
     "art-in-perpetuity-trust": "compare_sources",
     "artsdepot": "primary_only",
-    "autograph": "primary_only",
+    "autograph": "compare_sources",
     "baden-powell-house-exhibition": "compare_sources",
     "bank-of-england-museum": "compare_sources",
     "bankside-gallery": "compare_sources",
@@ -1453,7 +1350,7 @@
     "benjamin-franklin-house": "compare_sources",
     "bentley-priory-museum": "compare_sources",
     "bethlem-museum-of-the-mind": "compare_sources",
-    "billingsgate-roman-house-and-baths": "primary_only",
+    "billingsgate-roman-house-and-baths": "compare_sources",
     "black-cultural-archives": "compare_sources",
     "borough-road-gallery": "no_evidence",
     "boston-manor-house": "compare_sources",
@@ -1465,7 +1362,7 @@
     "british-museum": "missing_primary",
     "british-optical-association-museum": "compare_sources",
     "british-red-cross-museum-and-archives": "compare_sources",
-    "british-vintage-wireless-and-television-museum": "primary_only",
+    "british-vintage-wireless-and-television-museum": "compare_sources",
     "brixton-windmill": "compare_sources",
     "bromley-museum": "missing_primary",
     "bruce-castle-museum": "compare_sources",
@@ -1546,10 +1443,10 @@
     "honeywood-museum": "compare_sources",
     "honourable-artillery-company-museum": "no_evidence",
     "horniman-museum-and-gardens": "compare_sources",
-    "house-of-dreams-museum": "primary_only",
+    "house-of-dreams-museum": "compare_sources",
     "household-cavalry-museum": "compare_sources",
     "hunterian-museum": "compare_sources",
-    "icando": "no_evidence",
+    "icando": "missing_primary",
     "imperial-war-museum-london": "missing_primary",
     "inns-of-court-city-yeomanry-museum": "primary_only",
     "institute-of-archaeology-collections": "compare_sources",
@@ -1570,7 +1467,7 @@
     "kirkaldy-testing-museum": "compare_sources",
     "l-13-light-industrial-workshop": "primary_only",
     "lambeth-palace": "missing_primary",
-    "landmark-arts-centre": "primary_only",
+    "landmark-arts-centre": "compare_sources",
     "langdon-down-museum-of-learning-disability": "compare_sources",
     "leighton-house-museum": "compare_sources",
     "lethaby-gallery": "no_evidence",
@@ -1586,23 +1483,23 @@
     "london-sewing-machine-museum": "primary_only",
     "london-transport-museum": "missing_primary",
     "london-transport-museum-depot": "missing_primary",
-    "madame-tussauds-london": "no_evidence",
+    "madame-tussauds-london": "missing_primary",
     "magic-circle-museum": "missing_primary",
     "mall-galleries": "compare_sources",
     "mansion-house": "compare_sources",
     "marble-hill-house": "compare_sources",
     "markfield-beam-engine-and-museum": "compare_sources",
     "mcc-museum": "compare_sources",
-    "media-space": "primary_only",
+    "media-space": "compare_sources",
     "merton-heritage-centre": "compare_sources",
-    "migration-museum": "compare_sources",
-    "moca-london": "primary_only",
+    "migration-museum": "missing_primary",
+    "moca-london": "compare_sources",
     "moco-museum": "compare_sources",
     "morley-gallery": "primary_only",
-    "museum-of-army-music": "no_evidence",
+    "museum-of-army-music": "missing_primary",
     "museum-of-asian-music": "missing_primary",
     "museum-of-brands": "compare_sources",
-    "museum-of-comedy": "primary_only",
+    "museum-of-comedy": "compare_sources",
     "museum-of-croydon": "primary_only",
     "museum-of-domestic-design-and-architecture": "compare_sources",
     "museum-of-freemasonry": "compare_sources",
@@ -1615,55 +1512,55 @@
     "museum-of-wimbledon": "compare_sources",
     "museum-of-youth-culture": "compare_sources",
     "musical-museum": "primary_only",
-    "national-army-museum": "primary_only",
+    "national-army-museum": "compare_sources",
     "national-gallery": "compare_sources",
     "national-maritime-museum": "compare_sources",
-    "national-portrait-gallery": "no_evidence",
+    "national-portrait-gallery": "missing_primary",
     "natural-history-museum": "compare_sources",
     "old-operating-theatre-museum-and-herb-garret": "primary_only",
-    "old-royal-naval-college": "primary_only",
+    "old-royal-naval-college": "compare_sources",
     "old-speech-room-gallery-and-museum-harrow-school": "missing_primary",
-    "orleans-house-gallery": "primary_only",
-    "osterley-park-and-house": "no_evidence",
-    "paradox-museum-london": "primary_only",
-    "parasol-unit-foundation-for-contemporary-art": "compare_sources",
-    "peckham-platform": "primary_only",
-    "petrie-museum-of-egyptian-archaeology": "primary_only",
+    "orleans-house-gallery": "compare_sources",
+    "osterley-park-and-house": "primary_only",
+    "paradox-museum-london": "compare_sources",
+    "parasol-unit-foundation-for-contemporary-art": "missing_primary",
+    "peckham-platform": "compare_sources",
+    "petrie-museum-of-egyptian-archaeology": "compare_sources",
     "pitzhanger-manor": "compare_sources",
     "polish-institute-and-sikorski-museum": "compare_sources",
     "pollock-s-toy-museum": "primary_only",
     "postal-museum": "no_evidence",
-    "pushkin-house": "no_evidence",
+    "pushkin-house": "missing_primary",
     "queen-charlotte-s-cottage": "no_evidence",
     "queen-elizabeth-s-hunting-lodge": "primary_only",
-    "queen-s-diamond-jubilee-galleries": "primary_only",
+    "queen-s-diamond-jubilee-galleries": "compare_sources",
     "queen-s-house": "compare_sources",
     "queer-britain": "compare_sources",
     "quentin-blake-centre-for-illustration": "compare_sources",
     "ragged-school-museum": "primary_only",
     "rainham-hall": "missing_primary",
     "ranger-s-house-wernher-collection": "primary_only",
-    "rcm-museum-of-music": "primary_only",
+    "rcm-museum-of-music": "compare_sources",
     "red-house": "missing_primary",
-    "red-mansion-foundation": "primary_only",
-    "redbridge-museum": "primary_only",
-    "riverside-gallery": "primary_only",
+    "red-mansion-foundation": "compare_sources",
+    "redbridge-museum": "compare_sources",
+    "riverside-gallery": "compare_sources",
     "rose-theatre-exhibition": "compare_sources",
-    "royal-academy-of-arts": "primary_only",
+    "royal-academy-of-arts": "compare_sources",
     "royal-academy-of-music-museum": "compare_sources",
-    "royal-air-force-museum-london": "primary_only",
-    "royal-armouries-tower-of-london": "no_evidence",
-    "royal-college-of-nursing-library-and-museum": "primary_only",
+    "royal-air-force-museum-london": "compare_sources",
+    "royal-armouries-tower-of-london": "missing_primary",
+    "royal-college-of-nursing-library-and-museum": "compare_sources",
     "royal-college-of-physicians-museum": "primary_only",
-    "royal-hospital-chelsea-museum": "missing_primary",
+    "royal-hospital-chelsea-museum": "compare_sources",
     "royal-london-hospital-archives-and-museum": "compare_sources",
     "royal-mews": "no_evidence",
     "royal-observatory-greenwich": "missing_primary",
-    "royal-pharmaceutical-society-museum": "primary_only",
+    "royal-pharmaceutical-society-museum": "compare_sources",
     "saatchi-gallery": "primary_only",
-    "salvation-army-international-heritage-centre": "primary_only",
+    "salvation-army-international-heritage-centre": "compare_sources",
     "sambourne-house": "compare_sources",
-    "science-gallery-london": "primary_only",
+    "science-gallery-london": "compare_sources",
     "science-museum": "compare_sources",
     "serpentine-galleries": "primary_only",
     "sherlock-holmes-museum": "compare_sources",
@@ -1671,17 +1568,17 @@
     "sir-john-soane-s-museum": "compare_sources",
     "somerset-house": "primary_only",
     "soseki-museum-in-london": "compare_sources",
-    "south-london-gallery": "primary_only",
+    "south-london-gallery": "compare_sources",
     "southside-house": "compare_sources",
-    "southwark-heritage-centre-and-walworth-library": "primary_only",
-    "spencer-house": "primary_only",
+    "southwark-heritage-centre-and-walworth-library": "compare_sources",
+    "spencer-house": "compare_sources",
     "st-bartholomew-s-hospital-museum": "primary_only",
     "st-paul-s-cathedral": "primary_only",
-    "stephens-collection": "primary_only",
+    "stephens-collection": "compare_sources",
     "strawberry-hill": "compare_sources",
     "studio-voltaire": "compare_sources",
     "sutton-house": "missing_primary",
-    "syon-house": "primary_only",
+    "syon-house": "compare_sources",
     "tate-britain": "compare_sources",
     "tate-modern": "compare_sources",
     "thames-police-museum": "missing_primary",
@@ -1689,41 +1586,41 @@
     "the-charterhouse": "primary_only",
     "the-clockworks": "missing_primary",
     "the-london-archives": "primary_only",
-    "the-national-archives-kew": "primary_only",
+    "the-national-archives-kew": "compare_sources",
     "the-photographers-gallery": "compare_sources",
     "the-showroom": "primary_only",
-    "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history": "primary_only",
+    "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history": "compare_sources",
     "tower-bridge": "primary_only",
-    "tower-of-london": "no_evidence",
+    "tower-of-london": "missing_primary",
     "twickenham-museum": "compare_sources",
     "twinings-museum": "compare_sources",
-    "twist-museum": "primary_only",
-    "two-temple-place": "primary_only",
+    "twist-museum": "compare_sources",
+    "two-temple-place": "compare_sources",
     "ucl-geology-collections": "compare_sources",
     "upminster-tithe-barn-museum-of-nostalgia": "compare_sources",
-    "upminster-windmill": "primary_only",
+    "upminster-windmill": "compare_sources",
     "v-a-east-museum": "compare_sources",
     "v-a-east-storehouse": "compare_sources",
     "vagina-museum": "primary_only",
-    "valence-house-museum": "primary_only",
-    "valentines-mansion": "primary_only",
-    "vestry-house-museum": "primary_only",
+    "valence-house-museum": "compare_sources",
+    "valentines-mansion": "compare_sources",
+    "vestry-house-museum": "compare_sources",
     "victoria-and-albert-museum": "compare_sources",
     "wallace-collection": "compare_sources",
-    "walthamstow-pumphouse-museum": "primary_only",
+    "walthamstow-pumphouse-museum": "compare_sources",
     "wandle-industrial-museum": "compare_sources",
     "wandsworth-museum": "compare_sources",
     "wellcome-collection": "compare_sources",
-    "wellington-arch": "primary_only",
+    "wellington-arch": "compare_sources",
     "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house": "compare_sources",
     "westminster-dragoons-museum": "no_evidence",
     "white-lodge-museum-and-ballet-resource-centre": "missing_primary",
-    "whitechapel-gallery": "primary_only",
-    "whitehall-historic-house": "no_evidence",
+    "whitechapel-gallery": "compare_sources",
+    "whitehall-historic-house": "missing_primary",
     "whitewebbs-museum-of-transport": "primary_only",
     "wiener-holocaust-library": "missing_primary",
-    "william-morris-gallery": "primary_only",
-    "wimbledon-lawn-tennis-museum": "no_evidence",
+    "william-morris-gallery": "compare_sources",
+    "wimbledon-lawn-tennis-museum": "missing_primary",
     "wimbledon-windmill-museum": "primary_only",
     "world-rugby-museum": "compare_sources",
     "young-v-a": "compare_sources"
