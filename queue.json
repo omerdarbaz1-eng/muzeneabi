@@ -1078,6 +1078,7 @@
     ],
     "soseki-museum-in-london": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "south-london-gallery": [
@@ -1277,6 +1278,7 @@
     ],
     "wandsworth-museum": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "wellcome-collection": [
