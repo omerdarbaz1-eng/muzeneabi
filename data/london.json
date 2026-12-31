@@ -2299,9 +2299,9 @@
     "name": "Cubitt Gallery",
     "area": "Finsbury",
     "district": "Islington",
-    "addr": "N1 9HH",
+    "addr": "8 Angel Mews, London N1 9HH (eski galeri adresi)",
     "price": "0",
-    "hours": "Eski Angel Mews mekânının kira sözleşmesi Ekim 2026 sonrasında yenilenmedi. Yeni ziyaret mekânı ve saatleri doğrulanmadı.",
+    "hours": "Ekim 2026 sonrası yeni mekân ve ziyaret saatleri doğrulanmadı.",
     "about": "Sanatçıların yönettiği sergi alanı",
     "source": "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education",
     "pass": "Mağazada %10 indirim",
@@ -2312,9 +2312,12 @@
     "access": "Eski adrese gitmeden önce Cubitt Artists’in güncel programını kontrol edin.",
     "researchSources": [
       "https://www.cubittartists.org.uk/listing/",
-      "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education"
+      "https://www.artfund.org/explore/museums-and-galleries/cubitt-gallery-studios-and-education",
+      "https://www.cubittartists.org.uk/News/cubitt-artists-an-update-on-our-future",
+      "https://museumsatlas.com/en/united-kingdom/museum/cubitt-gallery-studios-and-education/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01",
+    "hoursCheckedDate": "2027-01-01"
   },
   {
     "name": "Cuming Museum",
@@ -4959,7 +4962,7 @@
     "about": "Kraliyet botanik koleksiyonları ve cam seralar",
     "source": "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets?src=BuyTicketsTwo",
     "detail": "Palm House nemli tropik iklimi, Temperate House ise daha serin bölgelerin bitki örtüsünü yansıtıyor. İki serayı peş peşe gezmek farkı belirginleştiriyor.\n\nPalm House, Temperate House ve botanik koleksiyonları bitki çeşitliliği ile sera mimarisini gösterir.",
-    "addr": "TW9 3AB",
+    "addr": "Victoria Gate, Kew Road, Richmond, London TW9 3JR",
     "id": "kew-gardens",
     "building": "1759’a uzanan botanik bahçeleri tarihî kraliyet arazilerinden gelişti.",
     "photo": {
@@ -5037,11 +5040,13 @@
       "https://www.kew.org/kew-gardens/visit-kew-gardens/planned-closures",
       "https://www.kew.org/kew-gardens/visit-kew-gardens/getting-here",
       "https://www.visitlondon.com/things-to-do/place/58711-royal-botanic-gardens-kew?tab=ratings",
-      "https://www.hrp.org.uk/kew-palace/visit/getting-here/"
+      "https://www.hrp.org.uk/kew-palace/visit/getting-here/",
+      "https://kewtw9.org/community/royal-botanic-gardens-kew/",
+      "https://www.ageukmobility.co.uk/information-advice/mobility-news/article/grandparents-guide-to-kew-gardens/"
     ],
     "visitCheckedDate": "2026-12-31",
     "access": "Kew Gardens istasyonundan Victoria Gate’e yaklaşık 500 metre yürüyebilirsin. Kew Bridge istasyonuna en yakın giriş Elizabeth Gate. 29 Ocak 2027’ye kadar Lion Gate yalnızca hafta sonları açık.",
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Kew Palace",
@@ -6267,7 +6272,7 @@
     "source": "https://moda.mdx.ac.uk/",
     "other": "https://en.wikipedia.org/wiki/Museum_of_Domestic_Design_and_Architecture",
     "detail": "Middlesex Üniversitesi bünyesindeki MoDA, evlerde kullanılan gündelik desenlerin tasarım tarihini belgeliyordu. Silver Studio koleksiyonundaki özgün çizimler, bir duvar kâğıdında ya da kumaşta tekrar eden desenin ilk taslağına kadar gitmeyi mümkün kılıyor.\n\nBir desenin kenarına bakıp bir sonraki parçayla nasıl birleşeceğini hayal etmeyi dene. Müze artık kapalı. Eski internet sitesini incelemek isteyenler için kurumun ana sayfasında Internet Archive’a yönlendirme bulunuyor.",
-    "addr": "NW9 5HF",
+    "addr": "Middlesex University, Beaufort Park, Colindale, London NW9 5HF (eski adres; kapalı)",
     "id": "museum-of-domestic-design-and-architecture",
     "building": "Middlesex University bünyesindeki tasarım arşividir.",
     "visitVerification": "source-checked",
@@ -6281,7 +6286,7 @@
       "MoDA",
       "Ev Tasarımı ve Mimarlık Müzesi"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Museum of Immigration and Diversity",
@@ -6323,11 +6328,11 @@
     "area": "Southwark",
     "district": "Southwark",
     "price": "Halka açık giriş bileti yok.",
-    "hours": "Üniversite üyeleri ve davetliler; akademik ziyaret randevuyla.",
+    "hours": "Halka açık değil; üniversite üyeleri ve davetlileri, akademik ziyaretçiler ise küratörle anlaşarak girebilir.",
     "about": "King’s College’da biyolojik örnekler",
     "source": "https://www.kcl.ac.uk/lsm/centre-for-education/museums/museum-of-life-sciences",
     "detail": "King’s College London 2009’da açılan bu müzede, bugünkü üniversiteyi oluşturan farklı okulların tarihî biyoloji ve eczacılık koleksiyonlarını bir araya getirdi. Hayvan ve bitki örnekleri sağlık bilimleriyle canlı çeşitliliği arasındaki bağlantıları araştırmak için kullanılıyor.\n\nDersler ve akademik araştırmalar için kullanılan müzeye Hodgkin Building içindeki Gordon Museum’dan geçiliyor. Üniversite dışından akademik bir ziyaret planlıyorsan küratörle iletişime geçmen gerekiyor. Basamaksız giriş için önceden anlaşarak Memorial Garden üzerinden erişim sağlanabiliyor.",
-    "addr": "SE1 1UL",
+    "addr": "Hodgkin Building, Guy’s Campus, King’s College London, London SE1 1UL",
     "id": "museum-of-life-sciences",
     "building": "King’s College London bünyesindeki bilimsel öğretim koleksiyonudur.",
     "researchSources": [
@@ -6340,7 +6345,8 @@
       "King’s College Museum of Life Sciences",
       "Yaşam Bilimleri Müzesi"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01",
+    "hoursCheckedDate": "2027-01-01"
   },
   {
     "name": "London Museum",
@@ -7193,7 +7199,7 @@
     "name": "Old Speech Room Gallery and Museum, Harrow School",
     "area": "Harrow",
     "district": "Harrow",
-    "addr": "HA1 3HP",
+    "addr": "Old Schools Building, Church Hill, Harrow-on-the-Hill, London HA1 3HP",
     "price": "0",
     "hours": "Okul döneminde ilan edilen günlerde 14.30–17.00",
     "about": "Harrow School’un sanat ve antika koleksiyonu",
@@ -7218,9 +7224,11 @@
     ],
     "researchSources": [
       "https://www.harrowschool.org.uk/learning-2/arts-and-culture/old-speech-room-gallery",
-      "https://find.london/museums/old-speech-room-gallery-and-museum-harrow-school/"
+      "https://find.london/museums/old-speech-room-gallery-and-museum-harrow-school/",
+      "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/the-old-speech-room-gallery",
+      "https://www.artfund.org/explore/museums-and-galleries/harrow-school-old-speech-room-gallery"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Orleans House Gallery",
@@ -7616,7 +7624,7 @@
     "about": "Kraliçe Charlotte’un piknik evi",
     "source": "https://www.kew.org/kew-gardens/whats-in-the-gardens/kew-palace-and-queen-charlottes-cottage",
     "detail": "Kew Gardens içinde ağaçların arasında kalan bu saz çatılı ev, kraliyet ailesinin yürüyüş sırasında dinlenip piknik yaptığı bir duraktı. Yakındaki Kew Palace’ın resmî mimarisinden sonra buraya gelince kırsal hayatı çağrıştıran malzemeler hemen fark ediliyor.\n\nSarayla kır evini aynı gezide karşılaştırmak, kraliyet ailesinin yaz aylarında hangi mekânlarda nasıl vakit geçirdiğini anlamaya yardımcı oluyor. Bahçeye giriş yapabilmek her yapının içini gezebileceğin anlamına gelmiyor. Kır evi, saray ve kraliyet mutfakları 2027 ilkbaharına kadar kapalı.",
-    "addr": "TW9 3AB",
+    "addr": "Royal Botanic Gardens, Kew Road, Richmond, London (Lion Gate TW9 2DF)",
     "id": "queen-charlotte-s-cottage",
     "building": "18. yüzyılın ikinci yarısında Kew’de kraliyet ailesi için yapılan kır evidir.",
     "photo": {
@@ -7634,9 +7642,13 @@
     ],
     "researchSources": [
       "https://www.kew.org/kew-gardens/whats-in-the-gardens/kew-palace-and-queen-charlottes-cottage",
-      "https://www.visitlondon.com/fr/que-faire-a-londres/endroit/129581-kew-palace"
+      "https://www.visitlondon.com/fr/que-faire-a-londres/endroit/129581-kew-palace",
+      "https://www.hrp.org.uk/kew-palace/visit/getting-here/",
+      "https://www.hrp.org.uk/kew-palace/whats-on/queen-charlottes-cottage/",
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/getting-here"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01",
+    "access": "Bahçenin güneybatısında; Lion Gate’ten yaklaşık 15 dakika yürüyüş. 29 Ocak 2027’ye kadar bu kapı yalnızca hafta sonları açık."
   },
   {
     "name": "Queen Elizabeth's Hunting Lodge",
@@ -8077,9 +8089,9 @@
     "name": "Rose Theatre Exhibition",
     "area": "Bankside",
     "district": "Southwark",
-    "addr": "SE1 9AR",
+    "addr": "56 Park Street, Bankside, London SE1 9AR",
     "price": "Etkinliğe göre değişir; güncel genel giriş ücreti doğrulanmadı.",
-    "hours": "Günlük ziyarete kapalı; belirli etkinliklerde açık.",
+    "hours": "Günlük ziyaretlere kapalı; yalnızca ilan edilen yerinde etkinlikler.",
     "about": "Elizabeth dönemi tiyatrosunun arkeolojik kalıntıları",
     "source": "https://www.roseplayhouse.org.uk/preservation",
     "other": "https://www.museumslondon.org/museum/85/the-rose-theatre-exhibition",
@@ -8096,8 +8108,9 @@
     "alias": [
       "Rose Playhouse"
     ],
-    "researchChecked": "2026-12-31",
-    "access": "Giriş basamaksız. Ziyaret için mekânda yapılacağı belirtilen bir etkinlik seçilmeli."
+    "researchChecked": "2027-01-01",
+    "access": "Giriş basamaksız. Ziyaret için mekânda yapılacağı belirtilen bir etkinlik seçilmeli. Basamaksız giriş; düşük aydınlatma. Biletli etkinliklerde bir tekerlekli sandalye için yer var; rezervasyonda bildirin. Tuvalet yok.",
+    "hoursCheckedDate": "2027-01-01"
   },
   {
     "name": "Royal Academy of Arts",
@@ -9203,19 +9216,20 @@
     "source": "https://www.museumslondon.org/museum/135/southside-house",
     "other": "https://www.visitlondon.com/things-to-do/place/433218-southside-house",
     "detail": "Wimbledon Common yakınındaki tarihî ev, Pennington Mellor Munthe ailesinin kişisel koleksiyonu ve sıra dışı iç düzeniyle tanınıyordu.\n\nEv 2022’de özel mülkiyete geçti ve müze ziyareti kalıcı olarak sona erdi. Eski gezi rehberlerindeki oda fotoğrafları ve tur listeleri, yapının müze olarak kullanıldığı dönemi belgeliyor. Mimari geçmişini incelemek için Historic England’ın çevrimiçi yapı kaydından yararlanabilirsin.",
-    "addr": "SW19 4RJ",
+    "addr": "3 Woodhayes Road, Wimbledon, London SW19 4RJ (eski ziyaret adresi; kapalı)",
     "id": "southside-house",
     "building": "17. yüzyıl kökenli özel konutun güncel ziyaret durumu ayrıca teyit edilmelidir.",
     "researchSources": [
       "https://www.museumslondon.org/museum/135/southside-house",
       "https://www.britainexpress.com/London/Southside-House.htm",
-      "https://historicengland.org.uk/listing/the-list/list-entry/1194026?section=official-list-entry"
+      "https://historicengland.org.uk/listing/the-list/list-entry/1194026?section=official-list-entry",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1194026"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "Southside House Wimbledon"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Spencer House",
@@ -9605,7 +9619,7 @@
     "source": "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge",
     "other": "https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge",
     "detail": "Yüksek yaya geçitlerindeki cam zeminden araç trafiği görülebiliyor. Eski makine daireleri, köprünün iki kanadının buhar gücüyle nasıl açıldığını gösteriyor.\n\nYukarıdaki geçitten nehrin iki kıyısını izledikten sonra makine dairelerindeki düzeneklerin köprüye göre nerede kaldığını bul. Hareketli kanatları kaldırabilmek için kuvvetin ne kadar uzağa taşınması gerekiyordu? Köprü hâlâ çalıştığından açılma saatlerinde kule girişine ulaşmak gecikebilir.",
-    "addr": "EC3N 1JL",
+    "addr": "Tower Bridge Road, London SE1 2UP (ziyaretçi girişi: kuzeybatı kule)",
     "id": "tower-bridge",
     "building": "1886’da yapımına başlanan köprü 1894’te açıldı.",
     "photo": {
@@ -9674,9 +9688,12 @@
       "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge",
       "https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge",
       "https://www.towerbridge.org.uk/whats-on/quieter-time",
-      "https://www.accessable.co.uk/tower-bridge/access-guides/tower-bridge"
+      "https://www.accessable.co.uk/tower-bridge/access-guides/tower-bridge",
+      "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/tower-bridge",
+      "https://www.towerbridge.org.uk/plan-your-visit",
+      "https://www.atlondonbridge.co.uk/directory/tower-bridge"
     ],
-    "researchChecked": "2026-12-31",
+    "researchChecked": "2027-01-01",
     "access": "Ziyaretçi girişi Kuzey Kulesi’nin batı tarafında. Bilet kuyruğu köprünün üzerinde, açık havada."
   },
   {
