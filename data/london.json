@@ -996,13 +996,15 @@
     "source": "https://www.bda.org/learning/museum/",
     "other": "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
     "detail": "British Dental Association’ın yaklaşık 30 bin parçalık koleksiyonu, 17. yüzyıldan günümüze Britanya’da diş hekimliğinin değişimini belgeler. İlk kadın diş hekimlerinden Lilian Lindsay’in 1919’daki bağışları koleksiyonun gelişiminde önemli rol oynadı. Dişçi koltukları, matkaplar, protezler ve ağız bakım ürünleri tedavi yöntemlerinin yanı sıra gündelik sağlık alışkanlıklarını anlamaya yardımcı olur.\n\nWaterloo dişleri adıyla bilinen tarihî protezler koleksiyonun dikkat çekici örneklerindendir. Bu nesneler diş tedavisinin etik ve toplumsal tarihini de gündeme getirir. Kurum koleksiyonunu korumaya devam etse de fiziksel müze ikinci duyuruya kadar kapalıdır; mevcut ziyaret planı yapılmamalıdır.",
-    "addr": "W1G 8YS",
+    "addr": "64 Wimpole Street, Marylebone, London W1G 8YS",
     "id": "british-dental-association-museum",
     "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur.",
     "researchSources": [
       "https://www.bda.org/learning/museum/",
       "https://www.artfund.org/explore/museums-and-galleries/bda-dental-museum",
-      "https://museumsatlas.com/en/united-kingdom/museum/british-dental-museum/"
+      "https://museumsatlas.com/en/united-kingdom/museum/british-dental-museum/",
+      "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
+      "https://medicalmuseums.org/museum/british-dental-museum--british-dental-association/find-us"
     ],
     "alias": "British Dental Museum; BDA Museum; Dişçilik Müzesi",
     "researchChecked": "2026-12-30"
@@ -8551,7 +8553,7 @@
     "name": "St Bartholomew's Hospital Museum",
     "area": "Smithfield",
     "district": "City of London",
-    "addr": "EC1A 7BE",
+    "addr": "North Wing, St Bartholomew’s Hospital, West Smithfield, London EC1A 7BE",
     "price": "0",
     "hours": "Pazartesi, salı ve her ayın ilk pazarı 10.00–16.00. Bireysel giriş ücretsiz, rezervasyon gerekmiyor.",
     "about": "St Bartholomew Hastanesi’nin yüzyıllara uzanan tarihi",
@@ -8565,7 +8567,9 @@
     ],
     "researchSources": [
       "https://bartsnorthwing.org.uk/visit/museum/",
-      "https://www.bartshealth.nhs.uk/bartsmuseum"
+      "https://www.bartshealth.nhs.uk/bartsmuseum",
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/top-10-best-science-museums-in-london",
+      "https://www.love-london-museums.com/medical-museums.html"
     ],
     "researchChecked": "2026-12-31",
     "photo": {
@@ -8687,7 +8691,7 @@
     "name": "Science Gallery London",
     "area": "Southwark",
     "district": "Southwark",
-    "addr": "SE1 9GU",
+    "addr": "Great Maze Pond, London SE1 9GU (eski galeri adresi)",
     "price": "Bilet satışı yok.",
     "hours": "1 Ağustos 2026’da kalıcı olarak kapandı.",
     "about": "Sanat ve bilim ilişkisini ele alan deneysel sergiler",
@@ -8702,7 +8706,8 @@
     "researchSources": [
       "https://london.sciencegallery.com/visit",
       "https://london.sciencegallery.com/blog/statement-kings-college-london-amp-science-gallery-international-1",
-      "https://intouch.kcl.ac.uk/science-gallery-london/"
+      "https://intouch.kcl.ac.uk/science-gallery-london/",
+      "https://www.ukanet.org.uk/blast/wp-content/uploads/sites/5/2024/05/Directions-for-Science-Gallery-London.pdf"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -10567,14 +10572,16 @@
     "about": "Queen’s Diamond Jubilee Galleries’de kraliyet törenlerine ait nesneler",
     "source": "https://www.westminster-abbey.org/visit-us/the-queens-diamond-jubilee-galleries",
     "detail": "Westminster Abbey’nin ana ibadet mekânına yukarıdan bakan Orta Çağ galerilerinde, manastırın bin yıllık tarihini anlatan 300’ü aşkın nesne yer alıyor. Törenlerde kullanılan figürler ve el yazmaları, kraliyet törenlerinin nasıl hazırlandığını gösteriyor.\n\n14. yüzyıldan kalan Liber Regalis, taç giyme ve cenaze törenlerinin düzenini anlatan bir rehber. Kitapta tarif edilen mekânı galeriden aşağıya bakarak inceleyebilirsin. Giriş Şairler Köşesi yakınındaki Weston Tower’dan yapılıyor. Manastır biletine ek olarak saatli galeri bileti gerekiyor.",
-    "addr": "SW1P 3PA",
+    "addr": "Westminster Abbey, Dean’s Yard, London SW1P 3PA",
     "id": "queen-s-diamond-jubilee-galleries",
     "building": "Westminster Abbey’nin Orta Çağ triforium alanı 2018’de galeri olarak açıldı.",
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.westminster-abbey.org/visit-us/the-queens-diamond-jubilee-galleries",
       "https://www.westminster-abbey.org/galleries?trk=public_post_reshare-text",
-      "https://www.royal.uk/queen-opens-queens-diamond-jubilee-galleries-prince-wales?page=5"
+      "https://www.royal.uk/queen-opens-queens-diamond-jubilee-galleries-prince-wales?page=5",
+      "https://www.westminster-abbey.org/visit-us",
+      "https://www.accessable.co.uk/westminster-abbey/access-guides/the-queen-s-diamond-jubilee-galleries"
     ]
   },
   {
