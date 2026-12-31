@@ -282,7 +282,7 @@
       "need_other_domain"
     ],
     "marble-hill-house": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "markfield-beam-engine-and-museum": [
       "need_other_domain"
@@ -330,13 +330,13 @@
       "no_matching_signal"
     ],
     "museum-of-richmond": [
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "museum-of-the-home": [
       "no_matching_signal"
     ],
     "museum-of-the-order-of-st-john": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "museum-of-wimbledon": [
       "need_other_domain"
@@ -615,10 +615,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 109,
+    "compare_sources": 116,
     "missing_primary": 30,
     "no_evidence": 25,
-    "primary_only": 83
+    "primary_only": 76
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -736,10 +736,10 @@
     "london-transport-museum-depot": "missing_primary",
     "madame-tussauds-london": "no_evidence",
     "magic-circle-museum": "missing_primary",
-    "mall-galleries": "primary_only",
+    "mall-galleries": "compare_sources",
     "mansion-house": "primary_only",
-    "marble-hill-house": "primary_only",
-    "markfield-beam-engine-and-museum": "primary_only",
+    "marble-hill-house": "compare_sources",
+    "markfield-beam-engine-and-museum": "compare_sources",
     "mcc-museum": "primary_only",
     "media-space": "primary_only",
     "merton-heritage-centre": "compare_sources",
@@ -753,14 +753,14 @@
     "museum-of-comedy": "primary_only",
     "museum-of-croydon": "primary_only",
     "museum-of-domestic-design-and-architecture": "compare_sources",
-    "museum-of-freemasonry": "primary_only",
+    "museum-of-freemasonry": "compare_sources",
     "museum-of-homelessness": "compare_sources",
     "museum-of-immigration-and-diversity": "no_evidence",
     "museum-of-life-sciences": "compare_sources",
-    "museum-of-richmond": "primary_only",
+    "museum-of-richmond": "compare_sources",
     "museum-of-the-home": "compare_sources",
-    "museum-of-the-order-of-st-john": "primary_only",
-    "museum-of-wimbledon": "primary_only",
+    "museum-of-the-order-of-st-john": "compare_sources",
+    "museum-of-wimbledon": "compare_sources",
     "museum-of-youth-culture": "compare_sources",
     "musical-museum": "primary_only",
     "national-army-museum": "primary_only",
