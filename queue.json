@@ -288,7 +288,8 @@
       "need_other_domain"
     ],
     "mcc-museum": [
-      "need_other_domain"
+      "review_price_context",
+      "review_adult_price_overlap"
     ],
     "media-space": [
       "need_other_domain"
@@ -309,7 +310,7 @@
       "need_other_domain"
     ],
     "museum-of-brands": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "museum-of-comedy": [
       "need_other_domain"
@@ -615,10 +616,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 116,
+    "compare_sources": 120,
     "missing_primary": 30,
     "no_evidence": 25,
-    "primary_only": 76
+    "primary_only": 72
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -737,19 +738,19 @@
     "madame-tussauds-london": "no_evidence",
     "magic-circle-museum": "missing_primary",
     "mall-galleries": "compare_sources",
-    "mansion-house": "primary_only",
+    "mansion-house": "compare_sources",
     "marble-hill-house": "compare_sources",
     "markfield-beam-engine-and-museum": "compare_sources",
-    "mcc-museum": "primary_only",
+    "mcc-museum": "compare_sources",
     "media-space": "primary_only",
     "merton-heritage-centre": "compare_sources",
     "migration-museum": "compare_sources",
     "moca-london": "primary_only",
-    "moco-museum": "primary_only",
+    "moco-museum": "compare_sources",
     "morley-gallery": "primary_only",
     "museum-of-army-music": "no_evidence",
     "museum-of-asian-music": "missing_primary",
-    "museum-of-brands": "primary_only",
+    "museum-of-brands": "compare_sources",
     "museum-of-comedy": "primary_only",
     "museum-of-croydon": "primary_only",
     "museum-of-domestic-design-and-architecture": "compare_sources",
