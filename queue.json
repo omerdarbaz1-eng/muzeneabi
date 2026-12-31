@@ -170,10 +170,10 @@
       "need_other_domain"
     ],
     "headstone-manor-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "heath-robinson-museum": [
-      "need_other_domain"
+      "check_price_proposal"
     ],
     "hms-belfast": [
       "review_price_context",
@@ -612,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 91,
+    "compare_sources": 97,
     "missing_primary": 22,
     "no_evidence": 33,
-    "primary_only": 101
+    "primary_only": 95
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -680,22 +680,22 @@
     "guildhall-art-gallery": "compare_sources",
     "gunnersbury-park-museum": "primary_only",
     "hackney-museum": "compare_sources",
-    "hall-place": "primary_only",
+    "hall-place": "compare_sources",
     "ham-house": "no_evidence",
     "hampton-court-palace": "no_evidence",
     "handel-hendrix-house": "primary_only",
-    "havering-museum": "primary_only",
+    "havering-museum": "compare_sources",
     "hayward-gallery": "no_evidence",
-    "headstone-manor-museum": "primary_only",
-    "heath-robinson-museum": "primary_only",
+    "headstone-manor-museum": "compare_sources",
+    "heath-robinson-museum": "compare_sources",
     "hms-belfast": "primary_only",
-    "hogarth-s-house": "primary_only",
+    "hogarth-s-house": "compare_sources",
     "honeywood-museum": "primary_only",
     "honourable-artillery-company-museum": "no_evidence",
     "horniman-museum-and-gardens": "compare_sources",
     "house-of-dreams-museum": "primary_only",
     "household-cavalry-museum": "primary_only",
-    "hunterian-museum": "primary_only",
+    "hunterian-museum": "compare_sources",
     "icando": "no_evidence",
     "imperial-war-museum-london": "missing_primary",
     "inns-of-court-city-yeomanry-museum": "primary_only",
