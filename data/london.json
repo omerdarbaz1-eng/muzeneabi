@@ -4107,7 +4107,7 @@
     "area": "Southwark",
     "district": "Southwark",
     "price": "0",
-    "hours": "Her gün 10.00–18.00; 24–26 Aralık kapalı.",
+    "hours": "Her gün 10.00–18.00; son giriş 17.30. 24–26 Aralık kapalı.",
     "about": "Savaşın askerler ve siviller üzerindeki etkileri",
     "source": "https://www.iwm.org.uk/file-download/download/public/9110#page=2",
     "other": "https://www.artfund.org/explore/museums-and-galleries/imperial-war-museum-london",
@@ -4117,13 +4117,16 @@
       "https://www.artfund.org/explore/exhibitions/2026/07/31/childhood-in-war"
     ],
     "detail": "Eski Bethlem Hastanesi binasında yer alan müze, savaşın cephe dışındaki etkilerini aile mektupları, ses kayıtları ve gündelik eşyalarla anlatıyor.\n\nBirinci ve İkinci Dünya Savaşı galerileri ile Holokost galerileri savaşın toplumlar ve bireyler üzerindeki etkisini kişisel nesnelerle anlatır.",
-    "addr": "Lambeth Road, SE1 6HZ",
+    "addr": "Lambeth Road, London SE1 6HZ",
     "id": "imperial-war-museum-london",
     "building": "1917’de kurulan kurum 1936’da eski Bethlem Royal Hospital binasına taşındı.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
       "https://tickets.iwm.org.uk/tickets?branches.branchID=2992",
-      "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Visitor%20Map%20Oct%202025.pdf"
+      "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Visitor%20Map%20Oct%202025.pdf",
+      "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Access%20Guide%20Oct%202025.pdf",
+      "https://www.artfund.org/explore/museums-and-galleries/imperial-war-museum-london",
+      "https://www.visitlondon.com/things-to-do/place/142062-iwm-london-imperial-war-museum-london"
     ],
     "photo": {
       "src": "photos/imperial-war-museum-london.jpg",
@@ -4194,7 +4197,10 @@
         "guide": "https://www.iwm.org.uk/events/witnesses-to-war",
         "guideCheckedDate": "2026-12-30"
       }
-    ]
+    ],
+    "alias": "IWM London; Imperial War Museum; İmparatorluk Savaş Müzesi",
+    "access": "Batı girişinden basamaksız erişim; erişilebilir tuvaletler ve ödünç tekerlekli sandalye (önceden ayırtılabilir).",
+    "visitVerification": "Genel giriş ücretsiz; bazı etkinlikler ücretli. Araştırma odası randevuyla. Aile etkinlikleri mevcut; hassas içerikli galeriler için yaş uygunluğunu değerlendirin."
   },
   {
     "name": "Inns of Court & City Yeomanry Museum",
@@ -4214,10 +4220,10 @@
     "area": "Bloomsbury",
     "district": "Camden",
     "price": "Araştırma ziyareti ücreti yayımlanmamış.",
-    "hours": "Araştırma ziyareti önceden randevuyla.",
+    "hours": "Araştırma ziyareti önceden randevuyla: ioa.archaeology@ucl.ac.uk.",
     "about": "UCL’nin arkeoloji eğitim koleksiyonları",
     "source": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
-    "detail": "UCL’in araştırma koleksiyonları kazılardan gelen malzemelerle öğrencilerin taş, seramik ve metal nesneleri tanımlama çalışmalarını destekliyor.\n\nArkeolojik öğretim koleksiyonları farklı bölgelerden seramik ve taş nesneleri içerir; araştırma erişimi ayrı düzenlenir.",
+    "detail": "UCL’in arkeoloji öğretim ve araştırma koleksiyonları Avrupa, Afrika, Yakın Doğu, Güney Asya ve Amerika kıtalarından seramik, taş alet ve başka malzemeleri içerir. Flinders Petrie ve Kathleen Kenyon gibi araştırmacıların topladığı nesneler arkeoloji tarihini de belgelemektedir.\n\nBurası düzenli ziyaret saatleri olan bir sergi salonundan ziyade araştırma koleksiyonudur. Belirli nesneleri incelemek için üniversitenin koleksiyon ekibiyle önceden iletişim kurulmalıdır.",
     "addr": "WC1H 0PY",
     "id": "institute-of-archaeology-collections",
     "building": "UCL Institute of Archaeology 1937’de kuruldu.",
@@ -4233,15 +4239,17 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:UCL_Institute_of_Archaeology.jpg"
-    }
+    },
+    "alias": "UCL Institute of Archaeology; Arkeoloji Enstitüsü Koleksiyonları",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Institute of Contemporary Arts",
     "area": "The Mall",
     "district": "Westminster",
-    "addr": "SW1Y 5AH",
+    "addr": "The Mall, London SW1Y 5AH",
     "price": "Sergiye göre",
-    "hours": "Salı–pazar, programa bağlı",
+    "hours": "24 Aralık 2026–1 Ocak 2027 kapalı; 2 Ocak yeniden açılış. Salı–pazar 12.00–23.00, sergiler 20.00’de kapanır; pazartesi kapalı.",
     "about": "Deneysel film ve çağdaş görsel sanatlar",
     "source": "https://www.ica.art/visit-contact",
     "other": "https://www.ianvisits.co.uk/venues/institute-of-contemporary-arts/",
@@ -4258,7 +4266,13 @@
       "license": "CC BY-SA 2.5",
       "terms": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:The_Institute_of_Contemporary_Arts,_London_entrance.jpg"
-    }
+    },
+    "alias": "ICA; Çağdaş Sanatlar Enstitüsü",
+    "researchSources": [
+      "https://ica.art/visit-contact",
+      "https://www.artfund.org/explore/museums-and-galleries/ica"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Islington Museum",
@@ -4297,9 +4311,9 @@
     "name": "Jack the Ripper Museum",
     "area": "",
     "district": "Tower Hamlets",
-    "addr": "E1 8JG",
+    "addr": "12 Cable Street, London E1 8JG",
     "price": "12",
-    "hours": "Her gün 09.30–18.00",
+    "hours": "Her gün 09.30–18.00; son giriş 17.30. 25 Aralık kapalı.",
     "about": "1888 Whitechapel cinayetlerinin canlandırmaları",
     "source": "https://www.jacktherippermuseum.com/",
     "other": "https://www.visitlondon.com/things-to-do/place/49272656-jack-the-ripper-museum",
@@ -4315,15 +4329,23 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jack_the_Ripper_Museum.jpg"
-    }
+    },
+    "access": "Tüm katlara asansör; refakatçi ücretsiz bileti için önceden e-posta.",
+    "visitVerification": "Yetişkin çevrim içi £12, kapıda £14; 8–16 yaş ve emekli £10. Rezervasyon zorunlu değil. Şiddet içerikli canlandırmalar nedeniyle küçük çocuklara uygunluğu değerlendirin.",
+    "alias": "Whitechapel Museum; Karındeşen Jack Müzesi",
+    "researchSources": [
+      "https://www.jacktherippermuseum.com/book-tickets",
+      "https://www.visitlondon.com/things-to-do/place/49272656-jack-the-ripper-museum"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Jewel Tower",
     "area": "Westminster",
     "district": "Westminster",
-    "addr": "SW1P 3JX",
+    "addr": "Abingdon Street, Westminster, London SW1P 3JX",
     "price": "8.50+",
-    "hours": "Kışın seçili hafta sonları 10.00–16.00",
+    "hours": "Kışın cumartesi–pazar 10.00–16.00; son giriş 15.30. 1 Ocak 2027 kapalı.",
     "about": "Westminster Sarayı’nın Orta Çağ’dan kalan hazine kulesi",
     "source": "https://www.english-heritage.org.uk/visit/places/jewel-tower/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/281309-english-heritage-jewel-tower",
@@ -4340,7 +4362,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Jewel_Tower_at_Westminster_-_geograph.org.uk_-_7271822.jpg"
-    }
+    },
+    "visitVerification": "Ücret tarihe göre değişir; bir gün önceden çevrim içi rezervasyon indirimli, kapıda bilet mümkün.",
+    "alias": "Jewel Tower Westminster; Mücevher Kulesi",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/jewel-tower/",
+      "https://www.english-heritage.org.uk/visit/places/jewel-tower/prices-and-opening-times/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Jewish Museum London",
@@ -4369,12 +4398,12 @@
     "area": "Hampstead",
     "district": "Camden",
     "price": "10.30",
-    "hours": "Çarşamba–pazar 11.00–13.00 ve 14.00–17.00",
+    "hours": "Çarşamba, perşembe, cuma ve pazar 11.00–13.00 ve 14.00–17.00. 2 Ocak 2027 dahil kapalı; 3 Ocak 11.00’de açılıyor.",
     "about": "Şair John Keats’in Hampstead yılları",
     "source": "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/keats-house/visit-keats-house",
     "other": "https://www.visitlondon.com/things-to-do/place/130927-keats-house",
     "detail": "John Keats bu evde yaşarken komşusu Fanny Brawne ile tanıştı. Mektuplar ve el yazmaları, şiirlerinin arkasındaki kişisel dünyayı gösteriyor.\n\nEl yazmaları, mektuplar ve dönem odaları şairin yaşamını anlatır.",
-    "addr": "NW3 2RR",
+    "addr": "10 Keats Grove, Hampstead, London NW3 2RR",
     "id": "keats-house",
     "building": "1810’larda inşa edilen Wentworth Place, Keats’in 1818–1820 arasında yaşadığı evdir.",
     "photo": {
@@ -4386,15 +4415,24 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Keats_House.jpg"
-    }
+    },
+    "pass": "National Art Pass ile ücretsiz.",
+    "visitVerification": "Yetişkin £10,30; indirimli £6,20; 18 yaş ve altı ücretsiz; yerel bilet £3,10. Bahçe ücretsiz.",
+    "alias": "John Keats House; Keats Evi",
+    "researchSources": [
+      "https://www.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/keats-house/visit-keats-house",
+      "https://newsite.cityoflondon.gov.uk/things-to-do/attractions-museums-entertainment/keats-house/visit-keats-house",
+      "https://www.artfund.org/explore/museums-and-galleries/keats-house"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kelmscott House Museum",
     "area": "Hammersmith",
     "district": "Hammersmith and Fulham",
-    "addr": "W6 9TA",
-    "price": "0",
-    "hours": "Perşembe–pazar 10.00–16.00",
+    "addr": "26 Upper Mall, Hammersmith, London W6 9TA",
+    "price": "5",
+    "hours": "Perşembe–pazar 10.00–16.00; son giriş 15.30.",
     "about": "William Morris’in tasarımları ve sosyalist hareketle ilişkisi",
     "source": "https://williammorrissociety.org/our-museum/",
     "other": "https://www.museumslondon.org/museum/122/william-morris-society-kelmscott-house-museum",
@@ -4410,7 +4448,17 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kelmscott_House.JPG"
-    }
+    },
+    "access": "Coach House, Garden Room ve erişilebilir tuvalete rampayla ulaşılır.",
+    "visitVerification": "£5; 16 yaş altı, Hammersmith ve Fulham sakinleri, dernek ve Historic Houses üyeleri ücretsiz. Kartla ödeme; ön rezervasyon önerilir.",
+    "alias": "William Morris Society; William Morris Museum Hammersmith; Kelmscott House",
+    "researchSources": [
+      "https://williammorrissociety.org/our-museum/",
+      "https://williammorrissociety.org/support-us/faqs/",
+      "https://www.historichouses.org/house/kelmscott-house/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/kelmscott-house"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kennel Club Dog Art Gallery",
@@ -4504,9 +4552,9 @@
     "name": "Kenwood House",
     "area": "Hampstead",
     "district": "Camden",
-    "addr": "NW3 7JR",
+    "addr": "Hampstead Lane, London NW3 7JR",
     "price": "0",
-    "hours": "Kışın ev 10.00–16.00",
+    "hours": "Kışın her gün 10.00–16.00; son giriş 15.30. 24–26 Aralık ev kapalı. Bahçe saatleri ayrı.",
     "about": "Robert Adam’ın kütüphanesi ve Avrupa resmi",
     "source": "https://www.english-heritage.org.uk/visit/places/kenwood/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/425658-kenwood-house",
@@ -4522,7 +4570,15 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Kenwood_House_2.jpg"
-    }
+    },
+    "visitVerification": "Genel giriş ücretsiz; ev için ücretsiz ön rezervasyon önerilir. Bazı sergiler ücretli.",
+    "alias": "Kenwood; Kenwood House Hampstead",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/kenwood",
+      "https://www.english-heritage.org.uk/visit/places/kenwood/prices-and-opening-times/",
+      "https://www.artfund.org/explore/museums-and-galleries/kenwood-house"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kew Gardens",
@@ -4633,12 +4689,12 @@
     "area": "Kingston upon Thames",
     "district": "Kingston upon Thames",
     "price": "0",
-    "hours": "Perşembe–cumartesi 10.00–17.00",
+    "hours": "Perşembe–cumartesi 10.00–17.00. 2 Ocak 2027’de yeniden açılış.",
     "about": "Kingston tarihi ve Eadweard Muybridge’in hareket çalışmaları",
     "source": "https://www.kingstonheritage.org.uk/visit",
     "other": "https://www.artfund.org/explore/museums-and-galleries/kingston-museum",
     "detail": "Kingston doğumlu Eadweard Muybridge’in ardışık fotoğrafları, hareketli görüntüden önce bir adımın nasıl karelere ayrıldığını gösteriyor.\n\nMuybridge’in zoopraxiscop çalışmaları ve yerel arkeoloji koleksiyonu öne çıkar.",
-    "addr": "KT1 2PS",
+    "addr": "Wheatfield Way, Kingston upon Thames KT1 2PS",
     "id": "kingston-museum",
     "building": "1904’te açılan müze Andrew Carnegie’nin desteğiyle yapılan kütüphane kompleksindedir.",
     "photo": {
@@ -4650,15 +4706,23 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Exterior_of_Kingston_Museum.jpg"
-    }
+    },
+    "visitVerification": "Ücretsiz, bireysel ziyaret rezervasyonsuz; 10 ve üzeri kişilik gruplar önceden e-posta göndermeli. Art Fund cumartesi 13.00–14.00 ara bildiriyor; resmî sayfada ara belirtilmemiş.",
+    "alias": "Kingston upon Thames Museum; Kingston Müzesi; Muybridge",
+    "researchSources": [
+      "https://www.kingstonheritage.org.uk/visit",
+      "https://www.artfund.org/explore/museums-and-galleries/kingston-museum",
+      "https://www.kingston.gov.uk/your-council/contact-us/christmas-and-new-years-opening-hours-2026"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kirkaldy Testing Museum",
     "area": "Southwark",
     "district": "Southwark",
-    "addr": "SE1 0JF",
+    "addr": "99 Southwark Street, London SE1 0JF",
     "price": "15+",
-    "hours": "Seçili günlerde turla",
+    "hours": "Ön rezervasyonlu turlar: ayın ilk pazarı ve dördüncü cumartesisi 13.30 (Aralık hariç); üçüncü cumartesi 14.00 (Eylül hariç).",
     "about": "David Kirkaldy’nin malzeme dayanımını ölçen dev makinesi",
     "source": "https://www.testingmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/442419-kirkaldy-testing-museum",
@@ -4674,7 +4738,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Facts_not_Opinions_cropped.jpg"
-    }
+    },
+    "visitVerification": "Standart tur £15, yaklaşık 90 dakika; premium tur £23, yaklaşık 150 dakika; rezervasyon ücreti ayrıca.",
+    "alias": "Kirkaldy's Testing Works; Kirkaldy Testing Museum",
+    "researchSources": [
+      "https://www.testingworks.org.uk/visit",
+      "https://www.ianvisits.co.uk/calendar/tour-kirkaldys-testing-works-afternoon-tour-5-435374/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "L-13 Light Industrial Workshop",
