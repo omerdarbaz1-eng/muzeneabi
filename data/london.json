@@ -1238,22 +1238,25 @@
     "area": "Orpington",
     "district": "Bromley",
     "price": "Eski müzede bilet satışı yok.",
-    "hours": "The Priory müzesi Ekim 2015’te kapandı; koleksiyon Bromley Historic Collections’a devredildi.",
+    "hours": "Eski müze Ekim 2015’te kapandı. Koleksiyonlar geçici depoda; arşiv randevuları askıda.",
     "about": "Bromley’nin eski yerel tarih koleksiyonu",
     "source": "https://www.aboutbritain.com/BromleyMuseum.htm",
     "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.\n\nEski müze kapalıdır; yerel arşiv ve koleksiyonlar ayrı değerlendirilmelidir.",
-    "addr": "BR6 0HH",
+    "addr": "The Priory, Church Hill, Orpington BR6 0HH (eski müze, kapalı)",
     "id": "bromley-museum",
     "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır.",
     "visitVerification": "source-checked",
     "researchSources": [
       "https://museumdata.uk/museums/q26482037/",
       "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-visitor-information",
-      "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-resources"
+      "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-resources",
+      "https://www.bromley.gov.uk/libraries/new-library-central-bromley",
+      "https://www.better.org.uk/library/london/bromley/bromley-historic-collections",
+      "https://www.aboutbritain.com/BromleyMuseum.htm"
     ],
     "visitCheckedDate": "2026-12-29",
-    "access": "Eski Priory müzesi kapalı. Koleksiyon araştırmaları için Bromley Central Library, High Street, BR1 1EX, ikinci kat (asansör mevcut); pazartesi–cuma 09.30–19.00, cumartesi 09.30–17.00. Bu saatler eski müzeye ait değildir.",
-    "researchChecked": "2026-12-31"
+    "access": "Arşiv randevuları yeni kütüphane açılana kadar askıya alındı. Yeni kütüphane 145 High Street adresinde 2027 başlarında açılacak; kesin tarih henüz açıklanmadı.",
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Bruce Castle Museum",
@@ -1980,7 +1983,7 @@
     "about": "City of London polis teşkilatının tarihi",
     "source": "https://www.visitlondon.com/things-to-do/place/45635905-city-of-london-police-museum",
     "detail": "City of London polis teşkilatının tarihini anlatan koleksiyon, 2016’da Guildhall kompleksindeki yeni müzeye taşındı. Pandemi sırasında sergi kapatıldı ve koleksiyon depoya alındı. 2025 tarihli belediye komitesi belgelerinde koleksiyonun güvenli depoda olduğu ve yeni mekân seçeneklerinin değerlendirildiği belirtiliyor.\n\nEski müzede üniformalar, haberleşme araçları ve Square Mile’ın polislik tarihine ilişkin belgeler bulunuyordu. Günümüzde bu koleksiyon Guildhall Library’nin normal ziyaret saatlerinde gezilemiyor.",
-    "addr": "EC2V 7HH",
+    "addr": "Guildhall Library, Aldermanbury, London EC2V 7HH (eski müze, kapalı)",
     "id": "city-of-london-police-museum",
     "building": "Koleksiyon City of London polis teşkilatının tarihine ayrılmıştır.",
     "photo": {
@@ -1996,9 +1999,10 @@
     "researchSources": [
       "https://democracy.cityoflondon.gov.uk/documents/g24929/Public%2Breports%2Bpack%2B10th-Feb-2025%2B11.00%2BCulture%2BHeritage%2Band%2BLibraries%2BCommittee.pdf",
       "https://www.visitlondon.com/things-to-do/place/45635905-city-of-london-police-museum",
-      "https://www.capcollections.org.uk/business-directory/city-of-london-police-museum/"
+      "https://www.capcollections.org.uk/business-directory/city-of-london-police-museum/",
+      "https://www.guildhall.cityoflondon.gov.uk/find-us"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Cinema Museum",
@@ -3303,8 +3307,8 @@
       "https://www.ucl.ac.uk/library/collections/digital-collections/special-collections-digital-collections/galton-papers"
     ],
     "visitCheckedDate": "2026-12-29",
-    "access": "UCL Special Collections arşiv belgeleri ücretsiz okuyucu kaydı ve randevuyla incelenebilir; nesne koleksiyonu için aynı erişim koşulları varsayılmamalıdır.",
-    "researchChecked": "2026-12-31"
+    "access": "Nesne koleksiyonu için halka açık ziyaret adresi doğrulanamadı. Galton Papers belgeleri UCL Special Collections üzerinden ücretsiz okuyucu kaydı ve randevuyla incelenebilir.",
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Garden Museum",
@@ -8347,20 +8351,23 @@
     "about": "East End’de hastane ve sağlık hizmetleri",
     "source": "https://www.bartshealth.nhs.uk/barts-health-archives/",
     "detail": "Whitechapel’daki Royal London Hospital’ın tarihi 1740’a uzanıyor. Barts Health arşivinde hastane personeli, hastalar, binalar ve sağlık eğitimiyle ilgili kayıtlar korunuyor. Bu belgeler, Doğu Londra’da bir hastanenin büyümesiyle çevresindeki mahallenin dönüşümünü birlikte incelemeye imkân veriyor.\n\nEski müze günlük ziyarete kapalı. Hastanenin geçmişine ait bazı belgeler, bekleme alanlarına yerleştirilen dört etkileşimli dijital ünite üzerinden hastalar ve ziyaretçilerle de paylaşılmış. Daha kapsamlı araştırma yapmak isteyenler için arşivin ayrı bir randevu sistemi bulunuyor.",
-    "addr": "E1 2AA",
+    "addr": "St Philip’s Church, Newark Street, London E1 2AA (eski müze, kapalı)",
     "id": "royal-london-hospital-archives-and-museum",
     "building": "1740’ta kurulan hastanenin Whitechapel yerleşkesi tarihî tıp koleksiyonlarıyla ilişkilidir; güncel erişim teyit edilmelidir.",
     "visitVerification": "source-checked",
     "researchSources": [
       "https://whichmuseum.co.uk/museum/the-royal-london-museum-4457",
       "https://www.bartshealth.nhs.uk/barts-health-archives/",
-      "https://www.bartshealth.nhs.uk/archives-blogs/bringing-the-collections-closer-at-the-royal-london-hospital-17416/"
+      "https://www.bartshealth.nhs.uk/archives-blogs/bringing-the-collections-closer-at-the-royal-london-hospital-17416/",
+      "https://www.ianvisits.co.uk/venues/Royal-London-Hospital-Museum/",
+      "https://www.britainexpress.com/London/royal-london-hospital-museum.htm",
+      "https://www.bartshealth.nhs.uk/the-royal-london-our-history/"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "Royal London Hospital Museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Royal Mews",
@@ -9152,21 +9159,24 @@
     "about": "Japon yazar Natsume Sōseki’nin Londra yılları",
     "source": "https://whichmuseum.com/museum/soseki-museum-london-4455",
     "detail": "Japon yazar Natsume Sōseki’nin Londra’da geçirdiği yıllara ayrılan eski müze, yazarın Clapham’daki konaklama yerinin karşısında kurulmuştu.\n\n1984’te açılan müze 2016’da kapandı. Yazarın Londra’daki izlerini takip ederken konakladığı ev ile eski sergi mekânını ayırmak önemli. Sokağın iki tarafında yer alan bu binalardan biri Sōseki’nin yaşadığı döneme, diğeri yıllar sonra Londra’da nasıl hatırlandığına tanıklık ediyor.",
-    "addr": "SW4 0NG",
+    "addr": "80b The Chase, Clapham, London SW4 0NG (eski müze, kapalı)",
     "id": "soseki-museum-in-london",
     "building": "1984’te kurulan eski özel müze 2016’da kapandı; güncel erişim varsayılmamalıdır.",
     "visitVerification": "source-checked",
     "researchSources": [
       "https://whichmuseum.com/museum/soseki-museum-london-4455",
       "https://microgroove33.blogspot.com/2016/12/",
-      "https://www.japantimes.co.jp/life/2016/05/02/language/natsume-soseki-museum-london-close/"
+      "https://www.japantimes.co.jp/life/2016/05/02/language/natsume-soseki-museum-london-close/",
+      "https://www.english-heritage.org.uk/visit/blue-plaques/natsume-soseki/",
+      "https://www.howtravel.com/europe/uk/london/lon-sightseeing/lon-museum/soseki-museum-in-london/"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "Natsume Soseki",
       "Sōseki Museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01",
+    "access": "Müze kapalıdır. Yazarın yaşadığı 81 The Chase adresindeki mavi plaket, eski müze binasından ayrıdır."
   },
   {
     "name": "South London Gallery",
@@ -9932,7 +9942,7 @@
     "name": "UCL Geology Collections",
     "area": "Bloomsbury",
     "district": "Camden",
-    "addr": "WC1E 6BT",
+    "addr": "Kathleen Lonsdale Building, UCL, Gower Street, London WC1E 6BT (genel ziyarete kapalı)",
     "price": "Genel giriş bileti yok.",
     "hours": "Rock Room halka kapalı; araştırma ve özel etkinlik erişimi ayrı düzenlenir.",
     "about": "UCL’nin kayaç, mineral ve fosil örnekleri",
@@ -9944,14 +9954,17 @@
     "visitVerification": "source-checked",
     "researchSources": [
       "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/facilities-and-infrastructure/rock-room",
-      "https://www.visitlondon.com/things-to-do/place/442401-university-college-london-geology-collections"
+      "https://www.visitlondon.com/things-to-do/place/442401-university-college-london-geology-collections",
+      "https://www.ucl.ac.uk/estates/our-services/area-facilities-management",
+      "https://www.accessable.co.uk/ucl/access-guides/kathleen-lonsdale-building",
+      "https://www.ucl.ac.uk/mathematical-physical-sciences/earth-sciences/contact-us"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "UCL Rock Room",
       "University College London Geology Collections"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Upminster Tithe Barn Museum of Nostalgia",
@@ -10444,7 +10457,7 @@
     "about": "Wandsworth’un eski yerel tarih müzesi",
     "source": "https://en.wikipedia.org/wiki/Wandsworth_Museum",
     "detail": "West Hill’deki eski müzeye ait adres hâlâ bazı rehberlerde karşına çıkabilir. Bağımsız müze kapanmış durumda. Koleksiyon, Wandsworth’un sanayi geçmişiyle birlikte burada yaşayanların gündelik hayatını belgeleyen nesneler içeriyor.\n\nBelirli bir sokağın ya da ailenin geçmişini araştırıyorsan Wandsworth Heritage Service’e başvurabilirsin. Aradığın yerin eski adını ve yaklaşık tarihini hazırlamak, fotoğraf ve yerel kayıtlar arasında arama yapmayı kolaylaştırır. Kütüphanelerdeki geçici sergiler için ayrıca programı kontrol et.",
-    "addr": "SW18 1RX",
+    "addr": "38 West Hill, Wandsworth, London SW18 1RX (eski müze, kapalı)",
     "id": "wandsworth-museum",
     "building": "Eski bağımsız müze mekânı kapanmıştır; koleksiyonun güncel erişim koşulları teyit edilmelidir.",
     "visitVerification": "source-checked",
@@ -10452,13 +10465,15 @@
       "https://wandsworthhistory.org.uk/resources/wandsworth-heritage-service/",
       "https://en.wikipedia.org/wiki/Wandsworth_Museum",
       "https://www.wandsworth.gov.uk/leisure-and-culture/libraries/find-a-library/wandsworth-heritage-service/",
-      "https://wandsworthsociety.org/wp-content/uploads/2023/05/23-01-WS-newsletter-c.pdf#page=5"
+      "https://wandsworthsociety.org/wp-content/uploads/2023/05/23-01-WS-newsletter-c.pdf#page=5",
+      "https://www.tripadvisor.co.uk/Attraction_Review-g186338-d2615394-Reviews-Wandsworth_Museum-London_England.html"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "West Hill Wandsworth Museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01",
+    "access": "Yerel arşiv için Battersea Library, 265 Lavender Hill, London SW11 1JB. Eski müze binası ziyaret edilemez."
   },
   {
     "name": "Wellcome Collection",
@@ -10634,7 +10649,7 @@
     "about": "Kraliyet Bale Okulu’nun dans arşivi",
     "source": "https://www.royalballetschool.org.uk/discover/history/white-lodge-history-timeline/",
     "detail": "Richmond Park’taki White Lodge, 18. yüzyılda kraliyet ailesi için inşa edilen bir av köşküydü. Royal Ballet School’un 1955’te buraya taşınmasıyla odaları genç dansçıların eğitim gördüğü bir okulun parçası oldu.\n\n2015’te müzenin halka açık ziyaretleri sona erdi. Okulun koruduğu fotoğraflar ve belgeler, sahnede gördüğümüz bir dansın arkasındaki eğitim sürecini araştırmaya imkân veriyor. Arşivle çalışmak istiyorsan okulun koleksiyon birimiyle önceden iletişime geç.",
-    "addr": "TW10 5HR",
+    "addr": "White Lodge, Richmond Park, Richmond TW10 5HR (eski müze, kapalı)",
     "id": "white-lodge-museum-and-ballet-resource-centre",
     "building": "Richmond Park’taki 18. yüzyıl av köşkü 1955’ten beri Royal Ballet School tarafından kullanılır.",
     "visitVerification": "source-checked",
@@ -10642,13 +10657,16 @@
       "https://www.royalballetschool.org.uk/2015/07/07/white-lodge-museum-moves-into-the-digital-age/",
       "https://vintagepointe.org/1308-2/",
       "https://www.royalballetschool.org.uk/discover/history/white-lodge-history-timeline/",
-      "https://www.londonsscreenarchives.org.uk/browse/collections/collection/63/"
+      "https://www.londonsscreenarchives.org.uk/browse/collections/collection/63/",
+      "https://www.royalballetschool.org.uk/contact/",
+      "https://www.visitrichmond.co.uk/information/product-catch-all/royal-ballet-school-p2539551",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1250045"
     ],
     "visitCheckedDate": "2026-12-29",
     "alias": [
       "Royal Ballet School Collections"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "Whitechapel Gallery",
