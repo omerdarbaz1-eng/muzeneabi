@@ -223,7 +223,7 @@
       "no_matching_signal"
     ],
     "keats-house": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "kelmscott-house-museum": [
       "no_matching_signal"
@@ -232,13 +232,13 @@
       "need_other_domain"
     ],
     "kenwood-house": [
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "kingston-museum": [
       "no_matching_signal"
     ],
     "kirkaldy-testing-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "l-13-light-industrial-workshop": [
       "need_other_domain"
@@ -612,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 101,
+    "compare_sources": 106,
     "missing_primary": 23,
     "no_evidence": 32,
-    "primary_only": 91
+    "primary_only": 86
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -702,19 +702,19 @@
     "institute-of-archaeology-collections": "compare_sources",
     "institute-of-contemporary-arts": "compare_sources",
     "islington-museum": "compare_sources",
-    "jack-the-ripper-museum": "primary_only",
-    "jewel-tower": "primary_only",
+    "jack-the-ripper-museum": "compare_sources",
+    "jewel-tower": "compare_sources",
     "jewish-museum-london": "missing_primary",
-    "keats-house": "primary_only",
+    "keats-house": "compare_sources",
     "kelmscott-house-museum": "compare_sources",
     "kennel-club-dog-art-gallery": "primary_only",
     "kensington-palace": "no_evidence",
-    "kenwood-house": "primary_only",
+    "kenwood-house": "compare_sources",
     "kew-gardens": "no_evidence",
     "kew-palace": "no_evidence",
     "king-s-gallery": "no_evidence",
     "kingston-museum": "compare_sources",
-    "kirkaldy-testing-museum": "primary_only",
+    "kirkaldy-testing-museum": "compare_sources",
     "l-13-light-industrial-workshop": "primary_only",
     "lambeth-palace": "no_evidence",
     "landmark-arts-centre": "primary_only",
