@@ -1275,7 +1275,7 @@
     "about": "Tottenham’da Haringey’nin tarihi",
     "source": "https://haringey.gov.uk/media/899/download?inline=#page=13",
     "other": "https://www.artfund.org/explore/museums-and-galleries/bruce-castle-museum",
-    "detail": "Tottenham’daki Bruce Castle, adının düşündürdüğü gibi bir kale değil, 16. yüzyıl kökenli bir malikânedir. Sir William Compton döneminden kalan yuvarlak tuğla kulenin özgün işlevi kesin olarak bilinmez. Hill ailesi 1827’den itibaren burada bir okul işletti. Daha sonra Britanya posta sisteminin reformunda rol alan Rowland Hill de bu okulda çalıştı. Bahçeler 1892’de halka açıldı; yapı 1906’da yerel müzeye dönüştü.\n\nHaringey’nin geçmişini yerel toplulukların yaşamı üzerinden anlatan müzede posta tarihi, fotoğraflar, spor ve tekstil gibi farklı alanlar buluşur. 1686 tarihli malikâne resmi, Tottenham’ın mimari geçmişini incelemek için anlamlıdır. 1937 tarihli yarış motosikleti ve Tottenham’da yaşamış tekstil tasarımcısı Althea McNish’in çalışmaları da yerel tarihin farklı boyutlarını gösterir. Sergi ziyaretini çevredeki parkla birleştirmek mümkündür.",
+    "detail": "Tottenham'daki Bruce Castle, adının düşündürdüğü gibi bir kale değil, farklı dönemlerde genişletilmiş bir malikânedir. Arazinin Orta Çağ'daki sahipleri arasında İskoç Bruce ailesi bulunuyordu. Bugünkü yapının en eski bölümleri, VIII. Henry'nin sarayında görev yapan Sir William Compton'ın mülk sahibi olduğu on altıncı yüzyıla uzanır. Bahçedeki yuvarlak tuğla kulenin hangi amaçla yapıldığı kesin olarak bilinmiyor; av kuşlarının yetiştirildiği bir yer olabileceği düşünülüyor. Henry Hare, ikinci Coleraine Lordu, 1682–1684 arasında evin görünümünü önemli ölçüde değiştirdi. Daha sonraki sahiplerin eklemeleriyle Tudor mimarisi, Gürcü dönemi düzenlemeleri ve Viktorya döneminin izleri aynı yapıda buluştu. Hill ailesi 1827'de burada bir erkek okulu kurdu. Öğrencileri fiziksel cezalar yerine ödüllerle teşvik eden okulun yöneticilerinden Rowland Hill, daha sonra Britanya posta sisteminin reformunda önemli rol oynadı. Okul 1891'de kapandı; ertesi yıl bahçe halka açıldı. Malikâne 1906'da müzeye dönüştürüldü. Bugün bina ve yuvarlak kule ayrı ayrı birinci derece tarihî eser statüsünde korunuyor.\n\nMüzenin koleksiyonları Haringey'nin geçmişini, yalnızca malikânenin eski sahipleri üzerinden değil, mahallelerde yaşayan insanların gündelik hayatları üzerinden de anlatıyor. Rowland Hill ile bağlantılı posta tarihi koleksiyonunun önemli bir bölümü, posta çalışanı W. V. Morten'in yıllar boyunca topladığı malzemelerden oluşuyor. Eski posta kutuları ve belgeler, haberleşmenin daha geniş kesimler için erişilebilir hâle gelmesini düşünmek için iyi bir başlangıç noktası. Yerel fotoğraflar, haritalar ve arşiv belgeleri Tottenham, Hornsey ve Wood Green'in zaman içindeki değişimini araştırmaya yardımcı oluyor. Beatrice Offor'un resimleri ve George Shadbolt'un erken dönem fotoğrafları koleksiyonun sanat tarihi açısından da değer taşıdığını gösteriyor; bunların sürekli sergilendiği varsayılmamalı. Ziyaret sırasında binanın farklı dönemlerde değişen cephelerini karşılaştırabilir, ardından parkta yürüyerek eski özel mülkün nasıl kamusal bir alana dönüştüğünü düşünebilirsin. Müze aile etkinlikleri de düzenliyor; arşiv araştırmaları için önceden randevu alınması gerekiyor.",
     "addr": "Lordship Lane, Tottenham, London N17 8NU",
     "id": "bruce-castle-museum",
     "building": "16. yüzyıl kökenli malikâne 1906’da müze olarak açıldı.",
@@ -1284,9 +1284,13 @@
       "https://haringey.gov.uk/media/899/download?inline=#page=56",
       "https://www.artfund.org/explore/museums-and-galleries/bruce-castle-museum",
       "https://www.visitlondon.com/things-to-do/place/154195-bruce-castle-museum",
-      "https://londonsevents.com/bruce-castle-museum/"
+      "https://londonsevents.com/bruce-castle-museum/",
+      "https://www.friendsofbrucecastle.org.uk/index.php/history",
+      "https://programme.openhouse.org.uk/listings/2728",
+      "https://haringey.gov.uk/sites/default/files/2023-12/Bruce_Castle_Park_PMP_2023.pdf",
+      "https://www.minutes.haringey.gov.uk/documents/s2667/Executive_2006.09.12_Agenda%20Item%2016_%20Bruce%20Castle%20Museum%20Appendix.pdf"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "photo": {
       "src": "photos/bruce-castle-museum.jpg",
       "alt": "Bruce Castle Museum · Tottenham",
