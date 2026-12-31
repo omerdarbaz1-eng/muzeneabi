@@ -1345,10 +1345,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 215,
+    "compare_sources": 216,
     "missing_primary": 46,
     "no_evidence": 16,
-    "primary_only": 19
+    "primary_only": 18
   },
   "first_pass": [],
   "queue": {
@@ -1597,7 +1597,7 @@
     "southwark-heritage-centre-and-walworth-library": "compare_sources",
     "spencer-house": "compare_sources",
     "st-bartholomew-s-hospital-museum": "primary_only",
-    "st-paul-s-cathedral": "primary_only",
+    "st-paul-s-cathedral": "compare_sources",
     "stephens-collection": "compare_sources",
     "strawberry-hill": "compare_sources",
     "studio-voltaire": "compare_sources",
