@@ -3297,17 +3297,20 @@
     "about": "Francis Galton’ın ölçüm araçları ve öjeni araştırmalarının tarihi",
     "source": "https://find.london/museums/galton-collection/",
     "detail": "Francis Galton’ın ölçüm araçları ve belgeleri, öjeninin üniversite araştırmalarında nasıl kurumsallaştığını eleştirel biçimde incelemek için kullanılıyor.\n\nÖlçüm cihazları öjeni tarihinin eleştirel incelenmesine hizmet eder; halka açık sürekli teşhir varsayılmamalıdır.",
-    "addr": "WC1E 6BT",
+    "addr": "University College London, Gower Street, London WC1E 6BT (kurum ve etkinlik adresi; sürekli ziyaret noktası değil)",
     "id": "galton-collection",
     "building": "UCL bünyesindeki bilim tarihi araştırma koleksiyonudur.",
     "visitVerification": "source-checked",
     "researchSources": [
       "https://www.ucl.ac.uk/engage/prejudice-in-power/resources-about-eugenics/ucls-collections-relation-eugenics",
       "https://profjoecain.net/galton-collection-university-college-london-ucl/",
-      "https://www.ucl.ac.uk/library/collections/digital-collections/special-collections-digital-collections/galton-papers"
+      "https://www.ucl.ac.uk/library/collections/digital-collections/special-collections-digital-collections/galton-papers",
+      "https://www.ucl.ac.uk/museums-collections/ucl-science-collections/about-science-collections",
+      "https://www.eventbrite.co.uk/e/the-francis-galton-collection-a-visit-to-the-ucl-object-based-learning-lab-tickets-2000016853247",
+      "https://www.artrabbit.com/events/the-francis-galton-collection-a-visit-to-the-ucl-object-based-learning-lab-in-person?__cc=1"
     ],
-    "visitCheckedDate": "2026-12-29",
-    "access": "Nesne koleksiyonu için halka açık ziyaret adresi doğrulanamadı. Galton Papers belgeleri UCL Special Collections üzerinden ücretsiz okuyucu kaydı ve randevuyla incelenebilir.",
+    "visitCheckedDate": "2027-01-01",
+    "access": "Halka açık sürekli teşhir yok. Nesne araştırması için museums@ucl.ac.uk veya +44 (0)20 3108 9000 üzerinden önceden iletişim kurun. 27 Ocak 2027 tarihli özel Object Based Learning Lab ziyareti için rezervasyon gerekiyor; kesin buluşma yeri katılımcılara e-postayla bildiriliyor. Galton Papers belgeleri ayrı olarak ücretsiz okuyucu kaydı ve randevuyla incelenebilir.",
     "researchChecked": "2027-01-01"
   },
   {
