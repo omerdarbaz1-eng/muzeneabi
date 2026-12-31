@@ -1,10 +1,12 @@
 {
   "checks": {
     "2-willow-road": [
-      "review_closure"
+      "review_closure",
+      "source_unavailable"
     ],
     "575-wandsworth-road": [
       "review_closure",
+      "source_unavailable",
       "need_primary_evidence"
     ],
     "7-hammersmith-terrace": [
@@ -1732,13 +1734,10 @@
       "chelsea-fc-museum"
     ],
     "short_detail": [
-      "2-willow-road",
       "7-hammersmith-terrace",
       "sambourne-house",
-      "575-wandsworth-road",
       "all-hallows-by-the-tower-crypt-museum",
       "anaesthesia-heritage-centre",
-      "apsley-house",
       "arsenal-football-club-museum",
       "art-in-perpetuity-trust",
       "artsdepot",
