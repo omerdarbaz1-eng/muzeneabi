@@ -6542,15 +6542,23 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "national-army-museum",
     "jan": true,
-    "detail": "Chelsea’deki National Army Museum, Britanya ordusunun tarihini askerlerin gündelik hayatından toplumsal değişimlere uzanan bir ölçekte ele alıyor. Bir üniformanın hangi rütbeyi gösterdiğine baktıktan sonra onu giyen kişinin hareketlerini nasıl etkileyebileceğini de düşün.\n\nBir mektup ya da kişisel anlatı bulduğunda olayın tarihini önce yazanın gözünden oku. Yakındaki sergi metni aynı dönemi nasıl anlatıyor? Tek bir askerin önem verdiği ayrıntılarla ordunun tarihini yazanların seçtikleri arasındaki fark, müzeyi gezmek için iyi bir izlek sunuyor.",
+    "detail": "Chelsea’de Royal Hospital’ın yanında bulunan National Army Museum, Britanya kara kuvvetlerinin geçmişini yalnızca savaşların kronolojisi üzerinden değil, askerlik mesleğinin toplumla ilişkisi üzerinden de anlatıyor. Kurumun kökeni Sandhurst’te dağıtılmış alaylardan kalan malzemelerin bir araya getirilmesine ve 1951’de açılan Hint Ordusu anı odasına dayanıyor. 8 Nisan 1960’ta kraliyet beratıyla kurulan müze, aynı yıl Sandhurst’te ziyaretçi kabul etmeye başladı. Londra’daki binası 11 Kasım 1971’de açıldı. 2017’de tamamlanan yenilemede iç mekânın merkezine katları birbirine bağlayan bir atriyum yerleştirildi. Böylece koleksiyonla karşılaşma biçimi de değişti: ziyaretçi artık farklı temalara ayrılan galeriler arasında kendi rotasını oluşturabiliyor. Müzenin arşivleri, fotoğrafları, haritaları, resimleri ve kişisel eşyaları, Britanya ordusunun yanı sıra eski Britanya Hint Ordusu gibi imparatorlukla ilişkili askerî kurumları da araştırmak için önemli bir kaynak. Bu koleksiyonları gezerken nesnelerin hangi koşullarda toplandığı ve anlatının kimin bakış açısından kurulduğu üzerine düşünmek özellikle anlamlı.\n\nGünümüzde beş tematik galeri ordunun kuruluşunu, askerlerin deneyimlerini, Avrupa’daki çatışmaları, küresel faaliyetleri ve Britanya içindeki rolünü ele alıyor. Soldier bölümünde 1916’da Somme’da yaralanan Yüzbaşı George Johnson’ın üniforması, savaşın insan bedeni üzerindeki etkisini somutlaştırıyor. Aynı galeride Olimpiyat şampiyonu Kelly Holmes’un spor kıyafetleri, askerlik ile spor arasındaki ilişkiye farklı bir örnek sunuyor. Global Role bölümünde T. E. Lawrence’ın kıyafetleri, Birinci Dünya Savaşı sırasında Britanya ile Arap dünyası arasındaki ilişkileri tartışmak için bir başlangıç noktası. Avrupa çatışmaları galerisindeki Florence Nightingale’in feneri ise askerî tarihin bakım, sağlık ve hemşirelik boyutunu hatırlatıyor. Mektupları, üniformaları ve kişisel anlatıları yan yana okumak, resmî tarihin gündelik deneyimlerle nerede kesiştiğini anlamayı kolaylaştırıyor. Aileler için etkileşimli istasyonlar ve damga toplama rotası bulunuyor. Sesli savaş canlandırmaları hassas ziyaretçiler için rahatsız edici olabilir. Katlara asansörle ulaşılabiliyor; müze ortalama iki ila üç saatlik ziyaret öneriyor.",
     "id": "national-army-museum",
-    "building": "1960’ta kurulan müze Chelsea’deki binasını 1971’de açtı.",
-    "visitCheckedDate": "2026-12-29",
+    "building": "8 Nisan 1960’ta kuruldu; Chelsea binası 11 Kasım 1971’de açıldı, 30 Mart 2017’de yenilenerek yeniden açıldı.",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
       "https://www.nam.ac.uk/plan-visit",
       "https://www.nam.ac.uk/plan-visit/galleries",
       "https://www.artfund.org/explore/museums-and-galleries/national-army-museum",
-      "https://www.nam.ac.uk/plan-visit/unmissable-day-out"
+      "https://www.nam.ac.uk/plan-visit/unmissable-day-out",
+      "https://www.nam.ac.uk/explore/brief-history-national-army-museum",
+      "https://www.nam.ac.uk/collections/what-museum-holds",
+      "https://www.nam.ac.uk/plan-visit/galleries/soldier",
+      "https://www.nam.ac.uk/plan-visit/access-support",
+      "https://www.nam.ac.uk/families/play-base",
+      "https://www.dayvisits.co.uk/attraction/national-army-museum/",
+      "https://www.bdp.com/ae/projects/national-army-museum",
+      "https://www.nam.ac.uk/press/national-army-museum-marches-towards-opening"
     ],
     "photo": {
       "src": "photos/national-army-museum.jpg",
@@ -6567,7 +6575,7 @@
       "British Army Museum"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Galeriler ve geçici sergiler ücretsiz. 45 × 30 × 45 cm’den büyük çantalar içeri alınmıyor."
+    "access": "Galeriler ve geçici sergiler ücretsiz. Tüm katlara asansör, erişilebilir tuvaletler ve ödünç tekerlekli sandalye mevcut. 8 yaş ve altı için Play Base ayrı biletli (£7,50 çocuk), yetişkin ücretsiz; rezervasyon gerekli. Soldier galerisinde yüksek sesler olabilir. 45 × 30 × 45 cm’den büyük çantalar alınmıyor."
   },
   {
     "name": "National Gallery",
