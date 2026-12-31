@@ -103,9 +103,11 @@
       "no_matching_signal"
     ],
     "florence-nightingale-museum": [
-      "need_other_domain"
+      "review_price_context",
+      "no_matching_signal"
     ],
     "forty-hall-museum": [
+      "review_price_context",
       "no_matching_signal"
     ],
     "foundling-museum": [
@@ -116,7 +118,7 @@
       "need_other_domain"
     ],
     "freud-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "fulham-palace": [
       "need_other_domain"
@@ -125,7 +127,7 @@
       "need_other_domain"
     ],
     "garden-museum": [
-      "need_other_domain"
+      "review_price_context"
     ],
     "garrick-s-temple-to-shakespeare": [
       "no_matching_signal"
@@ -610,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 85,
+    "compare_sources": 87,
     "missing_primary": 22,
     "no_evidence": 33,
-    "primary_only": 107
+    "primary_only": 105
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -659,7 +661,7 @@
     "faraday-museum": "compare_sources",
     "fashion-and-textile-museum": "compare_sources",
     "fenton-house": "no_evidence",
-    "florence-nightingale-museum": "primary_only",
+    "florence-nightingale-museum": "compare_sources",
     "forty-hall-museum": "compare_sources",
     "foundling-museum": "compare_sources",
     "francis-skaryna-belarusian-library-and-museum": "primary_only",
@@ -667,7 +669,7 @@
     "fulham-palace": "compare_sources",
     "fusiliers-museum": "primary_only",
     "galton-collection": "missing_primary",
-    "garden-museum": "primary_only",
+    "garden-museum": "compare_sources",
     "garrick-s-temple-to-shakespeare": "compare_sources",
     "gasworks-gallery": "primary_only",
     "golden-hinde": "compare_sources",
