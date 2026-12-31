@@ -3477,9 +3477,9 @@
     "name": "Ham House",
     "area": "Ham",
     "district": "Richmond upon Thames",
-    "addr": "TW10 7RS",
-    "price": "18",
-    "hours": "Kışın ev 11.30–15.30, seçili tarihlerde",
+    "addr": "Ham Street, Ham, Richmond TW10 7RS",
+    "price": "Yetişkin £18; 5–17 yaş £9; 5 yaş altı ücretsiz (bağış hariç).",
+    "hours": "4 Ocak–12 Şubat 2027 ev bakım nedeniyle kapalı; bahçe ve diğer alanlar açık. Ev 13 Şubat’ta yeniden açılır. Ön rezervasyon yok.",
     "about": "Stuart dönemi iç mekânları ve mobilyaları",
     "source": "https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden?origin=search",
     "other": "https://www.visitlondon.com/things-to-do/place/155628-national-trust-ham-house-gardens",
@@ -3495,23 +3495,34 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Ham_House,_London.jpg"
-    }
+    },
+    "pass": "Art Fund üyelik kartı kabul edilir.",
+    "researchSources": [
+      "https://www.nationaltrust.org.uk/visit/london/ham-house-and-garden?origin=search"
+    ],
+    "alias": [
+      "Ham House and Garden",
+      "Ham House ve Bahçesi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Hampton Court Palace",
     "area": "Hampton",
     "district": "Richmond upon Thames",
-    "price": "Yetişkin £33’dan; 5–15 yaş £16.50’den.",
+    "price": "3 Ocak 2027’ye kadar yetişkin £36, 5–15 yaş £18; 6 Ocak–31 Ekim 2027 yetişkin £30–33, çocuk £15–16.50; 5 yaş altı ücretsiz.",
     "hours": "29–30 Aralık 10.00–19.30; 31 Aralık–3 Ocak 10.00–16.30. Saatler mevsime göre değişir.",
     "about": "VIII. Henry’nin mutfakları ve Barok kraliyet daireleri",
     "source": "https://www.hrp.org.uk/hampton-court-palace/visit/opening-and-closing-times/",
     "detail": "VIII. Henry’nin büyük mutfaklarından William ve Mary için tasarlanan barok dairelere geçerken sarayın iki ayrı dönemini görebilirsin.\n\nTudor mutfakları, Büyük Salon ve barok devlet daireleri başlıca duraklardır.",
-    "addr": "KT8 9AU",
+    "addr": "Hampton Court Palace, East Molesey KT8 9AU",
     "id": "hampton-court-palace",
     "building": "Kardinal Wolsey’nin 16. yüzyıldaki sarayı daha sonra VIII. Henry’ye geçti.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.hrp.org.uk/hampton-court-palace/visit/?noredirect=1"
+      "https://www.hrp.org.uk/hampton-court-palace/visit/?noredirect=1",
+      "https://www.hrp.org.uk/hampton-court-palace/visit/tickets-and-prices/"
     ],
     "photo": {
       "src": "photos/hampton-court-palace.jpg",
@@ -3567,15 +3578,19 @@
           "source": "https://commons.wikimedia.org/wiki/File:Hampton_Court_Maze_-_geograph.org.uk_-_3073687.jpg"
         }
       }
-    ]
+    ],
+    "alias": [
+      "Hampton Court Sarayı"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Handel Hendrix House",
     "area": "Mayfair",
     "district": "Westminster",
-    "addr": "W1K 4HB",
+    "addr": "25 Brook Street, Mayfair, London W1K 4HB",
     "price": "Yetişkin £16; öğrenci £12; 13–17 yaş £6; aileyle 12 yaş ve altı ücretsiz.",
-    "hours": "Çar–Paz 10.00–17.00; son giriş 16.00. 29–30 Aralık açık; 31 Aralık 15.00 kapanış; 1 ve 6 Ocak kapalı.",
+    "hours": "Çar–Paz 10.00–17.00; son giriş 16.00. 31 Aralık 10.00–15.00; 1 ve 6 Ocak kapalı; 7 Ocak normal düzen.",
     "about": "Besteci Händel ile gitarist Jimi Hendrix’in komşu evleri",
     "source": "https://handelhendrix.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house",
@@ -3585,7 +3600,8 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://handelhendrix.org/visit",
-      "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house"
+      "https://www.visitlondon.com/things-to-do/place/154977-handel-hendrix-house",
+      "https://www.artfund.org/explore/museums-and-galleries/handel-and-hendrix-in-london"
     ],
     "pass": "Ücretsiz (rezervasyonsuz)",
     "photo": {
@@ -3597,7 +3613,14 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Handel_Hendrix_House_May_2023_(cropped).jpg"
-    }
+    },
+    "alias": [
+      "Handel House Museum",
+      "Handel & Hendrix in London",
+      "Händel Hendrix Evi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Headstone Manor & Museum",
@@ -3664,9 +3687,9 @@
     "name": "Hayward Gallery",
     "area": "Southbank",
     "district": "Lambeth",
-    "addr": "SE1 8XX",
-    "price": "Sergiye göre",
-    "hours": "Salı–pazar, sergi döneminde",
+    "addr": "Southbank Centre, Belvedere Road, London SE1 8XX",
+    "price": "Sergiye göre; Nan Goldin sergisi £19, HENI Project Space ücretsiz.",
+    "hours": "Sal–Cum ve Paz 10.00–18.00; Cmt 10.00–20.00; Pzt kapalı. 31 Aralık 10.00–15.00; 1 Ocak kapalı.",
     "about": "Southbank Centre’da çağdaş sanat",
     "source": "https://www.southbankcentre.co.uk/venues/hayward-gallery/",
     "pass": "Sergilerde %25 indirim",
@@ -3683,7 +3706,18 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Hayward-gallery-london_I.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.southbankcentre.co.uk/venues/hayward-gallery/?tab=events",
+      "https://www.artfund.org/explore/museums-and-galleries/hayward-gallery",
+      "https://southbank.london/see-and-do/hayward-gallery",
+      "https://help.southbankcentre.co.uk/hc/en-us/articles/41702651535005-Christmas-New-Year-Opening-Hours-2026-27"
+    ],
+    "alias": [
+      "Hayward Sanat Galerisi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Heath Robinson Museum",
@@ -3723,7 +3757,7 @@
     "name": "HMS Belfast",
     "area": "Southwark",
     "district": "Southwark",
-    "price": "26.80+",
+    "price": "31 Mart 2027’ye kadar yetişkin £26.80, 5–15 yaş £13.40 (bağış hariç).",
     "hours": "Genellikle 10.00–18.00, kışın değişebilir",
     "about": "II. Dünya Savaşı’nda görev alan kruvazörün güverteleri",
     "source": "https://www.iwm.org.uk/visits/hms-belfast",
@@ -3731,7 +3765,7 @@
     "pass": "Girişte %50 indirim",
     "slug": "hms-belfast",
     "detail": "İkinci Dünya Savaşı’nda görev yapan geminin güverteleri arasında ilerlerken makine dairelerinden mürettebatın uyuduğu alanlara geçiliyor.\n\nMürettebatın yaşam alanları ve geminin denizcilik tarihi ziyaretin odağıdır.",
-    "addr": "SE1 2JH",
+    "addr": "The Queen's Walk, London SE1 2JH",
     "id": "hms-belfast",
     "building": "1938’de denize indirilen tarihî kruvazör 1971’den beri müze gemisi olarak korunur.",
     "photo": {
@@ -3793,7 +3827,16 @@
         "guide": "https://www.iwm.org.uk/visits/hms-belfast",
         "guideCheckedDate": "2026-12-30"
       }
-    ]
+    ],
+    "researchSources": [
+      "https://tickets.iwm.org.uk/event-tickets/72927?branches.branchID=2996&catID=68419",
+      "https://www.artfund.org/explore/museums-and-galleries/hms-belfast"
+    ],
+    "alias": [
+      "HMS Belfast Museum",
+      "Belfast Müze Gemisi"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Hogarth's House",
@@ -3840,9 +3883,9 @@
     "name": "Honeywood Museum",
     "area": "Carshalton",
     "district": "Sutton",
-    "addr": "SM5 3NX",
+    "addr": "Honeywood Walk, Carshalton SM5 3NX",
     "price": "0",
-    "hours": "Seçili günlerde",
+    "hours": "7 Ocak 2027’ye kadar kapalı; ardından Per–Cmt 10.00–17.00 (Friends of Honeywood güncel duyurusu).",
     "about": "Carshalton göletleri kıyısında Sutton’ın yerel tarihi",
     "source": "https://friendsofhoneywood.co.uk/index.html",
     "other": "https://www.visitlondon.com/things-to-do/place/492099-honeywood-museum",
@@ -3859,7 +3902,18 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Honeywood,_Carshalton_-_geograph.org.uk_-_316783.jpg"
-    }
+    },
+    "researchSources": [
+      "https://friendsofhoneywood.co.uk/index.html",
+      "https://www.suttononline.co.uk/whats-on-sutton-this-month/",
+      "https://www.visitlondon.com/things-to-do/place/492099-honeywood-museum"
+    ],
+    "alias": [
+      "Honeywood House",
+      "Honeywood Yerel Tarih Müzesi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Honourable Artillery Company Museum",
