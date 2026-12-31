@@ -3869,7 +3869,7 @@
     "name": "Museum of Homelessness",
     "area": "Finsbury Park",
     "district": "Haringey",
-    "addr": "N4 2DE",
+    "addr": "Manor House Lodge, Finsbury Park, Seven Sisters Road, London N4 2DE",
     "price": "0",
     "hours": "Seçili dönemlerde saatli rezervasyon",
     "about": "Evsizliği deneyimleyen kişilerin anlattığı nesne hikâyeleri",
@@ -3877,7 +3877,15 @@
     "other": "https://www.ianvisits.co.uk/venues/museum-of-homelessness/",
     "detail": "Evsizlik deneyimi olan kişiler koleksiyonu birlikte oluşturuyor. Ziyaretlerde nesnelerin sahiplerinden alınan anlatılar canlı olarak aktarılıyor.\n\nKişisel nesneler ve sahiplerinin anlatıları evsizliği yaşayan insanların deneyimlerine odaklanır.",
     "id": "museum-of-homelessness",
-    "building": "2015’te kurulan topluluk temelli müze Finsbury Park’ta kalıcı bir mekân geliştirdi."
+    "building": "2015’te kurulan topluluk temelli müze Finsbury Park’ta kalıcı bir mekân geliştirdi.",
+    "alias": "MoH; Evsizlik Müzesi",
+    "access": "Rampalı giriş, basamaksız zemin kat, erişilebilir tuvalet ve duyusal destek malzemeleri.",
+    "visitVerification": "Ücretsiz; sekiz ve üzeri gruplar önceden rezervasyon yapmalı. Ocak genel sergi saatleri doğrulanmadı.",
+    "researchSources": [
+      "https://museumofhomelessness.org/faqs",
+      "https://museumofhomelessness.org/whats-on"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Honeywood Museum",
@@ -4955,12 +4963,12 @@
   },
   {
     "name": "Museum of Freemasonry",
-    "alias": "Library and Museum of Freemasonry",
+    "alias": "Library and Museum of Freemasonry; Freemasons’ Hall; Masonluk Müzesi",
     "area": "Holborn",
     "district": "Camden",
-    "addr": "WC2B 5AZ",
+    "addr": "Freemasons’ Hall, 60 Great Queen Street, London WC2B 5AZ",
     "price": "0",
-    "hours": "T",
+    "hours": "Salı–cumartesi 10.00–17.00; 24 Aralık–5 Ocak 2027 kapalı. Kütüphane ve South Gallery cumartesi ve 13.00–14.00 kapalı.",
     "about": "Mason localarının tören eşyaları ve belgeleri",
     "source": "https://museumfreemasonry.org.uk/getting-here",
     "detail": "Freemasons’ Hall içindeki koleksiyonda işlemeli önlükler, semboller ve belgeler üzerinden mason localarındaki görev ayrımları izlenebiliyor.\n\nTören kıyafetleri, seramikler ve arşiv belgeleri kurum tarihini anlatır.",
@@ -4975,7 +4983,15 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Library_and_Museum_of_Freemasonry_-_Museum_North_Gallery_throne_2018.jpg"
-    }
+    },
+    "access": "Birinci kata asansörle erişilebilir.",
+    "visitVerification": "Müze ücretsiz; rehberli bina turları £14’dan başlar, ayrı rezervasyon yapılır.",
+    "researchSources": [
+      "https://museumfreemasonry.org.uk/getting-here",
+      "https://museumfreemasonry.org.uk/tour-freemasons-hall-london",
+      "https://museumfreemasonry.org.uk/getting-around-building"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Little Holland House",
@@ -5337,14 +5353,14 @@
     "name": "Mall Galleries",
     "area": "Trafalgar Square",
     "district": "Westminster",
-    "price": "Sergiye göre",
-    "hours": "P",
+    "price": "Çoğu sergi ücretsiz; ücretli sergiler £7, öğrenci ve engelli £3,50, 25 yaş altı ücretsiz.",
+    "hours": "Sergi döneminde genellikle her gün 10.00–17.00. Yılbaşı arası kapalı; 10 Ocak 2027 açılıyor.",
     "about": "Çağdaş figüratif sanat ve ressam birliklerinin sergileri",
     "source": "https://www.mallgalleries.org.uk/index.php/visit-us/admission",
-    "pass": "Sergilerde %50 indirim",
+    "pass": "Ücretli sergilerde £3,50.",
     "slug": "mall-galleries",
     "detail": "Federation of British Artists bünyesindeki sanatçı toplulukları burada yıllık sergiler düzenliyor. Çalışmaların bir bölümü açık çağrıyla seçiliyor.\n\nResim, heykel ve baskı alanındaki dönemsel sanatçı topluluğu sergileri öne çıkar.",
-    "addr": "SW1Y 5BD",
+    "addr": "The Mall, London SW1Y 5BD",
     "id": "mall-galleries",
     "building": "The Mall’daki galeri 1971’de açıldı.",
     "photo": {
@@ -5356,7 +5372,14 @@
       "license": "CC BY 3.0",
       "terms": "https://creativecommons.org/licenses/by/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_the_Mall_Galleries.JPG"
-    }
+    },
+    "alias": "Federation of British Artists; Mall Gallery",
+    "researchSources": [
+      "https://www.mallgalleries.org.uk/visit-us",
+      "https://www.mallgalleries.org.uk/index.php/visit-us/admission",
+      "https://www.visitlondon.com/things-to-do/place/175546-mall-galleries"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Magic Circle Museum",
@@ -5400,13 +5423,13 @@
     "name": "Marble Hill House",
     "area": "Richmond",
     "district": "Richmond upon Thames",
-    "addr": "TW1 2NL",
+    "addr": "Richmond Road, Twickenham, London TW1 2NL",
     "price": "0",
-    "hours": "Mevsiminde çarşamba–pazar 10.00–17.00",
+    "hours": "Ev nisan–ekim çarşamba–pazar 10.00–17.00; kışın kapalı. Park ve kafe her gün açık.",
     "about": "Henrietta Howard’ın Thames kıyısındaki Palladio tarzı villası",
     "source": "https://www.english-heritage.org.uk/visit/places/marble-hill/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/181525-english-heritage-marble-hill-house",
-    "detail": "Henrietta Howard için Thames kıyısında yaptırılan villa, Palladio’dan esinlenen simetrik planı ve nehre bakan salonuyla tanınıyor.\n\nDönem portreleri ve nehir kıyısındaki peyzaj Gürcü dönemi yaşamını yansıtır.",
+    "detail": "1724–1729 arasında Henrietta Howard için inşa edilen villa, Palladio etkisindeki mimarinin İngiltere’deki örneklerinden biridir. Howard’ın saray çevresinden uzaklaşmak için kurduğu bu ev, dönemin entelektüel ve siyasi çevrelerini ağırlamıştır.\n\n2018–2022 restorasyonu evin iç mekânlarını ve bahçelerini yeniden yorumladı. Thames kıyısındaki geniş park, aileler için oyun alanları ve tarihî bahçe düzeni sunar. Kışın ev kapalı olsa da park gezilebilir.",
     "id": "marble-hill-house",
     "building": "1720’lerde Henrietta Howard için inşa edilen Palladyan villadır.",
     "photo": {
@@ -5418,18 +5441,26 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:North_Face_Of_Marble_Hill_House,_Twickenham_-_London._(22144628490).jpg"
-    }
+    },
+    "alias": "Marble Hill; Henrietta Howard House",
+    "visitVerification": "Ev ücretsiz; ücretsiz bilet önceden alınabilir. Kafe 1 Şubat 2027’ye kadar 08.00–15.30.",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/marble-hill/",
+      "https://www.english-heritage.org.uk/visit/places/marble-hill/prices-and-opening-times/",
+      "https://www.artfund.org/explore/museums-and-galleries/marble-hill-house"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Markfield Beam Engine and Museum",
     "area": "Tottenham",
     "district": "Haringey",
-    "addr": "N15 4RB",
+    "addr": "Markfield Park, Markfield Road, Tottenham, London N15 4RB",
     "price": "0",
-    "hours": "S",
+    "hours": "Genellikle ayın ikinci ve dördüncü pazarı 10.00–15.30; buharlı gösteri günleri 10.00–16.00. 2027 kesin takvimi henüz doğrulanmadı.",
     "about": "Tottenham’daki buharlı pompa sistemi",
     "source": "https://www.mbeam.org/visit/",
-    "detail": "Tottenham’ın eski atık su tesisinde korunan buhar makinesi, Londra’nın nüfusu arttıkça ortaya çıkan altyapı ihtiyacını gösteriyor.\n\nMakinenin dökme demir parçaları ve pompalama sistemi sanayi mirasını gösterir.",
+    "detail": "1886 tarihli buhar makinesi Tottenham’ın kanalizasyon altyapısı için kullanılmıştır. Eski arıtma tesisinin korunmuş makine salonu, sanayileşen Londra’da halk sağlığı ve mühendislik arasındaki ilişkiyi gösterir.\n\nGönüllülerin işlettiği müzede belirli günlerde makine buharla çalıştırılır. Nehir kıyısındaki park ve çocuk oyun alanı ziyareti tamamlar.",
     "id": "markfield-beam-engine-and-museum",
     "building": "1886 tarihli buhar makinesi eski Tottenham kanalizasyon tesisinde korunur.",
     "photo": {
@@ -5441,7 +5472,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Markfield_Road_Pumping_Station_-_geograph.org.uk_-_1617805.jpg"
-    }
+    },
+    "alias": "Markfield Beam Engine; Tottenham Pumping Station",
+    "access": "Makine salonu zemin katı basamaksız; üst platform ve bodrum basamaksız değil. Parkta erişilebilir tuvalet.",
+    "researchSources": [
+      "https://www.mbeam.org/visit/",
+      "https://www.mbeam.org/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "MCC Museum",
@@ -5646,9 +5684,9 @@
     "name": "Museum of Croydon",
     "area": "Croydon",
     "district": "Croydon",
-    "addr": "CR9 1ET",
+    "addr": "Croydon Clocktower, Katharine Street, London CR9 1ET",
     "price": "0",
-    "hours": "Çarşamba–cumartesi 10.00’dan itibaren",
+    "hours": "Riesco ve geçici sergiler çarşamba–cumartesi 10.00–16.30; Atrium pazartesi–cuma 09.00–18.00, cumartesi 09.00–17.00. 20 Aralık–12 Ocak 2027 müze kapalı.",
     "about": "Croydon sakinlerinin gündelik yaşamı",
     "source": "https://museumofcroydon.com/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/3889386-museum-of-croydon",
@@ -5665,7 +5703,15 @@
       "license": "CC BY 4.0",
       "terms": "https://creativecommons.org/licenses/by/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Croydon_exhibit.jpg"
-    }
+    },
+    "alias": "Croydon Clocktower Museum; Riesco Gallery",
+    "access": "Basamaksız giriş, asansör, erişilebilir tuvalet ve işitme döngüsü.",
+    "visitVerification": "Ücretsiz. Arşiv araştırma odası için en az beş iş günü önceden randevu.",
+    "researchSources": [
+      "https://museumofcroydon.com/visit",
+      "https://www.visitlondon.com/things-to-do/place/3889386-museum-of-croydon"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of Domestic Design and Architecture",
@@ -5853,9 +5899,9 @@
     "name": "Museum of Richmond",
     "area": "Richmond",
     "district": "Richmond upon Thames",
-    "addr": "TW9 1TP",
+    "addr": "Second Floor, Old Town Hall, Whittaker Avenue, Richmond TW9 1TP",
     "price": "0",
-    "hours": "Salı–cuma 11.00–17.00, cumartesi 10.00–16.00",
+    "hours": "Salı–cuma 11.00–17.00, cumartesi 10.00–16.00; pazar, pazartesi ve resmî tatiller kapalı.",
     "about": "Richmond’ın saray ve nehir tarihi",
     "source": "https://www.museumofrichmond.com/visit/",
     "pass": "Mağazada %10 indirim",
@@ -5872,7 +5918,15 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Old_Town_Hall,_Richmond,_London.jpg"
-    }
+    },
+    "alias": "Richmond Museum; Old Town Hall Museum",
+    "access": "Duyusal destek çantası ve erişilebilirlik rehberi mevcut.",
+    "visitVerification": "Ücretsiz, genel ziyaret için rezervasyon gerekmez. Atölyeler geçici sergi erişimini sınırlayabilir.",
+    "researchSources": [
+      "https://www.museumofrichmond.com/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/the-museum-of-richmond"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of the Home",
@@ -5917,13 +5971,13 @@
     "name": "Museum of the Order of St John",
     "area": "Clerkenwell",
     "district": "Islington",
-    "addr": "EC1M 4DA",
+    "addr": "St John’s Gate, St John’s Lane, Clerkenwell, London EC1M 4DA",
     "price": "0",
-    "hours": "Çarşamba–cumartesi 09.30–17.00",
+    "hours": "Çarşamba–cumartesi 09.30–17.00; 20 Aralık–5 Ocak 2027 kapalı, 6 Ocak açılıyor.",
     "about": "Hospitaller Şövalyeleri ve ilk yardım tarihi",
     "source": "https://museumstjohn.org.uk/planning-your-visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/97368-museum-of-the-order-of-st-john",
-    "pass": "Turda %25 indirim",
+    "pass": "Art Fund üyelerine mağazada kitaplar hariç %15 indirim; tur indirimi güncel olarak doğrulanmadı.",
     "slug": "museum-of-the-order-of-st-john",
     "detail": "Clerkenwell’deki kapı yapısı ve mahzen, Orta Çağ’ın hastane şövalyeleri ile bugünkü St John Ambulance arasındaki tarihî bağı anlatıyor.\n\nŞövalyelik, tıp ve insani yardım tarihine ilişkin nesneler bulunur.",
     "id": "museum-of-the-order-of-st-john",
@@ -5937,15 +5991,22 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:St_John%27s_Gate,_Clerkenwell_-_London..jpg"
-    }
+    },
+    "alias": "St John Ambulance Museum; St John’s Gate",
+    "visitVerification": "Galeriler ücretsiz. Kilise, mahzen ve üst kattaki tarihî odalar yalnızca rehberli turla gezilebilir; ön rezervasyon önerilir.",
+    "researchSources": [
+      "https://museumstjohn.org.uk/planning-your-visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/museum-of-the-order-of-st-john"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of Wimbledon",
     "area": "Wimbledon",
     "district": "Merton",
-    "addr": "SW19 4QN",
+    "addr": "22 Ridgway, Wimbledon Village, London SW19 4QN",
     "price": "0",
-    "hours": "Cuma–pazar 14.30–17.00",
+    "hours": "Cuma–pazar 14.30–17.00; 18 Aralık–7 Ocak 2027 kapalı, 8 Ocak açılıyor.",
     "about": "Wimbledon’ın yerel tarih koleksiyonu",
     "source": "https://wimbledonsociety.org.uk/museum/",
     "detail": "Wimbledon Society’nin topladığı haritalar ve fotoğraflar, tenis turnuvasının ötesinde köyün ve ortak kullanım alanlarının geçmişini belgeliyor.\n\nHaritalar, resimler ve arşivler Wimbledon’un yerleşim tarihini anlatır.",
@@ -5960,14 +6021,22 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Wimbledon.jpg"
-    }
+    },
+    "alias": "Wimbledon Museum; Wimbledon Society Museum",
+    "access": "Birinci katta, iki tarafı korkuluklu merdivenle erişim; özel sakin ziyaret düzenlenebilir.",
+    "visitVerification": "Ücretsiz. Çocuklar için oyun haritası, çizim malzemeleri ve duyusal keşif rotası bulunur.",
+    "researchSources": [
+      "https://wimbledonsociety.org.uk/museum/",
+      "https://wimbledonsociety.org.uk/museum/visit/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Musical Museum",
     "area": "Brentford",
     "district": "Hounslow",
-    "price": "15",
-    "hours": "Seçili günlerde 10.00–16.00",
+    "price": "Yetişkin £15; indirimli £12; çocuk £5; Hounslow sakini £12; aile £20 veya £30.",
+    "hours": "Cuma–pazar 10.00–16.00. 20 Aralık–7 Ocak 2027 kapalı; istisna 2 Ocak 13.00–18.00. 6 Ocak özel etkinlik, genel ziyarete kapalı.",
     "about": "Kendi kendine çalan müzik aletleri ve sinema orgu",
     "source": "https://www.musicalmuseum.co.uk/visit-us",
     "other": "https://www.visitlondon.com/things-to-do/place/484298-musical-museum",
@@ -5984,7 +6053,13 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Musical_Museum,_Brentford,_London..jpg"
-    }
+    },
+    "alias": "Brentford Musical Museum; Mechanical Music Museum",
+    "visitVerification": "Genel bilet girişte alınır; rehberli turlar 10.30, 12.30, 14.30, etkinliklere göre değişebilir.",
+    "researchSources": [
+      "https://www.musicalmuseum.co.uk/visit-us"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "National Army Museum",
