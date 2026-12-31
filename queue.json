@@ -919,7 +919,7 @@
     ],
     "queen-s-diamond-jubilee-galleries": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "queen-s-house": [
       "review_closure",
@@ -1099,7 +1099,10 @@
       "no_matching_signal"
     ],
     "st-bartholomew-s-hospital-museum": [
-      "need_other_domain"
+      "review_closure",
+      "source_unavailable",
+      "review_price_context",
+      "review_free_entry_match"
     ],
     "st-paul-s-cathedral": [
       "source_unavailable",
@@ -1345,10 +1348,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 216,
+    "compare_sources": 217,
     "missing_primary": 46,
     "no_evidence": 16,
-    "primary_only": 18
+    "primary_only": 17
   },
   "first_pass": [],
   "queue": {
@@ -1596,7 +1599,7 @@
     "southside-house": "compare_sources",
     "southwark-heritage-centre-and-walworth-library": "compare_sources",
     "spencer-house": "compare_sources",
-    "st-bartholomew-s-hospital-museum": "primary_only",
+    "st-bartholomew-s-hospital-museum": "compare_sources",
     "st-paul-s-cathedral": "compare_sources",
     "stephens-collection": "compare_sources",
     "strawberry-hill": "compare_sources",
@@ -2093,7 +2096,6 @@
       "royal-observatory-greenwich",
       "royal-pharmaceutical-society-museum",
       "saatchi-gallery",
-      "st-bartholomew-s-hospital-museum",
       "st-paul-s-cathedral",
       "serpentine-galleries",
       "sherlock-holmes-museum",
@@ -2104,7 +2106,6 @@
       "tower-of-london",
       "two-temple-place",
       "vagina-museum",
-      "queen-s-diamond-jubilee-galleries",
       "westminster-dragoons-museum",
       "white-lodge-museum-and-ballet-resource-centre",
       "whitehall-historic-house",
