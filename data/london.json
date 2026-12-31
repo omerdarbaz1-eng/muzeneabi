@@ -2283,7 +2283,7 @@
     "area": "Danson Park",
     "district": "Bexley",
     "price": "Tura göre",
-    "hours": "Seçili günlerde",
+    "hours": "Halka açık miras turları Nisan–Ağustos arasında; 2027 tarihleri henüz doğrulanmadı. Park yıl boyunca açık.",
     "about": "Bexley’de Gürcü dönemi malikânesi",
     "source": "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house",
     "other": "https://www.museumslondon.org/museum/148/danson-house",
@@ -2300,7 +2300,11 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:North_Face_of_Danson_House_(01).jpg"
-    }
+    },
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house"
+    ]
   },
   {
     "name": "Dennis Severs' House",
@@ -2312,7 +2316,7 @@
     "source": "https://checkout.dennissevershouse.co.uk/events/dennissevershouse/1739235",
     "other": "https://www.ianvisits.co.uk/articles/tickets-alert-the-atmospheric-dennis-severs-house-christmas-experience-93105/",
     "detail": "Odalar hayalî bir ipek dokumacısı ailesi biraz önce dışarı çıkmış gibi düzenlenmiş. Yarım kalmış yemekler, kokular ve sesler de anlatının parçası.\n\nKurgusal aile anlatısı, sesler ve nesneler tarihî atmosfer yaratır; özgün aile evi olarak değerlendirilmemelidir.",
-    "addr": "E1 6BX",
+    "addr": "18 Folgate Street, London E1 6BX",
     "id": "dennis-severs-house",
     "building": "Spitalfields’deki 18 Folgate Street tarihî sıra evi Dennis Severs tarafından yeniden yorumlandı.",
     "photo": {
@@ -2324,19 +2328,26 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:18_Folgate_Street_-_geograph.org.uk_-_819517.jpg"
-    }
+    },
+    "access": "Saatli ziyaret; geç kalanlar alınmaz. Tuvalet yok. Sessiz gündüz ziyaretinde 16 yaş altına yetişkin eşlik etmeli; oyunculu turda alt yaş sınırı 12.",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://checkout.dennissevershouse.co.uk/events/dennissevershouse/537369",
+      "https://checkout.dennissevershouse.co.uk/events/dennissevershouse/537398",
+      "https://checkout.dennissevershouse.co.uk/events/dennissevershouse/2375317"
+    ]
   },
   {
     "name": "Design Museum",
     "area": "Kensington",
     "district": "Kensington and Chelsea",
-    "addr": "W8 6AG",
+    "addr": "224–238 Kensington High Street, London W8 6AG",
     "price": "0",
     "hours": "Pazartesi–perşembe 10.00–17.00; cuma–pazar 10.00–18.00. 24–26 Aralık ve 25 Ocak 2027 kapalı.",
     "about": "Design Museum’da gündelik bir nesneye üç farklı gözle bakabilirsiniz. Onu tasarlayan kişi hangi sorunu çözmeye çalıştı? Üretici bu fikri nasıl hayata geçirdi? Kullanan kişi üründen ne bekliyor? Designer Maker User sergisi, aynı nesneyi bu üç sorunun etrafında incelemeye davet ediyor",
     "source": "https://designmuseum.org/plan-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/606805-design-museum",
-    "pass": "Sergilerde %50 indirim",
+    "pass": "Ücretli sergilerde %50 indirim",
     "slug": "design-museum",
     "event": [
       "Es Devlin: Other Worlds",
@@ -2349,7 +2360,9 @@
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://designmuseum.org/plan-your-visit",
-      "https://designmuseum.org/plan-your-visit/opening-hours"
+      "https://designmuseum.org/plan-your-visit/opening-hours",
+      "https://www.visitlondon.com/things-to-do/place/606805-design-museum",
+      "https://www.artfund.org/explore/museums-and-galleries/design-museum"
     ],
     "photo": {
       "src": "photos/design-museum.jpg",
@@ -2416,15 +2429,17 @@
         "text": "Geçmişteki Tim Burton sergisinde en çok çizimler, kostümler ve film dekorları beğenilmiş.",
         "source": "https://www.reddit.com/comments/1h26ogd/"
       }
-    ]
+    ],
+    "access": "Kalıcı Designer Maker User sergisi ücretsiz ve bireysel ziyaret için rezervasyonsuz; ücretli sergilerde önceden bilet önerilir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Dr Johnson's House",
     "area": "City of London",
     "district": "City of London",
-    "addr": "EC4A 3DE",
-    "price": "10",
-    "hours": "Salı–cumartesi 10.00–17.00",
+    "addr": "17 Gough Square, London EC4A 3DE",
+    "price": "Yetişkin £10; öğrenci £9; 5–16 yaş £5; 5 yaş altı ücretsiz. Cuma 14.00 sonrası yetişkin £5.",
+    "hours": "Sal–Cmt 10.00–17.00; Paz 12.00–16.00; son giriş 30 dk önce. 24 Aralık 2026–1 Ocak 2027 kapalı; 2 Ocak açılıyor.",
     "about": "Samuel Johnson’ın İngilizce sözlüğünü hazırladığı ev",
     "source": "https://www.drjohnsonshouse.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/188550-dr-johnson-s-house",
@@ -2443,19 +2458,25 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Dr._Johnson%27s_House.jpg"
-    }
+    },
+    "access": "Rezervasyon isteğe bağlı; ücretsiz telefon sesli rehberi ve çocuk rehberi var. Tuvaletlere dik merdivenle iniliyor; engelli ziyaretçi refakatçisi ücretsiz.",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.drjohnsonshouse.org/visit",
+      "https://www.artfund.org/explore/museums-and-galleries/dr-johnsons-house"
+    ]
   },
   {
     "name": "Dorich House",
     "area": "Kingston Vale",
     "district": "Kingston upon Thames",
     "price": "0",
-    "hours": "Perşembe–cumartesi 11.00–17.00, sezonluk",
+    "hours": "Per–Cmt 11.00–17.00; son giriş 16.30. 7 Ocak 2027 yeniden açılıyor.",
     "about": "Heykeltıraş Dora Gordine’in evi ve atölyesi",
     "source": "https://www.dorichhousemuseum.org.uk/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/dorich-house-museum",
     "detail": "Heykeltıraş Dora Gordine’in evi, büyük heykellerin üretildiği yüksek tavanlı atölyeler ile yaşam alanlarını birleştiriyor.\n\nHeykel atölyeleri, Gordine’in eserleri ve Rus sanat koleksiyonu öne çıkar.",
-    "addr": "SW15 3RN",
+    "addr": "67 Kingston Vale, London SW15 3RN",
     "id": "dorich-house",
     "building": "1936’da tamamlanan ev Dora Gordine ve Richard Hare için tasarlandı.",
     "photo": {
@@ -2467,15 +2488,22 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Dorich_House,_Kingston_Hill_-_geograph.org.uk_-_3300770.jpg"
-    }
+    },
+    "access": "Üç kat ve çatı terası; üst kata dar merdivende 78 basamak var. Tekerlekli sandalye erişimli tuvalet yok.",
+    "alias": "Dorich House Museum;Dora Gordine",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.dorichhousemuseum.org.uk/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/dorich-house-museum"
+    ]
   },
   {
     "name": "Down House",
     "area": "Downe",
     "district": "Bromley",
-    "addr": "BR6 7JT",
+    "addr": "Luxted Road, Downe, BR6 7JT",
     "price": "15+",
-    "hours": "Kışın seçili hafta sonları 10.00–16.00",
+    "hours": "Kışın Cmt–Paz 10.00–16.00; son giriş 15.00. 1 Ocak 2027 işletme nedeniyle kapalı.",
     "about": "Darwin’in çalışma odası ve deney bahçesi",
     "source": "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/prices-and-opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/147133-down-house-home-of-charles-darwin",
@@ -2492,15 +2520,21 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Down_House.jpg"
-    }
+    },
+    "alias": "Charles Darwin Evi;Home of Charles Darwin;Down House",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/?sa=X&ved=2ahUKEwi7jfuB2c6GAxUlFfkAHVDDBOQQyK4DegQIAxAl",
+      "https://www.english-heritage.org.uk/visit/places/home-of-charles-darwin-down-house/prices-and-opening-times/"
+    ]
   },
   {
     "name": "Dulwich Picture Gallery",
     "area": "Dulwich",
     "district": "Southwark",
-    "addr": "SE21 7AD",
+    "addr": "Gallery Road, London SE21 7AD",
     "price": "Kalıcı koleksiyon bağış dahil £10; özel sergiler £16’dan; 18 yaş altı ücretsiz.",
-    "hours": "Sal–Paz 10.00–17.00 (ziyaret sayfasında 09.30 açılış da belirtiliyor); 31 Aralık ve 1 Ocak kapalı.",
+    "hours": "Sal–Paz 10.00–17.00 (resmî sayfada 09.30 da belirtiliyor). 31 Aralık ve 1 Ocak kapalı. 4 ve 11 Ocak 2027 Pazartesi açık; 7, 8, 9 ve 15 Ocak 19.00’a kadar açık.",
     "about": "Tarihî tablolar ve Sir John Soane’un tasarladığı galeri",
     "source": "https://www.dulwichpicturegallery.org.uk/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/187472-dulwich-picture-gallery",
@@ -2511,7 +2545,8 @@
     "building": "John Soane’un tasarladığı galeri 1817’de halka açıldı. Üstten aydınlatılan salonları müze mimarisinde etkili oldu.",
     "researchSources": [
       "https://www.dulwichpicturegallery.org.uk/explore/about-our-collection/",
-      "https://www.dulwichpicturegallery.org.uk/visit-us/"
+      "https://www.dulwichpicturegallery.org.uk/visit-us/",
+      "https://www.artfund.org/explore/museums-and-galleries/dulwich-picture-gallery"
     ],
     "visitCheckedDate": "2026-12-29",
     "pass": "Kalıcı koleksiyon ücretsiz",
@@ -2524,19 +2559,21 @@
       "license": "CC0",
       "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Dulwich_Picture_Gallery,_main_entrance.JPG"
-    }
+    },
+    "access": "Ana giriş basamaksız; önceden bilet önerilir. Heykel bahçesi ücretsiz, 08.00–17.00. 18 yaş altı galeriye ücretsiz.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Eastbury Manor House",
     "area": "Barking",
     "district": "Barking and Dagenham",
-    "price": "9",
-    "hours": "Seçili pazarlar 10.00–16.00",
+    "price": "Yetişkin £9; 6–16 yaş £4.50; indirimli £6; 6 yaş altı ücretsiz. Yerel belediye sakinleri belgeyle ücretsiz.",
+    "hours": "Koruma çalışmaları nedeniyle kapalı; 26 Mart 2027 yeniden açılış duyuruldu. Normalde Cum 10.00–16.00, Paz 11.00–16.00; son giriş 15.30.",
     "about": "Tudor dönemi tuğla malikâne ve duvar resimleri",
     "source": "https://eastburymanorhouse.org.uk/visit-us/plan-your-visit",
     "other": "https://www.visitlondon.com/things-to-do/place/285567-national-trust-eastbury-manor-house",
     "detail": "Elizabeth dönemi tuğla işçiliğini avludan görebilirsin. İçerideki duvar resimleri evin erken dönem süslemelerinden izler taşıyor.\n\nTarihî duvar resimleri, merdivenler ve tuğla işçiliği öne çıkar.",
-    "addr": "IG11 9SN",
+    "addr": "Eastbury Square, Barking IG11 9SN",
     "id": "eastbury-manor-house",
     "building": "1570’lerde tamamlanan Elizabeth dönemi tuğla malikânesidir.",
     "photo": {
@@ -2548,18 +2585,25 @@
       "license": "CC BY 2.5",
       "terms": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Eastbury_Manor_House.jpg"
-    }
+    },
+    "pass": "Ücretsiz",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://eastburymanorhouse.org.uk/",
+      "https://eastburymanorhouse.org.uk/visit-us/plan-your-visit",
+      "https://www.artfund.org/explore/museums-and-galleries/eastbury-manor"
+    ]
   },
   {
     "name": "Eltham Palace",
     "area": "Eltham",
     "district": "Greenwich",
     "price": "Tarihe göre",
-    "hours": "Mevsimlik takvim",
+    "hours": "31 Aralık–1 Ocak 10.00–16.00; 2 Ocak–12 Şubat Cmt–Paz 10.00–16.00. Son giriş 15.30.",
     "about": "Orta Çağ saray kalıntıları ve Art Deco konut",
     "source": "https://www.english-heritage.org.uk/globalassets/group-admission-prices--site-opening-times-26-27.pdf#page=4",
     "detail": "Orta Çağ’dan kalan büyük salon, Courtauld ailesinin 1930’larda yaptırdığı Art Deco yaşam alanlarına açılıyor.\n\nArt Deco giriş salonu ve tarihî büyük salon iki farklı mimari dönemi karşılaştırır.",
-    "addr": "SE9 5NP",
+    "addr": "Court Yard, Eltham, Greenwich, London SE9 5NP",
     "id": "eltham-palace",
     "building": "Orta Çağ kraliyet sarayının büyük salonu 1930’larda Courtauld ailesinin konutuyla birleştirildi.",
     "photo": {
@@ -2621,6 +2665,13 @@
         "guide": "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/",
         "guideCheckedDate": "2026-12-30"
       }
+    ],
+    "access": "Asansör geçici olarak hizmet dışı; üst katlara merdivenle erişiliyor, multimedya sanal turu mevcut. Wet Moat Walk ve North Court oturma alanı geçici kapalı.",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/prices-and-opening-times",
+      "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/?int_cmpid=w_content_blog_elthampalace_uk_34",
+      "https://www.english-heritage.org.uk/visit/places/eltham-palace-and-gardens/?s=08"
     ]
   },
   {
@@ -2650,13 +2701,13 @@
     "name": "Estorick Collection of Modern Italian Art",
     "area": "Canonbury",
     "district": "Islington",
-    "addr": "N1 2AN",
-    "price": "9.50",
-    "hours": "Çarşamba–cumartesi 11.00–18.00, pazar 12.00–17.00",
+    "addr": "39a Canonbury Square, London N1 2AN",
+    "price": "Yetişkin £9.50; indirimli £7.50; tam zamanlı öğrenci £4; Universal Credit £1; 18 yaş altı ve refakatçi ücretsiz.",
+    "hours": "6 Ocak 2027 yeniden açılıyor. Çar–Cmt 11.00–18.00, Paz 12.00–17.00; ayın son Perşembesi 21.00’a kadar. Son giriş 30 dk önce.",
     "about": "İtalyan fütüristlerinin tabloları",
     "source": "https://www.estorickcollection.com/visitor-information",
     "other": "https://www.visitlondon.com/things-to-do/place/282093-estorick-collection-of-modern-italian-art",
-    "pass": "Girişte %50 indirim",
+    "pass": "£4.75 (%50 indirim)",
     "slug": "estorick-collection-of-modern-italian-art",
     "detail": "Eric ve Salome Estorick’in biriktirdiği eserler arasında hız ve hareketi resme taşımaya çalışan İtalyan Fütüristleri öne çıkıyor.\n\nBoccioni, Balla ve diğer İtalyan modernistlerin eserleri koleksiyonun temelini oluşturur.",
     "id": "estorick-collection-of-modern-italian-art",
@@ -2670,7 +2721,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Estorick_Collection.jpg"
-    }
+    },
+    "alias": "Estorick Collection;Modern İtalyan Sanatı",
+    "researchChecked": "2026-12-31",
+    "researchSources": [
+      "https://www.estorickcollection.com/",
+      "https://www.estorickcollection.com/visitor-information",
+      "https://www.artfund.org/explore/museums-and-galleries/estorick-collection-of-modern-italian-art"
+    ]
   },
   {
     "name": "Fan Museum",
