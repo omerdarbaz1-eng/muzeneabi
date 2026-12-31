@@ -8939,7 +8939,7 @@
     "name": "Shirley Windmill",
     "area": "Shirley",
     "district": "Croydon",
-    "addr": "CR0 5DY",
+    "addr": "Postmill Close, Croydon, London CR0 5DY",
     "price": "Açık günlerde giriş ücretsiz, bağış isteğe bağlı.",
     "hours": "Mayıs 2027’ye kadar kapalı. Sonraki açık günler bakım çalışmalarına bağlı.",
     "about": "Croydon’da un üretimi ve yel değirmeni",
@@ -8964,7 +8964,8 @@
     ],
     "researchSources": [
       "https://www.shirleywindmill.org.uk/open-days",
-      "https://www.visitlondon.com/things-to-do/place/38639120-shirley-windmill"
+      "https://www.visitlondon.com/things-to-do/place/38639120-shirley-windmill",
+      "https://www.shirleywindmill.org.uk/finding-us"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -9935,12 +9936,12 @@
     "area": "Upminster",
     "district": "Havering",
     "price": "0",
-    "hours": "İkinci bir duyuruya kadar kapalı. Açık gün takvimi henüz belirlenmedi.",
+    "hours": "Bir sonraki duyuruya kadar kapalı (resmî site).",
     "about": "Eski tarım aletleri ve gündelik yaşam",
     "source": "https://upminstertithebarn.co.uk/open-days/",
     "other": "https://www.ianvisits.co.uk/calendar/open-day-at-the-upminster-tithe-barn-museum-of-nostalgia-332225/",
     "detail": "Tarihî ahırın içindeki tarım aletleri, dükkân eşyaları ve ev gereçleri, Upminster’ın kırsal geçmişini hatırlatıyor.\n\nBu eşyalar birlikte düşünüldüğünde bir ailenin evde yaptığı işlerle çarşıdan satın aldığı hizmetler arasındaki sınırın nasıl değiştiği görülebiliyor. Ahır şu anda ziyarete kapalı. Aralık 2026’da yapının gelecekte nasıl kullanılacağı görüşüldü, müzenin yeniden açılması için tarih verilmedi.",
-    "addr": "RM14 1AU",
+    "addr": "Hall Lane, Upminster, London RM14 1AU",
     "id": "upminster-tithe-barn-museum-of-nostalgia",
     "building": "15. yüzyıla tarihlenen büyük ahır tarihî tarım mimarisinin örneğidir.",
     "photo": {
@@ -9959,7 +9960,10 @@
     ],
     "researchSources": [
       "https://upminstertithebarn.co.uk/open-days/",
-      "https://www.ucra.co.uk/update-on-the-future-use-of-the-tithe-barm/"
+      "https://www.ucra.co.uk/update-on-the-future-use-of-the-tithe-barm/",
+      "https://upminstertithebarn.co.uk/about/",
+      "https://www.parksandgardens.org/places/upminster-hall-playing-field-including-tithe-barn",
+      "https://upminstertithebarn.co.uk/"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -11189,7 +11193,7 @@
     "about": "Roma evinin temel duvarları ve hamamın yerden ısıtma sistemi",
     "source": "https://onecitylondon.com/event/guided-tours-of-billingsgate-roman-house-and-baths/",
     "detail": "Lower Thames Street’teki bir ofis binasının bodrumuna indiğinde yaklaşık MS 150’de inşa edilen bir evin duvarlarıyla karşılaşırsın. Yaklaşık yüz yıl sonra genişletilen ev, Roma Londrası’nın son dönemlerine kadar kullanıldı.\n\nHamamın altındaki boşluklara ve sıcak havanın dolaşmasını sağlayan kanallara bak. Bugün zemin seviyesinden aşağıda gördüğün bu düzenek, odanın içindeki insanların ayaklarının altında çalışıyordu. Kalıntılar dönemsel rehberli turlarla görülebiliyor.",
-    "addr": "EC3R 6DL",
+    "addr": "101 Lower Thames Street, London EC3R 6DL",
     "id": "billingsgate-roman-house-and-baths",
     "building": "Roma dönemine ait konut ve hamam kalıntıları 19. yüzyılda keşfedildi; modern yapı altında korunmaktadır.",
     "photo": {
@@ -11209,7 +11213,9 @@
     "researchSources": [
       "https://onecitylondon.com/event/guided-tours-of-billingsgate-roman-house-and-baths/",
       "https://www.visitlondon.com/things-to-do/place/42810657-billingsgate-roman-house-and-baths-tour",
-      "https://news.cityoflondon.gov.uk/uncover-roman-ruins-in-the-heart-of-the-square-mile/"
+      "https://news.cityoflondon.gov.uk/uncover-roman-ruins-in-the-heart-of-the-square-mile/",
+      "https://billingsgatebathhouse.wordpress.com/find-us/",
+      "https://thatsup.co.uk/london/landmark/billingsgate-roman-house-and-baths"
     ]
   },
   {
