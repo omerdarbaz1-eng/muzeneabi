@@ -1,8 +1,7 @@
 {
   "checks": {
     "2-willow-road": [
-      "review_closure",
-      "check_price_proposal"
+      "review_closure"
     ],
     "575-wandsworth-road": [
       "review_closure",
@@ -13,6 +12,7 @@
       "no_matching_signal"
     ],
     "alexander-fleming-laboratory-museum": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -27,8 +27,7 @@
     ],
     "apsley-house": [
       "review_closure",
-      "source_unavailable",
-      "check_price_proposal"
+      "source_unavailable"
     ],
     "arsenal-football-club-museum": [
       "review_closure",
@@ -48,14 +47,18 @@
       "need_other_domain"
     ],
     "baden-powell-house-exhibition": [
-      "need_other_domain"
+      "review_closure",
+      "source_unavailable",
+      "no_matching_signal"
     ],
     "bank-of-england-museum": [
       "review_closure",
+      "source_unavailable",
       "need_other_domain"
     ],
     "bankside-gallery": [
-      "need_other_domain"
+      "review_closure",
+      "review_free_entry_match"
     ],
     "banqueting-house-whitehall": [
       "review_closure",
@@ -64,8 +67,7 @@
     ],
     "barbican-centre": [
       "review_closure",
-      "source_unavailable",
-      "check_price_proposal"
+      "source_unavailable"
     ],
     "barnet-museum": [
       "review_closure",
@@ -197,8 +199,7 @@
     ],
     "carlyle-s-house": [
       "review_closure",
-      "source_unavailable",
-      "check_price_proposal"
+      "source_unavailable"
     ],
     "cartoon-museum": [
       "review_closure",
@@ -210,8 +211,7 @@
     ],
     "charles-dickens-museum": [
       "review_closure",
-      "source_unavailable",
-      "check_price_proposal"
+      "source_unavailable"
     ],
     "chelsea-fc-museum": [
       "review_closure",
@@ -254,18 +254,16 @@
       "need_other_domain"
     ],
     "courtauld-gallery": [
-      "review_closure",
-      "check_price_proposal"
+      "review_closure"
     ],
     "crime-museum": [
       "review_closure",
       "source_unavailable",
-      "no_matching_signal"
+      "need_primary_evidence"
     ],
     "crofton-roman-villa": [
       "review_closure",
       "source_unavailable",
-      "check_price_proposal",
       "review_adult_price_overlap"
     ],
     "crossness-pumping-station": [
@@ -291,7 +289,7 @@
       "review_price_context"
     ],
     "danson-house": [
-      "check_price_proposal"
+      "review_manually"
     ],
     "dennis-severs-house": [
       "review_closure",
@@ -425,6 +423,7 @@
       "no_matching_signal"
     ],
     "gordon-museum-of-pathology": [
+      "review_closure",
       "no_matching_signal"
     ],
     "grant-museum-of-zoology-and-comparative-anatomy": [
@@ -434,7 +433,7 @@
     "guards-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "guildhall-art-gallery": [
       "review_closure",
@@ -442,7 +441,7 @@
     ],
     "gunnersbury-park-museum": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "hackney-museum": [
       "review_closure",
@@ -464,7 +463,6 @@
     "handel-hendrix-house": [
       "review_closure",
       "source_unavailable",
-      "check_price_proposal",
       "review_hours_overlap"
     ],
     "havering-museum": [
@@ -483,8 +481,7 @@
     ],
     "heath-robinson-museum": [
       "review_closure",
-      "source_unavailable",
-      "check_price_proposal"
+      "source_unavailable"
     ],
     "hms-belfast": [
       "review_closure",
@@ -1295,22 +1292,12 @@
     ]
   },
   "counts": {
-    "compare_sources": 158,
-    "missing_primary": 36,
+    "compare_sources": 160,
+    "missing_primary": 37,
     "no_evidence": 28,
-    "primary_only": 74
+    "primary_only": 71
   },
   "first_pass": [
-    "baden-powell-house-exhibition",
-    "bank-of-england-museum",
-    "bankside-gallery",
-    "the-clockworks",
-    "crime-museum",
-    "alexander-fleming-laboratory-museum",
-    "goldsmiths-centre",
-    "gordon-museum-of-pathology",
-    "guards-museum",
-    "gunnersbury-park-museum",
     "honourable-artillery-company-museum",
     "house-of-dreams-museum",
     "quentin-blake-centre-for-illustration",
@@ -1455,7 +1442,7 @@
     "art-in-perpetuity-trust": "compare_sources",
     "artsdepot": "primary_only",
     "autograph": "primary_only",
-    "baden-powell-house-exhibition": "primary_only",
+    "baden-powell-house-exhibition": "compare_sources",
     "bank-of-england-museum": "compare_sources",
     "bankside-gallery": "compare_sources",
     "banqueting-house-whitehall": "missing_primary",
@@ -1504,7 +1491,7 @@
     "clarence-house": "no_evidence",
     "clink-prison-museum": "primary_only",
     "courtauld-gallery": "compare_sources",
-    "crime-museum": "compare_sources",
+    "crime-museum": "missing_primary",
     "crofton-roman-villa": "compare_sources",
     "crossness-pumping-station": "compare_sources",
     "crystal-palace-museum": "no_evidence",
@@ -1542,9 +1529,9 @@
     "goldsmiths-centre": "compare_sources",
     "gordon-museum-of-pathology": "compare_sources",
     "grant-museum-of-zoology-and-comparative-anatomy": "compare_sources",
-    "guards-museum": "primary_only",
+    "guards-museum": "compare_sources",
     "guildhall-art-gallery": "compare_sources",
-    "gunnersbury-park-museum": "primary_only",
+    "gunnersbury-park-museum": "compare_sources",
     "hackney-museum": "compare_sources",
     "hall-place": "compare_sources",
     "ham-house": "no_evidence",
