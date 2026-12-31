@@ -67,6 +67,8 @@ main:has(#home-videos:not([hidden])) #q{border:0;outline:0;background:transparen
  main:has(#home-videos:not([hidden])) header{background-position:right 19px}
  .preview strong{font-size:21px}
 }
+@media(max-width:430px){.turns{gap:2px}.turns span{margin-right:1px;font-size:11px}.turns button{width:34px}.bar .kicker{letter-spacing:.07em}}
+.turns .video-auto{font:600 14px system-ui;color:#782e40}
 </style><main><header><span id="city">Londra</span><h1><a href="./" id="home">müze ne abi?</a></h1><p>Gitmeden önce, neye bakacağını bil.</p></header><form id="search"><input id="q" aria-label="Müze ara" required placeholder="Müze ara"><button>Ara</button></form><section id="home-videos" aria-label="İngiltere ile ilgili videolar" hidden></section><div id="out" aria-live="polite"></div></main><dialog id="player" aria-label="Video"></dialog><script src="videos.js"></script><script src="gallery.js"></script><script id="app-source" type="text/plain">
 const $=id=>document.getElementById(id),out=$('out');const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const enc=encodeURIComponent;const link=(url,label)=>'<a target="_blank" rel="noopener" href="'+esc(url)+'">'+esc(label)+'</a>';const api=async(lang,params)=>{const r=await fetch('https://'+lang+'.wikipedia.org/w/api.php?'+new URLSearchParams({...params,format:'json',origin:'*'}),{signal:AbortSignal.timeout(11000)});if(!r.ok)throw Error();return r.json()};const norm=s=>s.toLocaleLowerCase('en').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
 let seq=0;
@@ -196,7 +198,7 @@ function localShow(r){
  const place=r.name+', '+address,status=today(r),event=r.event&&n>=20261229&&n<=r.event[1]?r.event:null
  const tools=archive(r)?'':'<div class="actions">'+link('https://www.google.com/maps/search/?api=1&query='+enc(place),'Haritada aç')+link('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+enc(r.name+' ziyareti')+'&location='+enc(place)+'&details='+enc(schedule(r)),'Takvime ekle')+'</div>'
  const sources=[link(r.source,'Ziyaret bilgileri'),r.other&&link(r.other,'Ek kaynak'),r.slug&&link('https://www.artfund.org/explore/museums-and-galleries/'+r.slug,'Art Fund')].filter(Boolean)
- const intro='<article id="intro"><h3>Müze hakkında</h3><div id="bio"><p>'+esc(r.about)+'.</p><p>'+esc(r.detail)+'</p></div><div id="photo"></div><div id="building">'+(r.building?'<h3>Binanın hikâyesi</h3>'+esc(r.building):'')+'</div></article>'
+ const intro='<article id="intro"><h3>Müze hakkında</h3><div id="bio"><p>'+esc(r.about)+'.</p><p>'+esc(r.detail).replace(/\n\n/g,'</p><p>')+'</p></div><div id="photo"></div><div id="building">'+(r.building?'<h3>Binanın hikâyesi</h3>'+esc(r.building):'')+'</div></article>'
  out.innerHTML='<article><small>'+esc(r.district)+' · Londra</small><h2>'+esc(r.name)+'</h2>'+museumPhoto(r)+tools+'</article>'+
  '<article class="visit"><h3>Ziyaret bilgileri</h3><p>'+esc(address)+'</p>'+(fee(r)?'<p><b>'+esc(fee(r))+'</b></p>':'')+
  (status?'<p class="today">'+esc(status)+'</p>':'')+(status===schedule(r)?'':'<p>'+esc(schedule(r))+'</p>')+

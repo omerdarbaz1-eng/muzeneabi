@@ -33,7 +33,35 @@ window.homeVideos = (() => {
     if (event.target === player) player.close()
   })
 
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
+  const search = document.getElementById('search')
+  let timer, paused = reduced.matches, hovering = false
+  const toggle = document.createElement('button')
+  toggle.type = 'button'
+  toggle.className = 'video-auto'
+  function schedule() {
+    clearTimeout(timer)
+    toggle.textContent = paused ? '▶' : 'Ⅱ'
+    toggle.setAttribute('aria-label', paused ? 'Otomatik geçişi başlat' : 'Otomatik geçişi durdur')
+    toggle.title = toggle.getAttribute('aria-label')
+    if (!active || paused || hovering || document.hidden || player.open ||
+        videos?.length < 2 || !videos || search.contains(document.activeElement) ||
+        (panel.contains(document.activeElement) && document.activeElement !== toggle)) return
+    timer = setTimeout(() => next(1, true), 12000)
+  }
+  toggle.onclick = () => { paused = !paused; schedule() }
+  reduced.addEventListener('change', () => { paused = reduced.matches; schedule() })
+  document.addEventListener('visibilitychange', schedule)
+  document.addEventListener('focusin', schedule)
+  document.addEventListener('focusout', () => queueMicrotask(schedule))
+  panel.addEventListener('pointerenter', e => {
+    if (e.pointerType === 'mouse') { hovering = true; schedule() }
+  })
+  panel.addEventListener('pointerleave', () => { hovering = false; schedule() })
+  player.addEventListener('close', schedule)
+
   function play(item) {
+    clearTimeout(timer)
     const controls = document.createElement('div')
     controls.className = 'dialog-actions'
     const open = document.createElement('a')
@@ -58,8 +86,9 @@ window.homeVideos = (() => {
     player.scrollTop = 0
   }
 
-  function next(step=1) {
+  function next(step=1, automatic=false) {
     if (!active || !videos?.length) return
+    const keepFocus = document.activeElement === toggle
     const ids = videos.map(v => v.href)
     const key = storageKey + ':shuffle'
     let last
@@ -69,7 +98,9 @@ window.homeVideos = (() => {
     } catch {}
     if (!Array.isArray(rotation?.ids) || rotation.ids.join() !== ids.join() ||
         !Array.isArray(rotation.order) || !Number.isInteger(rotation.cursor)) {
-      rotation = {ids, order:[], cursor:-1}
+      // Newly imported clips appear first on a returning visitor's next round.
+      const fresh = Array.isArray(rotation?.ids) ? ids.filter(id => !rotation.ids.includes(id)) : []
+      rotation = {ids, order:[], cursor:-1, fresh}
     }
     const {order} = rotation
     if (step < 0 && rotation.cursor > 0) {
@@ -80,6 +111,11 @@ window.homeVideos = (() => {
         for (let i=batch.length-1; i>0; i--) {
           const j = Math.floor(Math.random()*(i+1))
           ;[batch[i],batch[j]] = [batch[j],batch[i]]
+        }
+        if (rotation.fresh?.length) {
+          const fresh = new Set(rotation.fresh)
+          batch.sort((a,b) => Number(fresh.has(b))-Number(fresh.has(a)))
+          delete rotation.fresh
         }
         if (batch.length>1 && batch[0]===(order.at(-1) || last)) {
           batch.push(batch.shift())
@@ -119,6 +155,7 @@ window.homeVideos = (() => {
         }
         nav.append(button)
       }
+      nav.append(toggle)
       bar.append(nav)
     }
     const preview = document.createElement('button')
@@ -134,10 +171,13 @@ window.homeVideos = (() => {
     }
     const copy = document.createElement('span')
     copy.innerHTML = '<small>@omerdarbaz</small><strong aria-live="polite"></strong><span class="play">Videoyu izle</span>'
+    if (automatic) copy.querySelector('strong').removeAttribute('aria-live')
     copy.querySelector('strong').textContent = item.title || item.platform
     preview.append(copy)
     panel.replaceChildren(bar, preview)
     panel.hidden = false
+    if (keepFocus) toggle.focus({preventScroll:true})
+    schedule()
   }
 
   let loading
@@ -164,6 +204,8 @@ window.homeVideos = (() => {
 
   function hide() {
     if (player.open) player.close()
+    clearTimeout(timer)
+    hovering = false
     active = false
     panel.replaceChildren()
     panel.hidden = true

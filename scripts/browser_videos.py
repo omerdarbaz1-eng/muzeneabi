@@ -81,6 +81,36 @@ def test(browser, base):
             upcoming.append(selected())
         assert len(set(upcoming))==len(videos) and upcoming[0]!=seen[-1]
         print(len(seen),'unique configured embeds cycled')
+        page.mouse.move(0,0)
+        page.clock.install()
+        page.reload()
+        before=selected()
+        page.clock.fast_forward(12500)
+        after=selected()
+        assert before != after, 'Idle preview did not rotate'
+        page.click('[aria-label="Otomatik geçişi durdur"]')
+        page.mouse.move(0,0)
+        page.clock.fast_forward(25000)
+        assert selected()==after
+        page.click('[aria-label="Otomatik geçişi başlat"]')
+        page.mouse.move(0,0)
+        page.locator('#q').focus()
+        page.clock.fast_forward(13000)
+        assert selected()==after
+        card.click()
+        page.clock.fast_forward(13000)
+        assert selected()==after and frame.get_attribute('src')==after
+        page.keyboard.press('Escape')
+        frame.wait_for(state='detached')
+        page.emulate_media(reduced_motion='reduce')
+        page.reload()
+        still=selected()
+        page.clock.fast_forward(13000)
+        assert selected()==still
+        videos.insert(0,'https://www.instagram.com/reel/NEWtest1234/')
+        page.reload()
+        assert '/NEWtest1234/' in selected()
+        print('Idle rotation, pause, search, playback, reduced motion and new item passed')
     assert not errors,errors
     page.close()
     print('Video rotation and British Museum navigation passed')

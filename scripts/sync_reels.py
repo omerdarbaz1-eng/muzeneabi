@@ -11,8 +11,11 @@ FEED = Path("data/videos.json")
 
 
 def discover(html):
-    codes = re.findall(r'"(?:shortcode|code)":"([a-zA-Z0-9_-]{10,12})"', html.replace(chr(92), ''))
-    return list(dict.fromkeys(codes))[:12]
+    from html import unescape
+    markup = unescape(html).replace(chr(92), '')
+    codes = re.findall(r'"(?:shortcode|code)"\s*:\s*"([\w-]{10,12})"', markup, re.ASCII)
+    codes.extend(re.findall(r'href=["\x27](?:https://www\.instagram\.com)?/(?:omerdarbaz/)?(?:reels?|p)/([\w-]{10,12})(?=[/?#"\x27])', markup, re.ASCII))
+    return list(dict.fromkeys(codes))[:24]
 
 
 def inspect_post(browser, code):
@@ -26,7 +29,7 @@ def inspect_post(browser, code):
         page.locator('[aria-label="Play"]').first.wait_for(timeout=7000)
         text = page.locator("body").inner_text().strip()
         linked = page.evaluate("()=>Array.from(document.links,a=>a.pathname)")
-        if text.splitlines()[0].strip().lower() != ACCOUNT or f"/{ACCOUNT}/" not in linked:
+        if text.splitlines()[0].strip().lstrip("@").lower() != ACCOUNT or f"/{ACCOUNT}/" not in linked:
             raise ValueError("Account mismatch")
         caption = text.rsplit("\n"+ACCOUNT+"\n",1)[-1].strip().splitlines()[0]
         title = caption.split('#')[0].strip()
@@ -60,6 +63,8 @@ def main():
         page.goto(f'{ROOT}{ACCOUNT}/embed/', wait_until="domcontentloaded")
         page.wait_for_timeout(3500)
         codes = discover(page.content())
+        links = page.locator('a[href]').evaluate_all('(links) => links.map(a=>a.href)')
+        codes = list(dict.fromkeys(codes + discover(' '.join(f'href="{url}"' for url in links))))[:24]
         if not codes or ACCOUNT not in page.locator("body").inner_text().lower():
             raise RuntimeError("Profile unavailable, retaining saved videos")
         page.close()
@@ -87,6 +92,16 @@ def main():
         temp.write_text(json.dumps(additions+rows,ensure_ascii=False,indent=2)+'\n')
         temp.replace(FEED)
     print(len(additions), "new videos")
+    import os
+    if summary := os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(summary, "a", encoding="utf-8") as report:
+            print("## @omerdarbaz video kontrolü", file=report)
+            print(f"\nProfilde görünen gönderi sayısı {len(codes)}. "
+                  f"Yeni video sayısı {len(additions)}. "
+                  f"Listede {len(rows)+len(additions)} video var.", file=report)
+            rejected = len(candidates)-passed
+            if rejected:
+                print(f"\nDoğrulanamayan aday sayısı {rejected}. Ayrıntılar çalışma kaydında.", file=report)
 
 
 if __name__ == "__main__":
