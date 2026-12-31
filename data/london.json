@@ -7423,14 +7423,14 @@
     "area": "Clerkenwell",
     "district": "Islington",
     "price": "Bilet fiyatı tarihe ve seçeneğe göre değişiyor. Güncel ücret için müzenin rezervasyon takvimine bak.",
-    "hours": "Genellikle 10.00–17.00, seçili günlerde",
+    "hours": "Salı–pazar 10.00–17.00; son Mail Rail 16.00. Okul tatillerinde bazı pazartesiler açık.",
     "about": "Yeraltı posta treni Mail Rail ve mektup taşımacılığı",
     "source": "https://www.postalmuseum.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/74189-the-postal-museum-and-mail-rail",
-    "pass": "Girişte %50 indirim",
+    "pass": "National Art Pass ile %50 indirim.",
     "slug": "the-postal-museum",
     "detail": "Londra sokaklarının altındaki Mail Rail, bir zamanlar şehrin posta trafiğinin bir bölümünü taşıyordu. Yolcu taşımak için tasarlanmamış bu dar tünelleri küçük bir trenin içinden görmek, bir mektubun şehrin bir ucundan diğerine ulaşması için kurulan altyapıyı görünür kılıyor.\n\nMüzenin sergi alanıyla tren deneyimi için ayrı zaman ayır. Bilette belirtilen Mail Rail saati yolculuk için önemli. Trene binmeden önce giriş koşullarını da kontrol et. Ücretli bilet alan engelli ziyaretçiye eşlik eden bakım görevlisi sergilere ve tren deneyimine ücretsiz katılabiliyor.",
-    "addr": "WC1X 0DL",
+    "addr": "15–20 Phoenix Place, London WC1X 0DA",
     "id": "postal-museum",
     "building": "2017’de açılan müze Mount Pleasant posta altyapısıyla bağlantılıdır.",
     "photo": {
@@ -7448,9 +7448,16 @@
     ],
     "researchSources": [
       "https://www.postalmuseum.org/visit-us/",
-      "https://www.visitlondon.com/things-to-do/place/74189-the-postal-museum-and-mail-rail"
+      "https://www.visitlondon.com/things-to-do/place/74189-the-postal-museum-and-mail-rail",
+      "https://staging1.postalmuseum.org/visit-us/tickets/",
+      "https://staging1.postalmuseum.org/visit-us/what-to-expect/mail-rail/",
+      "https://www.ianvisits.co.uk/venues/postal-museum/",
+      "https://www.littlebird.co.uk/idea/ride-mail-rail-at-the-postal-museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Önceden rezervasyon önerilir. Mail Rail erişim kısıtları nedeniyle trene binemeyenler için indirimli bilet ve alternatif görsel deneyim mevcut. Sorted! çocuk oyun alanı ayrı biletli.",
+    "visitVerification": "Normal saatler ve Art Pass iki kaynakla destekleniyor. Fiyatlar farklı listelendiği ve güncel ana resmî bilet sayfası doğrulanamadığı için kesin ücret yayımlanmadı.",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Pushkin House",
@@ -10482,7 +10489,7 @@
     "name": "Whitewebbs Museum of Transport",
     "area": "Crews Hill",
     "district": "Enfield",
-    "addr": "EN2 9HW",
+    "addr": "Whitewebbs Road, Enfield EN2 9HW",
     "price": "Ücretli. Yetişkin ve aile tarifeleri için müzenin ziyaret sayfasını kontrol et.",
     "hours": "5 Ocak 2027’de yeniden açılıyor. Salı günleri ve genellikle ayın son pazarı 10.00–16.00, son giriş 15.00.",
     "about": "Eski pompa istasyonunda ulaşım araçları",
@@ -10490,15 +10497,19 @@
     "other": "https://www.visitlondon.com/things-to-do/place/815548-whitewebbs-museum-of-transport",
     "detail": "Enfield’daki eski su pompa istasyonunda otomobiller, motosikletler ve bisikletler bir arada sergileniyor. Garaj ekipmanları da koleksiyonun bir parçası. Bir aracın yola çıkması kadar bakımının nasıl yapıldığına da bakabilirsin.\n\nBir bisikletle erken dönem motosikletin gidonuna, zincirine ve tekerleklerine dikkat et. Motorun eklenmesi hangi parçaları değiştirmiş? Gönüllüler tarafından işletilen müze ziyaret için iki ila üç saat ayrılmasını öneriyor. Demiryolu vagonu inşaat çalışmaları nedeniyle geçici olarak kapalı.",
     "id": "whitewebbs-museum-of-transport",
-    "building": "19. yüzyıl sonlarında inşa edilen eski su pompa istasyonu ulaşım koleksiyonuna ev sahipliği yapar.",
+    "building": "1898 tarihli Viktorya dönemi su pompa istasyonu.",
     "alias": [
       "Whitewebbs Ulaşım Müzesi"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.whitewebbsmuseum.co.uk/visiting",
-      "https://www.visitlondon.com/things-to-do/place/815548-whitewebbs-museum-of-transport"
-    ]
+      "https://www.visitlondon.com/things-to-do/place/815548-whitewebbs-museum-of-transport",
+      "https://www.whitewebbsmuseum.co.uk/about"
+    ],
+    "access": "Ücretsiz otopark; yardımcı köpekler kabul ediliyor. Engelli ziyaretçiye eşlik eden ve belgesi olan bakım görevlisi ücretsiz. Grup ziyaretleri önceden düzenlenmeli. Demiryolu vagonu geçici olarak kapalı.",
+    "visitVerification": "Resmî ziyaret sayfası yetişkin £13, çocuk £6, aile £35 bildiriyor; VisitLondon yetişkin £10 ve çocuk £5 listeliyor. Bağımsız güncel tarife doğrulanana kadar kesin fiyat alanı değiştirilmedi. Açılış saatleri iki kaynakta uyumlu.",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Wiener Holocaust Library",
