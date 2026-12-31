@@ -2763,7 +2763,7 @@
     "district": "Westminster",
     "addr": "W1S 4BS",
     "price": "0",
-    "hours": "Hafta içi 09.00–17.00",
+    "hours": "Pazartesi–cuma 09.00–17.00; resmî tatillerde kapalı. 31 Ocak 2027 dahil geçici olarak kapalı. Özel etkinlikler erişimi sınırlayabilir.",
     "about": "Michael Faraday’ın laboratuvarı",
     "source": "https://www.rigb.org/visit",
     "other": "https://www.ianvisits.co.uk/venues/faraday-museum/",
@@ -2779,7 +2779,11 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Royal_Institution_Shepherd_TH.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.rigb.org/visit"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Fashion and Textile Museum",
@@ -2818,9 +2822,9 @@
     "name": "Fenton House",
     "area": "Hampstead",
     "district": "Camden",
-    "addr": "NW3 6SP",
+    "addr": "Hampstead Grove, Hampstead, London NW3 6SP",
     "price": "14",
-    "hours": "2027 ilkbaharına kadar kapalı",
+    "hours": "2027 ilkbaharına kadar ev ve bahçe kapalı; kesin açılış tarihi henüz açıklanmadı.",
     "about": "Hampstead’de tarihî klavyeli çalgılar ve porselenler",
     "source": "https://www.nationaltrust.org.uk/visit/london/fenton-house-and-garden",
     "other": "https://www.visitlondon.com/things-to-do/place/175321-national-trust-fenton-house",
@@ -2836,7 +2840,12 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fenton_House_-_Adamson.jpg"
-    }
+    },
+    "access": "2026 itibarıyla ön rezervasyon kaldırıldı; bilet girişte alınır. Ev ve bahçe için yetişkin £14, 5–17 yaş £7, 5 yaş altı ücretsiz; 2027 tarifesi değişebilir.",
+    "researchSources": [
+      "https://www.nationaltrust.org.uk/visit/london/fenton-house-and-garden"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Alexander Fleming Laboratory Museum",
@@ -2857,9 +2866,9 @@
     "name": "Florence Nightingale Museum",
     "area": "Lambeth",
     "district": "Lambeth",
-    "addr": "SE1 7EP",
+    "addr": "St Thomas’ Hospital, 2 Lambeth Palace Road, London SE1 7EP",
     "price": "12",
-    "hours": "B",
+    "hours": "Salı–pazar 10.00–17.00 (son giriş 16.30); ayın son perşembesi 20.00’ye kadar. 31 Aralık 2026 ve 1 Ocak 2027 kapalı.",
     "about": "Florence Nightingale’in Kırım Savaşı yılları ve modern hemşirelik",
     "source": "https://www.florence-nightingale.co.uk/visiting-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/92090-florence-nightingale-museum",
@@ -2877,15 +2886,23 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Florence_Nightingale_Museum_-_Joy_of_Museums.jpg"
-    }
+    },
+    "access": "Tek katta tekerlekli sandalye erişimi, erişilebilir tuvalet ve bebek bakım alanı. Bilet çevrimiçi veya kapıda; doğrudan alınan bilet bir yıl geçerli. 5–16 yaş £6, aile £30, öğrenci £7, indirimli £10.",
+    "researchSources": [
+      "https://www.florence-nightingale.co.uk/visiting-us/",
+      "https://www.florence-nightingale.co.uk/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/florence-nightingale-museum",
+      "https://medicalmuseums.org/museum/florence-nightingale-museum/visitor"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Forty Hall Museum",
     "area": "Forty Hill",
     "district": "Enfield",
-    "addr": "EN2 9HA",
+    "addr": "Forty Hill, Enfield, London EN2 9HA",
     "price": "0",
-    "hours": "Mevsiminde perşembe–pazar 11.00–16.00",
+    "hours": "Resmî kış programı (1 Kasım–31 Mart): perşembe–pazar 11.00–16.00. Art Fund ocak–mart için yalnız hafta sonu ve resmî tatilleri listeliyor; ziyaret öncesi teyit edin.",
     "about": "17. yüzyılda Enfield’da malikâne hayatı",
     "source": "https://fortyhallestate.co.uk/plan-your-visit/getting-here",
     "other": "https://www.artfund.org/explore/museums-and-galleries/forty-hall-museum",
@@ -2901,15 +2918,21 @@
       "license": "CC0",
       "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Forty_Hall_1.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.fortyhallestate.co.uk/plan-your-visit",
+      "https://www.artfund.org/explore/museums-and-galleries/forty-hall-museum",
+      "https://www.fortyhallfarm.org.uk/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Foundling Museum",
     "area": "Bloomsbury",
     "district": "Camden",
-    "addr": "WC1N 1AZ",
+    "addr": "40 Brunswick Square, London WC1N 1AZ",
     "price": "Yetişkin £14.50 (online £13.50); indirimli £13 (online £12); 21 yaş ve altı ücretsiz.",
-    "hours": "Salı–cumartesi 10.00–17.00; pazar 11.00–17.00; pazartesi ve 1 Ocak kapalı.",
+    "hours": "Salı–cumartesi 10.00–17.00; pazar 11.00–17.00; pazartesi ve 1 Ocak 2027 kapalı. 9 Ocak 16.00’da kapanır.",
     "about": "Foundling Hospital’da büyüyen çocuklar ve ailelerinden kalan hatıralar",
     "source": "https://foundlingmuseum.org.uk/visit-us/",
     "other": "https://www.ianvisits.co.uk/venues/foundling-museum/",
@@ -2919,7 +2942,9 @@
     "researchSources": [
       "https://foundlingmuseum.org.uk/our-story/history/",
       "https://foundlingmuseum.org.uk/visit-us/",
-      "https://www.visitlondon.com/things-to-do/place/170644-foundling-museum"
+      "https://www.visitlondon.com/things-to-do/place/170644-foundling-museum",
+      "https://foundlingmuseum.org.uk/visit-us/ticketing-information/",
+      "https://www.artfund.org/explore/museums-and-galleries/foundling-museum"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -2931,7 +2956,10 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Foundling_Museum_-Brunswick_Square_-London_-15July2009.jpg"
-    }
+    },
+    "pass": "Ücretsiz giriş",
+    "access": "Bilet bir yıl geçerli; çevrimiçi alım £1 daha ucuz. Engelli ziyaretçi £13 (çevrimiçi £12), bir refakatçi ücretsiz.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Francis Skaryna Belarusian Library and Museum",
@@ -2968,13 +2996,15 @@
     "pass": "Girişte %50 indirim",
     "slug": "freud-museum",
     "detail": "Freud Viyana’dan ayrılırken çalışma odasının eşyalarını Londra’ya getirdi. Ünlü divanı bugün hâlâ antik nesne koleksiyonunun önünde duruyor.\n\nFreud’un çalışma odasındaki özgün divan, Viyana’dan getirilen antik nesneler ve kişisel kitaplığı psikanalizin gelişimine ışık tutar.",
-    "addr": "NW3 5SX",
+    "addr": "20 Maresfield Gardens, Hampstead, London NW3 5SX",
     "id": "freud-museum",
     "building": "Freud ailesi Nazi zulmünden kaçarak 1938’de bu eve yerleşti. Anna Freud’un vasiyetiyle 1986’da müze açıldı.",
     "researchSources": [
       "https://www.freud.org.uk/about-us/the-house/",
       "https://www.freud.org.uk/visit/",
-      "https://www.visitlondon.com/things-to-do/place/169272-freud-museum"
+      "https://www.visitlondon.com/things-to-do/place/169272-freud-museum",
+      "https://www.artfund.org/explore/museums-and-galleries/freud-museum",
+      "https://www.freud.org.uk/about-us/"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -2986,7 +3016,9 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Garden,_Freud_Museum_London,_20_Maresfield_Gardens_-_geograph.org.uk_-_7605189.jpg"
-    }
+    },
+    "access": "Saatli çevrimiçi rezervasyon veya müsaitlik varsa kapıda giriş. Sesli rehber bilete dahil; telefon ve kulaklıkla kullanılabilir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Fulham Palace",
@@ -3060,20 +3092,22 @@
     "name": "Garden Museum",
     "area": "Lambeth",
     "district": "Lambeth",
-    "addr": "SE1 7LB",
+    "addr": "Lambeth Palace Road, London SE1 7LB",
     "price": "Yetişkin £16; 65+ £13; öğrenci ve 7–18 yaş £9; 6 yaş ve altı ücretsiz.",
-    "hours": "Sal–Cum 10.00–16.00; Cmt–Paz 10.00–17.00; 21 Aralık–4 Ocak kapalı.",
+    "hours": "Salı–cuma 10.00–16.00; cumartesi–pazar 10.00–17.00; pazartesi kapalı. 4 Ocak 2027 dahil kapalı. Son giriş kapanıştan 30 dakika önce.",
     "about": "Eski St Mary kilisesinde bahçecilik tarihi",
     "source": "https://www.gardenmuseum.org.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/281260-the-garden-museum",
-    "pass": "£8",
+    "pass": "Girişte %50 indirim (£8)",
     "slug": "garden-museum",
     "detail": "Eski St Mary-at-Lambeth Kilisesi’nde kurulan müzenin avlusunda bitki koleksiyoncusu Tradescant ailesinin mezarı da bulunuyor.\n\nBahçe aletleri, bahçe tasarımı ve bitki yetiştiriciliği tarihine ilişkin koleksiyonlar ile Tradescant ailesinin mezarı ziyaretin önemli duraklarıdır.",
     "id": "garden-museum",
     "building": "1977’de eski St Mary-at-Lambeth kilisesini korumak amacıyla kuruldu.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
-      "https://www.gardenmuseum.org.uk/visit/"
+      "https://www.gardenmuseum.org.uk/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/garden-museum",
+      "https://southbank.london/see-and-do/the-garden-museum"
     ],
     "photo": {
       "src": "photos/garden-museum.jpg",
@@ -3084,7 +3118,8 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Lambeth_Garden_Museum_-_geograph.org.uk_-_3916897.jpg"
-    }
+    },
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Garrick's Temple to Shakespeare",
