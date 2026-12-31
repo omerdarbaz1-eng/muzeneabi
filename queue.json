@@ -64,7 +64,7 @@
       "no_matching_signal"
     ],
     "design-museum": [
-      "need_other_domain"
+      "review_hours_overlap"
     ],
     "discover-greenwich": [
       "no_matching_signal"
@@ -77,11 +77,11 @@
     ],
     "dr-johnson-s-house": [
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "eastbury-manor-house": [
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "eltham-palace": [
       "need_other_domain"
@@ -90,8 +90,7 @@
       "need_other_domain"
     ],
     "estorick-collection-of-modern-italian-art": [
-      "review_price_context",
-      "need_other_domain"
+      "review_price_context"
     ],
     "fan-museum": [
       "review_price_context",
@@ -611,10 +610,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 76,
-    "missing_primary": 21,
-    "no_evidence": 34,
-    "primary_only": 116
+    "compare_sources": 81,
+    "missing_primary": 22,
+    "no_evidence": 33,
+    "primary_only": 111
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -649,13 +648,13 @@
     "design-museum": "compare_sources",
     "discover-greenwich": "compare_sources",
     "dorich-house": "compare_sources",
-    "down-house": "primary_only",
-    "dr-johnson-s-house": "primary_only",
-    "dulwich-picture-gallery": "no_evidence",
-    "eastbury-manor-house": "primary_only",
-    "eltham-palace": "primary_only",
+    "down-house": "compare_sources",
+    "dr-johnson-s-house": "compare_sources",
+    "dulwich-picture-gallery": "missing_primary",
+    "eastbury-manor-house": "compare_sources",
+    "eltham-palace": "compare_sources",
     "enfield-museum": "primary_only",
-    "estorick-collection-of-modern-italian-art": "primary_only",
+    "estorick-collection-of-modern-italian-art": "compare_sources",
     "fan-museum": "primary_only",
     "faraday-museum": "compare_sources",
     "fashion-and-textile-museum": "compare_sources",
