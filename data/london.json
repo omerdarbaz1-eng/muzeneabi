@@ -4464,34 +4464,44 @@
     "name": "Kennel Club Dog Art Gallery",
     "area": "",
     "district": "Westminster",
-    "price": "0",
-    "hours": "Hafta içi randevuyla",
+    "price": "Ücretsiz; özel grup turu kişi başı £15.",
+    "hours": "Pazartesi–cuma 09.30–16.30, yalnızca randevuyla. 4 Ocak 2027’de yeniden açılır.",
     "about": "Köpek tasvirli resimler ve heykeller",
     "source": "https://www.royalkennelclub.com/memberships/our-club-and-venues/gallery/",
-    "detail": "Köpek portreleri ve spor resimleri, farklı ırkların görünüşü kadar insanlar ile hayvanlar arasındaki ilişkinin nasıl resmedildiğini de gösteriyor.\n\nKöpek portreleri ve tarihî baskılar hayvanların sanat tarihindeki temsilini gösterir.",
-    "addr": "W1J 8AB",
+    "detail": "Mayfair’deki Royal Kennel Club merkezinin alt katındaki galeri, köpeklerin sanat ve toplumsal yaşam içindeki yerini inceler. Koleksiyonda MS 8–41 tarihli tazı figürlü Kelt sikkesinden 19. ve 20. yüzyıl portrelerine kadar farklı dönemlerden eserler bulunur.\n\nLeaders of the Pack sergisi 26 Mart 2027’ye kadar kadın sanatçıların köpek portreleri üzerinden mesleki bağımsızlık kazanmalarını ele alıyor. Cultured Canines seramik sergisi 31 Mart 2027’ye kadar sürüyor. Galeriye asansörle erişilebilir; ziyaret için artgallery@royalkennelclub.com adresinden randevu alınmalıdır.",
+    "addr": "10 Clarges Street, London W1J 8AB",
     "id": "kennel-club-dog-art-gallery",
-    "building": "Kennel Club bünyesindeki uzmanlık sanat koleksiyonudur."
+    "building": "Kennel Club bünyesindeki uzmanlık sanat koleksiyonudur.",
+    "alias": "Royal Kennel Club Art Gallery; Köpek Sanatı Galerisi",
+    "researchSources": [
+      "https://www.royalkennelclub.com/memberships/our-club-and-venues/gallery/",
+      "https://www.ianvisits.co.uk/venues/the-royal-kennel-club-art-gallery/",
+      "https://www.royalkennelclub.com/about-us/resources/media-centre/2026/september/a-tail-as-old-as-time-rkc-ceramics-exhibition-explores-the-ancient-myths-and-stories-behind-beloved-dog-breeds/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kensington Palace",
     "area": "Kensington Gardens",
     "district": "Kensington and Chelsea",
-    "price": "Yetişkin £16’dan, çocuk (16 yaş altı) £8’dan başlayan fiyatlar.",
-    "hours": "29 Aralık kapalı; 30 Aralık–3 Ocak 10.00–16.00. Kraliçe daireleri ve King's Gallery 2027 ilkbaharına kadar kapalı.",
+    "price": "3 Ocak 2027’ye kadar yetişkin £16, 5–17 yaş £8, indirimli £12,80; 6 Ocak–24 Mart yetişkin £13, 5–17 yaş £6,50, indirimli £10,40. 5 yaş altı ücretsiz (bağış hariç).",
+    "hours": "31 Aralık–3 Ocak 10.00–16.00, son giriş 15.00. Queen’s State Apartments ve King’s Gallery 2027 ilkbaharına kadar kapalı.",
     "about": "Kraliçe Victoria’nın çocukluk odaları ve saray yaşamı",
     "source": "https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/?Step=View",
     "other": "https://www.visitlondon.com/things-to-do/place/428001-kensington-palace",
-    "pass": "Girişte %50 indirim",
+    "pass": "HRP’nin güncel duyurusuna göre 24 Mart 2027’ye kadar ücretsiz; Art Fund genel listesinde %50 indirim yazıyor.",
     "slug": "kensington-palace",
     "detail": "Kraliçe Victoria’nın çocukluk odaları ile devlet daireleri, saraydaki aile hayatı ve resmî kabuller için ayrılmış alanları karşılaştırma fırsatı sunuyor.\n\nKraliyet devlet daireleri ve Victoria’nın çocukluk mekânları farklı saray yaşamlarını anlatır.",
-    "addr": "W8 4PX",
+    "addr": "Kensington Palace, Kensington Gardens, London W8 4PX",
     "id": "kensington-palace",
     "building": "17. yüzyıldaki Nottingham House, William ve Mary döneminde kraliyet sarayına dönüştürüldü.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
       "https://www.hrp.org.uk/kensington-palace/visit/",
-      "https://www.hrp.org.uk/kensington-palace/visit/opening-and-closing-times/"
+      "https://www.hrp.org.uk/kensington-palace/visit/opening-and-closing-times/",
+      "https://www.hrp.org.uk/kensington-palace/visit/tickets-and-prices/?Step=View",
+      "https://www.hrp.org.uk/kensington-palace/visit/faqs/",
+      "https://www.artfund.org/explore/museums-and-galleries/kensington-palace"
     ],
     "photo": {
       "src": "photos/kensington-palace.jpg",
@@ -4785,12 +4795,12 @@
     "name": "Lambeth Palace",
     "area": "Lambeth",
     "district": "Lambeth",
-    "price": "Tura göre",
-    "hours": "Seçili günlerde rehberli tur",
+    "price": "2027 etkinlik tarifeleri henüz açıklanmadı.",
+    "hours": "Düzenli rehberli turlar şu anda yapılmıyor. 2027 HOPE Days tarihleri ocakta açıklanacak.",
     "about": "Canterbury Başpiskoposu’nun Londra konutu",
     "source": "https://www.visitlondon.com/things-to-do/place/124366-lambeth-palace",
-    "detail": "Thames’in Westminster karşısındaki kıyısında bulunan saray, Canterbury başpiskoposlarının Londra’daki tarihî ikametgâhı.\n\nŞapel ve tarihî salonlar başpiskoposluk tarihini yansıtır; erişim turlara bağlıdır.",
-    "addr": "SE1 7JU",
+    "detail": "Thames’in Westminster karşısındaki kıyısında bulunan saray, Canterbury başpiskoposlarının tarihî Londra ikametgâhı ve hâlen kullanılan bir çalışma mekânıdır.\n\nŞapel, Great Hall ve Guard Room seçili etkinliklerde ziyaret edilebilir. Çoğu alanda basamaksız erişim vardır. Kütüphane turları ayrı programlanır; sarayın düzenli turları şu anda yapılmamaktadır.",
+    "addr": "Lambeth Palace Road, London SE1 7JU",
     "id": "lambeth-palace",
     "building": "Orta Çağ kökenli sarayın Morton’s Tower kapısı 15. yüzyıl sonlarına tarihlenir.",
     "photo": {
@@ -4802,7 +4812,13 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:West_side_of_Lambeth_Palace_Gatehouse,_Lambeth_Palace_Road,_London_-_geograph.org.uk_-_7263127.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.archbishopofcanterbury.org/lambeth-palace/visit/tours-and-open-days",
+      "https://www.archbishopofcanterbury.org/lambeth-palace/visit",
+      "https://www.visitlondon.com/things-to-do/place/124366-lambeth-palace"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Landmark Arts Centre",
@@ -5071,11 +5087,11 @@
     "area": "City of London",
     "district": "City of London",
     "price": "0",
-    "hours": "Salı–cumartesi 10.00–18.00, pazar 12.00–17.00",
+    "hours": "Salı–cumartesi 10.00–18.00, pazar 12.00–17.00; eğitim döneminde çarşamba 12.30–18.00; ayın ilk perşembesi 20.00’ye kadar. Pazartesi ve yılbaşı resmî tatili kapalı.",
     "about": "Roma Londrası’nda Mithras tapınağı ve kazı buluntuları",
     "source": "https://www.visitlondon.com/things-to-do/place/45615751-london-mithraeum",
-    "detail": "1954’te ortaya çıkarılan Mithras Tapınağı, özgün konumuna yakın bir yerde yeniden kuruldu. Işık ve ses düzeni kaybolan duvarların sınırlarını hissettiriyor.\n\nKazılardan çıkan yazı tabletleri Roma Londra’sının ticari ve gündelik yaşamını belgeler.",
-    "addr": "EC4N 8AA",
+    "detail": "1954’te keşfedilen Roma tapınağı, Bloomberg’in merkez binasının altında arkeolojik buluntularla birlikte yeniden yorumlanıyor. Işık ve sesle oluşturulan deneyim, antik Londinium’un dinî yaşamını düşünmeye davet ediyor.\n\nKazılardan çıkan gündelik eşyalar Roma kentinin ticari ve toplumsal tarihine ışık tutar. Giriş ücretsiz, önceden rezervasyon önerilir. Basamaksız erişim ve erişilebilir tuvalet bulunur. Anne Ryan’ın Folkmoot sergisi 9 Ocak 2027’ye kadar devam ediyor.",
+    "addr": "12 Walbrook, London EC4N 8AA",
     "id": "london-mithraeum",
     "building": "Roma tapınağı Bloomberg’in Londra merkezinin altında yeniden sergilenmektedir.",
     "photo": {
@@ -5094,7 +5110,15 @@
         "text": "Tapınağın taşındıktan sonra yeniden kurulan hâli bir ziyaretçiye çok etkileyici ve aslına sadık gelmiş.",
         "source": "https://www.reddit.com/comments/1u5ya05/"
       }
-    ]
+    ],
+    "alias": "Bloomberg SPACE; Mithras Tapınağı; Roma Londrası",
+    "researchSources": [
+      "https://static.frieze.com/files/event/press/FINAL%20V7%20SPACE_Press_Release_AR_Jul26.pdf?VersionId=.biN1bUBkSIsAdUp2V8EAZNaqU6oQrv.",
+      "https://www.artfund.org/explore/museums-and-galleries/london-mithraeum-bloomberg-space",
+      "https://www.fis.cityoflondon.gov.uk/whats-on/london-mithraeum-bloomberg-space",
+      "https://www.newexhibitions.com/gallery/2225"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "London Motorcycle Museum",
@@ -5152,34 +5176,43 @@
     "name": "London Sewing Machine Museum",
     "area": "Tooting",
     "district": "Wandsworth",
-    "addr": "SW17 7AA",
+    "addr": "308 Balham High Road, London SW17 7AA",
     "price": "0",
-    "hours": "Ayın ilk cumartesisi 14.00–17.00",
+    "hours": "Ayın ilk cumartesisi 14.00–17.00; 2 Ocak 2027 kış nedeniyle kapalı. Sonraki açılış 6 Şubat 2027. Normal saatler dışında bireysel ziyaret yapılamaz.",
     "about": "Ev tipi ve endüstriyel dikiş makineleri",
     "source": "https://www.craftysewer.com/acatalog/Opening-Times-30803.html",
     "winter": 20270102,
     "detail": "Balham’daki koleksiyonda el kranklı modellerden sanayi makinelerine geçişi izlemek mümkün. Aynı işin farklı mekanizmalarla nasıl yapıldığı özellikle ilginç.\n\nEv tipi ve endüstriyel makineler dikiş teknolojisinin gelişimini gösterir.",
     "id": "london-sewing-machine-museum",
-    "building": "Balham’daki Wimbledon Sewing Machine Company koleksiyonuyla ilişkilidir."
+    "building": "Balham’daki Wimbledon Sewing Machine Company koleksiyonuyla ilişkilidir.",
+    "alias": "Dikiş Makinesi Müzesi; Wimbledon Sewing Machine Museum",
+    "researchSources": [
+      "https://www.craftysewer.com/acatalog/Opening-Times-30803.html"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "London Transport Museum",
     "area": "Covent Garden",
     "district": "Westminster",
-    "price": "Yetişkin yıllık giriş kartı £27; indirimli £25; çocuklar ücretsiz; saatli giriş rezervasyonu gerekli.",
-    "hours": "Her gün 10.00–18.00; son giriş 17.15 (2024 resmî belge).",
+    "price": "Yıllık sınırsız kart £27, indirimli £25; 18 yaş altı ücretsiz. Off-Peak kart £22,50; uygun yerel sakinler £21,60. Ücretsiz saatli giriş bileti ayrıca gerekli.",
+    "hours": "Her gün 10.00–18.00. Son giriş için güncel bilet ekranını kontrol edin (kaynaklarda 17.00 ve 17.15).",
     "about": "Atlı otobüslerden metroya Londra ulaşımı",
     "source": "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7",
     "other": "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum",
-    "pass": "Girişte %50 indirim",
+    "pass": "National Art Pass: yalnızca Off-Peak yıllık kartta %50 (£11,25), gişeden; hafta içi 14.00 sonrası eğitim dönemi ve yaz tatilinde geçerli.",
     "slug": "london-transport-museum",
     "detail": "Covent Garden’daki eski çiçek pazarında atlı otobüslerden ilk yeraltı trenlerine kadar Londra’nın büyümesine eşlik eden araçlar sergileniyor.\n\nAtlı otobüsler, tarihî metro araçları ve ulaşım afişleri Londra’nın büyümesini anlatır. Acton’daki depo ayrı bir mekândır ve belirli günlerde ziyaret edilir.",
-    "addr": "WC2E 7BB",
+    "addr": "Covent Garden Piazza, London WC2E 7BB",
     "id": "london-transport-museum",
     "building": "Covent Garden’daki eski çiçek pazarı binasında 1980’de açıldı.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
-      "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7"
+      "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7",
+      "https://bookings.ltmuseum.co.uk/membership",
+      "https://itmuseum.co/pages/visit--tickets.html",
+      "https://itmuseum.co/pages/visit--opening-times.html",
+      "https://www.artfund.org/explore/museums-and-galleries/london-transport-museum"
     ],
     "photo": {
       "src": "photos/london-transport-museum.jpg",
@@ -5250,12 +5283,12 @@
     "name": "London Transport Museum Depot",
     "area": "Acton",
     "district": "Ealing",
-    "price": "Etkinliğe göre",
-    "hours": "S",
+    "price": "Discovery ve Design Icons turları yetişkin £20, indirimli £19, 4–17 yaş £11; aile turu yetişkin £15, çocuk £8. Yerel sakin indirimleri mevcut.",
+    "hours": "Yalnızca önceden bilet alınan rehberli turlar ve özel açık depo günlerinde.",
     "about": "Ulaşım müzesinin Acton’daki araç ve tabela deposu",
     "source": "https://www.ltmuseum.co.uk/visit/museum-depot",
-    "detail": "Acton’daki depoda ana müzeye sığmayan trenler, tabelalar ve afişler saklanıyor. Açık depo günleri için ayrı bilet almak gerekiyor.\n\nAna Covent Garden müzesinden farklı olarak koleksiyon saklama ve koruma işlevi öne çıkar.",
-    "addr": "118–120 Gunnersbury Lane, W3 9BQ",
+    "detail": "Acton’daki depo, Covent Garden müzesinden farklı olarak koleksiyonun saklandığı ve korunduğu çalışma alanıdır. Tarihî otobüsler, metro araçları, ulaşım tabelaları ve özgün afişler burada muhafaza edilir.\n\nRehberli turlar ulaşım teknolojisi ve grafik tasarım tarihine odaklanır. Çoğu tur tekerlekli sandalyeyle erişilebilir; aile turları özellikle 5–11 yaşa yöneliktir. Çalışan depoda belirli araçların görülmesi garanti değildir.",
+    "addr": "2 Museum Way, 118–120 Gunnersbury Lane, Acton, London W3 9BQ",
     "id": "london-transport-museum-depot",
     "building": "Acton’daki depo 1999’da açıldı.",
     "photo": {
@@ -5267,7 +5300,15 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Steam_at_London_Transport_Museum%27s_Acton_Depot_-_geograph.org.uk_-_3421897.jpg"
-    }
+    },
+    "alias": "Acton Depot; LTM Depot; Londra Ulaşım Müzesi Deposu",
+    "researchSources": [
+      "https://itmuseum.co/pages/visit--museum-depot.html",
+      "https://itmuseum.co/pages/whats-on--depot-tours--depot-discovery.html",
+      "https://itmuseum.co/pages/whats-on--family-events--depot-family-tours.html",
+      "https://itmuseum.co/pages/whats-on--depot-guided-tours.html"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Madame Tussauds London",
