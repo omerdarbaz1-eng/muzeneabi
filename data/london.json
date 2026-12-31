@@ -3933,9 +3933,9 @@
     "name": "Horniman Museum and Gardens",
     "area": "Forest Hill",
     "district": "Lewisham",
-    "addr": "SE23 3PQ",
+    "addr": "100 London Road, Forest Hill, London SE23 3PQ",
     "price": "0",
-    "hours": "Her gün 10.00–17.30; akvaryum ve kelebek evi ücretli.",
+    "hours": "Her gün 10.00–17.30. Bahçeler gün batımına kadar; pazar ve resmî tatillerde 08.00, diğer günler 07.15 açılış. Nature Gallery ve Nature Discovery Den 5 Şubat 2027’ye kadar kapalı.",
     "about": "Müzik aletleri, doğa tarihi ve dünya kültürleri",
     "source": "https://www.horniman.ac.uk/plan-your-visit/ticket-information/",
     "other": "https://www.visitlondon.com/things-to-do/place/288217-horniman-museum-and-gardens",
@@ -3949,9 +3949,12 @@
     "building": "Frederick Horniman’ın çay ticaretinden gelen servetiyle oluşturduğu koleksiyon için Arts and Crafts üslubundaki müze 1901’de açıldı.",
     "researchSources": [
       "https://www.horniman.ac.uk/about-the-horniman/",
-      "https://www.horniman.ac.uk/plan-your-visit/"
+      "https://www.horniman.ac.uk/plan-your-visit/",
+      "https://www.horniman.ac.uk/plan-your-visit/ticket-information/",
+      "https://www.artfund.org/explore/museums-and-galleries/horniman-museum-and-gardens",
+      "https://www.visitlondon.com/things-to-do/place/288217-horniman-museum-and-gardens"
     ],
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "photo": {
       "src": "photos/horniman-museum-and-gardens.jpg",
       "alt": "Horniman Museum’un yeşil çatılı CUE binası",
@@ -3961,7 +3964,9 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_CUE_building,_Horniman_Museum,_Forest_Hill_-_geograph.org.uk_-_5061265.jpg"
-    }
+    },
+    "alias": "Horniman; Horniman Müzesi; Forest Hill",
+    "visitVerification": "Ana müze ve bahçe ücretsiz, rezervasyon gerekmez; akvaryum, kelebek evi ve bazı sergiler ücretli, önceden bilet önerilir."
   },
   {
     "name": "House of Dreams Museum",
@@ -4018,9 +4023,9 @@
     "name": "Household Cavalry Museum",
     "area": "Horse Guards Parade",
     "district": "Westminster",
-    "addr": "SW1A 2AX",
+    "addr": "Horse Guards, Whitehall, London SW1A 2AX",
     "price": "11",
-    "hours": "Mevsime göre 10.00–17.00 veya 18.00",
+    "hours": "Nisan–ekim 10.00–18.00; kasım–mart 10.00–17.00. Son giriş kapanıştan bir saat önce. 31 Aralık 2026 ve 1 Ocak 2027 kapalı.",
     "about": "Atlı muhafızların çalışan ahırları ve tören gelenekleri",
     "source": "https://householdcavalrymuseum.co.uk/tickets/",
     "other": "https://www.visitlondon.com/things-to-do/place/935901-the-household-cavalry-museum",
@@ -4036,7 +4041,17 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Horse_Guards_(West_Face_-_01).jpg"
-    }
+    },
+    "pass": "National Art Pass ile ücretsiz; ön rezervasyon gerekmez.",
+    "alias": "Horse Guards Museum; Atlı Muhafızlar Müzesi",
+    "access": "Tekerlekli sandalye erişimi ve erişilebilir tuvalet mevcut.",
+    "visitVerification": "Yetişkin £11, 5–15 yaş ve öğrenci £8, 60 yaş üstü £9,50, aile £29. Ön rezervasyon önerilir.",
+    "researchSources": [
+      "https://householdcavalrymuseum.co.uk/tickets/",
+      "https://householdcavalrymuseum.co.uk/planned-closures/",
+      "https://www.visitlondon.com/things-to-do/place/935901-the-household-cavalry-museum"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Hunterian Museum",
@@ -4249,9 +4264,9 @@
     "name": "Islington Museum",
     "area": "Finsbury",
     "district": "Islington",
-    "addr": "EC1V 4NB",
+    "addr": "245 St John Street, London EC1V 4NB",
     "price": "0",
-    "hours": "Pazartesi, salı, perşembe–cumartesi 10.00–17.00. Yıl sonunda ara verir",
+    "hours": "Pazartesi, salı, perşembe–cumartesi 10.00–17.00; 13.00–14.00 öğle arası. Pazar, çarşamba ve resmî tatiller kapalı. 4 Ocak 2027’ye kadar yılbaşı kapanışı duyuruldu.",
     "about": "Islington’ın işçi hareketleri ve mahalle yaşamı",
     "source": "https://www.islington.gov.uk/libraries-arts-and-heritage/heritage/islington-museum/visiting-us",
     "other": "https://www.ianvisits.co.uk/venues/Islington-Museum/",
@@ -4268,7 +4283,15 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Islington_Museum_and_Finsbury_Library_-_geograph.org.uk_-_1311637.jpg"
-    }
+    },
+    "access": "Tekerlekli sandalye erişimi ve erişilebilir tuvalet mevcut.",
+    "alias": "Islington Yerel Tarih Müzesi; Finsbury Library",
+    "visitVerification": "Ücretsiz, rezervasyon gerekmiyor. 2008’de açılan müze Finsbury Library altında yer alır.",
+    "researchSources": [
+      "https://www.islington.gov.uk/libraries-arts-and-heritage/heritage/islington-museum/visiting-us",
+      "https://www.artfund.org/explore/museums-and-galleries/islington-museum"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Jack the Ripper Museum",
@@ -4324,18 +4347,22 @@
     "area": "Camden Town",
     "district": "Camden",
     "price": "Eski Camden binasında bilet satışı yok.",
-    "hours": "Camden binası kapalı; geçici etkinlikler ayrı mekânlarda düzenlenebilir.",
+    "hours": "Eski Camden binası kapalı. JW3 bünyesindeki geçici Two Rooms sergi alanı pazar–perşembe 12.00–19.00.",
     "about": "Britanya’daki Yahudi topluluklarının tarihi",
     "source": "https://jewishmuseum.org.uk/",
     "other": "https://www.visitlondon.com/things-to-do/place/427257-jewish-museum-london",
-    "detail": "Camden’daki bina kapandıktan sonra koleksiyonun bir bölümü ortak sergiler ve eğitim programlarıyla farklı mekânlarda izleyiciyle buluşuyor.\n\nYahudi gündelik yaşamı, dinî nesneler ve göç tarihi koleksiyonun temelidir; güncel sergi mekânları ayrıca teyit edilmelidir.",
+    "detail": "Camden binası 2023’te kapandı. Müze, koleksiyonunu eğitim, ödünç eserler ve ortak sergiler aracılığıyla paylaşmayı sürdürüyor. 2026’da JW3 bünyesinde Two Rooms adlı geçici sergi alanı açıldı.\n\nTree of Life sergisi, Britanya’daki Yahudi yaşamını gündelik nesneler, dinî eserler, fotoğraflar ve arşiv belgeleri üzerinden ele alıyor. Kalıcı yeni mekân için çalışmalar sürüyor.",
     "addr": "Eski adres · Raymond Burton House, NW1 7NB",
     "id": "jewish-museum-london",
     "building": "1932’de kurulan kurumun Camden’daki eski müze binası 2023’te kapandı.",
     "researchSources": [
-      "https://jewishmuseum.org.uk/2023/06/01/jewish-museum-london-announces-closure-of-current-building/"
+      "https://jewishmuseum.org.uk/2023/06/01/jewish-museum-london-announces-closure-of-current-building/",
+      "https://jewishmuseum.org.uk/whats-on/two-rooms/",
+      "https://www.gov.uk/government/news/culture-secretary-marks-jewish-cultural-month-with-1-million-boost-for-the-jewish-museum-london"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-31",
+    "alias": "Jewish Museum; Yahudi Müzesi; Two Rooms; JW3",
+    "visitVerification": "Camden adresi tarihî adrestir. Güncel ziyaret için JW3’deki Two Rooms sergi alanını kontrol edin; kalıcı yeni müze hedefi 2030."
   },
   {
     "name": "Keats House",
