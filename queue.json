@@ -67,6 +67,7 @@
       "review_hours_overlap"
     ],
     "discover-greenwich": [
+      "review_price_context",
       "no_matching_signal"
     ],
     "dorich-house": [
@@ -87,14 +88,13 @@
       "need_other_domain"
     ],
     "enfield-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "estorick-collection-of-modern-italian-art": [
       "review_price_context"
     ],
     "fan-museum": [
-      "review_price_context",
-      "need_other_domain"
+      "review_price_context"
     ],
     "faraday-museum": [
       "no_matching_signal"
@@ -134,7 +134,7 @@
       "need_other_domain"
     ],
     "golden-hinde": [
-      "need_other_domain"
+      "review_hours_overlap"
     ],
     "goldsmiths-centre": [
       "no_matching_signal"
@@ -610,10 +610,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 81,
+    "compare_sources": 85,
     "missing_primary": 22,
     "no_evidence": 33,
-    "primary_only": 111
+    "primary_only": 107
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -653,9 +653,9 @@
     "dulwich-picture-gallery": "missing_primary",
     "eastbury-manor-house": "compare_sources",
     "eltham-palace": "compare_sources",
-    "enfield-museum": "primary_only",
+    "enfield-museum": "compare_sources",
     "estorick-collection-of-modern-italian-art": "compare_sources",
-    "fan-museum": "primary_only",
+    "fan-museum": "compare_sources",
     "faraday-museum": "compare_sources",
     "fashion-and-textile-museum": "compare_sources",
     "fenton-house": "no_evidence",
@@ -664,13 +664,13 @@
     "foundling-museum": "compare_sources",
     "francis-skaryna-belarusian-library-and-museum": "primary_only",
     "freud-museum": "compare_sources",
-    "fulham-palace": "primary_only",
+    "fulham-palace": "compare_sources",
     "fusiliers-museum": "primary_only",
     "galton-collection": "missing_primary",
     "garden-museum": "primary_only",
     "garrick-s-temple-to-shakespeare": "compare_sources",
     "gasworks-gallery": "primary_only",
-    "golden-hinde": "primary_only",
+    "golden-hinde": "compare_sources",
     "goldsmiths-centre": "compare_sources",
     "gordon-museum-of-pathology": "compare_sources",
     "grant-museum-of-zoology-and-comparative-anatomy": "primary_only",
