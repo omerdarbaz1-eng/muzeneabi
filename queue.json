@@ -229,7 +229,7 @@
       "no_matching_signal"
     ],
     "kennel-club-dog-art-gallery": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "kenwood-house": [
       "review_free_entry_match"
@@ -615,10 +615,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 108,
-    "missing_primary": 25,
-    "no_evidence": 30,
-    "primary_only": 84
+    "compare_sources": 109,
+    "missing_primary": 30,
+    "no_evidence": 25,
+    "primary_only": 83
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -710,8 +710,8 @@
     "jewish-museum-london": "missing_primary",
     "keats-house": "compare_sources",
     "kelmscott-house-museum": "compare_sources",
-    "kennel-club-dog-art-gallery": "primary_only",
-    "kensington-palace": "no_evidence",
+    "kennel-club-dog-art-gallery": "compare_sources",
+    "kensington-palace": "missing_primary",
     "kenwood-house": "compare_sources",
     "kew-gardens": "no_evidence",
     "kew-palace": "missing_primary",
@@ -719,7 +719,7 @@
     "kingston-museum": "compare_sources",
     "kirkaldy-testing-museum": "compare_sources",
     "l-13-light-industrial-workshop": "primary_only",
-    "lambeth-palace": "no_evidence",
+    "lambeth-palace": "missing_primary",
     "landmark-arts-centre": "primary_only",
     "langdon-down-museum-of-learning-disability": "compare_sources",
     "leighton-house-museum": "compare_sources",
@@ -728,12 +728,12 @@
     "london-canal-museum": "missing_primary",
     "london-film-museum": "compare_sources",
     "london-fire-brigade-museum": "compare_sources",
-    "london-mithraeum": "no_evidence",
+    "london-mithraeum": "missing_primary",
     "london-motorcycle-museum": "compare_sources",
     "london-museum-of-water-steam": "compare_sources",
     "london-sewing-machine-museum": "primary_only",
-    "london-transport-museum": "no_evidence",
-    "london-transport-museum-depot": "no_evidence",
+    "london-transport-museum": "missing_primary",
+    "london-transport-museum-depot": "missing_primary",
     "madame-tussauds-london": "no_evidence",
     "magic-circle-museum": "missing_primary",
     "mall-galleries": "primary_only",
