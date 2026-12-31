@@ -254,7 +254,10 @@
       "no_matching_signal"
     ],
     "little-holland-house": [
-      "need_other_domain"
+      "no_matching_signal"
+    ],
+    "london-canal-museum": [
+      "no_matching_signal"
     ],
     "london-film-museum": [
       "no_matching_signal"
@@ -267,7 +270,7 @@
     ],
     "london-museum-of-water-steam": [
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "london-sewing-machine-museum": [
       "need_other_domain"
@@ -612,10 +615,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 106,
-    "missing_primary": 23,
-    "no_evidence": 32,
-    "primary_only": 86
+    "compare_sources": 108,
+    "missing_primary": 25,
+    "no_evidence": 30,
+    "primary_only": 84
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -711,7 +714,7 @@
     "kensington-palace": "no_evidence",
     "kenwood-house": "compare_sources",
     "kew-gardens": "no_evidence",
-    "kew-palace": "no_evidence",
+    "kew-palace": "missing_primary",
     "king-s-gallery": "no_evidence",
     "kingston-museum": "compare_sources",
     "kirkaldy-testing-museum": "compare_sources",
@@ -721,13 +724,13 @@
     "langdon-down-museum-of-learning-disability": "compare_sources",
     "leighton-house-museum": "compare_sources",
     "lethaby-gallery": "no_evidence",
-    "little-holland-house": "primary_only",
-    "london-canal-museum": "no_evidence",
+    "little-holland-house": "compare_sources",
+    "london-canal-museum": "missing_primary",
     "london-film-museum": "compare_sources",
     "london-fire-brigade-museum": "compare_sources",
     "london-mithraeum": "no_evidence",
     "london-motorcycle-museum": "compare_sources",
-    "london-museum-of-water-steam": "primary_only",
+    "london-museum-of-water-steam": "compare_sources",
     "london-sewing-machine-museum": "primary_only",
     "london-transport-museum": "no_evidence",
     "london-transport-museum-depot": "no_evidence",
