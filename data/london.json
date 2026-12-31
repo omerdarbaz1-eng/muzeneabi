@@ -3405,9 +3405,9 @@
     "name": "Hackney Museum",
     "area": "Hackney",
     "district": "Hackney",
-    "addr": "E8 1GQ",
+    "addr": "1 Reading Lane, London E8 1GQ",
     "price": "0",
-    "hours": "Yenileme nedeniyle kapalı",
+    "hours": "Yenileme nedeniyle kapalı; 2027’de yeniden açılması planlanıyor. Kesin tarih açıklanmadı.",
     "about": "Hackney’ye göç eden toplulukların yaşam öyküleri",
     "source": "https://hackney-museum.hackney.gov.uk/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/hackney-museum",
@@ -3423,15 +3423,26 @@
       "license": "CC BY-SA 2.5",
       "terms": "https://creativecommons.org/licenses/by-sa/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Hackney_museum.jpg"
-    }
+    },
+    "researchSources": [
+      "https://hackney-museum.hackney.gov.uk/faqs/",
+      "https://hackney-museum.hackney.gov.uk/get-involved/reimagining-hackney-museum/",
+      "https://www.lovehackney.uk/hackney-museum"
+    ],
+    "alias": [
+      "Hackney Local History Museum",
+      "Hackney Yerel Tarih Müzesi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Hall Place",
     "area": "Crayford",
     "district": "Bexley",
-    "addr": "DA5 1PQ",
-    "price": "Bahçe ücretsiz, ev için ayrı program",
-    "hours": "Etkinlik günlerinde",
+    "addr": "Bourne Road, Bexley DA5 1PQ",
+    "price": "Bahçe, ziyaretçi merkezi ve Stables Art Gallery ücretsiz; ev turları ayrı biletli.",
+    "hours": "31 Aralık 2026 ve 1 Ocak 2027 tüm alan kapalı. Tarihî ev yalnız seçili tarihlerde ön rezervasyonlu turlarla gezilebilir. Bahçe saatleri resmî sayfalarda farklı; gitmeden kontrol edin.",
     "about": "Tudor döneminden konut ve biçimlendirilmiş çit bahçeleri",
     "source": "https://www.hallplace.org.uk/opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/155800-hall-place-and-gardens",
@@ -3449,7 +3460,18 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:HallPlace.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.hallplace.org.uk/opening-times/",
+      "https://www.hallplace.org.uk/event/closed-for-new-year/",
+      "https://www.visitlondon.com/things-to-do/place/155800-hall-place-and-gardens"
+    ],
+    "alias": [
+      "Hall Place and Gardens",
+      "Hall Place Bahçeleri"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Ham House",
@@ -3583,11 +3605,11 @@
     "area": "Headstone",
     "district": "Harrow",
     "price": "0",
-    "hours": "B",
+    "hours": "25 Aralık 2026–1 Ocak 2027 kapalı. Normalde salı–pazar 10.00–16.00; 14 Şubat 2027’ye kadar ayrıca kış tarifesi duyurulmuş (perşembe–cuma 10.00–15.00, cumartesi–pazar 11.00–15.00). Gitmeden teyit edin.",
     "about": "Headstone Manor’da Orta Çağ’dan günümüze Harrow",
     "source": "https://headstonemanor.org/",
     "detail": "Hendekle çevrili malikâne ve çevresindeki çiftlik yapıları, Harrow’un tarım arazilerinden banliyöye dönüşümünü anlatıyor.\n\nGreat Barn ve yerel arkeoloji koleksiyonları Harrow’un geçmişini anlatır.",
-    "addr": "HA2 6PX",
+    "addr": "Pinner View, Harrow HA2 6PX",
     "id": "headstone-manor-museum",
     "building": "14. yüzyıl kökenli hendekli malikâne tarihî çiftlik yapılarıyla çevrilidir.",
     "photo": {
@@ -3599,14 +3621,22 @@
       "license": "CC0",
       "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Headstone_Manor_manor_house.jpg"
-    }
+    },
+    "researchSources": [
+      "https://headstonemanor.org/visit/",
+      "https://headstonemanor.org/visit/faqs/",
+      "https://www.visitlondon.com/things-to-do/place/153420-headstone-manor-museum",
+      "https://www.harrow.gov.uk/health-leisure/headstone-manor/1"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Havering Museum",
     "area": "Romford",
     "district": "Havering",
-    "price": "3",
-    "hours": "Çarşamba–cuma 11.00–16.30",
+    "price": "Yetişkin £3; 16 yaşına kadar çocuklar ücretsiz (yetişkin gözetiminde).",
+    "hours": "Çarşamba–cuma 11.00–16.30; son galeri girişi 15.30. Cumartesi yalnız etkinlik varsa açık. Tatil döneminde kısa süreli kapanışlar olabilir.",
     "about": "Romford’daki eski bira fabrikasında Havering tarihi",
     "source": "https://www.haveringmuseum.org.uk/visit-us/",
     "detail": "Romford’daki eski bira fabrikasının bir bölümünü kullanan müze, pazar hayatı ve yerel sanayiden hatıralar topluyor.\n\nBira üretimi, yerel ticaret ve mahalle yaşamına ilişkin nesneler öne çıkar.",
@@ -3622,7 +3652,13 @@
       "license": "CC0",
       "terms": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Havering_Museum_1.jpg"
-    }
+    },
+    "researchSources": [
+      "https://www.haveringmuseum.org.uk/visit-us/",
+      "https://www.haveringmuseum.org.uk/"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Hayward Gallery",
@@ -3654,13 +3690,13 @@
     "area": "Pinner",
     "district": "Harrow",
     "price": "8",
-    "hours": "Perşembe–pazar 11.00–16.00",
+    "hours": "Perşembe–pazar 11.00–16.00; resmî tatil pazartesileri açık (Noel, Boxing Day ve yılbaşı hariç). 1 Ocak kapalı.",
     "about": "Heath Robinson’ın mizahi çizimleri ve hayalî makineleri",
     "source": "https://www.heathrobinsonmuseum.org/plan-your-visit-2/",
     "other": "https://www.visitlondon.com/things-to-do/place/44715892-heath-robinson-museum",
     "jan": true,
     "detail": "Çizer William Heath Robinson, basit işleri yapmak için akıl almaz derecede karmaşık makineler hayal ediyordu. Çizimlerinde ipleri ve makaraları baştan sona takip edebilirsin.\n\nRobinson’ın mizahi makineleri, kitap illüstrasyonları ve özgün çizimleri öne çıkar.",
-    "addr": "HA5 1AE",
+    "addr": "Pinner Memorial Park, 50 West End Lane, Pinner HA5 1AE",
     "id": "heath-robinson-museum",
     "building": "2016’da Pinner Memorial Park’ta açıldı.",
     "photo": {
@@ -3672,7 +3708,16 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Heath_Robinson_Museum_exterior_2_by_Tom_Fish.jpg"
-    }
+    },
+    "pass": "National Art Pass ile ücretsiz giriş.",
+    "access": "Pinner metro istasyonunda her iki perona asansör var; müzeye yaklaşık 10 dakika yürüyüş. Engelli park yeri mevcut.",
+    "researchSources": [
+      "https://www.heathrobinsonmuseum.org/plan-your-visit-2/",
+      "https://www.heathrobinsonmuseum.org/getting-here/",
+      "https://www.artfund.org/explore/museums-and-galleries/heath-robinson-museum"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "HMS Belfast",
@@ -3755,16 +3800,27 @@
     "area": "Chiswick",
     "district": "Hounslow",
     "price": "0",
-    "hours": "Salı–pazar 12.00–17.00",
+    "hours": "2 Ocak 2027’de yeniden açılıyor. Salı–pazar 12.00–17.00; son giriş 16.45. Mayıs ve ağustos resmî tatil pazartesileri açık.",
     "about": "William Hogarth’ın kır evi ve hiciv baskıları",
     "source": "https://hogarthshouse.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/148208-hogarth-s-house",
     "pass": "Mağazada %10 indirim",
     "slug": "hogarths-house",
     "detail": "William Hogarth’ın kır evi bugün yoğun bir yolun yanında. Bahçedeki yaşlı dut ağacı, çevrenin kırsal olduğu yıllardan kalma.\n\nSanatçının baskıları ve tarihî bahçe onun toplumsal hiciv dünyasına giriş sağlar.",
-    "addr": "W4 2QN",
+    "addr": "Hogarth Lane, Great West Road, London W4 2QN",
     "id": "hogarth-s-house",
-    "building": "18. yüzyıl başlarına ait Chiswick evi Hogarth tarafından 1749’da satın alındı."
+    "building": "18. yüzyıl başlarına ait Chiswick evi Hogarth tarafından 1749’da satın alındı.",
+    "researchSources": [
+      "https://hogarthshouse.org/visit-us/",
+      "https://hogarthshouse.org/hogarths-house/",
+      "https://www.visitlondon.com/things-to-do/place/148208-hogarth-s-house"
+    ],
+    "alias": [
+      "Hogarth House",
+      "William Hogarth Evi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of Homelessness",
@@ -3932,9 +3988,9 @@
     "name": "Hunterian Museum",
     "area": "Lincoln's Inn Fields",
     "district": "Westminster",
-    "addr": "WC2A 3PE",
+    "addr": "35–43 Lincoln’s Inn Fields, London WC2A 3PE",
     "price": "0",
-    "hours": "T",
+    "hours": "6 Ocak 2027’de yeniden açılıyor. Salı–cumartesi 10.00–17.00; önerilen son giriş 16.00. Pazar, pazartesi ve resmî tatiller kapalı. Ücretsiz rezervasyon önerilir.",
     "about": "John Hunter’ın cerrahi ve anatomi koleksiyonu",
     "source": "https://hunterianmuseum.org/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/45782071-hunterian-museum-the-royal-college-of-surgeons-of-england",
@@ -3950,7 +4006,19 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Hunterian_Collection.jpg"
-    }
+    },
+    "researchSources": [
+      "https://hunterianmuseum.org/visit",
+      "https://hunterianmuseum.org/about",
+      "https://hunterianmuseum.org/visit/book-advanced-ticket",
+      "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=DfOt0L_pmYA"
+    ],
+    "alias": [
+      "Royal College of Surgeons Hunterian Museum",
+      "Hunterian Cerrahi Müzesi"
+    ],
+    "researchChecked": "2026-12-31",
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "ICANDO",
