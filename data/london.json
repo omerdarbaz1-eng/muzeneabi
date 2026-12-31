@@ -5399,13 +5399,13 @@
     "name": "Mansion House",
     "area": "City of London",
     "district": "City of London",
-    "price": "9.50",
-    "hours": "Seçili günlerde rehberli tur",
+    "price": "Yetişkin £9,50; indirimli £7,50.",
+    "hours": "Yalnızca önceden rezervasyonlu rehberli turlar; tarih ve saat bilet takvimine bağlı.",
     "about": "City of London belediye başkanının resmî konutu",
     "source": "https://www.cityoflondon.gov.uk/about-us/about-the-city-of-london-corporation/mansion-house/visit-mansion-house",
     "other": "https://www.visitlondon.com/things-to-do/place/433235-mansion-house",
-    "detail": "City of London belediye başkanının resmî konutundaki Egyptian Hall büyük davetler için kullanılıyor. Turlar binanın resmî programına göre yapılıyor.\n\nEgyptian Hall ve Harold Samuel resim koleksiyonu tarihî iç mekânlarla ilişkilidir.",
-    "addr": "EC4N 8BH",
+    "detail": "George Dance the Elder’ın tasarladığı ve inşasına 1739’da başlanan yapı City of London Lord Mayor makamının resmî konutudur. Palladyan mimarisi, Egyptian Hall ve tarihî kabul salonları belediye yönetiminin törensel kültürünü yansıtır.\n\nHarold Samuel koleksiyonu 17. yüzyıl Hollanda ve Flaman resimlerini içerir. Yaklaşık bir saatlik rehberli turlar önceden satın alınmalıdır; kapıda bilet satılmaz. Güvenlik kontrolü için on dakika erken gelmek ve fotoğraflı kimlik getirmek gerekir.",
+    "addr": "Walbrook, London EC4N 8BH",
     "id": "mansion-house",
     "building": "George Dance the Elder tasarımı konut 1752’de tamamlandı.",
     "photo": {
@@ -5417,7 +5417,14 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Mansion_House,_City_of_London_(40478193673).jpg"
-    }
+    },
+    "alias": "Lord Mayor’s Residence; Mansion House City of London",
+    "researchSources": [
+      "https://www.cityoflondon.gov.uk/about-us/about-the-city-of-london-corporation/mansion-house/mansion-house-tours",
+      "https://www.visitlondon.com/things-to-do/place/433235-mansion-house",
+      "https://www.eventbrite.co.uk/e/tour-of-the-mansion-house-tickets-43017987960"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Marble Hill House",
@@ -5485,14 +5492,21 @@
     "name": "MCC Museum",
     "area": "St John's Wood",
     "district": "Westminster",
-    "price": "Tura göre",
-    "hours": "Lord’s tur saatlerine bağlı",
+    "price": "2027 turu: yetişkin £35 online / £40 gişe; öğrenci ve 60+ £29 / £34; çocuk £18 / £23.",
+    "hours": "20 Aralık 2026–3 Ocak 2027 tur yok. 4 Ocak–mart 2027 her gün 10.00, 11.00, 12.00 ve 13.00; maç programına göre değişebilir.",
     "about": "Kriket tarihi ve Ashes kupası",
-    "source": "https://www.lords.org/lords/lord-s-experience/tours?+ink=&Category=Museum&Search=pen+&field_name=Material",
-    "detail": "Lord’s kriket sahasındaki müzenin en ünlü nesnesi, İngiltere ve Avustralya arasındaki rekabeti simgeleyen küçük Ashes kupası.\n\nAshes urn ve tarihî kriket ekipmanları sporun uluslararası tarihini anlatır.",
+    "source": "https://www.lords.org/lords/lord-s-experience/tours",
+    "detail": "1864’te üyelerin bağışlarıyla temeli atılan koleksiyon, kriketin tarihini Lord’s sahasının kurumsal hafızası üzerinden anlatır. Müze, rehberli saha turunun bir parçasıdır; maç günlerinde geçerli maç biletiyle de ziyaret edilebilir.\n\nAshes urn, İngiltere ile Avustralya arasındaki spor rekabetinin simgesidir ancak 1 Aralık 2026–18 Mart 2027 arasında Avustralya’da sergilendiği için Londra’da görülemez. Yaklaşık 100 dakikalık turda tarihî Pavilion ve Long Room gibi alanlar programa bağlı olarak gezilir.",
     "addr": "Lord’s, St John’s Wood Road, NW8 8QN",
     "id": "mcc-museum",
-    "building": "Lord’s sahasındaki müze 1953’te açıldı."
+    "building": "Lord’s sahasındaki müze 1953’te açıldı.",
+    "alias": "Marylebone Cricket Club Museum; Lord’s Cricket Museum; Kriket Müzesi",
+    "researchSources": [
+      "https://www.lords.org/lords/lord-s-experience/tours",
+      "https://www.lords.org/lords/lord-s-experience/tours/lords-guided-tour",
+      "https://www.londontravelgeek.co.uk/articles/lords-cricket-ground-tour/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Media Space",
@@ -5558,15 +5572,15 @@
     "name": "Moco Museum",
     "area": "Hyde Park",
     "district": "Westminster",
-    "addr": "W1H 7EJ",
+    "addr": "1–4 Marble Arch, London W1H 7EJ",
     "price": "Tarihe göre",
-    "hours": "Pazar–perşembe 10.00–19.00, cuma ve cumartesi 10.00–20.00",
+    "hours": "3 Ocak 2027’ye kadar pazar–perşembe 10.00–19.00, cuma–cumartesi 10.00–20.00. 1 Ocak 11.00–19.00. Sonraki tarihler için resmî takvimi kontrol edin.",
     "about": "Modern sanat, sokak sanatı ve dijital yerleştirmeler",
     "source": "https://www.mocomuseum.com/london/",
     "other": "https://www.visitlondon.com/things-to-do/place/50459952-moco-museum-london",
     "pass": "Girişte %50 indirim · Gişede",
     "slug": "moco-museum",
-    "detail": "Marble Arch yakınındaki Londra şubesi, popüler kültürle ilişkili modern eserleri dijital ve mekâna yayılan çalışmalarla birlikte sergiliyor.\n\nModern ve çağdaş sanat ile dijital yerleştirmeler kurumun sergi yaklaşımını oluşturur.",
+    "detail": "2024’te Marble Arch yakınında açılan bağımsız müze modern ve çağdaş sanatı dijital ve sürükleyici yerleştirmelerle bir araya getirir. Kurum Banksy, Warhol, Basquiat, Haring ve Kusama gibi sanatçıların çalışmalarını sergi programında öne çıkarır.\n\nYaklaşık 90–120 dakika ayrılması önerilir. Ücretsiz sesli rehber için kulaklık getirebilirsiniz. Yedi yaş altı ücretsizdir; 16 yaş altı bir yetişkinle gelmelidir. Bilet fiyatı tarihe göre değişir.",
     "id": "moco-museum",
     "building": "Londra şubesi Marble Arch yakınında 2024’te açıldı.",
     "photo": {
@@ -5578,21 +5592,34 @@
       "license": "CC BY 2.0",
       "terms": "https://creativecommons.org/licenses/by/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Moco_Museum,_London_1_Marble_Arch_2024-08-14.jpg"
-    }
+    },
+    "alias": "Moco London; Modern Contemporary Museum; Marble Arch",
+    "researchSources": [
+      "https://www.mocomuseum.com/london/",
+      "https://www.mocomuseum.com/london/visit-tickets-london/",
+      "https://www.visitlondon.com/things-to-do/place/50459952-moco-museum-london"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Morley Gallery",
     "area": "South Bank",
     "district": "Lambeth",
     "price": "Sergiye göre",
-    "hours": "P",
+    "hours": "18 Aralık 2026–20 Ocak 2027 kapalı; 21 Ocak açılış duyuruldu. Pazartesi, çarşamba, cuma 12.00–17.00; salı, perşembe 12.00–19.00; cumartesi 13.00–17.00. Sergiye göre değişebilir.",
     "about": "Morley College’da sanat ve tasarım",
     "source": "https://www.morleygallery.com/aboutus",
     "winter": 20270120,
-    "detail": "Morley College bünyesindeki galeri, yetişkin eğitimiyle profesyonel sanat üretimini buluşturuyor. Tekstil, seramik ve baskı sergileri programa göre değişiyor.\n\nÖğrenci ve profesyonel sanatçı sergileri dönemsel olarak değişir.",
-    "addr": "SE1 7HT",
+    "detail": "Morley College’ın Waterloo kampüsündeki galeri yetişkin eğitimiyle çağdaş sanat üretimini buluşturur. Tekstil, seramik, baskı ve diğer disiplinlerde öğrenci ve profesyonel sanatçı sergileri düzenlenir.\n\nKolejin kalıcı koleksiyonunda girişte Bridget Riley’nin erken dönem bir resmi, Gustav Holst salonunda John Piper’ın büyük bir resmi ve Maggi Hambling’in yönetici portreleri bulunur. Bunlar galeri sergisinden ayrı alanlardadır; erişimleri garanti değildir. Ocak açılışında bağımsız etkinlik ilanları farklı tarihler verdiğinden resmî kapanış duyurusu esas alınmıştır.",
+    "addr": "61 Westminster Bridge Road, London SE1 7HT; giriş St George’s Road",
     "id": "morley-gallery",
-    "building": "Morley College’ın yetişkin eğitimi geleneğiyle bağlantılı sergi mekânıdır."
+    "building": "Morley College’ın yetişkin eğitimi geleneğiyle bağlantılı sergi mekânıdır.",
+    "alias": "Morley College Gallery; Morley College Waterloo",
+    "researchSources": [
+      "https://www.morleygallery.com/aboutus",
+      "https://www.artrabbit.com/events/revolution-morley-gallery"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of Army Music",
@@ -5638,22 +5665,26 @@
     "name": "Museum of Brands",
     "area": "Notting Hill",
     "district": "Kensington and Chelsea",
-    "addr": "W11 1QT",
+    "addr": "111–117 Lancaster Road, London W11 1QT",
     "price": "26–59 yaş £14; 7–16 yaş £8; 17–25 ve 60+ £10; aile £36.",
-    "hours": "Pzt–Cmt 10.00–17.00; Paz 11.00–17.00; 24–26 Aralık ve 1 Ocak kapalı.",
+    "hours": "Pazartesi–cumartesi 10.00–17.00; pazar 11.00–17.00. 24–26 Aralık ve 1 Ocak kapalı.",
     "about": "Gündelik ambalajların ve reklamların zaman içindeki değişimi",
     "source": "https://museumofbrands.com/plan-your-visit/admissions/",
     "other": "https://www.visitlondon.com/things-to-do/place/279891-museum-of-brands",
     "pass": "Girişte %50 indirim",
     "slug": "museum-of-brands",
     "jan": true,
-    "detail": "Time Tunnel bölümünde ürün ambalajları dönem sırasıyla diziliyor. Aynı markanın yazı karakterini ve renklerini kuşaklar boyunca takip edebilirsin.\n\nAmbalajlar ve reklamlar tasarım ile toplumsal değişim arasındaki ilişkiyi gösterir.",
+    "detail": "Robert Opie’nin ambalaj ve reklam koleksiyonundan doğan müzenin ilk sergisi 1975’te V&A’da düzenlendi. 1984’te Gloucester’da açılan müze, Londra’ya taşındıktan sonra 2015’te Lancaster Road’daki bugünkü mekânına geçti. Time Tunnel, tüketim alışkanlıklarının Viktorya döneminden günümüze dönüşümünü kronolojik olarak gösterir.\n\nAmbalajlar, oyuncaklar ve reklamlar üzerinden gündelik hayatın, tasarımın ve toplumsal değişimin izini sürmek mümkün. Ailelere yönelik keşif rotaları, geçici sergiler ve bahçe ziyareti tamamlar. Biletler 12 ay boyunca tekrar giriş hakkı sağlar; popüler sergilerde saat rezervasyonu gerekebilir. Nakit kabul edilmez. 3 Ocak 2027’ye kadar ücretli bir ziyaretçi eşliğinde çocuklara KIDSGOFREE koduyla ücretsiz giriş kampanyası duyurulmuştur.",
     "id": "museum-of-brands",
     "building": "Robert Opie’nin tüketim kültürü koleksiyonundan gelişen müze Notting Hill’de yer alır.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
       "https://museumofbrands.com/plan-your-visit/admissions/",
-      "https://www.visitlondon.com/things-to-do/place/279891-museum-of-brands"
+      "https://www.visitlondon.com/things-to-do/place/279891-museum-of-brands",
+      "https://museumofbrands.com/about-us/",
+      "https://museumofbrands.com/plan-your-visit/getting-here/",
+      "https://museumofbrands.com/",
+      "https://www.artfund.org/explore/museums-and-galleries/museum-of-brands"
     ],
     "photo": {
       "src": "photos/museum-of-brands.jpg",
@@ -5664,7 +5695,8 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Museum_of_Brands_1950s_displays.jpg"
-    }
+    },
+    "alias": "Museum of Packaging; Markalar Müzesi; Time Tunnel"
   },
   {
     "name": "Museum of Comedy",
