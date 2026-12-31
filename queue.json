@@ -115,7 +115,7 @@
       "review_adult_price_overlap"
     ],
     "francis-skaryna-belarusian-library-and-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "freud-museum": [
       "no_matching_signal"
@@ -124,7 +124,7 @@
       "need_other_domain"
     ],
     "fusiliers-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "garden-museum": [
       "review_price_context"
@@ -133,7 +133,7 @@
       "no_matching_signal"
     ],
     "gasworks-gallery": [
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "golden-hinde": [
       "review_hours_overlap"
@@ -145,7 +145,7 @@
       "no_matching_signal"
     ],
     "grant-museum-of-zoology-and-comparative-anatomy": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "guards-museum": [
       "need_other_domain"
@@ -612,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 87,
+    "compare_sources": 91,
     "missing_primary": 22,
     "no_evidence": 33,
-    "primary_only": 105
+    "primary_only": 101
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -664,18 +664,18 @@
     "florence-nightingale-museum": "compare_sources",
     "forty-hall-museum": "compare_sources",
     "foundling-museum": "compare_sources",
-    "francis-skaryna-belarusian-library-and-museum": "primary_only",
+    "francis-skaryna-belarusian-library-and-museum": "compare_sources",
     "freud-museum": "compare_sources",
     "fulham-palace": "compare_sources",
-    "fusiliers-museum": "primary_only",
+    "fusiliers-museum": "compare_sources",
     "galton-collection": "missing_primary",
     "garden-museum": "compare_sources",
     "garrick-s-temple-to-shakespeare": "compare_sources",
-    "gasworks-gallery": "primary_only",
+    "gasworks-gallery": "compare_sources",
     "golden-hinde": "compare_sources",
     "goldsmiths-centre": "compare_sources",
     "gordon-museum-of-pathology": "compare_sources",
-    "grant-museum-of-zoology-and-comparative-anatomy": "primary_only",
+    "grant-museum-of-zoology-and-comparative-anatomy": "compare_sources",
     "guards-museum": "primary_only",
     "guildhall-art-gallery": "compare_sources",
     "gunnersbury-park-museum": "primary_only",
