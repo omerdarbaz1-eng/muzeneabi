@@ -588,6 +588,7 @@
       "review_free_entry_match"
     ],
     "kew-gardens": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -1349,8 +1350,8 @@
   },
   "counts": {
     "compare_sources": 217,
-    "missing_primary": 46,
-    "no_evidence": 16,
+    "missing_primary": 47,
+    "no_evidence": 15,
     "primary_only": 17
   },
   "first_pass": [],
@@ -1487,7 +1488,7 @@
     "kennel-club-dog-art-gallery": "compare_sources",
     "kensington-palace": "missing_primary",
     "kenwood-house": "compare_sources",
-    "kew-gardens": "no_evidence",
+    "kew-gardens": "missing_primary",
     "kew-palace": "missing_primary",
     "king-s-gallery": "no_evidence",
     "kingston-museum": "compare_sources",
