@@ -183,6 +183,7 @@
       "need_primary_evidence"
     ],
     "burgh-house-hampstead-museum": [
+      "source_unavailable",
       "need_primary_evidence"
     ],
     "camden-arts-centre": [
@@ -292,7 +293,8 @@
       "review_price_context"
     ],
     "danson-house": [
-      "review_closure"
+      "review_closure",
+      "source_unavailable"
     ],
     "dennis-severs-house": [
       "review_closure",
@@ -354,6 +356,7 @@
     ],
     "faraday-museum": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "fashion-and-textile-museum": [
@@ -537,7 +540,7 @@
       "need_other_domain"
     ],
     "institute-of-archaeology-collections": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "institute-of-contemporary-arts": [
       "review_closure",
@@ -630,6 +633,7 @@
       "no_matching_signal"
     ],
     "lethaby-gallery": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -931,6 +935,7 @@
     ],
     "quentin-blake-centre-for-illustration": [
       "review_closure",
+      "review_price_context",
       "no_matching_signal"
     ],
     "ragged-school-museum": [
@@ -1342,8 +1347,8 @@
   },
   "counts": {
     "compare_sources": 210,
-    "missing_primary": 45,
-    "no_evidence": 17,
+    "missing_primary": 46,
+    "no_evidence": 16,
     "primary_only": 24
   },
   "first_pass": [],
@@ -1490,7 +1495,7 @@
     "landmark-arts-centre": "compare_sources",
     "langdon-down-museum-of-learning-disability": "compare_sources",
     "leighton-house-museum": "compare_sources",
-    "lethaby-gallery": "no_evidence",
+    "lethaby-gallery": "missing_primary",
     "little-holland-house": "compare_sources",
     "london-canal-museum": "compare_sources",
     "london-film-museum": "compare_sources",
@@ -1737,11 +1742,9 @@
       "battle-of-britain-bunker",
       "ben-uri-gallery-the-london-jewish-museum-of-art",
       "benjamin-franklin-house",
-      "bentley-priory-museum",
       "black-cultural-archives",
       "bethlem-museum-of-the-mind",
       "borough-road-gallery",
-      "boston-manor-house",
       "bow-street-police-museum",
       "brent-museum",
       "british-airways-heritage-centre",
@@ -1827,7 +1830,6 @@
       "honeywood-museum",
       "honourable-artillery-company-museum",
       "house-of-dreams-museum",
-      "quentin-blake-centre-for-illustration",
       "household-cavalry-museum",
       "hunterian-museum",
       "icando",
@@ -2041,7 +2043,6 @@
       "icando",
       "imperial-war-museum-london",
       "inns-of-court-city-yeomanry-museum",
-      "institute-of-archaeology-collections",
       "jack-the-ripper-museum",
       "jewel-tower",
       "jewish-museum-london",
