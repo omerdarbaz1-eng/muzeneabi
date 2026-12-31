@@ -2680,7 +2680,7 @@
     "district": "Enfield",
     "addr": "EN2 6DS",
     "price": "0",
-    "hours": "Sergi dönemlerinde",
+    "hours": "Salı–cumartesi 09.30–17.00; pazar ve pazartesi kapalı (özel etkinlikler hariç).",
     "about": "Enfield’in yerel tarih koleksiyonu",
     "source": "https://castlesandmuseums.co.uk/museums/enfield-museum/",
     "detail": "Dugdale Arts Centre’daki koleksiyonda oyuncaklar, fotoğraflar ve yerel üretim örnekleri Enfield’ın büyümesini anlatıyor.\n\nEnfield’ın sanayi geçmişi, gündelik yaşamı ve yerel fotoğrafları koleksiyonun konularıdır.",
@@ -2695,7 +2695,12 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Enfield_Museum_05.JPG"
-    }
+    },
+    "researchSources": [
+      "https://www.dugdaleartscentre.co.uk/plan-your-visit",
+      "https://www.dugdaleartscentre.co.uk/museum"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Estorick Collection of Modern Italian Art",
@@ -2734,15 +2739,23 @@
     "name": "Fan Museum",
     "area": "Greenwich",
     "district": "Greenwich",
-    "price": "10",
-    "hours": "Salı–cumartesi 11.00–17.00",
+    "price": "5",
+    "hours": "Salı–cumartesi 11.00–17.00; son giriş 16.30. 1–4 ve 11–19 Ocak 2027 kapalı.",
     "about": "Farklı dönemlerden el yelpazeleri",
     "source": "https://www.thefanmuseum.org.uk/access-facilities",
     "other": "https://www.visitlondon.com/things-to-do/place/176522-the-fan-museum",
     "detail": "Greenwich’te yan yana iki tarihî evde sergilenen yelpazeler, katlama tekniklerinin yanı sıra dönemin moda ve siyasetini de yansıtıyor.\n\nBoyalı ve katlanır yelpazeler dekoratif sanat, moda ve zanaat tarihini anlatır.",
-    "addr": "SE10 8ER",
+    "addr": "12 Crooms Hill, Greenwich, London SE10 8ER",
     "id": "fan-museum",
-    "building": "Greenwich’teki iki 18. yüzyıl evi 1991’de yelpaze müzesi olarak açıldı."
+    "building": "Greenwich’teki iki 18. yüzyıl evi 1991’de yelpaze müzesi olarak açıldı.",
+    "pass": "Ücretsiz giriş",
+    "access": "7–16 yaş £3, 7 yaş altı ücretsiz; aile bileti £10. Erişilebilir tuvalet ve bebek bakım alanı mevcut. Bilet çevrimiçi veya kapıda.",
+    "researchSources": [
+      "https://www.thefanmuseum.org.uk/visiting",
+      "https://www.thefanmuseum.org.uk/access-facilities",
+      "https://www.artfund.org/explore/museums-and-galleries/fan-museum"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Faraday Museum",
@@ -2772,9 +2785,9 @@
     "name": "Fashion and Textile Museum",
     "area": "Bermondsey",
     "district": "Southwark",
-    "addr": "SE1 3XF",
+    "addr": "83 Bermondsey Street, London SE1 3XF",
     "price": "11.50",
-    "hours": "Sergi döneminde salı–cumartesi",
+    "hours": "Salı–cumartesi 11.00–18.00; son giriş 17.15. 1 Ocak 2027 kapalı; 2 Ocak yeniden açık.",
     "about": "Moda ve tekstil tasarımı",
     "source": "https://fashiontextilemuseum.org/ticket-information/",
     "other": "https://www.museumslondon.org/museum/54/fashion-and-textile-museum",
@@ -2792,7 +2805,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fashion_and_Textile_Museum,_Bermondsey,_SE1_(3612012652).jpg"
-    }
+    },
+    "access": "Önceden bilet önerilir. Bağış hariç 18–25 yaş £10.50, öğrenci ve 12–17 yaş £9.50, 12 yaş altı ücretsiz. National Art Pass £5.75.",
+    "researchSources": [
+      "https://fashiontextilemuseum.org/plan-your-visit/",
+      "https://fashiontextilemuseum.org/ticket-information/",
+      "https://www.artfund.org/explore/museums-and-galleries/fashion-and-textile-museum"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Fenton House",
@@ -2972,9 +2992,9 @@
     "name": "Fulham Palace",
     "area": "Fulham",
     "district": "Hammersmith and Fulham",
-    "addr": "SW6 6EA",
+    "addr": "Bishop’s Avenue, Fulham, London SW6 6EA",
     "price": "0",
-    "hours": "Saray ve bahçe saatleri mevsime göre değişir",
+    "hours": "Müze ve tarihî odalar 10.30–16.00 (son giriş 15.30); 21 Ocak 2027 yeniden açılır. Bahçe gün doğumundan gün batımına; duvarlı bahçe 10.15–15.45. Kafe 18 Ocak açılır.",
     "about": "Londra piskoposlarının tarihî konutu ve botanik bahçesi",
     "source": "https://www.fulhampalace.org/visit/opening-times/",
     "other": "https://www.visitlondon.com/things-to-do/place/97359-museum-of-fulham-palace",
@@ -2991,7 +3011,14 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Fulham_Palace.jpg"
-    }
+    },
+    "access": "Ücretsiz ziyaret; saatli rezervasyon veya doğrudan giriş. Çocuklar için ücretsiz keşif rotaları.",
+    "researchSources": [
+      "https://www.fulhampalace.org/visit/opening-times/",
+      "https://www.fulhampalace.org/visit/",
+      "https://www.visitlondon.com/things-to-do/place/97359-museum-of-fulham-palace"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Fusiliers Museum",
@@ -3125,9 +3152,9 @@
     "name": "Golden Hinde",
     "area": "Bankside",
     "district": "Southwark",
-    "addr": "SE1 9DE",
+    "addr": "St Mary Overie Dock, Cathedral Street, London SE1 9DE",
     "price": "6",
-    "hours": "Genellikle 10.00–17.00, etkinliklerde değişir",
+    "hours": "Her gün Kasım–Mart 10.00–17.00, Nisan–Ekim 10.00–18.00; son giriş 30 dakika önce. 7 Ocak 2027 10.00–12.00 ve 9 Ocak 14.00–17.00 kapalı.",
     "about": "Francis Drake’in dünyayı dolaştığı geminin rekonstrüksiyonu",
     "source": "https://www.goldenhinde.co.uk/visit",
     "other": "https://www.visitlondon.com/things-to-do/place/442443-the-golden-hinde",
@@ -3145,7 +3172,13 @@
       "license": "CC BY 2.5",
       "terms": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Francis-drake-galleon-southwark-london-uk.jpg"
-    }
+    },
+    "access": "Basamaksız erişim yok; dar geçitler, dik merdivenler ve alçak tavanlar var. Ziyaretçi tuvaleti yok. 3–16 yaş £6, dört kişilik aile £20, 3 yaş altı ücretsiz. Kapıda veya çevrimiçi bilet.",
+    "researchSources": [
+      "https://www.goldenhinde.co.uk/visit",
+      "https://www.artfund.org/explore/museums-and-galleries/the-golden-hinde"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Gordon Museum of Pathology",
@@ -3198,15 +3231,24 @@
     "alias": "Greenwich Visitor Centre",
     "area": "Greenwich",
     "district": "Greenwich",
-    "addr": "SE10 9NN",
-    "price": "0",
-    "hours": "D",
+    "addr": "Old Royal Naval College, King William Walk, Greenwich, London SE10 9NN",
+    "price": "3",
+    "hours": "Her gün 10.00–17.00; son giriş 16.30.",
     "about": "Greenwich’in denizcilik mirası ve kraliyet yapıları",
     "source": "https://www.enjoyroyalgreenwich.org.uk/information/product-catch-all/discover-greenwich-at-the-visitor-centre-p2008041",
     "other": "https://www.museumslondon.org/museum/208/discover-greenwich-visitor-centre",
     "detail": "Old Royal Naval College’ın ziyaretçi merkezi, Greenwich’in eski kraliyet sarayından denizcilik kurumlarına dönüşümünü kazılarda bulunan nesnelerle anlatıyor.\n\nArkeolojik buluntular ve mimari modeller Greenwich’in saray ve denizcilik tarihini açıklar.",
     "id": "discover-greenwich",
-    "building": "Old Royal Naval College kompleksindeki Pepys Building ziyaretçi merkezine ev sahipliği yapar."
+    "building": "Old Royal Naval College kompleksindeki Pepys Building ziyaretçi merkezine ev sahipliği yapar.",
+    "access": "16 yaş ve altı, ücretli yetişkin başına dört çocuğa kadar ücretsiz. Painted Hall bileti dahilinde giriş mümkün. Bilet sayfasına göre üst sergi alanı asansörü arızalı; 20 basamak var, zemin kat basamaksız.",
+    "researchSources": [
+      "https://ornc.org/explore-whats-here/visitor-centre/",
+      "https://ornc.org/plan-a-visit/opening-times/",
+      "https://ornc.digitickets.co.uk/event-tickets/56348?catID=55030",
+      "https://www.ianvisits.co.uk/venues/Greenwich-Visitor-Centre/",
+      "https://www.visitgreenwich.org.uk/information/product-catch-all/discover-greenwich-at-the-visitor-centre-p2008041"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Guards Museum",
