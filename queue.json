@@ -208,6 +208,7 @@
     ],
     "cartoon-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -216,6 +217,7 @@
     ],
     "charles-dickens-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable"
     ],
     "chelsea-fc-museum": [
@@ -261,6 +263,7 @@
     ],
     "courtauld-gallery": [
       "review_closure",
+      "review_source_change",
       "source_unavailable"
     ],
     "crime-museum": [
@@ -270,6 +273,7 @@
     ],
     "crofton-roman-villa": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_adult_price_overlap"
     ],
@@ -1759,7 +1763,6 @@
       "british-red-cross-museum-and-archives",
       "brixton-windmill",
       "bromley-museum",
-      "bruce-castle-museum",
       "brunei-gallery",
       "buckingham-palace",
       "the-building-centre",
@@ -1987,7 +1990,12 @@
       "southwark-heritage-centre-and-walworth-library",
       "chelsea-fc-museum"
     ],
-    "visit_changes": [],
+    "visit_changes": [
+      "cartoon-museum",
+      "charles-dickens-museum",
+      "courtauld-gallery",
+      "crofton-roman-villa"
+    ],
     "visit_sources_needed": [
       "sambourne-house",
       "575-wandsworth-road",
