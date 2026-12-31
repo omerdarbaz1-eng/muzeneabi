@@ -235,7 +235,7 @@
     ],
     "churchill-war-rooms": [
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "cinema-museum": [
       "source_unavailable",
@@ -623,6 +623,7 @@
     ],
     "leighton-house-museum": [
       "review_closure",
+      "source_unavailable",
       "review_price_context",
       "no_matching_signal"
     ],
@@ -816,6 +817,7 @@
     ],
     "national-gallery": [
       "review_closure",
+      "source_unavailable",
       "review_free_entry_match"
     ],
     "national-maritime-museum": [
@@ -831,7 +833,7 @@
     "natural-history-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "old-operating-theatre-museum-and-herb-garret": [
       "review_closure",
@@ -1321,10 +1323,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 201,
+    "compare_sources": 202,
     "missing_primary": 47,
     "no_evidence": 18,
-    "primary_only": 30
+    "primary_only": 29
   },
   "first_pass": [],
   "queue": {
@@ -1382,7 +1384,7 @@
     "chelsea-physic-garden": "compare_sources",
     "chisenhale-gallery": "missing_primary",
     "chiswick-house": "compare_sources",
-    "churchill-war-rooms": "primary_only",
+    "churchill-war-rooms": "compare_sources",
     "cinema-museum": "compare_sources",
     "city-of-london-police-museum": "missing_primary",
     "clarence-house": "no_evidence",
