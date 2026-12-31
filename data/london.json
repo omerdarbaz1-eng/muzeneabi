@@ -726,16 +726,22 @@
     "about": "Kraliyet Hava Kuvvetleri’nin eski karargâhı",
     "source": "https://bentleypriorymuseum.org.uk/visit-us/opening-hours-admission/",
     "other": "https://www.visitlondon.com/things-to-do/place/32599618-bentley-priory-museum",
-    "detail": "İkinci Dünya Savaşı sırasında Hugh Dowding’in avcı uçaklarını yönettiği merkezdi. Sergi, radar bilgisinin pilotlara nasıl ulaştığını izliyor.\n\nDowding’in çalışma ortamı ve tarihî sergiler Britanya Muharebesi’nin kurumsal tarihini anlatır.",
-    "addr": "HA7 3FB",
+    "detail": "Stanmore’daki Bentley Priory’de bir hava saldırısı haberi önce hangi odaya ulaşırdı? Britanya Muharebesi sırasında güneydoğu kıyısındaki radar istasyonlarının bildirdiği hareketler önce Filter Room denen odada değerlendirilirdi. Burada çalışan ekip, farklı noktalardan gelen raporları karşılaştırır, aynı uçak grubuna ilişkin bildirimleri ayıklar ve ortaya çıkan bilgiyi harekât merkezlerine iletirdi. Uçaklar denizden karaya geçtiğinde yerdeki gözlemcilerin raporları da bu tabloya eklenirdi. Müzenin eski konakta yeniden kurduğu Filter Room’da, harita üzerinde tek bir hareketi takip etmeyi dene. Bir işaretin yerini değiştirmek için kıyıdaki radar görevlisinden masanın başındaki personele kadar kaç kişinin birbiriyle haberleşmesi gerektiğini düşünebilirsin. İlk denemelerde bu iş için alt katta bir oda kullanılmıştı. Daha sonra ekip, giriş katında harekât odasının hemen yanındaki eski hanımlar salonuna taşındı. Kraliyet Hava Kuvvetleri ile Kadın Yardımcı Hava Kuvvetleri mensupları bu odalarda uzun vardiyalar boyunca birlikte çalışıyordu. Sisteme adını veren Hugh Dowding, Temmuz 1936’da karargâhını buraya kuran Avcı Uçakları Komutanlığının ilk komutanıydı.\n\nBinayı gezerken bir hava savunma merkezinde resim galerisinin, saat kulesinin ve İtalyan bahçelerinin ne işi olduğunu merak edebilirsin. Bunlar konağın önceki sahiplerinden inşaat ve demiryolu mühendisi John Kelk’in yaptırdığı eklemeler. Mülkü 1882’de satın alan Frederick Gordon burayı otele dönüştürdü. Konukları çekmek için Harrow’dan Stanmore’a demiryolu hattının uzatılmasına para harcasa da otel tutmadı. 1908’de binaya yatılı bir kız okulu yerleşti. Hava Bakanlığı konağı 1926’da satın aldı ve Kraliyet Hava Kuvvetleri 2008’e kadar burada kaldı. Müze 2013’te açıldı. Koleksiyonun çevrimiçi kataloğunda komutanlığın ziyaretçi defterine de bakabilirsin. Dowding’in imzasını taşıyan bu deftere müzenin açılışında dönemin Galler Prensi Charles ile Camilla da imza attı. Böylece tek bir defterde, karargâhın faal olduğu yıllarla kapılarını ziyaretçilere açtığı gün buluşuyor.",
+    "addr": "Mansion House Drive, Stanmore HA7 3FB",
     "id": "bentley-priory-museum",
     "building": "18. yüzyıl malikânesi daha sonra RAF Fighter Command karargâhı olarak kullanıldı.",
-    "access": "Genel giriş için rezervasyon şart değil. Basamaksız galeriler, asansör, erişilebilir tuvalet, ödünç tekerlekli sandalye ve ücretsiz refakatçi girişi. 0–5 yaş ücretsiz, 6–16 yaş £5.",
+    "access": "Genel giriş için rezervasyon şart değil. Basamaksız galeriler, asansör, erişilebilir tuvalet, ödünç tekerlekli sandalye ve ücretsiz refakatçi girişi. 0–5 yaş ücretsiz, 6–16 yaş £5. 142 numaralı otobüsle Heathbourne Road, 258 ile Common Road durağında inebilirsin.",
     "researchSources": [
       "https://bentleypriorymuseum.org.uk/visit-us/opening-hours-admission/",
-      "https://bentleypriorymuseum.org.uk/visit-us/access/"
+      "https://bentleypriorymuseum.org.uk/visit-us/access/",
+      "https://bentleypriorymuseum.org.uk/contact-us/",
+      "https://www.visitlondon.com/things-to-do/place/32599618-bentley-priory-museum",
+      "https://bentleypriorymuseum.org.uk/visit-us/how-to-find-us/",
+      "https://bentleypriorymuseum.org.uk/about-bentley-priory/history-of-bentley-priory/",
+      "https://bentleypriorymuseum.org.uk/bentley-priory-and-the-battle-of-britain/the-many/",
+      "https://bentleypriorymuseum.org.uk/bentley-priory-collection/fighter-command-visitors-book/"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/bentley-priory-museum.jpg",
@@ -746,7 +752,10 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:OfficersMessBentley.JPG"
-    }
+    },
+    "alias": [
+      "Bentley Priory Havacılık Müzesi"
+    ]
   },
   {
     "name": "Black Cultural Archives",
@@ -848,16 +857,16 @@
     "name": "Boston Manor House",
     "area": "Boston Manor",
     "district": "Hounslow",
-    "addr": "TW8 9JX",
+    "addr": "Boston Manor Road, Brentford TW8 9JX",
     "price": "0",
     "hours": "Salı–pazar ve resmî tatil pazartesileri 12.00–17.00. 25 Aralık–1 Ocak kapalı; 2 Ocak 2027 yeniden açılır.",
     "about": "Brentford’da 17. yüzyıl malikânesi",
     "source": "https://bostonmanorhouse.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/433208-boston-manor-house",
-    "detail": "1623’te Lady Mary Reade için inşa edilen Boston Manor House, Brentford’daki Jacobean döneminden kalma tarihî konutlardan biridir. 1670’lerden 1920’lere kadar Clitherow ailesine ait olan ev, beş yıllık restorasyonun ardından Temmuz 2023’te yeniden ziyarete açıldı. Restorasyonda her oda tek bir döneme zorlanmak yerine günümüze ulaşan tarihsel izler doğrultusunda düzenlendi.\n\nÖzgün süslü alçı tavanlar ve farklı yüzyılların iç mekânları, konutun değişen kullanımını anlamak için önemlidir. İki topluluk sergi galerisi tarihî odaları tamamlar. Çevresindeki park, göl ve sedir ağaçları ziyaretin açık hava bölümünü oluşturur.",
+    "detail": "Brentford’daki Boston Manor House’a parkın içinden yaklaşırken çatının hemen altındaki üçgen alınlıkları say. Ön cepheye baktığında solda göreceğin iki alınlık, 1623’te Lady Mary Reade için inşa edilen evin dışarıdan hâlâ seçilebilen parçaları. Üç katlı konak, İngiltere’de I. James döneminin son yıllarındaki konut mimarisinin Londra’da günümüze ulaşan örneklerinden biri. 1670’lerde mülkü devralan Clitherow ailesi, burada geçirdiği yaklaşık iki buçuk yüzyıl boyunca evi genişletti. 1923’te Brentford yerel yönetimi konağı ve çevresindeki yaklaşık sekiz hektarlık araziyi satın aldı. Ertesi yıl bahçeler halka açık bir parka dönüştü. Bugün gölün çevresinde yürürken göreceğin yaşlı sedir ağaçları, bir zamanlar yalnızca evin sakinleriyle misafirlerinin yararlandığı bu geniş bahçenin parçası. Beş yıllık restorasyonun ardından ev Temmuz 2023’te yeniden ziyarete açıldı.\n\nİçeride odaların tavanlarına bakmak için biraz zaman ayır. Alçı süslemelerin kabartıları, pencereye yakınken ve odanın öbür ucundan baktığında ışığı farklı biçimlerde yakalıyor. Bir motifi seçip tavanda kaç kez tekrarlandığını bulmaya çalış. Çocuklarla geziyorsan aynı şekli başka bir odada arayarak küçük bir keşif oyunu kurabilirsin. Historic England’ın fotoğraf arşivinde yatak odalarından birinin şöminesini, yatağını ve tavanını aynı karede gösteren bir görüntü var. Fotoğrafı açıp bugün odada hangi ayrıntıların gözüne daha kolay çarptığını karşılaştırabilirsin. Restorasyon ekibi her odada o mekânın geçmişinden kalan izleri dikkate aldığı için odalar arasında geçerken dekorasyon zevkinin yüzyıllar içinde nasıl değiştiğini izlemek mümkün. Evin ücretsiz mobil rehberini kullanarak odaları kendi hızında gezebilir, ilgini çeken bir ayrıntının önünde durup o bölüm için hazırlanan ek içeriğe bakabilirsin. İki galeri de yerel toplulukların hazırladığı sergilere ayrılmış. Ziyaretin sonunda kafenin parka bakan terasına çıkarsan içerideki odalarla bahçe arasındaki mesafeyi bu kez evde yaşayanların gözünden görebilirsin.",
     "id": "boston-manor-house",
     "building": "1623 tarihli Jakoben malikânesi tarihî parkın içinde yer alır.",
-    "access": "Ücretsiz giriş. 3 Ocak tarihine kadar çocuklar için ücretsiz Christmas Goblin Trail etkinliği.",
+    "access": "Ücretsiz giriş. 3 Ocak tarihine kadar çocuklar için ücretsiz Christmas Goblin Trail etkinliği. Basamaksız giriş park tarafındaki kafe terasından. Terasa rampayla, tarihî odalara asansörle ulaşabilirsin.",
     "event": [
       "Christmas Goblin Trail",
       20270103,
@@ -867,9 +876,13 @@
       "https://bostonmanorhouse.org/visit-us/",
       "https://bostonmanorhouse.org/about/",
       "https://www.hounslow.gov.uk/historichouses",
-      "https://bostonmanorhouse.org/event/christmas-goblin-trail/"
+      "https://bostonmanorhouse.org/event/christmas-goblin-trail/",
+      "https://www.visitlondon.com/things-to-do/place/433208-boston-manor-house",
+      "https://bostonmanorhouse.org/access/",
+      "https://bostonmanorhouse.org/",
+      "https://historicengland.org.uk/images-books/photos/item/DP371355"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/boston-manor-house.jpg",
@@ -880,7 +893,10 @@
       "license": "CC BY-SA 2.0 uk",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0/uk/deed.en",
       "source": "https://commons.wikimedia.org/wiki/File:Boston_manor_front_2943.jpg"
-    }
+    },
+    "alias": [
+      "Boston Manor Malikânesi"
+    ]
   },
   {
     "name": "Bow Street Police Museum",
@@ -1273,7 +1289,7 @@
     "name": "Brunei Gallery",
     "area": "Bloomsbury",
     "district": "Camden",
-    "addr": "WC1H 0XG",
+    "addr": "SOAS, Thornhaugh Street, Russell Square, London WC1H 0XG",
     "price": "0",
     "hours": "Sergi değişimi nedeniyle kapalı; 14 Ocak 2027 açılır. Salı–cumartesi 10.30–17.00, perşembe 20.00’ye kadar. Resmî tatillerde kapalı.",
     "about": "SOAS’ta Asya, Afrika ve Orta Doğu sanatı",
@@ -1282,13 +1298,15 @@
     "detail": "SOAS bünyesinde 1996’da açılan galeri, üniversitenin Asya, Afrika ve Orta Doğu üzerine yürüttüğü araştırmaları kamuoyuyla buluşturur. 2024’te eski Brunei Gallery adı yerine SOAS Gallery kullanılmaya başlandı. Geçici sergiler sanatçılar, araştırmacılar ve küratörler arasında iş birliği kurar.\n\nSergiler tarihî nesnelerden çağdaş fotoğraf, video ve yerleştirmelere kadar farklı üretim biçimlerine yer verir. Japon çatı bahçesine sergi salonlarından ulaşılır ve bahçe aynı saatlerde açıktır. 14 Ocak 2027’de başlayacak In-/Visible Spectrums II sergisi çağdaş Çin deneyimlerini kültürel ve teknolojik dönüşümler üzerinden ele alacaktır.",
     "id": "brunei-gallery",
     "building": "1996’da açılan galeri, 2024’ten itibaren SOAS Gallery adıyla faaliyet gösterir.",
-    "alias": "SOAS Gallery; Brunei Gallery; SOAS Sanat Galerisi",
+    "alias": "SOAS Gallery; Brunei Gallery; SOAS Sanat Galerisi; SOAS Brunei Galerisi",
     "researchSources": [
       "https://www.soas.ac.uk/about/news/new-chapter-brunei-gallery-soas",
       "https://www.soas.ac.uk/soas-library/soas-gallery?mod=article_inline",
-      "https://www.soas.ac.uk/about/event/visible-spectrums-ii-unfinished-modernity"
+      "https://www.soas.ac.uk/about/event/visible-spectrums-ii-unfinished-modernity",
+      "https://www.soas.ac.uk/sites/default/files/2022-10/Access%20-%20Brunei%20Gallery.pdf#page=1",
+      "https://www.euansguide.com/venues/the-brunei-gallery-london-4580"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "photo": {
       "src": "photos/brunei-gallery.jpg",
       "alt": "SOAS Brunei Gallery’nin Japon çatı bahçesi",
@@ -1298,7 +1316,8 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_Roof_Garden_at_the_Brunei_Gallery,_SOAS,_University_of_London_-_geograph.org.uk_-_8048454.jpg"
-    }
+    },
+    "access": "Ana giriş merdivenlerinin sağındaki rampa, doğrudan giriş holüne açılan yan kapıya çıkıyor."
   },
   {
     "name": "Brunel Museum",
@@ -1403,14 +1422,17 @@
     "about": "Hampstead’in yerel tarihi ve sanatçıları",
     "source": "https://www.burghhouse.org.uk/",
     "detail": "1704 tarihli ev, Hampstead’in kaplıca bölgesi olduğu dönemden kalma. Yerel koleksiyon mahallenin sanatçı ve yazar çevrelerine de uzanıyor.\n\nHampstead’in yerel tarihine ilişkin resimler, belgeler ve gündelik nesneler öne çıkar.",
-    "addr": "NW3 1LT",
+    "addr": "New End Square, Hampstead, London NW3 1LT",
     "id": "burgh-house-hampstead-museum",
     "building": "1704 tarihli Queen Anne üslubundaki konut bugün kültür merkezidir.",
-    "access": "Erişilebilir tuvalet ve bebek bakım alanı ana katta. Otopark yok. Kafe saatleri müzeden farklıdır.",
+    "access": "Erişilebilir tuvalet ve bebek bakım alanı ana katta. Otopark yok. Kafe saatleri müzeden farklıdır. Basamaksız giriş için New End Square tarafındaki yan kapıyı kullan.",
     "researchSources": [
-      "https://www.burghhouse.org.uk/visit/visit"
+      "https://www.burghhouse.org.uk/visit/visit",
+      "https://www.burghhouse.org.uk/visit/how-to-find-us",
+      "https://www.visitlondon.com/things-to-do/place/223791-burgh-house",
+      "https://www.burghhouse.org.uk/visit/access"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/burgh-house-hampstead-museum.jpg",
@@ -1421,13 +1443,16 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Burgh_House_in_New_End_Square_-_geograph.org.uk_-_674944.jpg"
-    }
+    },
+    "alias": [
+      "Hampstead Müzesi"
+    ]
   },
   {
     "name": "Camden Arts Centre",
     "area": "Hampstead",
     "district": "Camden",
-    "addr": "NW3 6DG",
+    "addr": "Arkwright Road, London NW3 6DG",
     "price": "0",
     "hours": "Çarşamba–pazar 11.00–18.00; 31 Aralık ve 1 Ocak kapalı, 2 Ocak 2027 açılır.",
     "about": "Eski kütüphanede çağdaş sanat",
@@ -1439,7 +1464,7 @@
     "detail": "Finchley Road’daki yapı uzun süre halk kütüphanesiydi. Bugün sergilerin yanında sanatçıların çalışabildiği atölyelere de ev sahipliği yapıyor.\n\nÇağdaş sanat sergileri ve seramik atölyeleri merkezin karakterini oluşturur.",
     "id": "camden-arts-centre",
     "building": "1897’de açılan eski Hampstead kütüphanesi 1960’larda sanat merkezine dönüştü.",
-    "access": "Arkwright Road girişinden basamaksız erişim, galeri katına asansör. Hafta sonu kafe ve mağaza 10.00’da açılır.",
+    "access": "Arkwright Road girişinden basamaksız erişim, galeri katına asansör. Hafta sonu kafe ve mağaza 10.00’da açılır. Sokaktan perona basamaksız erişim sunan yakın istasyonlar arasında West Hampstead Overground ve West Hampstead Thameslink bulunuyor.",
     "event": [
       "Liz Larner: A hard line to bend",
       20270117,
@@ -1448,9 +1473,12 @@
     "eventNote": "Heykeltıraşın malzeme, biçim ve ekoloji üzerine çalışmalarını bir araya getiren ücretsiz sergi.",
     "researchSources": [
       "https://camdenartcentre.org/come-visit-us",
-      "https://camdenartcentre.org/whats-on/a-hard-line-to-bend"
+      "https://camdenartcentre.org/whats-on/a-hard-line-to-bend",
+      "https://camdenartcentre.org/about-us/contact",
+      "https://find-and-update.company-information.service.gov.uk/company/02947191",
+      "https://camdenartcentre.org/come-visit-us/access"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/camden-arts-centre.jpg",
@@ -1461,7 +1489,10 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Camden_arts_centre_-_geograph.org.uk_-_711125.jpg"
-    }
+    },
+    "alias": [
+      "Camden Art Centre"
+    ]
   },
   {
     "name": "Camden Arts Projects",
@@ -2322,7 +2353,7 @@
     "about": "Çay ticaretinde kullanılan 19. yüzyıl yelkenlisi",
     "source": "https://www.rmg.co.uk/cutty-sark?bcndyn=d2lkOjQ2NnxjaWQ6NTU1&gad_id=716129221618",
     "detail": "Greenwich’te Cutty Sark’ın dümenine geçtiğinde güvertenin en uzak ucuna bak. Önünde direkler, halatlar ve geminin burnuna doğru daralan uzun bir yol var. Şimdi bu çarkı çevirdiğinde geminin artık yön değiştirmediğini düşün. 1872 yazında Şanghay’dan Londra’ya çay taşıyan mürettebatın başına tam da bu geldi. İskoçya’da 1869’da inşa edilen Cutty Sark, yılın ilk çaylarını Londra’ya yetiştirmek için rakibi Thermopylae ile yarışıyordu. İki gemi arasındaki fark bir ara Cutty Sark lehine 400 mile kadar açılmıştı. Ümit Burnu civarında çıkan fırtınada gemi dümen palasını kaybetti. Mürettebat denizin ortasında geçici bir dümen yapmayı başardı ama Londra’ya ulaştıklarında rakipleri limana gireli yedi gün olmuştu. Kıç taraftaki yaşam alanlarını gezerken bu yolculuğun iki ayrı işini düşünmekte fayda var. Kaptan hem geminin güvenle seyretmesinden hem de yükün hangi limanda ve hangi koşullarda teslim edileceğinden sorumluydu.\n\nBuharlı gemiler çay ticaretinde üstünlük kazanınca iki rakibin yolu bu kez Avustralya’dan yün taşırken kesişti. Cutty Sark, 1885’ten itibaren bu hatta Thermopylae’yi art arda geride bıraktı. Daha sonra Portekizli sahipleri gemiye Ferreira adını verdi. Bir dönem İngiltere’de denizcilik eğitimi için de kullanılan gemi, 1954’te Greenwich’te kendisi için hazırlanan kuru havuza yerleştirildi. Bugün gövdenin altına geçebilmeni sağlayan düzenleme ise çok daha yeni. Koruma projesi sırasında gemi havuzun tabanından yaklaşık üç metre yukarı kaldırıldı. Aşağıda önce tam ortada durup omurgayı boydan boya takip et. Ardından yana çekilip gövdenin ortada nasıl genişlediğine, iki uçta ne kadar hızla inceldiğine bak. Demir iskeletle ahşabı bir araya getiren bu gövdenin biçimi, hem mümkün olduğunca çok yük taşıması hem de suyu en az dirençle yarması gereken bir geminin nasıl tasarlandığını gösteriyor.",
-    "addr": "SE10 9NG",
+    "addr": "King William Walk, Greenwich, London SE10 9HT",
     "id": "cutty-sark-museum",
     "building": "1869’da İskoçya’da inşa edilen gemi 1954’te Greenwich’teki kuru havuza yerleştirildi.",
     "researchSources": [
@@ -2334,7 +2365,12 @@
       "https://www.rmg.co.uk/sites/default/files/import/Cutty_Sark_Teachers_Guide_2016.pdf#page=6",
       "https://www.rmg.co.uk/collections/objects/rmgc-object-15131",
       "https://www.rmg.co.uk/sites/default/files/import/cutty_sark_ks2_literacy_self-directed_support_materials.pdf#page=17",
-      "https://www.archdaily.com/232948/cutty-sark-grimshaw-2?is_allowed_bot=true"
+      "https://www.archdaily.com/232948/cutty-sark-grimshaw-2?is_allowed_bot=true",
+      "https://www.rmg.co.uk/plan-your-visit/accessible-travel-cutty-sark",
+      "https://www.visitlondon.com/things-to-do/place/197352-cutty-sark-greenwich?lang=en-GB",
+      "https://www.visitgreenwich.org.uk/information/product-catch-all/cutty-sark-p2674501",
+      "https://www.rmg.co.uk/sites/default/files/downloads/Map-august2021-V1-lowres.pdf#page=1",
+      "https://www.visitgreenwich.org.uk/things-to-do/cutty-sark-p1368901"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -2396,8 +2432,11 @@
       }
     ],
     "pass": "National Art Pass ile %50 indirim.",
-    "access": "Saatli ön rezervasyon önerilir. Gemide aynı anda en fazla üç tekerlekli sandalye kabul edilebilir. 3 Şubat 2027’den itibaren 5–6 hafta sürecek asansör yenilemesi sırasında Lower Hold kapalı, Tween Deck basamaksız erişime kapalı olacaktır. Sesli rehber ve aile etkinlikleri mevcut. Bilet fiyatları resmî sayfalarda farklı; tarihli rezervasyon fiyatı esas alınmalı.",
-    "researchChecked": "2026-12-31"
+    "access": "Saatli ön rezervasyon önerilir. Gemide aynı anda en fazla üç tekerlekli sandalye kabul edilebilir. 3 Şubat 2027’den itibaren 5–6 hafta sürecek asansör yenilemesi sırasında Lower Hold kapalı, Tween Deck basamaksız erişime kapalı olacaktır. Sesli rehber ve aile etkinlikleri mevcut. Bilet fiyatları resmî sayfalarda farklı; tarihli rezervasyon fiyatı esas alınmalı. Gemiye gitmek için King William Walk adresini kullan. Park Row’daki otopark ayrı bir noktada.",
+    "researchChecked": "2026-12-31",
+    "alias": [
+      "Cutty Sark Gemisi"
+    ]
   },
   {
     "name": "Danson House",
@@ -2409,7 +2448,7 @@
     "source": "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house",
     "other": "https://www.museumslondon.org/museum/148/danson-house",
     "detail": "Danson Park’taki villanın iç mekânları 18. yüzyılın yemek, müzik ve misafir ağırlama alışkanlıklarına göre düzenlenmiş.\n\nDönem odaları, dekoratif sanatlar ve park peyzajı öne çıkar.",
-    "addr": "DA6 8HL",
+    "addr": "Danson Park, Bexleyheath DA6 8HL",
     "id": "danson-house",
     "building": "18. yüzyıl Palladyan villası Sir John Boyd için yaptırıldı.",
     "photo": {
@@ -2424,8 +2463,15 @@
     },
     "researchChecked": "2026-12-31",
     "researchSources": [
-      "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house"
-    ]
+      "https://www.bexley.gov.uk/discover-bexley/visitor-attractions/danson-house-and-park/house",
+      "https://www.bexley.gov.uk/events/danson-house-big-xmas-weekend-13-dec",
+      "https://www.accessable.co.uk/london-borough-of-bexley/access-guides/danson-house-bexleyheath",
+      "https://www.visitlondon.com/things-to-do/place/195355-danson-house"
+    ],
+    "alias": [
+      "Danson Malikânesi"
+    ],
+    "access": "Tekerlekli sandalyeyle giriş mümkün. Erişilebilir tuvalet var. Bina aynı zamanda nikâh dairesi olarak kullanılıyor."
   },
   {
     "name": "Dennis Severs' House",
@@ -2805,7 +2851,7 @@
     "name": "Enfield Museum",
     "area": "Enfield",
     "district": "Enfield",
-    "addr": "EN2 6DS",
+    "addr": "Dugdale Arts Centre, 39 London Road, Enfield EN2 6DS",
     "price": "0",
     "hours": "Salı–cumartesi 09.30–17.00; pazar ve pazartesi kapalı (özel etkinlikler hariç).",
     "about": "Enfield’in yerel tarih koleksiyonu",
@@ -2825,9 +2871,14 @@
     },
     "researchSources": [
       "https://www.dugdaleartscentre.co.uk/plan-your-visit",
-      "https://www.dugdaleartscentre.co.uk/museum"
+      "https://www.dugdaleartscentre.co.uk/museum",
+      "https://lwmfhs.org/wp-content/uploads/2023/06/2013-April-Metropolitan-Vol-35-No-3.pdf#page=37"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "alias": [
+      "Museum of Enfield"
+    ],
+    "access": "Dugdale Arts Centre içinde tekerlekli sandalyeyle dolaşabilirsin. Erişilebilir tuvalet var."
   },
   {
     "name": "Estorick Collection of Modern Italian Art",
@@ -2888,7 +2939,7 @@
     "name": "Faraday Museum",
     "area": "Mayfair",
     "district": "Westminster",
-    "addr": "W1S 4BS",
+    "addr": "Royal Institution, 21 Albemarle Street, London W1S 4BS",
     "price": "0",
     "hours": "Pazartesi–cuma 09.00–17.00; resmî tatillerde kapalı. 31 Ocak 2027 dahil geçici olarak kapalı. Özel etkinlikler erişimi sınırlayabilir.",
     "about": "Michael Faraday’ın laboratuvarı",
@@ -2908,9 +2959,15 @@
       "source": "https://commons.wikimedia.org/wiki/File:Royal_Institution_Shepherd_TH.jpg"
     },
     "researchSources": [
-      "https://www.rigb.org/visit"
+      "https://www.rigb.org/visit",
+      "https://www.visitlondon.com/things-to-do/place/30543131-the-royal-institution",
+      "https://www.visitlondon.com/things-to-do/place/159630-the-faraday-museum-at-the-royal-institution"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "alias": [
+      "Faraday Müzesi"
+    ],
+    "access": "Green Park istasyonundan yürüyerek yaklaşık beş dakika sürüyor. Ziyaretçi katlarına atriyumdaki asansörle ulaşabilirsin. Özel etkinliklerde bazı alanlar kapatılabiliyor."
   },
   {
     "name": "Fashion and Textile Museum",
@@ -3851,7 +3908,7 @@
     "about": "Romford’daki eski bira fabrikasında Havering tarihi",
     "source": "https://www.haveringmuseum.org.uk/visit-us/",
     "detail": "Romford’daki eski bira fabrikasının bir bölümünü kullanan müze, pazar hayatı ve yerel sanayiden hatıralar topluyor.\n\nBira üretimi, yerel ticaret ve mahalle yaşamına ilişkin nesneler öne çıkar.",
-    "addr": "RM1 1JU",
+    "addr": "19–21 High Street, Romford RM1 1JU",
     "id": "havering-museum",
     "building": "2010’da eski Romford Brewery kompleksinde açıldı.",
     "photo": {
@@ -3866,10 +3923,17 @@
     },
     "researchSources": [
       "https://www.haveringmuseum.org.uk/visit-us/",
-      "https://www.haveringmuseum.org.uk/"
+      "https://www.haveringmuseum.org.uk/",
+      "https://www.haveringmuseum.org.uk/contact-us/",
+      "https://www.haveringmuseum.org.uk/about/",
+      "https://www.livewellhavering.org.uk/venue/havering-museum/"
     ],
     "researchChecked": "2026-12-31",
-    "hoursCheckedDate": "2026-12-31"
+    "hoursCheckedDate": "2026-12-31",
+    "alias": [
+      "Havering Yerel Tarih Müzesi"
+    ],
+    "access": "Müzenin tamamı tekerlekli sandalye erişimine uygun."
   },
   {
     "name": "Hayward Gallery",
@@ -4236,11 +4300,12 @@
     "name": "Quentin Blake Centre for Illustration",
     "alias": [
       "House of Illustration",
-      "Quentin Blake İllüstrasyon Merkezi"
+      "Quentin Blake İllüstrasyon Merkezi",
+      "Quentin Blake Centre"
     ],
     "area": "Clerkenwell",
     "district": "Islington",
-    "addr": "EC1R 1AG",
+    "addr": "1 Myddelton Passage, London EC1R 1AG",
     "price": "15",
     "hours": "Çarşamba–pazar 10.00–17.00. 31 Aralık 2026’da 16.00’da kapanıyor, 1 Ocak 2027’de kapalı. 2 Ocak’ta olağan saatlere dönüyor.",
     "about": "Quentin Blake ve kitap resimleme sanatı",
@@ -4249,7 +4314,7 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "quentin-blake-centre-for-illustration",
     "jan": true,
-    "detail": "Clerkenwell’deki eski New River Head su tesislerinde bir resmin nasıl hikâye anlattığını araştırabilirsin. Quentin Blake’in çizimlerinin yanı sıra merkezin ilgi alanına çocuk kitapları, siyasi karikatürler, bilimsel çizimler ve reklamlar da giriyor.\n\nBir kitap resminde metnin hiç söz etmediği bir ayrıntıyı bulmayı dene. Bilimsel bir çizimdeyse sanatçının hangi ayrıntıları özellikle dışarıda bıraktığına bak. Aynı seçme ve sadeleştirme işi birinde hayal gücüne alan açarken diğerinde karmaşık bir bilgiyi anlaşılır kılıyor.",
+    "detail": "Quentin Blake’in 2026 tarihli “A Bridge to the Past” adlı duvar resminin hikâyesi, Londra’ya içme suyu taşıyan New River’a uzanıyor. Kanalda yüzmek, yıkanmak ve balık tutmak yasaktı. Yine de 1830’lardan kalan anlatılara göre yaz aylarında yüzlerce kişi serinlemek için suya giriyordu. Blake’in resmi bu gündelik hayatı, bir zamanlar suyun şehre dağıtıldığı Clerkenwell’deki New River Head tesislerine geri getiriyor. Merkezin bulunduğu alandaki 18. yüzyıldan kalma makine dairesinde eskiden buharla çalışan makineler vardı. 1950’lerde tesis elektriğe geçince makineler ve baca söküldü. Mahallenin çizimle de eski bir bağı var. Burası 19. yüzyıl Londra’sının matbaacılık merkezlerinden biriydi. Yakındaki Cruikshank Street adını Charles Dickens’ın romanlarını resimleyen karikatürist George Cruikshank’ten alıyor.\n\nQuentin Blake, 1999’da Birleşik Krallık’ta çocuk edebiyatını temsil etmek üzere verilen Children’s Laureate unvanının ilk sahibi oldu. İllüstrasyonun gündelik hayattaki yerini daha görünür kılmak için 2002’de bir hayır kurumu kurdu. Royal College of Art’tan eski öğrencileri ve meslektaşlarıyla geliştirdiği fikir, gezici sergiler ve eğitim projeleriyle büyüdü. 2014’te King’s Cross’ta House of Illustration açıldı. Kurumun kalıcı bir yer arayışı onu Clerkenwell’deki eski su tesislerine getirdi. Burada bir çizimin hikâyeyi nasıl değiştirdiğini görmek için ücretsiz kütüphaneye uğra. Raflardan resimli bir çocuk kitabı seç ve yazıyı kapatarak sayfalara sırayla bak. Karakterlerin birbirine ne kadar yakın durduğu ya da gözlerini nereye çevirdiği sana neler anlatıyor? Sonra metni açıp yalnızca çizimden öğrendiğin bir ayrıntıyı bul. Kütüphanedeki çizim malzemeleriyle aynı sahneyi başka bir karakterin gözünden çizmeyi de deneyebilirsin. Birlikte geldiğin kişi de aynı sahneyi çizsin. İki çizimi yan yana koyduğunda hikâyenin hangi ayrıntılarını birbirinizden farklı hatırladığınıza bakın. Raflarda çocuk kitaplarının yanında grafik romanlar ve resimli dergiler de bulabilirsin.",
     "id": "quentin-blake-centre-for-illustration",
     "building": "New River Head’in tarihî su tesisleri illüstrasyon merkezine dönüştürülmek üzere seçildi.",
     "photo": {
@@ -4264,9 +4329,16 @@
     },
     "researchSources": [
       "https://qbcentre.org.uk/your-visit",
-      "https://www.artfund.org/explore/museums-and-galleries/quentin-blake-centre-for-illustration"
+      "https://www.artfund.org/explore/museums-and-galleries/quentin-blake-centre-for-illustration",
+      "https://qbcentre.org.uk/faqs",
+      "https://www.euansguide.com/venues/quentin-blake-centre-for-illustration-london-1",
+      "https://qbcentre.org.uk/new-river-head",
+      "https://qbcentre.org.uk/journal/hidden-heritage-at-new-river-head",
+      "https://qbcentre.org.uk/journal/quentin-blake-unveils-new-mural-ahead-of-opening-of-world-s-largest-space-for-illustration",
+      "https://qbcentre.org.uk/exhibitions/library"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "En yakın metro istasyonu Angel. Basamaksız ulaşım için merkezin önerdiği istasyonlar King’s Cross St Pancras ve Farringdon."
   },
   {
     "name": "Household Cavalry Museum",
@@ -4496,11 +4568,13 @@
     "about": "UCL’nin arkeoloji eğitim koleksiyonları",
     "source": "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
     "detail": "UCL’in arkeoloji öğretim ve araştırma koleksiyonları Avrupa, Afrika, Yakın Doğu, Güney Asya ve Amerika kıtalarından seramik, taş alet ve başka malzemeleri içerir. Flinders Petrie ve Kathleen Kenyon gibi araştırmacıların topladığı nesneler arkeoloji tarihini de belgelemektedir.\n\nBurası düzenli ziyaret saatleri olan bir sergi salonundan ziyade araştırma koleksiyonudur. Belirli nesneleri incelemek için üniversitenin koleksiyon ekibiyle önceden iletişim kurulmalıdır.",
-    "addr": "WC1H 0PY",
+    "addr": "UCL Institute of Archaeology, 31–34 Gordon Square, London WC1H 0PY",
     "id": "institute-of-archaeology-collections",
     "building": "UCL Institute of Archaeology 1937’de kuruldu.",
     "researchSources": [
-      "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/our-facilities-and-archaeology-collections"
+      "https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/our-facilities-and-archaeology-collections",
+      "https://www.ucl.ac.uk/library/using-library/libraries-and-study-spaces/institute-archaeology-library",
+      "https://www.accessable.co.uk/ucl/access-guides/archaeology"
     ],
     "photo": {
       "src": "photos/institute-of-archaeology-collections.jpg",
@@ -4512,8 +4586,10 @@
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:UCL_Institute_of_Archaeology.jpg"
     },
-    "alias": "UCL Institute of Archaeology; Arkeoloji Enstitüsü Koleksiyonları",
-    "visitCheckedDate": "2026-12-31"
+    "alias": "UCL Institute of Archaeology; Arkeoloji Enstitüsü Koleksiyonları; UCL Arkeoloji Koleksiyonları",
+    "visitCheckedDate": "2026-12-31",
+    "access": "Adres enstitü binasına ait. Koleksiyon incelemesi için randevu alırken buluşma noktasını ve varsa erişim ihtiyaçlarını ekiple önceden netleştir.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Institute of Contemporary Arts",
@@ -4952,13 +5028,18 @@
         }
       }
     ],
-    "alias": "Royal Botanic Gardens Kew; Kew Botanik Bahçeleri",
+    "alias": "Royal Botanic Gardens Kew; Kew Botanik Bahçeleri; Kew Kraliyet Botanik Bahçeleri",
     "researchSources": [
       "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets",
       "https://www.kew.org/kew-gardens/visit-kew-gardens/opening-and-closing-times",
-      "https://www.kew.org/kew-gardens/visit-kew-gardens/planned-closures"
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/planned-closures",
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/getting-here",
+      "https://www.visitlondon.com/things-to-do/place/58711-royal-botanic-gardens-kew?tab=ratings",
+      "https://www.hrp.org.uk/kew-palace/visit/getting-here/"
     ],
-    "visitCheckedDate": "2026-12-31"
+    "visitCheckedDate": "2026-12-31",
+    "access": "Kew Gardens istasyonundan Victoria Gate’e yaklaşık 500 metre yürüyebilirsin. Kew Bridge istasyonuna en yakın giriş Elizabeth Gate. 29 Ocak 2027’ye kadar Lion Gate yalnızca hafta sonları açık.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Kew Palace",
@@ -5118,7 +5199,7 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "landmark-arts-centre",
     "detail": "Teddington’daki eski St Alban’s Kilisesi bugün konserlere, komedi gösterilerine, sergilere ve sanat fuarlarına ev sahipliği yapıyor. Kilisenin uzun orta nefi farklı kullanımlar için ortak bir alan sağlıyor.\n\nFuar günlerinde stantların arasından ilerlerken bir an için yapının girişine dönüp salonun tamamına bak. Tek tek işlerin ölçeğiyle kilisenin yüksekliği arasındaki farkı en iyi bu açıdan görebilirsin. Ziyaretini ilgini çeken serginin ilan edilen saatlerine göre planla.",
-    "addr": "TW11 9NN",
+    "addr": "Ferry Road, Teddington TW11 9NN",
     "id": "landmark-arts-centre",
     "building": "19. yüzyıl sonlarında inşa edilen eski St Alban kilisesi sanat merkezine dönüştürüldü.",
     "photo": {
@@ -5133,13 +5214,18 @@
     },
     "alias": [
       "The Landmark",
-      "St Alban’s Teddington"
+      "St Alban’s Teddington",
+      "Landmark Sanat Merkezi"
     ],
     "researchSources": [
       "https://www.landmarkartscentre.org/",
-      "https://www.artfund.org/explore/museums-and-galleries/landmark-arts-centre"
+      "https://www.artfund.org/explore/museums-and-galleries/landmark-arts-centre",
+      "https://www.landmarkartscentre.org/wp-content/uploads/2022/05/Landmark-Technical-Information-2022.pdf#page=1",
+      "https://www.visitrichmond.co.uk/outdoor-activities/landmark-arts-centre-p1581361",
+      "https://www.accessable.co.uk/london-borough-of-richmond-upon-thames/access-guides/landmark-arts-centre"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Basamaksız giriş için rampalı kapıyı kullanabilirsin."
   },
   {
     "name": "Langdon Down Museum of Learning Disability",
@@ -5179,19 +5265,23 @@
     "about": "Central Saint Martins öğrencilerinin sanat ve tasarım çalışmaları",
     "source": "https://www.arts.ac.uk/colleges/central-saint-martins/whats-on/lethaby-gallery",
     "detail": "King’s Cross’taki Central Saint Martins’in halka açık galerisinde öğrencilerin, öğretim üyelerinin ve mezunların projeleri sergileniyor. Okulun çalışmalarını izleyebileceğin bu alanda atölyeler ve çevrede yaşayanları buluşturan etkinlikler de düzenleniyor.\n\nBir öğrenci projesinde tasarımın son hâliyle birlikte eskizlere veya malzeme denemelerine rastlarsan ikisini karşılaştır. İlk fikirden sonuca giderken hangi kararların değiştiğini anlamak, bir tasarım okulunun sergi alanını gezmenin en keyifli taraflarından biri.",
-    "addr": "N1C 4AA",
+    "addr": "Central Saint Martins, 1 Granary Square, London N1C 4AA",
     "id": "lethaby-gallery",
     "building": "Central Saint Martins’in eski tahıl deposundan dönüştürülen Granary Building yerleşkesindedir.",
     "alias": [
       "Central Saint Martins Gallery",
-      "CSM Lethaby"
+      "CSM Lethaby",
+      "Lethaby Sanat Galerisi"
     ],
     "researchSources": [
       "https://www.arts.ac.uk/colleges/central-saint-martins/whats-on/lethaby-gallery",
       "https://www.arts.ac.uk/colleges/central-saint-martins/whats-on/lethaby-gallery/process",
-      "https://www.kingscross.co.uk/lethaby-gallery"
+      "https://www.kingscross.co.uk/lethaby-gallery",
+      "https://www.kingscrossstation.co.uk/things-to-do/lethaby-gallery/",
+      "https://www.beinghumanfestival.org/events/postcode-addressing-humans-and-machines"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Galeriye tekerlekli sandalyeyle girilebiliyor. Erişilebilir tuvalet var ve rehber köpekler kabul ediliyor."
   },
   {
     "name": "Leighton House Museum",
@@ -5674,7 +5764,7 @@
     "about": "Ünlü kişilerin balmumu figürleri",
     "source": "https://support.madametussauds.co.uk/hc/en-us/articles/212628425-What-are-your-opening-and-closing-hours",
     "detail": "Marie Tussaud’nun Fransız Devrimi dönemine uzanan portre geleneği Londra’da sinema, spor ve siyaset dünyasından isimlerle devam ediyor. Balmumu figürlere yaklaşınca bir yüzü tanımamızda cilt dokusunun, kaşların ve bakış yönünün nasıl birlikte çalıştığını fark edebilirsin.\n\nAynı figüre önce tam karşıdan, sonra hafifçe yandan bak. Pozun ve ışığın yüz ifadesini ne kadar değiştirdiğini kendi çektiğin iki fotoğrafı karşılaştırarak görebilirsin. Giriş saatleri tarihe göre değişiyor ve internet üzerinden önceden alınan biletler daha ekonomik olabiliyor.",
-    "addr": "NW1 5LR",
+    "addr": "Marylebone Road, London NW1 5LR",
     "id": "madame-tussauds-london",
     "building": "Baker Street’te 1835’te kalıcı sergi kuruldu; Marylebone Road mekânı 1884’te açıldı.",
     "photo": {
@@ -5689,13 +5779,18 @@
     },
     "alias": [
       "Madam Tussauds",
-      "Londra Balmumu Müzesi"
+      "Londra Balmumu Müzesi",
+      "Madame Tussauds Balmumu Müzesi"
     ],
     "researchSources": [
       "https://support.madametussauds.co.uk/hc/en-us/articles/212628425-What-are-your-opening-and-closing-hours",
-      "https://www.madametussauds.com/london/tickets-prices/?typeofvisit=Fast+Track"
+      "https://www.madametussauds.com/london/tickets-prices/?typeofvisit=Fast+Track",
+      "https://support.madametussauds.co.uk/hc/en-us/articles/212631145-Where-is-Madame-Tussauds-London-located",
+      "https://www.madametussauds.com/london/plan-your-visit/before-you-visit/accessibility-guide/",
+      "https://www.accessable.co.uk/madame-tussauds/access-guides/madame-tussauds"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Baker Street metro istasyonu girişe yaklaşık bir dakikalık yürüyüş mesafesinde. Marylebone tren istasyonunun tüm peronlarına sokaktan basamaksız erişim var."
   },
   {
     "name": "Mall Galleries",
@@ -5733,7 +5828,7 @@
     "name": "Magic Circle Museum",
     "area": "",
     "district": "Camden",
-    "addr": "NW1 2HD",
+    "addr": "12 Stephenson Way, London NW1 2HD",
     "price": "Etkinliğe göre",
     "hours": "Rezervasyonlu gösteri ve turlar",
     "about": "İllüzyon tarihi ve sihirbazların sahne araçları",
@@ -5744,15 +5839,18 @@
     "building": "1905’te kurulan Magic Circle’ın Euston yakınındaki merkezindedir.",
     "alias": [
       "The Magic Circle",
-      "Sihirbazlık Müzesi"
+      "Sihirbazlık Müzesi",
+      "Magic Circle Sihirbazlık Müzesi"
     ],
     "researchSources": [
       "https://themagiccircle.co.uk/help-faqs/attending-a-show-at-tmc/",
       "https://themagiccircle.co.uk/about/about-the-magic-circle/",
-      "https://www.visitlondon.com/things-to-do/place/112140-the-magic-circle"
+      "https://www.visitlondon.com/things-to-do/place/112140-the-magic-circle",
+      "https://themagiccircle.co.uk/help-faqs/attending-a-show-at-tmc/where-is-the-magic-circle/",
+      "https://themagiccircle.co.uk/shows/secrets-of-the-magic-circle/"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Özel etkinlikler için önceden rezervasyon gerekiyor."
+    "access": "Özel etkinlikler için önceden rezervasyon gerekiyor. Binanın tüm katlarına asansörle ulaşılabiliyor."
   },
   {
     "name": "Mansion House",
