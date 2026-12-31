@@ -30,7 +30,7 @@ def inspect(url):
         if not robots.can_fetch(AGENT,url): return {'status':'robots-disallowed'}
         parser=Visible(); parser.feed(fetch(url))
         lines=parser.parts
-        pattern=r'£|opening hours|admission|free entry|last entry|closed|opening times|\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|daily)\b|\b\d{1,2}[:.]\d{2}\b'
+        pattern=r'£|opening hours|admission|free entry|last entry|closed|closure|bank holiday|christmas|new year|opening times|\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|daily)\b|\b\d{1,2}[:.]\d{2}\b'
         hits=[s[:300] for s in lines if re.search(pattern,s,re.I)]
         return {'status':'fetched','fingerprint':hashlib.sha256('\n'.join(hits).encode()).hexdigest(),'evidence':hits[:35]}
     except Exception as e: return {'status':'unavailable','reason':str(e)[:200]}

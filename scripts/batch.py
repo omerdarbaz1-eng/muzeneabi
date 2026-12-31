@@ -1,4 +1,4 @@
-"""Resumable first-pass research. One worker per host, one checkpoint per URL."""
+"""Recurring catalogue audit. One worker per host, one checkpoint per URL."""
 import json
 import time
 from pathlib import Path
@@ -21,8 +21,9 @@ def pending(data, partial):
     return [r for r in data if r['id'] not in partial]
 
 def run():
-    rows = pending(json.loads(Path('data/london.json').read_text()),
-                   json.loads(Path('research/partial.json').read_text()))
+    rows = json.loads(Path('data/london.json').read_text())
+    remaining = pending(rows, json.loads(Path('research/partial.json').read_text()))
+    first_pass = [row['id'] for row in remaining]
     cache = Path('results')
     cache.mkdir(exist_ok=True)
     groups = {}
@@ -36,8 +37,8 @@ def run():
             path = cache / (sha256(url.encode()).hexdigest()+'.json')
             if path.exists():
                 item = json.loads(path.read_text())
-                ttl = 7 if item['status']=='fetched' and item.get('evidence') else 1
-                if time.time()-item['timestamp'] < ttl*86400:
+                ttl = 1
+                if 0 <= time.time()-item['timestamp'] < ttl*86400:
                     yield url, item
                     continue
             item = dict(inspect(url), timestamp=time.time(), url=url)
@@ -58,7 +59,7 @@ def run():
             missing=[k for k in ('price','hours','addr','building','detail','pass') if not r.get(k)],
             sources=[results[url] for url in sources(r)]))
     save(Path('museum-audit.json'),dict(date=datetime.now(timezone.utc).isoformat(),
-                                       count=len(rows),records=report))
+                                       count=len(rows),first_pass=first_pass,records=report))
     print(len(rows),'museums,',len(results),'URLs')
 
 if __name__=='__main__':

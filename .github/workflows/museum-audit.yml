@@ -71,7 +71,7 @@ jobs:
           path: report
       - name: Keep only review statuses in dedicated history
         run: |
-          jq -S '{counts,queue,checks}' report/museum-queue.json > queue.json
+          jq -S '{counts,first_pass,queue,checks}' report/museum-queue.json > queue.json
           git add -- queue.json
           if ! git diff --cached --quiet; then
             git -c user.name=github-actions -c user.email=github-actions[bot]@users.noreply.github.com commit -m "Review queue from run $GITHUB_RUN_ID"

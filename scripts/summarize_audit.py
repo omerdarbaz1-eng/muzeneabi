@@ -30,13 +30,14 @@ for record in data['records']:
     candidates.append({'id':record['id'],'name':record['name'],'signals':[{'value':k,'hosts':sorted(v),'multiple_hosts':len(v)>=2} for k,v in signals.items()]})
     closures=[{'url':s['url'],'line':line} for s in evidence for line in s['evidence'] if re.search(r'closed|closure|bank holiday|christmas|new year',line,re.I)]
     candidates[-1]['closure_mentions']=closures[:30]
-    changed=[s['url'] for s in evidence if old.get((record['id'],s['url'])) and old[(record['id'],s['url'])]!=s.get('fingerprint')]
+    changed=[s['url'] for s in available if old.get((record['id'],s['url'])) and old[(record['id'],s['url'])]!=s.get('fingerprint')]
     reasons=[]
     if record['missing']: reasons.append('Missing: '+', '.join(record['missing']))
     if not evidence: reasons.append('No usable visit evidence')
     if len({(urlsplit(s['url']).hostname or '').removeprefix('www.') for s in evidence})<2: reasons.append('Fewer than two evidence sources')
     if not any(s['url']==record.get('official_source') for s in evidence): reasons.append('Primary source evidence missing')
     if len([k for k in signals if k.startswith('adult price') or k=='free admission'])>1: reasons.append('Conflicting or multiple price mentions')
+    if closures: reasons.append('Review closure or holiday mention')
     if changed: reasons.append('Source text changed; review required')
     if reasons: rows.append({'id':record['id'],'name':record['name'],'reasons':reasons,'changed_sources':changed})
 summary={'count':data['count'],'review_count':len(rows),'baseline_available':previous.exists(),'review':rows}

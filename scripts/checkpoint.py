@@ -33,12 +33,20 @@ def comparisons(audit, review, proposals):
         primary = host(row['official_source'])
         domains = {host(s['url']) for s in row['sources']
                    if s['status']=='fetched' and s.get('evidence')}
-        if primary not in domains:
+        tags = []
+        if candidates[mid].get('closure_mentions'):
+            tags.append('review_closure')
+        if 'Source text changed; review required' in reasons.get(mid, []):
+            tags.append('review_source_change')
+        if any(s['status'] != 'fetched' for s in row['sources']):
+            tags.append('source_unavailable')
+        if not any(s['url']==row['official_source'] and s['status']=='fetched'
+                   and s.get('evidence') for s in row['sources']):
+            result[mid] = tags + ['need_primary_evidence']
             continue
         signals = candidates[mid]['signals']
         shared = [s['value'] for s in signals
                   if primary in s['hosts'] and s['multiple_hosts']]
-        tags = []
         if mid in flagged:
             tags.append('check_price_proposal')
         if 'Conflicting or multiple price mentions' in reasons.get(mid, []):
@@ -66,8 +74,15 @@ if __name__=='__main__':
     metrics = '-'.join(f'{key}-{counts[key]}' for key in
                        ('no_evidence','missing_primary','primary_only','compare_sources'))
     metrics += f'-proposals-{len(proposals)}'
+    first_pass = audit['first_pass']
     print(metrics)
-    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, queue=queue, checks=checks))
+    if 'GITHUB_STEP_SUMMARY' in os.environ:
+        with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
+            print(f"## Müze takibi\n\n{len(queue)} kayıt kontrol edildi. "
+                  f"İlk inceleme bekleyen müze sayısı {len(first_pass)}.\n", file=output)
+            for tag, count in Counter(t for tags in checks.values() for t in tags).most_common():
+                print(f"- {tag} ({count})", file=output)
+    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, first_pass=first_pass, queue=queue, checks=checks))
     if 'GITHUB_OUTPUT' in os.environ:
         with open(os.environ['GITHUB_OUTPUT'],'a') as output:
             print('metrics='+metrics,file=output)

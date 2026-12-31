@@ -2,7 +2,7 @@
 
 `partial.json` ilk turu kısmen işlenmiş sabit kimlikleri tutar. PROGRESS.md ile aynı değişiklikte güncelleyin. Yeni kayıt otomatik kuyruğa girer. Bir tarama başarılı olsa bile ilk tur tamamlanmış sayılmaz.
 
-GitHub Actions → Museum source audit her gün 05.23 UTC'de, ilgili dosyalar değişince veya elle çalışır. Aynı anda en çok 12 farklı sunucu taranır. Kanıt bulunan URL yedi gün, diğerleri bir gün önbellekte kalır. Önbellek silinirse yeniden taranır. Çalışma çıktısını 90 gün içinde indirin. Alıntıları site dosyalarına eklemeyin.
+GitHub Actions → Museum source audit her gün 05.23 UTC'de, ilgili dosyalar değişince veya elle çalışır. Aynı anda en çok 12 farklı sunucu taranır. Günlük denetim ilk turu geçmiş müzeleri de kapsar. Her bağlantının sonucu 24 saat saklanır. museum-queue.json içinde queue tüm kataloğu, first_pass ise ilk incelemeyi bekleyen kimlikleri gösterir. checks içinde review_closure tatil veya kapanış ifadesini, review_source_change kaynak metni değişikliğini, source_unavailable erişim sorununu belirtir. Bu işaretler kesin kapanış anlamına gelmez. Önbellek silinirse yeniden taranır. Çalışma çıktısını 90 gün içinde indirin. Alıntıları site dosyalarına eklemeyin.
 
 Yerelde depo kökünde sırasıyla çalıştırın.
 
