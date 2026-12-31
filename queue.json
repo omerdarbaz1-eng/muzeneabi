@@ -865,8 +865,7 @@
     ],
     "osterley-park-and-house": [
       "review_closure",
-      "source_unavailable",
-      "need_other_domain"
+      "source_unavailable"
     ],
     "paradox-museum-london": [
       "review_closure",
@@ -916,7 +915,7 @@
       "review_closure",
       "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "queen-s-diamond-jubilee-galleries": [
       "review_closure",
@@ -954,7 +953,7 @@
     "rcm-museum-of-music": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "red-house": [
       "review_closure",
@@ -981,7 +980,8 @@
       "no_matching_signal"
     ],
     "royal-academy-of-music-museum": [
-      "no_matching_signal"
+      "review_closure",
+      "review_free_entry_match"
     ],
     "royal-air-force-museum-london": [
       "review_closure",
@@ -1345,10 +1345,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 211,
+    "compare_sources": 214,
     "missing_primary": 46,
     "no_evidence": 16,
-    "primary_only": 23
+    "primary_only": 20
   },
   "first_pass": [],
   "queue": {
@@ -1545,7 +1545,7 @@
     "old-royal-naval-college": "compare_sources",
     "old-speech-room-gallery-and-museum-harrow-school": "missing_primary",
     "orleans-house-gallery": "compare_sources",
-    "osterley-park-and-house": "primary_only",
+    "osterley-park-and-house": "compare_sources",
     "paradox-museum-london": "compare_sources",
     "parasol-unit-foundation-for-contemporary-art": "missing_primary",
     "peckham-platform": "compare_sources",
@@ -1556,7 +1556,7 @@
     "postal-museum": "missing_primary",
     "pushkin-house": "missing_primary",
     "queen-charlotte-s-cottage": "no_evidence",
-    "queen-elizabeth-s-hunting-lodge": "primary_only",
+    "queen-elizabeth-s-hunting-lodge": "compare_sources",
     "queen-s-diamond-jubilee-galleries": "compare_sources",
     "queen-s-house": "compare_sources",
     "queer-britain": "compare_sources",
@@ -1590,7 +1590,7 @@
     "sherlock-holmes-museum": "compare_sources",
     "shirley-windmill": "primary_only",
     "sir-john-soane-s-museum": "compare_sources",
-    "somerset-house": "primary_only",
+    "somerset-house": "compare_sources",
     "soseki-museum-in-london": "compare_sources",
     "south-london-gallery": "compare_sources",
     "southside-house": "compare_sources",
@@ -2075,7 +2075,6 @@
       "national-portrait-gallery",
       "old-operating-theatre-museum-and-herb-garret",
       "old-speech-room-gallery-and-museum-harrow-school",
-      "osterley-park-and-house",
       "parasol-unit-foundation-for-contemporary-art",
       "peckham-platform",
       "petrie-museum-of-egyptian-archaeology",
@@ -2083,13 +2082,11 @@
       "postal-museum",
       "pushkin-house",
       "queen-charlotte-s-cottage",
-      "queen-elizabeth-s-hunting-lodge",
       "king-s-gallery",
       "ragged-school-museum",
       "rainham-hall",
       "ranger-s-house-wernher-collection",
       "red-house",
-      "rcm-museum-of-music",
       "royal-armouries-tower-of-london",
       "royal-college-of-physicians-museum",
       "royal-mews",
