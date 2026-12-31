@@ -6776,7 +6776,7 @@
     "name": "National Portrait Gallery",
     "area": "Soho",
     "district": "Westminster",
-    "addr": "WC2H 0HE",
+    "addr": "St Martin’s Place, London WC2H 0HE",
     "price": "0",
     "hours": "Pazar–perşembe 10.30–18.00; cuma–cumartesi 10.30–21.00. Son giriş kapanıştan 30 dakika önce. 24–26 Aralık kapalı.",
     "about": "Tudor hanedanından günümüze Britanya portreleri",
@@ -6801,7 +6801,9 @@
       "https://www.npg.org.uk/collections/search/person/mp01463/francis-egerton-1st-earl-of-ellesmere",
       "https://www.npg.org.uk/schools-hub/sarah-biffin-probably-by-sarah-biffin",
       "https://www.npg.org.uk/whatson/exhibitions/2006/searching-for-shakespeare.php",
-      "https://www.theguardian.com/artanddesign/2022/may/22/the-lady-without-legs-or-arms-how-an-artist-shattered-victorian-ideas-about-disability"
+      "https://www.theguardian.com/artanddesign/2022/may/22/the-lady-without-legs-or-arms-how-an-artist-shattered-victorian-ideas-about-disability",
+      "https://www.npg.org.uk/visit/accessibility/",
+      "https://www.visitlondon.com/things-to-do/place/95587-national-portrait-gallery"
     ],
     "photo": {
       "src": "photos/national-portrait-gallery.jpg",
@@ -6862,10 +6864,11 @@
     ],
     "alias": [
       "Ulusal Portre Galerisi",
-      "NPG London"
+      "NPG London",
+      "Londra Ulusal Portre Galerisi"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Ana koleksiyon için önceden ücretsiz bilet ayırtmak öneriliyor."
+    "access": "Ana koleksiyon için önceden ücretsiz bilet ayırtmak öneriliyor. Ana giriş Ross Place’te. Tüm girişler basamaksız."
   },
   {
     "name": "Natural History Museum",
@@ -7293,14 +7296,16 @@
     "winter": 20270101,
     "jan": true,
     "detail": "Soho’daki The Photographers’ Gallery, belgesel fotoğraftan deneysel çalışmalara uzanan sergileriyle tek bir kareyi farklı biçimlerde okumaya davet ediyor. Aynı fotoğrafın bir duvarda tek başına ya da bir kitapta başka görüntülerle yan yana nasıl görüneceğini düşün.\n\nGaleriden çıkınca çevredeki Soho Photography Quarter’a da zaman ayır. Sokakta bir görüntünün arka planına vitrinler, geçen insanlar ve binalar ekleniyor. İçeride gördüğün işlerle bu açık hava sunumunu karşılaştırmak sergiyi gezi rotasının bir parçasına dönüştürüyor.",
-    "addr": "W1F 7LW",
+    "addr": "16–18 Ramillies Street, London W1F 7LW",
     "id": "the-photographers-gallery",
     "building": "1971’de kurulan galeri 2012’de Ramillies Street’te yenilenen binasında açıldı.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://thephotographersgallery.org.uk/visit",
       "https://thephotographersgallery.org.uk/visit/tpg-lates",
-      "https://www.visitlondon.com/things-to-do/place/398220-the-photographers-gallery"
+      "https://www.visitlondon.com/things-to-do/place/398220-the-photographers-gallery",
+      "https://thephotographersgallery.org.uk/",
+      "https://seearoundbritain.com/venues/the-photographers-gallery-16-18-ramillies-street-london-w1f-7lw"
     ],
     "photo": {
       "src": "photos/the-photographers-gallery.jpg",
@@ -7313,10 +7318,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:The_Photographers%27_Gallery,_London.jpg"
     },
     "alias": [
-      "Fotoğrafçılar Galerisi"
+      "Fotoğrafçılar Galerisi",
+      "Soho Fotoğraf Galerisi"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Yılbaşı tatilinin ardından 2 Ocak 2027 Cumartesi yeniden açılıyor."
+    "access": "Yılbaşı tatilinin ardından 2 Ocak 2027 Cumartesi yeniden açılıyor. Üçüncü ve beşinci katlarda erişilebilir tuvalet ve bebek bakım alanı var."
   },
   {
     "name": "Pitzhanger Manor",
@@ -7922,11 +7928,12 @@
     "name": "Autograph",
     "alias": [
       "Rivington Place",
-      "Autograph ABP"
+      "Autograph ABP",
+      "Autograph Fotoğraf Galerisi"
     ],
     "area": "Shoreditch",
     "district": "Hackney",
-    "addr": "EC2A 3BA",
+    "addr": "Rivington Place, London EC2A 3BA",
     "price": "0",
     "hours": "Sergi dönemlerinde açık. 24 Aralık 2026’dan 6 Ocak 2027’deki yeniden açılışa kadar kapalı.",
     "about": "Autograph’ta fotoğraf, ırk ve kimlik",
@@ -7937,10 +7944,11 @@
     "researchSources": [
       "https://autograph.org.uk/visit-us/",
       "https://autograph.org.uk/visit-us",
-      "https://www.artfund.org/explore/museums-and-galleries/autograph"
+      "https://www.artfund.org/explore/museums-and-galleries/autograph",
+      "https://autograph.org.uk/events"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Sergilere giriş ücretsiz. Belirli bir saat için ücretsiz bilet ayrılabiliyor."
+    "access": "Sergilere giriş ücretsiz. Belirli bir saat için ücretsiz bilet ayrılabiliyor. Sokaktan giriş basamaksız. Asansör tüm katlara çıkıyor."
   },
   {
     "name": "Rose Theatre Exhibition",
@@ -8118,26 +8126,30 @@
     "about": "Hemşirelik tarihi ve hasta bakımı",
     "source": "https://www.rcn.org.uk/library/About-us/Library-and-Museum",
     "detail": "Royal College of Nursing’in Londra’daki kütüphanesi, hemşirelik mesleğinin geçmişini anlatan bir müzeye de ev sahipliği yapıyor. Zemin kattaki kalıcı sergiye ek olarak değişen sergiler ve konuşmalar, bakım emeğinin bugün nasıl örgütlendiğini tartışmaya açıyor.\n\nÜniformalar, eğitim malzemeleri ve hemşirelerin kendi kayıtları farklı sorulara cevap veriyor. Bir kıyafetin kesimi görev sırasında nasıl hareket edildiğini, bir eğitim belgesi ise dönemin mesleki beklentilerini anlatabiliyor. Sergileri gezmek için kütüphanenin üyelik hizmetlerinden yararlanman gerekmiyor.",
-    "addr": "W1G 0RN",
+    "addr": "20 Cavendish Square, London W1G 0RN",
     "id": "royal-college-of-nursing-library-and-museum",
     "building": "20 Cavendish Square’deki tarihî konut meslek örgütünün kütüphane ve miras faaliyetlerine ev sahipliği yapar.",
     "alias": [
-      "RCN Hemşirelik Müzesi"
+      "RCN Hemşirelik Müzesi",
+      "RCN Library and Museum"
     ],
     "researchSources": [
       "https://www.rcn.org.uk/library/About-us/Library-and-Museum",
       "https://www.rcn.org.uk/news-and-events/news/Christmas-Closure",
       "https://www.rcn.org.uk/library/Museum-and-Events",
-      "https://www.ianvisits.co.uk/venues/royal-college-of-nursing-library-heritage-centre/"
+      "https://www.ianvisits.co.uk/venues/royal-college-of-nursing-library-heritage-centre/",
+      "https://www.rcn.org.uk/-/media/royal-college-of-nursing/documents/publications/2018/april/pdf-006786.pdf#page=12",
+      "https://www.artfund.org/explore/museums-and-galleries/royal-college-of-nursing-library-and-museum",
+      "https://hlisd.org/libraries/3477"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Tüm katlarda basamaksız erişim var."
+    "access": "Tüm katlarda basamaksız erişim var. Katlar arasında asansörle geçiş yapılabiliyor."
   },
   {
     "name": "Royal College of Physicians Museum",
     "area": "Regent's Park",
     "district": "Camden",
-    "addr": "NW1 4LE",
+    "addr": "11 St Andrews Place, Regent’s Park, London NW1 4LE",
     "price": "0",
     "hours": "Genellikle pazartesi–cuma 09.00–17.00; resmî tatillerde, ağustos ayında ve kurumun büyük etkinliklerinde kapalı.",
     "about": "Hekimlik tarihi ve tıbbi aletler",
@@ -8145,12 +8157,14 @@
     "detail": "Denys Lasdun’ın tasarladığı binadaki anatomi tabloları ve hekim portreleri, tıp bilgisinin nasıl kaydedildiğini ve aktarıldığını gösteriyor.",
     "id": "royal-college-of-physicians-museum",
     "building": "Denys Lasdun tasarımı Regent’s Park binası 1964’te açıldı.",
-    "access": "Ücretsiz, en fazla beş kişilik bireysel ziyaretler hafta içi mümkün. Rehberli bina ve bahçe turları için kayıt gerekir.",
-    "alias": "RCP Museum; Royal College of Physicians",
+    "access": "Ücretsiz, en fazla beş kişilik bireysel ziyaretler hafta içi mümkün. Rehberli bina ve bahçe turları için kayıt gerekir. Bakerloo hattındaki Regent’s Park istasyonundan yürüyerek yaklaşık dört dakikada ulaşabilirsin.",
+    "alias": "RCP Museum; Royal College of Physicians; Kraliyet Hekimler Koleji Müzesi",
     "researchSources": [
-      "https://www.rcp.ac.uk/about-us/rcp-museum/"
+      "https://www.rcp.ac.uk/about-us/rcp-museum/",
+      "https://history.rcp.ac.uk/visit-us",
+      "https://www.visitlondon.com/things-to-do/place/833387-royal-college-of-physicians"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2026-12-31",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/royal-college-of-physicians-museum.jpg",
@@ -9066,7 +9080,7 @@
     "name": "Spencer House",
     "area": "St James's",
     "district": "Westminster",
-    "addr": "SW1A 1NR",
+    "addr": "27 St James’s Place, London SW1A 1NR",
     "price": "19.50",
     "hours": "Ağustos hariç pazarları 10.30–16.00 arasında rehberli turlar var. Tur saatleri bilet takviminde yer alıyor.",
     "about": "18. yüzyıl aristokrasisinin tören salonları",
@@ -9089,13 +9103,17 @@
     },
     "alias": [
       "Spencer House London",
-      "Spencer House St James’s"
+      "Spencer House St James’s",
+      "Spencer Evi"
     ],
     "researchSources": [
       "https://www.spencerhouse.co.uk/frequently-asked-questions",
-      "https://www.historichouses.org/house/spencer-house/visit/"
+      "https://www.historichouses.org/house/spencer-house/visit/",
+      "https://www.spencerhouse.co.uk/contact-us",
+      "https://www.spencerhouse.co.uk/find-us"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Green Park istasyonunda Buckingham Palace çıkışını kullan. Binada erişilebilir tuvalet var."
   },
   {
     "name": "Stephens Collection",
@@ -9125,7 +9143,7 @@
     "name": "Strawberry Hill",
     "area": "Twickenham",
     "district": "Richmond upon Thames",
-    "addr": "TW1 4ST",
+    "addr": "268 Waldegrave Road, Twickenham TW1 4ST",
     "price": "16.50",
     "hours": "Ev çarşamba–pazar 10.00–16.00, son giriş 15.00. 3 Ocak 2027’ye kadar yılbaşı programıyla her gün açık.",
     "about": "Horace Walpole’un Gotik canlanma tarzındaki villası",
@@ -9146,20 +9164,24 @@
     },
     "alias": [
       "Strawberry Hill House and Garden",
-      "Horace Walpole House"
+      "Horace Walpole House",
+      "Strawberry Hill Evi"
     ],
     "researchSources": [
       "https://www.strawberryhillhouse.org.uk/",
       "https://www.strawberryhillhouse.org.uk/visit-us/planning-your-visit/",
-      "https://www.cornucopia.net/guide/listings/museums/strawberry-hill/"
+      "https://www.cornucopia.net/guide/listings/museums/strawberry-hill/",
+      "https://www.visitrichmond.co.uk/outdoor-activities/strawberry-hill-house-and-garden-p1581421",
+      "https://www.strawberryhillhouse.org.uk/wp-content/uploads/2022/06/Accessibility-Statement-2022.pdf#page=2"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Strawberry Hill tren istasyonundan eve yürüyüş yaklaşık on dakika sürüyor."
   },
   {
     "name": "Studio Voltaire",
     "area": "Clapham",
     "district": "Lambeth",
-    "addr": "SW4 7JR",
+    "addr": "1A Nelsons Row, London SW4 7JR",
     "price": "0",
     "hours": "6 Ocak 2027 saat 11.00’de yeniden açılıyor. Çarşamba–pazar 11.00–18.00.",
     "about": "Clapham’da sanatçı atölyeleri ve sergiler",
@@ -9170,13 +9192,17 @@
     "id": "studio-voltaire",
     "building": "1994’te kurulan sanatçı girişiminin Clapham yerleşkesi 2021’de yenilendi.",
     "alias": [
-      "Studio Voltaire Clapham"
+      "Studio Voltaire Clapham",
+      "Voltaire Sanat Galerisi"
     ],
     "researchSources": [
       "https://studiovoltaire.org/visit/",
-      "https://www.artfund.org/explore/museums-and-galleries/studio-voltaire"
+      "https://www.artfund.org/explore/museums-and-galleries/studio-voltaire",
+      "https://studiovoltaire.org/contact-us/",
+      "https://actionspace.org/our-studios/studio-voltaire/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Northern hattındaki Clapham Common veya Clapham North istasyonlarından yürüyebilirsin."
   },
   {
     "name": "Sutton House",
@@ -9498,13 +9524,17 @@
     ],
     "alias": [
       "Tower Bridge Exhibition",
-      "Kule Köprüsü"
+      "Kule Köprüsü",
+      "Tower Bridge London"
     ],
     "researchSources": [
       "https://www.towerbridge.org.uk/whats-on/entry-to-tower-bridge",
-      "https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge"
+      "https://www.visitlondon.com/things-to-do/place/3901803-tower-bridge",
+      "https://www.towerbridge.org.uk/whats-on/quieter-time",
+      "https://www.accessable.co.uk/tower-bridge/access-guides/tower-bridge"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Ziyaretçi girişi Kuzey Kulesi’nin batı tarafında. Bilet kuyruğu köprünün üzerinde, açık havada."
   },
   {
     "name": "Tower of London",
@@ -9660,13 +9690,13 @@
     "name": "Twickenham Museum",
     "area": "Twickenham",
     "district": "Richmond upon Thames",
-    "addr": "TW1 3DU",
+    "addr": "25 The Embankment, Twickenham TW1 3DU",
     "price": "0",
     "hours": "Cuma ve cumartesi 11.00–15.00, pazar 14.00–16.00.",
     "about": "Twickenham’ın Thames kıyısındaki tarihi",
     "source": "https://twickenham-museum.org.uk/",
     "other": "https://www.ianvisits.co.uk/venues/twickenham-museum/",
-    "detail": "Thames kıyısında eski bir su işçisinin evinde kurulan müze, Twickenham ve çevresindeki yerleşimlerin nehirle ilişkisini yerel belgelerle anlatıyor.\n\nKüçük binaya sığmayan kayıtların bir bölümü müzenin internet sitesinde yer alıyor. Twickenham, Whitton, Teddington ve çevresindeki evlerin geçmişine bakabilir, bir sokak ya da kişi seçip kıyı boyunca yürürken karşına çıkan yer adlarıyla ilişki kurabilirsin.",
+    "detail": "Twickenham Müzesi’nin kapısından çıkınca karşına çıkan Thames, bir zamanlar bu evde yaşayan Hammerton ailesinin işyeriydi. Kimi aile üyeleri kayıkla yolcu taşır, kimileri de tekne yapardı. Twickenham kayıtlarında ailenin adına ilk kez 1610’da rastlanıyor. Aile, The Embankment üzerindeki 25 numaralı evde 1896’dan 1952 dolaylarına kadar yaşadı. Evin ise 1720 civarında inşa edildiği düşünülüyor. Bugün burada bir müze bulunmasını semt sakinlerinin yıllar süren çabasına borçluyuz. Yerel tarih derneği 1986’da konuyu gündemine aldığında ilk düşünülen yer Orleans House Gallery’nin arkasındaki ahırlardı. Galeride 1991’de açılan “Twickenham’a bir müze mi?” başlıklı sergi büyük destek gördü. Projeyi yürüten grup iki yıl sonra bağımsız bir hayır kuruluşuna dönüştü. Twickenham Society üyesi Jack Ellis 1994’te ölünce kıyıdaki evini de içeren mirasını bu kuruluşa bıraktı. Hukuki süreç yüzünden evi ancak 1999’da teslim alabilen ekip, ertesi yıl küçük sergilerle kapılarını halka açtı. Evin müzeye dönüşümü 2001’de tamamlandı.\n\nMüzenin anlattığı hikâyeler nehir boyunca Twickenham’dan Teddington ve Hampton çevresine, iç kesimlerde ise Whitton’a uzanıyor. Ziyarete başlamadan önce müzenin internet sitesindeki “Villages on the River” sergisinden iki görüntüye bakmanı öneririm. İlki, 1952’de müze binasıyla komşusu St Mary’s Kilisesi’ni bir arada gösteren bir çizim. Kıyıda durup iki yapının birbirine göre konumunu bulmayı dene. Ardından yaklaşık 1900’de Church Lane’de çekilen fotoğraftaki sokak çalgıcısını ara. Fotoğrafı açık tutup aynı sokağı bugün yürüyerek geçebilirsin. Bu dar sokaklar, 19. yüzyılda Twickenham’ın en kalabalık ve bakımsız kesimlerinden biriydi. Bugünkü nehir kıyısından o dönemin gündelik hayatını hayal etmek güç. Üst kattaki sergi odasına çıkarken evin geçmişiyle bugünü arasındaki bir başka bağı da hatırla. Bu katın 2024’te yenilenmesini Freda Hammerton’ın vasiyetinde müzeye bıraktığı bağış sağladı.",
     "id": "twickenham-museum",
     "building": "Thames kıyısındaki tarihî konutta yerel tarih müzesi 2001’de açıldı.",
     "photo": {
@@ -9681,19 +9711,25 @@
     },
     "alias": [
       "The Twickenham Museum",
-      "Twickenham Yerel Tarih Müzesi"
+      "Twickenham Yerel Tarih Müzesi",
+      "Twickenham Müzesi"
     ],
     "researchSources": [
       "https://twickenham-museum.org.uk/",
-      "https://www.visitrichmond.co.uk/outdoor-activities/twickenham-museum-p1581201"
+      "https://www.visitrichmond.co.uk/outdoor-activities/twickenham-museum-p1581201",
+      "https://twickenham-museum.org.uk/contact/",
+      "https://programme.openhouse.org.uk/listings/1741",
+      "https://twickenham-museum.org.uk/places/twickenham/the-twickenham-museum/",
+      "https://twickenham-museum.org.uk/exhibitions/villages-on-the-river/the-river-25-the-embankment/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Girişte iki basamak var. Üst kata dar bir merdivenle çıkılıyor."
   },
   {
     "name": "Two Temple Place",
     "area": "",
     "district": "Westminster",
-    "addr": "WC2R 3BD",
+    "addr": "2 Temple Place, London WC2R 3BD",
     "price": "0",
     "hours": "23 Ocak–18 Nisan 2027 sergisinde salı ve perşembe–cumartesi 11.00–18.00, çarşamba 11.00–21.00, pazar 11.00–16.30. Son giriş kapanıştan 20 dakika önce.",
     "about": "William Waldorf Astor’un ahşap oymalarla bezeli çalışma binası",
@@ -9716,14 +9752,18 @@
     },
     "alias": [
       "2 Temple Place",
-      "Astor House"
+      "Astor House",
+      "Two Temple Place London"
     ],
     "researchSources": [
       "https://twotempleplace.org/visit-us/",
       "https://twotempleplace.org/exhibitions/gathering-rest/",
-      "https://www.visitlondon.com/things-to-do/place/36449911-two-temple-place"
+      "https://www.visitlondon.com/things-to-do/place/36449911-two-temple-place",
+      "https://twotempleplace.org/learning/plan-your-school-visit/",
+      "https://twotempleplace.org/visit-us/accessibility/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Girişte taş basamaklar var. Tekerlekli sandalye için merdiven tırmanıcısı kullanılabiliyor. Sandalyenin uygunluğunu önceden görevliye sor. İçeride asansör tüm katlara ulaşıyor."
   },
   {
     "name": "UCL Geology Collections",
@@ -9792,7 +9832,7 @@
     "about": "Yel değirmeninin işleyişi ve un üretimi",
     "source": "https://www.upminsterwindmill.org/visit",
     "detail": "Kulenin üzerindeki ahşap gövde ve iç dişliler, rüzgâr gücüyle çalışan un değirmeninin parçalarını yerinde tanıma imkânı veriyor.\n\nBahçeden bakıldığında kanatların boyu ve kulenin eğimi daha iyi seçiliyor. Üst katlara çıkmak isteyenlerin dik ve dar merdivenleri yardımsız kullanabilmesi gerekiyor. Çocuklar için asgari boy bir metre. Değirmen turuyla bahçe ziyareti ayrı düzenleniyor.",
-    "addr": "RM14 2QL",
+    "addr": "89 St Mary’s Lane, Upminster RM14 2QL",
     "id": "upminster-windmill",
     "building": "1803 tarihli yel değirmeni Essex ve Londra çevresinin tarımsal mirasını temsil eder.",
     "photo": {
@@ -9807,16 +9847,19 @@
     },
     "alias": [
       "Upminster Mill",
-      "Upminster Yel Değirmeni"
+      "Upminster Yel Değirmeni",
+      "Upminster Windmill Visitor Centre"
     ],
     "researchSources": [
       "https://www.upminsterwindmill.org/visit",
       "https://www.upminsterwindmill.org/whatson/windmill-gardens-public-open-day-14jun2026-88xsz-j3nex-xneyz-494jp-jg7ey-3b539",
       "https://www.upminsterwindmill.org/whatson",
-      "https://www.parksandgardens.org/places/windmill-field-including-upminster-windmill"
+      "https://www.parksandgardens.org/places/windmill-field-including-upminster-windmill",
+      "https://www.upminsterwindmill.org/getting-here",
+      "https://www.steamheritage.co.uk/museums-and-attractions/entry/upminster-windmill"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Üst katlarda kapalı ayakkabı gerekiyor. Dik ve dar merdivenler var."
+    "access": "Üst katlarda kapalı ayakkabı gerekiyor. Dik ve dar merdivenler var. Giriş, Upminster merkezindeki trafik ışıklarının yaklaşık 400 metre batısında."
   },
   {
     "name": "Vagina Museum",
@@ -9854,7 +9897,7 @@
     "source": "https://valencehousecollections.co.uk/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/433212-valence-house-museum",
     "detail": "Dagenham’da hendekle çevrili eski malikâne, Barking ve Dagenham arşivleriyle aynı yerleşkede. Aile portreleri ve yerel sanayi kayıtları bölgenin farklı dönemlerini anlatıyor.\n\nBir aile portresinde arka plandaki manzaraya veya kişinin giysilerine bakarak çevrede hangi işlerin yapıldığını tahmin etmeyi dene. Aynı bölgenin geçmişini arşiv belgelerinden de araştırabilirsin. Müze öğle arasında kapanırken bahçeler ve ziyaretçi merkezindeki bazı hizmetler açık kalıyor.",
-    "addr": "RM8 3HT",
+    "addr": "Becontree Avenue, Dagenham RM8 3HT",
     "id": "valence-house-museum",
     "building": "Orta Çağ kökenli hendekli malikâne farklı dönemlerde yeniden düzenlenmiştir.",
     "photo": {
@@ -9869,19 +9912,23 @@
     },
     "alias": [
       "Valence House",
-      "Barking and Dagenham Museum"
+      "Barking and Dagenham Museum",
+      "Valence Evi Müzesi"
     ],
     "researchSources": [
       "https://valencehousecollections.co.uk/visit-us/",
-      "https://www.redbridge.gov.uk/discover/directory/valence-house-museum/"
+      "https://www.redbridge.gov.uk/discover/directory/valence-house-museum/",
+      "https://valencehousecollections.co.uk/contact/",
+      "https://www.artfund.org/explore/museums-and-galleries/valence-house-museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Zemin kat basamaksız. Asansörle üst katın yalnızca bir bölümüne ulaşılabiliyor."
   },
   {
     "name": "Valentines Mansion",
     "area": "Ilford",
     "district": "Redbridge",
-    "addr": "IG1 4XA",
+    "addr": "Emerson Road, Ilford IG1 4XA",
     "price": "0",
     "hours": "Pazar ve pazartesi günleri kasım–şubat 11.00–15.00, mart–ekim 12.00–17.00.",
     "about": "Ilford’da tarihî konut ve sanatçı atölyeleri",
@@ -9891,14 +9938,17 @@
     "id": "valentines-mansion",
     "building": "1690’larda inşa edilen konut Gürcü dönemi ekleriyle bugünkü biçimini kazandı.",
     "alias": [
-      "Valentines Mansion and Gardens"
+      "Valentines Mansion and Gardens",
+      "Valentines Malikânesi"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://valentinesmansion.com/visit-us/open-days/",
       "https://www.visitlondon.com/things-to-do/place/4909706-valentine-s-mansion-gardens",
-      "https://www.redbridge.gov.uk/discover/history-and-heritage/valentines-mansion-and-gardens/"
-    ]
+      "https://www.redbridge.gov.uk/discover/history-and-heritage/valentines-mansion-and-gardens/",
+      "https://valentines.org.uk/plan-your-visit/"
+    ],
+    "access": "Central hattındaki Gants Hill istasyonundan yürüyerek yaklaşık beş dakikada ulaşabilirsin."
   },
   {
     "name": "Vestry House Museum",
@@ -10248,7 +10298,7 @@
     "about": "Tıp, insan bedeni ve sanat",
     "source": "https://wellcomecollection.org/visit-us/opening-times",
     "detail": "Euston Road’daki Wellcome Collection’da bir tıp tarihi nesnesinin yanında günümüzden bir sanatçının aynı konuya verdiği karşılığı görebilirsin. Koleksiyonun çıkış noktasını Henry Wellcome’ın insan sağlığı ve tedavi yöntemleri üzerine topladığı malzemeler oluşturuyor.\n\nBir nesnenin açıklamasını okurken kimin konuştuğuna dikkat et. Bir tedaviyi geliştiren kişinin kaydıyla o tedaviyi deneyimleyen kişinin anlatısı farklı sorulara cevap veriyor. Ziyareti okuma salonuna da taşıyacaksan saatlerini ayrıca kontrol et. Galerilerle kütüphanenin programları farklı.",
-    "addr": "NW1 2BE",
+    "addr": "183 Euston Road, London NW1 2BE",
     "event": [
       "Audrey Amiss: The Surviving Exhibitions",
       20270207,
@@ -10261,7 +10311,9 @@
       "https://wellcomecollection.org/wellcome-collection-exhibitions-and-books-2026",
       "https://londoncityplanner.com/london-opening-hours/",
       "https://wellcomecollection.org/visit-us/opening-times",
-      "https://www.artfund.org/explore/museums-and-galleries/wellcome-collection"
+      "https://www.artfund.org/explore/museums-and-galleries/wellcome-collection",
+      "https://wellcomecollection.org/visit-us",
+      "https://www.visitlondon.com/things-to-do/place/928193-wellcome-collection"
     ],
     "photo": {
       "src": "photos/wellcome-collection.jpg",
@@ -10274,15 +10326,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:The_Wellcome_Building.jpg"
     },
     "alias": [
-      "Wellcome Museum"
+      "Wellcome Museum",
+      "Wellcome Koleksiyonu"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Tüm katlara basamaksız erişim var. Mont ve çantalar için ücretsiz emanet alanı bulunuyor."
   },
   {
     "name": "Wellington Arch",
     "area": "Hyde Park Corner",
     "district": "Westminster",
-    "addr": "W1J 7JZ",
+    "addr": "Apsley Way, Hyde Park Corner, London W1J 7JZ",
     "price": "8.50+",
     "hours": "Kışın çarşamba–pazar 10.00–16.00, son giriş 15.30. 1 Ocak 2027 kapalı. Mevsime göre değişiyor.",
     "about": "Zafer takının tarihi ve seyir terası",
@@ -10303,14 +10357,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:London_Wellington_Arch_P1130942.jpg"
     },
     "alias": [
-      "Hyde Park Corner Arch"
+      "Hyde Park Corner Arch",
+      "Wellington Zafer Takı"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.english-heritage.org.uk/visit/places/wellington-arch/prices-and-opening-times-at-wellington-arch/",
       "https://www.english-heritage.org.uk/visit/places/wellington-arch/",
-      "https://www.visitlondon.com/things-to-do/place/181523-wellington-arch?lang=en-GB"
-    ]
+      "https://www.visitlondon.com/things-to-do/place/181523-wellington-arch?lang=en-GB",
+      "https://www.ianvisits.co.uk/venues/wellington-arch/"
+    ],
+    "access": "English Heritage asansörün arızalı olduğunu bildiriyor. Üst katlara çıkmak için asansöre ihtiyacın varsa ziyaret öncesinde durumu kontrol et."
   },
   {
     "name": "Wesley's Chapel, Museum of Methodism and John Wesley's House",
@@ -10423,13 +10480,13 @@
     "area": "Whitechapel",
     "district": "Tower Hamlets",
     "price": "Genel giriş ücretsiz, bazı sergiler ücretli",
-    "hours": "Salı–pazar 11.00–18.00, perşembe 21.00’e kadar",
+    "hours": "Salı–pazar 11.00–18.00, perşembe 21.00’e kadar. 24 Aralık–1 Ocak kapalı.",
     "about": "Doğu Londra’da modern ve çağdaş sanat",
     "source": "https://www.whitechapelgallery.org/visit/",
     "pass": "Sergilerde %50 indirim",
     "slug": "whitechapel-gallery",
     "detail": "Whitechapel Gallery 1901’de East End sakinlerinin sanatla yaşadıkları semtte buluşabilmesi için açıldı. Bugün sergi salonlarının bir kısmı eskiden komşu halk kütüphanesine ait olan binada yer alıyor. Sokaktan iki binanın cephelerini karşılaştırabilirsin.\n\nGüncel sergiler arasında galerinin kendi arşivinden hazırlanan seçkilere de bak. Eski afiş ve kataloglarda hangi sanatçıların nasıl tanıtıldığı, Doğu Londra’da sergi izleme alışkanlıklarının değişimine dair ipuçları veriyor. Biletli sergiler için perşembe akşamları farklı bir ücret uygulaması var.",
-    "addr": "E1 7QX",
+    "addr": "Whitechapel High Street, London E1 7QX",
     "id": "whitechapel-gallery",
     "building": "Charles Harrison Townsend tasarımı galeri 1901’de açıldı; 2009’da komşu eski kütüphane binasına genişledi.",
     "photo": {
@@ -10443,20 +10500,24 @@
       "source": "https://commons.wikimedia.org/wiki/File:Whitechapel_Gallery_2020_(3)_-_Copy.jpg"
     },
     "alias": [
-      "Whitechapel Sanat Galerisi"
+      "Whitechapel Sanat Galerisi",
+      "Whitechapel Art Gallery"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.whitechapelgallery.org/visit/",
-      "https://www.artfund.org/explore/museums-and-galleries/whitechapel-gallery"
+      "https://www.artfund.org/explore/museums-and-galleries/whitechapel-gallery",
+      "https://www.visitlondon.com/things-to-do/place/610824-whitechapel-art-gallery",
+      "https://www.towerhamlets.gov.uk/lgnl/community_and_living/halls_for_hire/Whitechapel-Gallery.aspx"
     ],
-    "access": "Whitechapel Lates kapsamında perşembe 18.00–21.00 arasında sergilere ödeyebileceğin tutarı seçerek girebilirsin."
+    "access": "Whitechapel Lates kapsamında perşembe 18.00–21.00 arasında sergilere ödeyebileceğin tutarı seçerek girebilirsin. Galeri içinde basamaksız dolaşabilirsin. Sergi tanıtımlarının büyük puntolu metinleri de var."
   },
   {
     "name": "Whitehall Historic House",
     "alias": [
       "Whitehall",
-      "Whitehall Cheam"
+      "Whitehall Cheam",
+      "Whitehall Tarihî Evi"
     ],
     "area": "Cheam",
     "district": "Sutton",
@@ -10465,7 +10526,7 @@
     "about": "Cheam’de ahşap iskeletli tarihî ev",
     "source": "https://www.visitlondon.com/things-to-do/place/7921-whitehall-historic-house-museum",
     "detail": "Cheam’deki Whitehall’da tarihî evin kendisi koleksiyonun en ilginç parçalarından biri. Yaklaşık 1500 yılına tarihlenen ahşap iskelet, evin farklı kuşaklar tarafından yeniden biçimlendirilmesine rağmen bugün hâlâ seçilebiliyor.\n\nİçeride kapıların yüksekliklerini, eğimli döşemeleri ve ahşap kirişlerin yönünü karşılaştır. Eski bir dış duvarın sonradan eklenen bir odanın içinde kalmış olabileceğini düşünerek dolaş. Dışarı çıktığında çatı çizgisindeki değişimleri içeride gördüğün odalarla eşleştirmeyi dene.",
-    "addr": "SM3 8QD",
+    "addr": "1 Malden Road, Cheam SM3 8QD",
     "id": "whitehall-historic-house",
     "building": "1500 dolaylarına tarihlenen ahşap iskeletli Tudor konutudur.",
     "photo": {
@@ -10482,8 +10543,11 @@
     "researchSources": [
       "https://www.visitlondon.com/things-to-do/place/7921-whitehall-historic-house-museum",
       "https://www.sutton.gov.uk/documents/d/guest/cheam-village-ca-appraisal-and-mangement-plan-2021-#page=21",
-      "https://en.wikipedia.org/wiki/Whitehall%2C_Cheam"
-    ]
+      "https://en.wikipedia.org/wiki/Whitehall%2C_Cheam",
+      "https://suttoninformationhub.org.uk/services/whitehall-historic-house",
+      "https://suttoninformationhub.org.uk/services/whitehall-museum-send-activities"
+    ],
+    "access": "Binada rampalar ve asansör var. Özel eğitim ihtiyacı olan çocuklar ve aileleri için sakin ziyaret günleri düzenleniyor."
   },
   {
     "name": "Whitewebbs Museum of Transport",
@@ -10514,7 +10578,8 @@
   {
     "name": "Wiener Holocaust Library",
     "alias": [
-      "Wiener Library"
+      "Wiener Library",
+      "Wiener Holokost Kütüphanesi"
     ],
     "area": "Bloomsbury",
     "district": "Camden",
@@ -10524,7 +10589,7 @@
     "source": "https://wienerholocaustlibrary.org/visit/",
     "other": "https://londonist.com/london/features/wiener-holocaust-library-anti-fascist-russell-square-visit",
     "detail": "Alfred Wiener, Nazi hareketi hakkında henüz iktidara gelmeden önce belge toplamaya başlamıştı. Bugün onun adını taşıyan kütüphanenin arşivinde siyasi propaganda malzemeleri, kişisel evraklar ve Holokost’tan kurtulan insanların tanıklıkları bulunuyor.\n\nSergide aynı olaya ilişkin iki farklı belgeye rastlarsan önce kim tarafından, ne zaman ve hangi amaçla üretildiklerine bak. Bir mektupta anlatılan gündelik ayrıntı, resmî bir kaydın dışında kalan deneyimleri anlamaya yardımcı olabilir. Sergiyi gezmek ücretsiz.",
-    "addr": "WC1B 5DP",
+    "addr": "29 Russell Square, London WC1B 5DP",
     "id": "wiener-holocaust-library",
     "building": "1933’te Amsterdam’da başlayan arşiv 1939’da Londra’ya taşındı; Russell Square’deki merkez 2011’de açıldı.",
     "photo": {
@@ -10541,14 +10606,17 @@
     "researchSources": [
       "https://wienerholocaustlibrary.org/visit/",
       "https://wienerholocaustlibrary.org/",
-      "https://londonist.com/london/free-museums"
-    ]
+      "https://londonist.com/london/free-museums",
+      "https://wienerholocaustlibrary.org/visit/accessibility/",
+      "https://www.ianvisits.co.uk/venues/Wiener-Library/"
+    ],
+    "access": "Girişte dış platform asansörü var. İç asansörle tüm katlara ve bodrumdaki erişilebilir tuvalete ulaşabilirsin."
   },
   {
     "name": "William Morris Gallery",
     "area": "Walthamstow",
     "district": "Waltham Forest",
-    "addr": "E17 4PP",
+    "addr": "Lloyd Park, Forest Road, London E17 4PP",
     "price": "0",
     "hours": "Salı–pazar 10.00–17.00. 31 Aralık 2026’da 16.00’da kapanıyor. 1 Ocak 2027 kapalı.",
     "about": "William Morris’in tekstil ve duvar kâğıdı tasarımları",
@@ -10569,7 +10637,8 @@
       "source": "https://commons.wikimedia.org/wiki/File:20231231_London_Walthamstow_09b.jpg"
     },
     "alias": [
-      "William Morris Müzesi"
+      "William Morris Müzesi",
+      "William Morris Galerisi"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
@@ -10578,9 +10647,12 @@
       "https://wmgallery.org.uk/object/strawberry-thief/",
       "https://wmgallery.org.uk/object/water-house-walthamstow/",
       "https://www.vam.ac.uk/blog/creating-new-europe-1600-1800-galleries/more-strawberry-thieves",
-      "https://www.wmgallery.org.uk/about-us/our-history/"
+      "https://www.wmgallery.org.uk/about-us/our-history/",
+      "https://www.williammorrisgallery.co.uk/visit/",
+      "https://www.visitlondon.com/things-to-do/place/7043-william-morris-gallery",
+      "https://www.williammorrisgallery.co.uk/visit/access/"
     ],
-    "access": "Galerinin 16 Aralık 2026 tarihli duyurusuna göre asansör arızalı. Onarımın ocak ortasına kadar sürmesi bekleniyor."
+    "access": "Galerinin 16 Aralık 2026 tarihli duyurusuna göre asansör arızalı. Onarımın ocak ortasına kadar sürmesi bekleniyor. Galeriden ödünç tekerlekli sandalye talep edebilirsin."
   },
   {
     "name": "Wimbledon Lawn Tennis Museum",
@@ -10619,7 +10691,7 @@
     "name": "Wimbledon Windmill Museum",
     "area": "Wimbledon",
     "district": "Merton",
-    "addr": "SW19 5NR",
+    "addr": "Windmill Road, Wimbledon Common, London SW19 5NR",
     "price": "0",
     "hours": "Kışın bireysel ziyarete kapalı. Planlanan açılış 28 Mart 2027. Hafta içi grup ve okul ziyaretleri yıl boyunca randevuyla.",
     "about": "Wimbledon Common’da yel değirmenciliği",
@@ -10639,13 +10711,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:Wimbledon_Windmill.jpg"
     },
     "alias": [
-      "Wimbledon Common Windmill"
+      "Wimbledon Common Windmill",
+      "Wimbledon Yel Değirmeni Müzesi"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.wimbledonwindmill.org.uk/contactus",
-      "https://www.visitlondon.com/things-to-do/place/6353-wimbledon-windmill-museum"
-    ]
+      "https://www.visitlondon.com/things-to-do/place/6353-wimbledon-windmill-museum",
+      "https://www.wimbledonwindmill.org.uk/how-to-get-here",
+      "https://www.ianvisits.co.uk/venues/wimbledon-windmill-museum/"
+    ],
+    "access": "Wimbledon Common’da Windmill Road’un sonuna kadar ilerle. Yolun girişi Wimbledon ile Putney arasındaki A219 üzerinde."
   },
   {
     "name": "World Rugby Museum",
@@ -10657,7 +10733,7 @@
     "source": "https://worldrugbymuseum.com/plan-your-visit",
     "other": "https://www.museumslondon.org/museum/20/world-rugby-museum",
     "detail": "Twickenham’daki stadyumun içinde yer alan World Rugby Museum’da farklı ülkelerin millî takım formalarını, maç toplarını ve turnuva hatıralarını görebilirsin. Birbirine benzeyen iki formanın kumaşı, arması ve üzerindeki yazılar hangi döneme ait olduklarını ele verebilir.\n\nMüze ile stadyum turu ayrı seçenekler. Sadece koleksiyonla ilgileniyorsan tur bileti alman gerekmiyor. İkisini birleştirmeyi düşünüyorsan önce o günkü maç ve etkinlik programına bak. Stadyumun kullanılabildiği saatler müzenin çalışma saatlerinden farklı olabilir.",
-    "addr": "TW2 7BA",
+    "addr": "Allianz Stadium, Whitton Road, Twickenham TW2 7BA",
     "id": "world-rugby-museum",
     "building": "Twickenham stadyumundaki müze 2018’de yenilenen mekânında açıldı.",
     "photo": {
@@ -10671,15 +10747,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:Sport_of_Empire_and_the_World_Gallery.jpg"
     },
     "alias": [
-      "Twickenham Rugby Museum"
+      "Twickenham Rugby Museum",
+      "Dünya Ragbi Müzesi"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://worldrugbymuseum.com/plan-your-visit",
       "https://worldrugbymuseum.com/",
-      "https://www.stadiumtour.co.uk/twickenham/"
+      "https://www.stadiumtour.co.uk/twickenham/",
+      "https://www.visitrichmond.co.uk/things-to-do/tours"
     ],
-    "access": "Yalnız müze için yetişkin £12,50, öğrenci ve indirimli £10, çocuk £7,50. Stadyum turu dâhil yetişkin £32."
+    "access": "Yalnız müze için yetişkin £12,50, öğrenci ve indirimli £10, çocuk £7,50. Stadyum turu dâhil yetişkin £32. Maç olmayan günlerde genellikle West Car Park kullanılabiliyor. Araç girişi Rugby Road üzerindeki D kapısından yapılıyor."
   },
   {
     "name": "Young V&A",
@@ -10815,7 +10893,7 @@
     "source": "https://thecharterhouse.org/visit-us/",
     "other": "https://www.visitlondon.com/things-to-do/place/213791-the-charterhouse",
     "detail": "Charterhouse’un avlularını çevreleyen binalar yüzyıllar boyunca keşişlerin, aristokratların, öğrencilerin ve burada yaşamaya hak kazanan yaşlıların evi oldu. Küçük müzedeki arkeolojik buluntular, bugün ayakta kalan yapıların öncesine dair izler taşıyor.\n\nÖnce ücretsiz sergide yerleşkenin geçirdiği değişimleri incele. Daha fazla bölümünü görmek istiyorsan rehberli turlara bak. Bugün de insanların yaşadığı bu alanda her kapı ziyaretçilere açık değil. Müzeyle bahçenin ziyaret saatleri de farklı.",
-    "addr": "EC1M 6AN",
+    "addr": "Charterhouse Square, Clerkenwell, London EC1M 6AN",
     "id": "the-charterhouse",
     "building": "1371’de kurulan Kartuz manastırı 1611’de Thomas Sutton’ın hayır kurumuna dönüştürüldü.",
     "photo": {
@@ -10829,14 +10907,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:London_Charterhouse_-_Entrance_from_Charterhouse_Square.jpg"
     },
     "alias": [
-      "Charterhouse London"
+      "Charterhouse London",
+      "The Charterhouse Museum"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://thecharterhouse.org/visit-us/",
-      "https://www.visitlondon.com/things-to-do/place/213791-the-charterhouse"
+      "https://www.visitlondon.com/things-to-do/place/213791-the-charterhouse",
+      "https://www.historichouses.org/house/the-charterhouse/visit/"
     ],
-    "access": "Ücretsiz müze ziyareti için rezervasyon gerekmiyor. Rehberli turlar ayrı biletli."
+    "access": "Ücretsiz müze ziyareti için rezervasyon gerekmiyor. Rehberli turlar ayrı biletli. Charterhouse Square’den müzeye, şapele ve mağazaya basamaksız giriş var."
   },
   {
     "name": "The National Archives Kew",
@@ -10874,7 +10954,7 @@
     "name": "The London Archives",
     "area": "Clerkenwell",
     "district": "Islington",
-    "addr": "EC1R 0HB",
+    "addr": "40 Northampton Road, London EC1R 0HB",
     "price": "0",
     "hours": "4 Ocak 2027’de 10.00’da yeniden açılıyor. Pazartesi ve perşembe 10.00–16.30, salı 10.00–18.00, çarşamba 10.00–19.00. Ayda bir cumartesi 10.00–16.30.",
     "about": "Londra’nın haritaları, fotoğrafları ve belediye kayıtları",
@@ -10895,13 +10975,17 @@
       "source": "https://commons.wikimedia.org/wiki/File:London_Archives_front_2025.jpg"
     },
     "alias": [
-      "London Metropolitan Archives"
+      "London Metropolitan Archives",
+      "Londra Arşivleri"
     ],
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.thelondonarchives.org/visit-us/opening-times",
-      "https://www.visitlondon.com/things-to-do/place/116245-the-london-archives"
-    ]
+      "https://www.visitlondon.com/things-to-do/place/116245-the-london-archives",
+      "https://www.thelondonarchives.org/visit-us/getting-here",
+      "https://www.ianvisits.co.uk/venues/london-metropolitan-archives/"
+    ],
+    "access": "King’s Cross ve St Pancras istasyonlarından yürüyüş yaklaşık 15 dakika sürüyor."
   },
   {
     "name": "Museum of Youth Culture",
