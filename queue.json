@@ -186,7 +186,7 @@
       "no_matching_signal"
     ],
     "horniman-museum-and-gardens": [
-      "need_other_domain"
+      "review_free_entry_match"
     ],
     "house-of-dreams-museum": [
       "need_other_domain"
@@ -220,7 +220,7 @@
       "need_other_domain"
     ],
     "jewish-museum-london": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "keats-house": [
       "need_other_domain"
@@ -612,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 100,
+    "compare_sources": 101,
     "missing_primary": 23,
     "no_evidence": 32,
-    "primary_only": 92
+    "primary_only": 91
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -694,7 +694,7 @@
     "honourable-artillery-company-museum": "no_evidence",
     "horniman-museum-and-gardens": "compare_sources",
     "house-of-dreams-museum": "primary_only",
-    "household-cavalry-museum": "primary_only",
+    "household-cavalry-museum": "compare_sources",
     "hunterian-museum": "compare_sources",
     "icando": "no_evidence",
     "imperial-war-museum-london": "missing_primary",
