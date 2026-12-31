@@ -1082,7 +1082,7 @@
     "south-london-gallery": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "southside-house": [
       "review_closure",
@@ -1345,10 +1345,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 214,
+    "compare_sources": 215,
     "missing_primary": 46,
     "no_evidence": 16,
-    "primary_only": 20
+    "primary_only": 19
   },
   "first_pass": [],
   "queue": {
@@ -1612,7 +1612,7 @@
     "the-london-archives": "compare_sources",
     "the-national-archives-kew": "compare_sources",
     "the-photographers-gallery": "compare_sources",
-    "the-showroom": "primary_only",
+    "the-showroom": "compare_sources",
     "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history": "compare_sources",
     "tower-bridge": "compare_sources",
     "tower-of-london": "missing_primary",
@@ -2100,7 +2100,6 @@
       "shirley-windmill",
       "the-showroom",
       "somerset-house",
-      "south-london-gallery",
       "sutton-house",
       "tower-of-london",
       "two-temple-place",
