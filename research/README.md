@@ -53,3 +53,7 @@ Yerel doğrulama için Chrome veya Chromium ve Python Playwright gerekir.
     node scripts/test_search.cjs
 
 London search iş akışı dağıtımdan sonra canlı JPG dosyalarını depodaki kopyalarla karşılaştırır.
+
+## Günlük içerik kontrolü
+
+museum-progress dalındaki queue.json dosyasının tasks bölümünde her kategori için müze kimlikleri listelenir. missing_cover kapaksız kayıtları, cover_needs_review dosyası veya künyesi eksik kapakları gösterir. short_detail ve long_detail yalnızca detail alanının 250–350 kelime aralığına göre durumudur. visit_sources_needed ana sayfada veya ikinci bir alan adında kullanılabilir bilgi bulunmadığını, visit_changes ise kaynak metni değişikliklerini ve ücret önerilerini gösterir. Bu listeler örtüşebilir. Herhangi bir listeye girmek katalogda otomatik değişiklik yapmaz.

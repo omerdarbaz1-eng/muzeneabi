@@ -36,6 +36,8 @@ window.homeVideos = (() => {
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
   const search = document.getElementById('search')
   let timer, paused = reduced.matches, hovering = false
+  const pauseKey = storageKey + ':paused'
+  try { paused ||= localStorage.getItem(pauseKey) === '1' } catch {}
   const toggle = document.createElement('button')
   toggle.type = 'button'
   toggle.className = 'video-auto'
@@ -49,7 +51,11 @@ window.homeVideos = (() => {
         (panel.contains(document.activeElement) && document.activeElement !== toggle)) return
     timer = setTimeout(() => next(1, true), 12000)
   }
-  toggle.onclick = () => { paused = !paused; schedule() }
+  toggle.onclick = () => {
+    paused = !paused
+    try { localStorage.setItem(pauseKey, paused ? '1' : '0') } catch {}
+    schedule()
+  }
   reduced.addEventListener('change', () => { paused = reduced.matches; schedule() })
   document.addEventListener('visibilitychange', schedule)
   document.addEventListener('focusin', schedule)
@@ -88,6 +94,10 @@ window.homeVideos = (() => {
 
   function next(step=1, automatic=false) {
     if (!active || !videos?.length) return
+    if (step > 0 && pendingVideos) {
+      videos = pendingVideos
+      pendingVideos = null
+    }
     const keepFocus = document.activeElement === toggle
     const ids = videos.map(v => v.href)
     const key = storageKey + ':shuffle'
@@ -180,11 +190,16 @@ window.homeVideos = (() => {
     schedule()
   }
 
-  let loading
-  async function show() {
+  let loading, pendingVideos, lastCheck = 0
+  function show() {
     active = true
-    if (videos) return next()
-    if (loading) return
+    if (videos) next()
+    refresh()
+  }
+  async function refresh() {
+    if (loading || !active || document.hidden ||
+        (videos && Date.now() - lastCheck < 15 * 60 * 1000)) return
+    lastCheck = Date.now()
     loading = true
     try {
       const response = await fetch('data/videos.json',{cache:'no-cache'})
@@ -196,11 +211,21 @@ window.homeVideos = (() => {
         if (item && /^covers\/[\w-]+\.jpg$/.test(row?.cover)) item.cover = row.cover
         return item
       }).filter(Boolean)
-      videos = [...new Map(items.map(v => [v.href,v])).values()]
-      next()
+      if (!items.length) return
+      const updated = [...new Map(items.map(v => [v.href,v])).values()]
+      if (!videos) {
+        videos = updated
+        next()
+      } else {
+        // Swap only on the next forward transition, never during playback.
+        pendingVideos = updated
+      }
     } catch { /* Search remains usable when the video feed is offline. */ }
     finally { loading = false }
   }
+
+  setInterval(refresh, 15 * 60 * 1000)
+  document.addEventListener('visibilitychange', refresh)
 
   function hide() {
     if (player.open) player.close()

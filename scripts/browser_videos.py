@@ -92,6 +92,10 @@ def test(browser, base):
         page.mouse.move(0,0)
         page.clock.fast_forward(25000)
         assert selected()==after
+        page.reload()
+        after=selected()
+        page.clock.fast_forward(13000)
+        assert selected()==after
         page.click('[aria-label="Otomatik geçişi başlat"]')
         page.mouse.move(0,0)
         page.locator('#q').focus()
@@ -102,6 +106,15 @@ def test(browser, base):
         assert selected()==after and frame.get_attribute('src')==after
         page.keyboard.press('Escape')
         frame.wait_for(state='detached')
+        videos.insert(0,'https://www.instagram.com/reel/LIVEtest123/')
+        page.locator('#q').focus()
+        with page.expect_response(base+'/data/videos.json') as fresh:
+            page.clock.fast_forward(16*60*1000)
+        fresh.value.finished()
+        page.wait_for_load_state('networkidle')
+        assert selected()==after
+        page.click('[aria-label="Sonraki video"]')
+        assert '/LIVEtest123/' in selected()
         page.emulate_media(reduced_motion='reduce')
         page.reload()
         still=selected()

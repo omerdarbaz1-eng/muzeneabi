@@ -1606,7 +1606,17 @@
     ],
     "alias": "Cartoon Museum;Karikatür Müzesi;Çizgi Roman Müzesi",
     "access": "Tekerlekli sandalye erişimine uygun; 16 yaş altı yetişkinle gelmeli. Biletler önceden veya girişte alınabilir.",
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "photo": {
+      "src": "photos/cartoon-museum.jpg",
+      "alt": "Cartoon Museum’un sergi salonu, Ocak 2020",
+      "width": 960,
+      "height": 462,
+      "author": "alexander williams",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cartoon_Museum_Interior.jpg"
+    }
   },
   {
     "name": "Centre for Recent Drawing",
@@ -2094,7 +2104,7 @@
     "source": "https://courtauld.ac.uk/gallery/plan-your-visit/",
     "pass": "Kalıcı koleksiyon ücretsiz",
     "slug": "courtauld-gallery",
-    "detail": "Somerset House’daki galerinin öne çıkan eserlerinden biri Manet’nin Folies-Bergère’de Bir Bar tablosu. Aynadaki yansımalar izleyicinin konumunu sorgulatıyor.\n\nManet’nin Folies-Bergère’de Bir Bar tablosu, Van Gogh’un Sargılı Kulaklı Otoportresi ve Seurat’nın eserleri koleksiyonun önemli parçalarıdır; teşhir değişebilir.",
+    "detail": "Somerset House’taki Courtauld Gallery’de iki ressamın aynalarla kurduğu ilişkiyi izleyerek küçük bir gezi yapabilirsin. İlki, Édouard Manet’nin 1882’de tamamladığı Folies-Bergère’de Bir Bar. Tezgâhın gerisinde duran kadına bakarken sol üst köşedeki bir çift yeşil çizmeyi gözden kaçırmak kolay. Bunlar, Paris’in ünlü eğlence salonunda gösteri yapan bir trapez sanatçısının ayakları. Sanatçının gövdesi resmin dışında kalıyor. Peki gösteri tam olarak nerede yapılıyor? Kadının arkasındaki kalabalık, balkonlar ve ışıklar büyük bir aynadaki yansımadan ibaret. Dolayısıyla gösterinin bir bölümü senin durduğun yerde, hatta belki de başının üzerinde gerçekleşiyor. Şimdi kadının sağındaki silindir şapkalı müşteriyi bul. Aynada müşteriyle konuşmak üzere öne eğilmiş gibi görünen kadın, karşında neredeyse hareketsiz duruyor. Tezgâhta kırmızı üçgen etiketli İngiliz Bass biralarını şampanya şişelerinden ayırt edebilirsin. Soldaki şişelerin aynadaki yerleri de beklediğin noktaya denk gelmiyor. Manet salonda eskizler yapmış, fakat tabloyu bütünüyle atölyesinde tamamlamıştı. Barda çalışan Suzon da ressama poz vermek için oraya gitmişti.\n\nVincent van Gogh’un Sargılı Kulaklı Otoportre adlı tablosunda aynanın kendisini göremezsin. Varlığını fark ettiren ayrıntı sargının hangi tarafta olduğu. Ressam sol kulağından yaralanmıştı, oysa portrede sargı sağ kulağını örtüyor. Van Gogh kendisini aynaya bakarak resmettiği için görüntü tersine dönmüş. Ocak 1889’da, hastaneden çıktıktan yaklaşık bir hafta sonra yaptığı bu resimde arkasına bir şövale üzerinde tuval ve bir Japon baskısı yerleştirmiş. Bu iki ayrıntı, yaşadığı ağır sağlık krizinin ardından çalışmayı sürdürme kararlılığını da anlatıyor. Bu resimlere yakından bakmak, Samuel Courtauld’un 1932’de kuruluşuna öncülük ettiği enstitünün amaçlarından birini deneyimlemenin iyi bir yolu. Enstitü, üniversite düzeyinde sanat tarihi eğitimini geniş bir izleyici kitlesinin resimlerden keyif alabileceği bir koleksiyonla buluşturmayı hedefliyordu. İki tabloda da küçük bir ayrıntının peşinden giderek ressamın atölyesine kadar ulaşabiliyorsun.",
     "event": [
       "Salman Toor: Someone Like You",
       20270110,
@@ -2107,7 +2117,11 @@
       "https://courtauld.ac.uk/gallery/plan-your-visit/",
       "https://courtauld.ac.uk/whats-on/permanent-collection-display/",
       "https://www.artfund.org/explore/museums-and-galleries/courtauld-gallery",
-      "https://www.ianvisits.co.uk/articles/courtauld-opens-late-for-final-week-of-salman-toor-exhibition-94693/"
+      "https://www.ianvisits.co.uk/articles/courtauld-opens-late-for-final-week-of-salman-toor-exhibition-94693/",
+      "https://virtualtour.courtauld.ac.uk/gal-hotspot/a-bar-at-the-folies-bergere-1882/",
+      "https://courtauld.ac.uk/wp-content/uploads/2024/09/The-Courtauld-Strategy-2024-2029.pdf#page=3",
+      "https://smarthistory.org/edouard-manet-a-bar-at-the-folies-bergere/",
+      "https://virtualtour.courtauld.ac.uk/gal-hotspot/self-portrait-with-bandaged-ear-1889/"
     ],
     "visitCheckedDate": "2026-12-31",
     "photo": {
@@ -2149,7 +2163,17 @@
       "Suç Müzesi"
     ],
     "access": "Crime Museum halka kapalı. Sidcup’taki ayrı sergi için 16 yaşını doldurmuş olmak, yer ayırtmak ve fotoğraflı kimlik göstermek gerekiyor.",
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "photo": {
+      "src": "photos/crime-museum.jpg",
+      "alt": "Crime Museum’un Broadway’deki eski New Scotland Yard sergisi, Mart 2015",
+      "width": 960,
+      "height": 639,
+      "author": "régine debatty",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Crime_Museum_at_NSY_(Broadway).jpg"
+    }
   },
   {
     "name": "Crofton Roman Villa",
@@ -2277,7 +2301,17 @@
     ],
     "visitCheckedDate": "2026-12-29",
     "access": "Koleksiyondan seçkiler Southwark Heritage Centre ve Walworth Library içindeki Story of Southwark kalıcı galerisinde ve dönemsel sergilerde görülebilir.",
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "photo": {
+      "src": "photos/cuming-museum.jpg",
+      "alt": "Cuming Museum’un eski yerleşkesindeki Walworth Belediye Binası, 2004",
+      "width": 800,
+      "height": 600,
+      "author": "Secretlondon",
+      "license": "CC BY-SA 3.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Southwark_vestry_hall.jpg"
+    }
   },
   {
     "name": "Cutty Sark Museum",
@@ -2287,7 +2321,7 @@
     "hours": "Her gün 10.00–17.00; son giriş 16.15.",
     "about": "Çay ticaretinde kullanılan 19. yüzyıl yelkenlisi",
     "source": "https://www.rmg.co.uk/cutty-sark?bcndyn=d2lkOjQ2NnxjaWQ6NTU1&gad_id=716129221618",
-    "detail": "Çin’den çay taşıyan yelkenli, daha sonra Avustralya yün ticaretinde kullanıldı. Bugün yükseltilmiş gövdesinin altında yürüyebilirsin.\n\nÇay ve yün ticaretinde kullanılan geminin güverteleri ve mürettebat yaşam alanları gezilebilir. Yükseltilmiş gövdenin altından geminin yapısını incelemek mümkündür.",
+    "detail": "Greenwich’te Cutty Sark’ın dümenine geçtiğinde güvertenin en uzak ucuna bak. Önünde direkler, halatlar ve geminin burnuna doğru daralan uzun bir yol var. Şimdi bu çarkı çevirdiğinde geminin artık yön değiştirmediğini düşün. 1872 yazında Şanghay’dan Londra’ya çay taşıyan mürettebatın başına tam da bu geldi. İskoçya’da 1869’da inşa edilen Cutty Sark, yılın ilk çaylarını Londra’ya yetiştirmek için rakibi Thermopylae ile yarışıyordu. İki gemi arasındaki fark bir ara Cutty Sark lehine 400 mile kadar açılmıştı. Ümit Burnu civarında çıkan fırtınada gemi dümen palasını kaybetti. Mürettebat denizin ortasında geçici bir dümen yapmayı başardı ama Londra’ya ulaştıklarında rakipleri limana gireli yedi gün olmuştu. Kıç taraftaki yaşam alanlarını gezerken bu yolculuğun iki ayrı işini düşünmekte fayda var. Kaptan hem geminin güvenle seyretmesinden hem de yükün hangi limanda ve hangi koşullarda teslim edileceğinden sorumluydu.\n\nBuharlı gemiler çay ticaretinde üstünlük kazanınca iki rakibin yolu bu kez Avustralya’dan yün taşırken kesişti. Cutty Sark, 1885’ten itibaren bu hatta Thermopylae’yi art arda geride bıraktı. Daha sonra Portekizli sahipleri gemiye Ferreira adını verdi. Bir dönem İngiltere’de denizcilik eğitimi için de kullanılan gemi, 1954’te Greenwich’te kendisi için hazırlanan kuru havuza yerleştirildi. Bugün gövdenin altına geçebilmeni sağlayan düzenleme ise çok daha yeni. Koruma projesi sırasında gemi havuzun tabanından yaklaşık üç metre yukarı kaldırıldı. Aşağıda önce tam ortada durup omurgayı boydan boya takip et. Ardından yana çekilip gövdenin ortada nasıl genişlediğine, iki uçta ne kadar hızla inceldiğine bak. Demir iskeletle ahşabı bir araya getiren bu gövdenin biçimi, hem mümkün olduğunca çok yük taşıması hem de suyu en az dirençle yarması gereken bir geminin nasıl tasarlandığını gösteriyor.",
     "addr": "SE10 9NG",
     "id": "cutty-sark-museum",
     "building": "1869’da İskoçya’da inşa edilen gemi 1954’te Greenwich’teki kuru havuza yerleştirildi.",
@@ -2296,7 +2330,11 @@
       "https://www.rmg.co.uk/plan-your-visit/opening-times",
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
       "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=cst&cg=rmg",
-      "https://www.artfund.org/explore/museums-and-galleries/cutty-sark"
+      "https://www.artfund.org/explore/museums-and-galleries/cutty-sark",
+      "https://www.rmg.co.uk/sites/default/files/import/Cutty_Sark_Teachers_Guide_2016.pdf#page=6",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-15131",
+      "https://www.rmg.co.uk/sites/default/files/import/cutty_sark_ks2_literacy_self-directed_support_materials.pdf#page=17",
+      "https://www.archdaily.com/232948/cutty-sark-grimshaw-2?is_allowed_bot=true"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -2437,7 +2475,7 @@
       20270404,
       "https://designmuseum.org/exhibitions-and-displays/es-devlin-other-worlds"
     ],
-    "detail": "Gezerken bir nesne seçin. Önce biçimine ve malzemesine, sonra onu nasıl tutacağınıza ya da kullanacağınıza bakın. Bir ayrıntıyı değiştirdiğinizde ne olurdu? Endüstriyel tasarımdan grafik tasarıma uzanan koleksiyona bu gözle bakmak, her gün karşılaştığımız küçük kararları görünür kılıyor. Geçici sergilerde moda, mimarlık ve teknoloji de yer buluyor.",
+    "detail": "Kensington’daki Design Museum’a girer girmez başını kaldır. Gördüğün beton çatı, bu binanın 1962’de Commonwealth Institute için tasarlanan ilk hâlinden kalma. Yapı müzeye dönüştürülürken mühendisler çatıyı geçici desteklerle yerinde tutup altındaki yapıyı yenilediler. Fotoğrafçı Koto Bolofo, 2012’den başlayarak dört yıl içinde şantiyeye kırk kez geldi. Çektiği fotoğraflarda, bir zamanlar bitmiş bir binanın parçası olan çatının altında yeni bir iç mekânın yavaş yavaş ortaya çıkışını izlemek mümkün. Burada müzenin kalıcı sergisi Designer Maker User’ın sorduğu sorulardan biriyle daha salona girmeden karşılaşıyorsun. Bir şeyi yeniden tasarlamak gerektiğinde eski hâlinden neleri korursun? Sergide tasarımcının kararlarını incelemek için iyi bir başlangıç noktası, Jock Kinneir ile Margaret Calvert’ın Britanya yolları için hazırladığı yön levhaları. Bir kasabanın adını önce durduğun yerden, sonra hızlı adımlarla yürüyerek okumayı dene. Harfler arasındaki boşluğun ve bir okun tabeladaki yerinin sürücü için neden önemli olduğunu hemen fark edebilirsin.\n\nAynı bölümde bir de David Mellor’ın tasarladığı trafik ışığını incele. Birinde yazılar ve oklarla iletilen bilgi, diğerinde üç rengin sırayla yanmasıyla sürücüye ulaşıyor. Üretime ayrılan bölümde bir tenis topunun ve Londra’daki 2012 Olimpiyatları için hazırlanan meşalenin nasıl yapıldığını farklı aşamalarıyla görebilirsin. Birinin kortta defalarca yere çarpması, diğerinin ise elden ele taşınması gerekiyor. Malzemeleri seçerken bu hareketlerin hangilerini hesaba katardın? Aynı bölümde Thonet’nin bükülmüş ahşaptan kafe sandalyeleriyle üç boyutlu baskı gibi üretim yöntemleri arasında dolaşabilirsin. Kullanıcıya ayrılan bölümdeyse bir Sony Walkman ile bir akıllı telefonun önünde biraz dur. İkisinde de yolda müzik dinleyebilirsin. Ama evden çıkmadan önce hangi parçaları yanına alacağına karar vermek, kaseti ters çevirmek ya da bir şarkıyı bulmak için ileri sarmak bugün kaçımıza tanıdık geliyor? Böyle bakınca bir cihazın değişmesiyle birlikte gündelik hayatımızdan sessizce çıkan küçük alışkanlıkları da görmeye başlıyorsun.",
     "id": "design-museum",
     "building": "Müze 1989’da Shad Thames’te açıldı. 2016’da Kensington’daki eski Commonwealth Institute binasına taşındı. Girişte cam cephenin üstündeki kıvrımlı çatıyı dışarıdan inceleyin. İçeri girdiğinizde aynı çatıyı bu kez aşağıdan görebilirsiniz.",
     "visitCheckedDate": "2026-12-29",
@@ -2445,7 +2483,9 @@
       "https://designmuseum.org/plan-your-visit",
       "https://designmuseum.org/plan-your-visit/opening-hours",
       "https://www.visitlondon.com/things-to-do/place/606805-design-museum",
-      "https://www.artfund.org/explore/museums-and-galleries/design-museum"
+      "https://www.artfund.org/explore/museums-and-galleries/design-museum",
+      "https://designmuseum.org/exhibitions-and-displays/designer-maker-user",
+      "https://designmuseum.org/exhibitions/the-making-of-the-design-museum"
     ],
     "photo": {
       "src": "photos/design-museum.jpg",
@@ -2623,13 +2663,17 @@
     "other": "https://www.visitlondon.com/things-to-do/place/187472-dulwich-picture-gallery",
     "jan": true,
     "eve": true,
-    "detail": "John Soane, tabloların üstten gelen gün ışığıyla aydınlanması için çatı fenerleri tasarladı. Galerinin merkezinde kurucuların anıt mezarı bulunuyor.\n\nRembrandt, Poussin, Canaletto ve Gainsborough eserleri koleksiyonun öne çıkan örnekleridir. Heykel bahçesi çağdaş eserler de barındırır.",
+    "detail": "Dulwich Picture Gallery’nin hikâyesi, bir kralın siparişiyle başlıyor. Polonya Kralı II. Stanisław August, 1790’da Londra’da sanat ticareti yapan Noël Desenfans ile ressam Francis Bourgeois’dan bir kraliyet koleksiyonu kurmalarını istedi. İkilinin bu ölçekte bir işe girişebilmesini sağlayan sermayenin kaynağında Desenfans’ın eşi Margaret Morris’in çeyizi vardı. Margaret’ın ailesi Galler’de bakır ticaretinin önde gelen isimlerindendi. Ortaklar beş yıl boyunca kral için resim toplarken Polonya toprakları komşu devletler arasında bölüşülüyordu. 1795’te kral, tabloların bedelini ödeyemeden tahttan çekilmek zorunda kaldı. Böylece bir kraliyet sarayını süslemesi beklenen koleksiyon Londra’da iki sanat tüccarının elinde kaldı. Satış girişimleri sonuç vermeyince resimlerin bir arada korunup halkın ziyaretine açılması fikri önem kazandı.\n\nKoleksiyona kalıcı bir yer bulmak için iki bin sterlin ayıran Bourgeois, bu işi dostu mimar John Soane’a emanet etti. İlk düşünce, resimleri yakınlardaki Dulwich College’ın batı kanadında sergilemekti. Soane binayı incelemeye gittiğinde karşılaştığı bakımsız yapı onu yeni bir galeri önermeye yöneltti. Hazırladığı suluboya çizimlerde yapının çevredeki manzara içinde ve gün ışığında nasıl görüneceğini gösterdi. Galeride salonların birinden diğerine geçerken duvarlarda ne kadar geniş bir alanın resimlere ayrıldığına dikkat et. Soane, ışığı çatıdaki fenerlerden içeri alarak büyük pencerelerin duvarları bölmesini önledi. Bir resme sırtını dönüp karşı duvara bakmayı dene. Günün saatine göre salonun iki tarafına düşen ışık arasında nasıl bir fark var? Aynı fikrin çok daha mahrem bir mekânda nasıl kullanıldığını görmek için galerinin arka tarafındaki anıt mezarın tavanına bak. Burada Desenfans, Margaret ve Bourgeois birlikte yatıyor. Galeri 1817’de halka açıldığında üç kurucusu da hayatta değildi. Bugün bir tabloyu aydınlatan ışıkla bu üç kişinin anısını yaşatan mekâna düşen ışığı aynı yürüyüşte karşılaştırabilirsin.",
     "id": "dulwich-picture-gallery",
     "building": "John Soane’un tasarladığı galeri 1817’de halka açıldı. Üstten aydınlatılan salonları müze mimarisinde etkili oldu.",
     "researchSources": [
       "https://www.dulwichpicturegallery.org.uk/explore/about-our-collection/",
       "https://www.dulwichpicturegallery.org.uk/visit-us/",
-      "https://www.artfund.org/explore/museums-and-galleries/dulwich-picture-gallery"
+      "https://www.artfund.org/explore/museums-and-galleries/dulwich-picture-gallery",
+      "https://www.dulwichpicturegallery.org.uk/explore/explore-the-collection/sir-peter-francis-bourgeois/",
+      "https://www.dulwichpicturegallery.org.uk/explore/news-stories/history-dulwich-picture-gallery-collection/",
+      "https://www.dulwichpicturegallery.org.uk/explore/news-stories/our-architecture/",
+      "https://historicengland.org.uk/images-books/photos/item/IMP01/01/1085"
     ],
     "visitCheckedDate": "2026-12-29",
     "pass": "Kalıcı koleksiyon ücretsiz",
@@ -4007,7 +4051,17 @@
       "William Hogarth Evi"
     ],
     "researchChecked": "2026-12-31",
-    "hoursCheckedDate": "2026-12-31"
+    "hoursCheckedDate": "2026-12-31",
+    "photo": {
+      "src": "photos/hogarth-s-house.jpg",
+      "alt": "Chiswick’teki Hogarth’s House, Şubat 2019",
+      "width": 960,
+      "height": 1280,
+      "author": "Spudgun67",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hogarth_House_Hogarth_Lane_Great_West_Road_Chiswick_London_W4_2QN.jpg"
+    }
   },
   {
     "name": "Museum of Homelessness",
@@ -4116,7 +4170,7 @@
       20270120,
       "https://www.horniman.ac.uk/"
     ],
-    "detail": "Frederick Horniman’ın koleksiyonundan büyüyen müzenin müzik bölümünde dünyanın farklı yerlerinden çalgıları karşılaştırabilirsin. Bahçe ayrı bir geziye de değer.\n\nDünya kültürleri ve müzik aletleri koleksiyonları, bahçeler, akvaryum ve kelebek evi farklı ziyaret deneyimleri sunar. Galerilerin erişimi yenilemeler nedeniyle değişebilir.",
+    "detail": "Forest Hill’deki Horniman Museum and Gardens’ın en tanınmış sakini, içi biraz fazla doldurulmuş bir mors. Onu bir doğa tarihi kitabındaki fotoğrafla karşılaştırdığında farkı özellikle boyun çevresinde görebilirsin. Canlı bir morsun kıvrımlar hâlinde sarkan derisi burada olduğundan çok daha büyük bir gövdeye gerilmiş gibi duruyor. Bu hayvanın Londra’daki serüveni bugünkü müze binasından daha eski. Mors, 1886’da South Kensington’da düzenlenen Colonial and Indian Exhibition’ın Kanada bölümünde bir kutup ayısı ve bir sığınla birlikte sergilenmişti. Çay tüccarı Frederick Horniman’ın topladığı nesneler için yaptırdığı müze ise 1901’de açıldı. Mors yıllar sonra kısa bir süreliğine yeniden yolculuğa çıktı ve 2013 yazını Margate’teki Turner Contemporary sanat galerisinde geçirdi. Horniman, yenilenen doğa galerisinde morsu Şubat 2027’de yeniden ziyaretçilerle buluşturmayı planlıyor. Yeni galeride koleksiyondan seçilen 2.300’ü aşkın nesneye, sanatçıların bu mekân için hazırladığı çalışmalar da eşlik edecek. Gezi öncesinde açılış takvimini kontrol etmekte fayda var.\n\nMüzedeki bir başka yolculuk hikâyesi, bugün Nijerya sınırları içinde kalan Benin City’de başlıyor. Britanya kuvvetlerinin 1897’de şehirden zorla götürdüğü eserlerden 72’si zaman içinde Horniman’ın koleksiyonuna katıldı. Nijerya’nın müzelerden ve anıtlardan sorumlu ulusal kurumunun talebinin ardından müze yönetimi 2022’de bu eserlerin mülkiyetini Nijerya’ya devretme kararı aldı. Kasım ayındaki devir töreninde kraliyet sarayından alınmış iki kabartma levhanın da aralarında bulunduğu altı eser Nijeryalı yetkililere teslim edilmek üzere seçildi. Burada iki sayı arasındaki fark önemli. Bir eserin kime ait olduğu ile fiziksel olarak nerede bulunduğu ayrı sorular. Dünya kültürleri galerisini gezerken seçtiğin bir nesnenin etiketinde bu iki sorunun da cevabını bulabiliyor musun? Ardından müzik bölümünde bir çalgı seçip hikâyeyi genişletmeyi dene. Onu yapanın, çalanın ve Londra’ya getirenin adlarından hangileri kayda geçmiş?",
     "id": "horniman-museum-and-gardens",
     "building": "Frederick Horniman’ın çay ticaretinden gelen servetiyle oluşturduğu koleksiyon için Arts and Crafts üslubundaki müze 1901’de açıldı.",
     "researchSources": [
@@ -4124,7 +4178,12 @@
       "https://www.horniman.ac.uk/plan-your-visit/",
       "https://www.horniman.ac.uk/plan-your-visit/ticket-information/",
       "https://www.artfund.org/explore/museums-and-galleries/horniman-museum-and-gardens",
-      "https://www.visitlondon.com/things-to-do/place/288217-horniman-museum-and-gardens"
+      "https://www.visitlondon.com/things-to-do/place/288217-horniman-museum-and-gardens",
+      "https://www.horniman.ac.uk/wp-content/uploads/2020/02/horniman-venue-hire-brochure-1.pdf#page=2",
+      "https://www.horniman.ac.uk/wp-content/uploads/2025/05/Horniman-Collections-Development-Policy-agreed-2024-10-17-for-review-2029-10-accessible.pdf#page=35",
+      "https://www.horniman.ac.uk/story/new-nature-gallery-to-open-in-february-2027/",
+      "https://www.theguardian.com/science/blog/2013/sep/19/horniman-museum-walrus-london-margate",
+      "https://www.horniman.ac.uk/wp-content/uploads/2022/11/Six-objects-to-return-to-Nigeria-as-Horniman-formally-transfers-ownership-of-Benin-Bronzes.pdf#page=1"
     ],
     "visitCheckedDate": "2026-12-31",
     "photo": {
@@ -4315,7 +4374,7 @@
       20270228,
       "https://www.artfund.org/explore/exhibitions/2026/07/31/childhood-in-war"
     ],
-    "detail": "Eski Bethlem Hastanesi binasında yer alan müze, savaşın cephe dışındaki etkilerini aile mektupları, ses kayıtları ve gündelik eşyalarla anlatıyor.\n\nBirinci ve İkinci Dünya Savaşı galerileri ile Holokost galerileri savaşın toplumlar ve bireyler üzerindeki etkisini kişisel nesnelerle anlatır.",
+    "detail": "Londra’daki Imperial War Museum’un koleksiyonu, anlatmak için kurulduğu savaş henüz sürerken oluşmaya başladı. 1917’de Birinci Dünya Savaşı’nın nasıl hatırlanacağına karar vermeye çalışan insanlar için hangi nesnelerin saklanacağı açık bir soruydu. Bir askerin ailesine gönderdiği mektup, cephede çekilmiş bir film ya da bir tank aynı olayın hangi yönlerini geleceğe taşıyabilirdi? Müze 1920’de Kral V. George’un katıldığı törenle Crystal Palace’ta halka açıldı. Bugün Lambeth Road’da gördüğün kubbeli binaya ise 1936’da taşındı. Burası bir zamanlar Londra’nın en tanınmış akıl hastanelerinden Bethlem Royal Hospital’ın ana bölümüydü. Koleksiyonu yeni binaya yerleştirmek, müze çalışanlarının ve onlara yardımcı olan askerlerin altı haftasını aldı. Birinci Dünya Savaşı’nın başlamasının yüzüncü yılında, 2014’te açılan yeni galerilerle binanın ortasındaki boşluk da değişti. Foster + Partners’ın tasarladığı katlar, farklı yüksekliklerden aynı nesnelere bakabileceğin bir atriyumun iki yanında yükseliyor.\n\nGirişte başını kaldırıp Spitfire’ın kanatlarının dış çizgisini takip et. Sonra üst katlardan birine çıkıp uçağın gövdesine ve pilotun oturduğu bölüme daha yakından bak. Aşağıdan tek bir siluet hâlinde görünen uçağın içinde bir insana ne kadar az yer ayrıldığını buradan fark etmek daha kolay. Atriyum açıldığında sergilenen nesneler arasında, savaş koşullarında haber toplayan Reuters ekibinin Gazze’de bir roket saldırısında hasar gören arazi aracı da vardı. Bu aracı bir haber fotoğrafının arkasında kalan hikâyeyi düşünmek için başlangıç noktası olarak kullanabilirsin. Fotoğrafçı oraya nasıl ulaştı, nerede durabildi ve kadrajın dışında neler kaldı? Birinci ve İkinci Dünya Savaşı galerilerinde kişisel yazışmalara, fotoğraflara ve ses kayıtlarına da vakit ayır. Aynı olayı anlatan iki farklı tanıklık bulursan önce tarihlerini karşılaştır. Henüz sonunu bilmediği bir olayı ailesine yazan biriyle yıllar sonra hatırladıklarını anlatan birinin seçtiği ayrıntılar ne kadar farklı?",
     "addr": "Lambeth Road, London SE1 6HZ",
     "id": "imperial-war-museum-london",
     "building": "1917’de kurulan kurum 1936’da eski Bethlem Royal Hospital binasına taşındı.",
@@ -4325,7 +4384,11 @@
       "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Visitor%20Map%20Oct%202025.pdf",
       "https://www.iwm.org.uk/sites/default/files/files/2025-10/IWM%20London%20Access%20Guide%20Oct%202025.pdf",
       "https://www.artfund.org/explore/museums-and-galleries/imperial-war-museum-london",
-      "https://www.visitlondon.com/things-to-do/place/142062-iwm-london-imperial-war-museum-london"
+      "https://www.visitlondon.com/things-to-do/place/142062-iwm-london-imperial-war-museum-london",
+      "https://www.iwm.org.uk/sites/default/files/iwm_london_factsheet_centenary.pdf#page=1",
+      "https://www.iwm.org.uk/sites/default/files/press-release/IWM%20London%20New%20Atrium%20Release_FINAL.pdf#page=1",
+      "https://www.fosterandpartners.com/news/opening-of-imperial-war-museum-london-s-new-first-world-war-galleries",
+      "https://www.designweek.co.uk/issues/july-2014/a-first-look-at-the-new-imperial-war-museum/"
     ],
     "photo": {
       "src": "photos/imperial-war-museum-london.jpg",
@@ -5490,21 +5553,21 @@
     "price": "Yıllık sınırsız kart £27, indirimli £25; 18 yaş altı ücretsiz. Off-Peak kart £22,50; uygun yerel sakinler £21,60. Ücretsiz saatli giriş bileti ayrıca gerekli.",
     "hours": "Her gün 10.00–18.00. Son giriş için güncel bilet ekranını kontrol edin (kaynaklarda 17.00 ve 17.15).",
     "about": "Atlı otobüslerden metroya Londra ulaşımı",
-    "source": "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7",
+    "source": "https://bookings.ltmuseum.co.uk/membership",
     "other": "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum",
     "pass": "National Art Pass: yalnızca Off-Peak yıllık kartta %50 (£11,25), gişeden; hafta içi 14.00 sonrası eğitim dönemi ve yaz tatilinde geçerli.",
     "slug": "london-transport-museum",
-    "detail": "Covent Garden’daki eski çiçek pazarında atlı otobüslerden ilk yeraltı trenlerine kadar Londra’nın büyümesine eşlik eden araçlar sergileniyor.\n\nAtlı otobüsler, tarihî metro araçları ve ulaşım afişleri Londra’nın büyümesini anlatır. Acton’daki depo ayrı bir mekândır ve belirli günlerde ziyaret edilir.",
+    "detail": "Covent Garden’da bir zamanlar çiçek satılan pazarın cam çatısı altında şimdi Londra’nın kırmızı otobüsleri duruyor. London Transport Museum’daki yolculuğuna atların çektiği bir otobüsten başlayıp yer altında buharla çalışan trenlere geçebilirsin. Şehrin yüzeyinde atların, arabaların ve yayaların aynı yolu paylaştığı bir dönemi düşün. Yolcuları yerin altına indirmek sokaktaki kalabalığa bir çözüm getiriyordu ama bu kez de buharlı bir lokomotifin dumanını tünelden çıkarmak gerekiyordu. Araçların büyüklüğüne ve oturma düzenlerine bakarken her birinde işe gidip gelen bir yolcunun gününü hayal et. Hangi araçta elinde alışveriş çantalarıyla daha rahat hareket ederdin? Hangi basamakları küçük bir çocukla çıkmak zor olurdu? Bazı otobüs ve trenlere binerek bu soruların karşılığını kendin deneyebilirsin. Kırmızı Routemaster otobüsünü dışarıdan gördükten sonra yolcuların görüş açısından şehrin nasıl görüneceğini düşünmek de keyifli.\n\nLondra’nın ulaşım tarihindeki en etkili fikirlerden biri bir kâğıt parçasına sığıyor. Harry Beck’in 1931’de üzerinde çalışmaya başladığı metro şemasının 1933 tarihli sürümünde hatların nasıl kırıldığına bak. Kırk beş derecelik açılar ve aktarma istasyonlarını gösteren baklava biçimli işaretler, yolcunun bir hattan diğerine nerede geçeceğini takip etmesini kolaylaştırıyor. Şemada birbirine yakın duran iki istasyon seçip aralarındaki gerçek yürüme mesafesini telefonundaki sokak haritasıyla karşılaştır. Metroda işini kolaylaştıran bir çizim yeryüzünde seni neden yanıltabilir? Bir sonraki metro yolculuğunda da bugünkü hat şemasına bak. Yeni istasyonlar ve aktarma noktaları eklendikçe Beck’in hangi çözümlerinin korunduğunu, hangi işaretlerin değiştiğini görebilirsin. Bu küçük karşılaştırmayı müzeden çıktıktan sonra Covent Garden istasyonunda yapabilirsin. Future Engineers bölümündeki metro sürüş simülatörüne geçtiğinde bu kez aynı ağı treni kullanan kişinin gözünden görebilirsin. Yolcu olarak bir sonraki durağın adını bilmek sana yetebilir. Sürücü koltuğuna geçtiğindeyse peronda doğru noktada durabilmek için ne zaman yavaşlaman gerektiği de önem kazanıyor.",
     "addr": "Covent Garden Piazza, London WC2E 7BB",
     "id": "london-transport-museum",
     "building": "Covent Garden’daki eski çiçek pazarı binasında 1980’de açıldı.",
     "visitCheckedDate": "2026-12-31",
     "researchSources": [
-      "https://bookings.ltmuseum.co.uk/events/99d3f348-9312-7563-cbf1-3da2fc183457?code=BLACKFRIDAY2026&tg=9cde6acb-f8f5-25fe-f9aa-5a55cdd02cb7",
       "https://bookings.ltmuseum.co.uk/membership",
-      "https://itmuseum.co/pages/visit--tickets.html",
-      "https://itmuseum.co/pages/visit--opening-times.html",
-      "https://www.artfund.org/explore/museums-and-galleries/london-transport-museum"
+      "https://www.artfund.org/explore/museums-and-galleries/london-transport-museum",
+      "https://www.ltmuseum.co.uk/sites/default/files/2025-02/London%20Transport%20Museum%20Venue%20Hire%20Brochure.pdf#page=6",
+      "https://www.visitlondon.com/things-to-do/place/116011-london-transport-museum",
+      "https://shop.ltmuseum.co.uk/products/harry-beck-underground-map-1933"
     ],
     "photo": {
       "src": "photos/london-transport-museum.jpg",
@@ -5595,10 +5658,10 @@
     },
     "alias": "Acton Depot; LTM Depot; Londra Ulaşım Müzesi Deposu",
     "researchSources": [
-      "https://itmuseum.co/pages/visit--museum-depot.html",
-      "https://itmuseum.co/pages/whats-on--depot-tours--depot-discovery.html",
-      "https://itmuseum.co/pages/whats-on--family-events--depot-family-tours.html",
-      "https://itmuseum.co/pages/whats-on--depot-guided-tours.html"
+      "https://www.ltmuseum.co.uk/visit/museum-depot",
+      "https://www.ianvisits.co.uk/calendar/ltms-acton-depot-discovery-tours-416595/",
+      "https://www.visitlondon.com/things-to-do/place/23654900-london-transport-museum-depot",
+      "https://bookings.ltmuseum.co.uk/ltm/events/1f0b2d4b-787b-29a2-8c90-3f07ab087e11"
     ],
     "visitCheckedDate": "2026-12-31"
   },
@@ -6346,14 +6409,18 @@
       20270110,
       "https://museumofthehome.org.uk/plan-your-visit/"
     ],
-    "detail": "Dönem odaları, Londra’da bir oturma odasının yüzyıllar içinde geçirdiği değişimi gösteriyor. Mobilyalar kadar evde kimlerin yaşadığına da dikkat et.\n\nDönem odaları ev içi yaşamın değişimini, bahçeler ise farklı dönemlerin bitki ve bahçe kültürünü anlatır.",
+    "detail": "Hoxton’daki Museum of the Home’da bir ailenin akşamını, radyonun sesini kimin kıstığından ya da ütü masasının üzerinde hangi giysinin durduğundan yola çıkarak anlatabilirsin. Müzenin uzun cephesinin arkasında da bir zamanlar insanlar yaşıyordu. Sir Robert Geffrye’nin mirasından ayrılan parayla 1714’te inşa edilen bu küçük konutlar, geçim sıkıntısı çekenlere barınacak yer sağlıyordu. Londra İl Meclisi binaları müzeye dönüştürdüğünde, 1914’te kapılarını açan Geffrye Museum’un odağında mobilya ve ahşap işçiliği vardı. Bugün Rooms Through Time dizisinde bir odadan ötekine geçerken sandalyelerin biçimi kadar o sandalyelere kimlerin oturduğu da önem kazanıyor. Örneğin 1956’da Camden’da geçen bir sahnede yeni evli Kathleen ile Jack dışarı çıkmaya hazırlanıyor. Kathleen, Kuzey İrlanda’dan hemşirelik yapmak üzere Londra’ya gelmiş. Jack ise İrlanda’nın Roscommon bölgesinden savaş sonrasında işçi arayan Londra’daki inşaatlarda çalışmak için yola çıkmış. İlk tanıştıkları Cricklewood’daki Galtymore dans salonuna gidecekleri için Kathleen şimdi Jack’in en iyi takımını ütülüyor.\n\n1979’a ayrılan salonda ise bir aile o akşam evde kalacak. Hackney’deki De Beauvoir yerleşkesinde yaşayan Karayip kökenli Britanyalı bir aileyi anlatan bu odada baba, gün boyu reggae çalan radyolu pikabın sesini kısmış. Herkes oyuncularının ve yapım ekibinin çoğu siyah olan Britanya dizisi Empire Road’un son bölümünü izlemek için televizyonun önünde toplanıyor. Odayı hazırlayan küratör Michael McMillan’ın kullandığı tığ işlerinden bazıları annesi Letha’ya, bazıları da aile dostları Cynthia ile Linda’ya aitti. Karayipler’den göç eden pek çok kadın bu el işlerini satarak aile bütçesine katkıda bulunuyordu. Televizyona hangi koltuğun en iyi açıdan baktığını bulduktan sonra bir de bu küçük örtüleri ara. Bir akşamın nasıl geçirildiğini anlatan odada, ailenin geçimini nasıl sağladığına dair ipuçları da var. Bu kez odaya geri dönüp el emeğiyle yapılmış başka hangi eşyaları seçebildiğine bak.",
     "id": "museum-of-the-home",
     "building": "1714’te tamamlanan Geffrye hayır evlerinde 1914’te müze açıldı.",
     "visitCheckedDate": "2026-12-29",
     "researchSources": [
       "https://museumofthehome.org.uk/plan-your-visit/",
       "https://museumofthehome.digitickets.co.uk/faqs",
-      "https://www.artfund.org/explore/museums-and-galleries/museum-of-the-home"
+      "https://www.artfund.org/explore/museums-and-galleries/museum-of-the-home",
+      "https://museumofthehome.org.uk/about-us/our-story/",
+      "https://museumofthehome.org.uk/whats-on/rooms-through-time/a-terraced-house-in-1978/",
+      "https://museumofthehome.org.uk/whats-on/rooms-through-time/a-room-upstairs-in-1956/",
+      "https://www.houseandgarden.co.uk/article/museum-of-the-home-hoxton-hackney-london-reopens"
     ],
     "photo": {
       "src": "photos/museum-of-the-home.jpg",
@@ -6630,7 +6697,7 @@
     "source": "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
     "pass": "Sergilerde %50 indirim",
     "slug": "national-maritime-museum",
-    "detail": "Greenwich’teki National Maritime Museum’da bir deniz yolculuğunu hem haritada çizilmiş bir rota hem de mürettebatın aylar süren gündelik hayatı üzerinden okuyabilirsin. Haritada iki limanı birleştiren çizginin hangi ticari ilişkileri mümkün kıldığını ve kimlerin emeğine dayandığını düşün.\n\nYolculuğun bir başka boyutu da zamanı ölçmek. Geminin bulunduğu yeri hesaplamak için saati bilmenin neden önemli olduğu sorusu, denizcilikle Greenwich’in astronomi geleneğini buluşturuyor. Royal Museums Greenwich’in programında denizcilik müzesinde düzenlenen astronomi etkinliklerini ayrıca inceleyebilirsin.",
+    "detail": "Greenwich’teki Ulusal Denizcilik Müzesi’ni gezerken aynı deniz savaşına açılan iki ayrı pencere var. İlki bir üniformanın sol omzundaki küçük delik. İkincisi, müzenin park tarafında dev bir cam şişenin içine yerleştirilmiş rengârenk yelkenli. Aralarında iki yüzyıldan fazla zaman bulunan bu iki nesneyi birleştiren kişi Amiral Horatio Nelson. Müzenin Nelson, Navy, Nation galerisindeki koyu mavi yün ceketi Nelson, 21 Ekim 1805’te Trafalgar Deniz Muharebesi sırasında HMS Victory’nin güvertesinde giyiyordu. Sol omuzdaki iz, ölümüne yol açan tüfek mermisinin kumaşı deldiği yerde duruyor. Üniformaya önce birkaç adım uzaktan, sonra omuz hizasına yaklaşarak bak. Uzaktan rütbeyi belli eden süslemeleri seçmek kolayken bir insanın hayatının son saatlerini anlatan ayrıntıyı gözden kaçırabilirsin. Kral VI. George’un 1937’de açtığı müzenin ana binalarında daha önce Royal Hospital School öğrencileri eğitim görüyordu.\n\nPark tarafına çıktığında Sammy Ofer Kanadı’nın önündeki şişede aynı geminin otuzda bir ölçeğinde yapılmış bir modelini görebilirsin. Yinka Shonibare, Nelson’s Ship in a Bottle adlı eserinde Victory’nin savaş günü açtığı 37 yelkeni yeniden kurdu. Ancak desenli kumaşları anlamak için geminin Trafalgar’a giden rotasından epey uzaklaşmak gerekiyor. Bu desenlerin geçmişi Endonezya’daki batik geleneğine uzanıyor. Hollandalı tüccarların seri üretime taşıdığı kumaşlar Batı Afrika’da alıcı buldu ve zamanla bölgenin giyim kültürüyle özdeşleşti. Eser 2010’da Londra’nın Trafalgar Meydanı’ndaki Dördüncü Kaide’ye yerleştirildiğinde, hemen yakınında Nelson’ın yüksek bir sütunun üzerindeki heykeli vardı. Art Fund ile müzenin yürüttüğü bağış kampanyası sayesinde eser 2012’de Greenwich’e kazandırıldı. Şişenin çevresinde yürürken farklı desenlerden iki tanesini seç. Aynı gemi, üniformanın anlattığı askerî tarihin yanında, sömürgecilikle iç içe geçmiş ticaret yollarını da görünür kılıyor. İçeri dönerken, savaşın anlatıldığı tablolarda gemilerin yelkenlerine hangi renklerin hâkim olduğuna bir kez daha bak.",
     "addr": "Romney Road, Greenwich, London SE10 9NF",
     "id": "national-maritime-museum",
     "building": "1937’de Greenwich’te açıldı; tarihî denizcilik eğitimi yapıları müze kompleksine dahil edildi.",
@@ -6638,7 +6705,11 @@
       "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/royal-museums-greenwich",
       "https://www.rmg.co.uk/plan-your-visit/opening-times",
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
-      "https://www.artfund.org/explore/museums-and-galleries/national-maritime-museum"
+      "https://www.artfund.org/explore/museums-and-galleries/national-maritime-museum",
+      "https://www.rmg.co.uk/file/25412/download?token=CJN_r1xa#page=5",
+      "https://www.artfund.org/our-purpose/art-funded-by-you/nelsons-ship-in-a-bottle",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-563014",
+      "https://www.rmg.co.uk/national-maritime-museum/attractions/nelson-navy-nation-gallery?item=4571"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -7327,7 +7398,17 @@
       "https://www.pollockstoymuseum.co.uk/about-us/contact-us/",
       "https://www.visitlondon.com/things-to-do/place/41341645-pollock-s-toy-museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "photo": {
+      "src": "photos/pollock-s-toy-museum.jpg",
+      "alt": "Pollock’s Toy Museum’un Scala Street’teki eski binası, Ekim 2009",
+      "width": 640,
+      "height": 480,
+      "author": "R Sones",
+      "license": "CC BY-SA 2.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pollock%27s_Toy_Museum,_Scala_Street_W1_-_geograph.org.uk_-_1568357.jpg"
+    }
   },
   {
     "name": "Postal Museum",
@@ -7501,7 +7582,7 @@
     "about": "Inigo Jones’un tasarladığı yapı ve denizcilik resimleri",
     "source": "https://www.rmg.co.uk/queens-house",
     "other": "https://www.artfund.org/explore/museums-and-galleries/queens-house",
-    "detail": "Inigo Jones’un Greenwich’te tasarladığı Queen’s House’ta ilk bakışını Büyük Salon’a ayır. Salonun yüksekliği, eni ve boyu birbirine eşit. Ardından Tulip Stairs merdivenine yaklaşıp ortasında taşıyıcı bir sütun olmadan nasıl yükseldiğine bak.\n\nEv aynı zamanda bir sanat galerisi. I. Elizabeth’in Armada Portresi’ni incelerken hükümdarın iki yanında denizde neler olduğuna dikkat et. Özel etkinlikler nedeniyle bazı odalar kapansa da müze, bu portreye erişimin çoğunlukla sürdüğünü belirtiyor.",
+    "detail": "Greenwich’teki Queen’s House’un Büyük Salonu’na girdiğinde önce odanın biçimini tahmin etmeyi dene. Siyah beyaz zeminin bir kenarını gözünle takip edip aynı mesafeyi duvar boyunca yukarı taşı. Salonun eni, boyu ve yüksekliği birbirine eşit. Mimar Inigo Jones’un bu küp biçimindeki mekânda kurduğu düzeni bugün başını kaldırmadan da fark edebilirsin. Tavandaki altın renkli kıvrımların nereden geldiğini anlamak içinse önce salondan ayrılıp hemen yanındaki merdivene gitmek gerekiyor. Yapıyı 1616’da Danimarkalı Kraliçe Anne sipariş etti. Evin tamamlanması ve sanat eserleriyle donatılması bir başka kraliçenin, I. Charles’ın eşi Henrietta Maria’nın dönemine kaldı. İtalyan ressam Orazio Gentileschi’nin salonun tavanı için yaptığı dokuz resim de o yıllardan kalmaydı. Bu resimler 1708’de Kraliçe Anne tarafından Marlborough Düşesi Sarah Churchill’e hediye edilince tavandan indirildi. Aynı adı taşıyan iki kraliçenin arasında neredeyse bir yüzyıl var.\n\nTulip Stairs adıyla bilinen merdivenin altından yukarı bak. Ortasında taşıyıcı bir sütun bulunmadığı için merdiven döndükçe korkuluktaki çiçeklerin çizdiği kıvrımı en üst kata kadar izleyebilirsin. Büyük Salon’un tavanına bugünkü altın varaklı desenleri yapan sanatçı Richard Wright’ın ilham kaynaklarından biri işte bu korkuluktu. Salona geri döndüğünde merdivende gördüğün biçimlerin tavanda nasıl çoğaldığını ara. Koleksiyondaki bir başka ayrıntı avı için I. Elizabeth’in ünlü Armada Portresi’ni seçebilirsin. Kraliçenin arkasındaki iki deniz manzarasında havanın birbirinden ne kadar farklı olduğuna bak. Bir tarafta sakin sular, diğer tarafta fırtınayla boğuşan İspanyol gemileri var. Elizabeth yüzünü sakin denize çevirmiş, elini de bir yerkürenin üzerine koymuş. Parmağının Amerika kıtasında Virginia’yı işaret etmesi, resmin İngiltere’nin denizaşırı topraklar üzerindeki iddialarını da izleyiciye nasıl aktardığını gösteriyor. Portreye birkaç adım uzaktan yeniden baktığında deniz manzaralarının kraliçenin yüzüne göre ne kadar küçük kaldığını fark edebilirsin.",
     "addr": "SE10 9NF",
     "id": "queen-s-house",
     "building": "1616’da Inigo Jones’a sipariş edilen yapı 1630’larda tamamlandı; İngiliz klasik mimarisinin öncü örneklerindendir.",
@@ -7511,7 +7592,12 @@
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
       "https://www.rmg.co.uk/queens-house",
       "https://www.rmg.co.uk/queens-house/plan-your-visit/house-closures",
-      "https://www.visitlondon.com/things-to-do/place/284521-queen-s-house-greenwich"
+      "https://www.visitlondon.com/things-to-do/place/284521-queen-s-house-greenwich",
+      "https://www.rmg.co.uk/queens-house/attractions/great-hall-ceiling",
+      "https://www.rmg.co.uk/queens-house/art-lovers-guide",
+      "https://www.rmg.co.uk/stories/art-culture/symbolism-portraits-queen-elizabeth-i",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-1096108",
+      "https://www.countrylife.co.uk/architecture/queens-house-greenwich-royal-villa-global-significance-housing-world-class-art-collection-166910"
     ],
     "photo": {
       "src": "photos/queen-s-house.jpg",
@@ -7877,7 +7963,7 @@
     "about": "Kraliyet Akademisi sanatçılarının eserleri ve dönemsel sergiler",
     "source": "https://www.royalacademy.org.uk/contact-us",
     "other": "https://www.visitlondon.com/things-to-do/place/58822-royal-academy-of-arts",
-    "detail": "Piccadilly’deki Burlington House’un avlusundan girilen Royal Academy of Arts, sanatçıların yönettiği bir akademi ve sergi kurumu. Yıl boyunca büyük geçici sergilerin yanında ücretsiz görülebilen koleksiyon sunumları da düzenleniyor.\n\nAkademinin en uzun soluklu geleneklerinden Summer Exhibition, 1769’dan beri sürüyor. Açık başvuru yoluyla seçilen işlerle akademi üyelerinin eserleri aynı sergide buluşuyor. Duvar boyunca farklı boyutlardaki işleri karşılaştırmak, tek bir yapıtın komşularına göre nasıl öne çıktığını gösteriyor.",
+    "detail": "Piccadilly’den Burlington House’un avlusuna girerken burada iki yüzyılı aşkın bir süredir tartışılan bir soruyu aklında tut. Hangi eserlerin sergilenmeye değer olduğuna kim karar veriyor? Royal Academy of Arts 1768’de kurulduğunda başlıca amaçlarından biri, sanatçıların çalışmalarını her yıl halka gösterebileceği bir sergi düzenlemekti. İlk sergi 1769’da açıldı. Bugün Summer Exhibition adıyla bilinen bu etkinlik o tarihten beri her yıl düzenleniyor. Akademinin sanatçılar tarafından yönetilmesi, bir eserin seçilmesinden duvardaki komşularının belirlenmesine kadar pek çok kararda meslektaşların söz sahibi olması anlamına geliyor. Günümüzde açık çağrıya başvuran sanatçıların eserleri önce dijital görüntüler üzerinden değerlendiriliyor. İlk elemeyi geçen işlerin asılları son değerlendirme için akademiye getiriliyor. Bu aşamada bir tuvalin dokusu, bir heykelin ağırlığı veya bir baskının kâğıdı da değerlendirmeye dâhil olabiliyor. Küçük bir ekranda birbirine yakın boyutlarda görünen iki resmin gerçek ölçüleriyle yan yana geldiklerinde ne kadar farklı bir etki yaratabileceğini düşün.\n\nAkademinin geçmişinde kimin salona girebildiğini anlatan çarpıcı bir resim var. Johann Zoffany’nin 1771 ile 1772 arasında yaptığı ve bugün Kraliyet Koleksiyonu’nda bulunan grup portresinde, akademi üyeleri canlı modelden çizim çalışması için bir araya gelmiş. Odayı dolduran yüzler arasında kuruluşta yer alan iki kadın sanatçıyı bulmak için bakışını biraz yukarı kaldırman gerekiyor. Mary Moser ve Angelica Kauffmann, duvara asılmış iki portrede karşımıza çıkıyor. Dönemin kuralları kadınların erkek modelden çizim yapılan bu derslere katılmasına izin vermiyordu. Zoffany’nin tablosu 1772’de akademinin yıllık sergisinde büyük ilgi gördü. Bugün bir sergi salonunda duvar boyunca bakışını gezdirirken göz hizana hangi sanatçıların işlerinin asıldığını, hangilerini görebilmek için başını kaldırman gerektiğini fark etmeye çalış. Bir resmin odanın neresinde durduğu bazen kurumun geçmişi hakkında da bir şeyler anlatabiliyor.",
     "event": [
       "In the Cradle of British Art: John Constable and the RA",
       20270131,
@@ -7901,7 +7987,10 @@
     "researchSources": [
       "https://www.royalacademy.org.uk/contact-us",
       "https://www.visitlondon.com/things-to-do/place/58822-royal-academy-of-arts",
-      "https://tapinlondon.com/venue/royal-academy-of-arts/"
+      "https://tapinlondon.com/venue/royal-academy-of-arts/",
+      "https://www.royalacademy.org.uk/art-artists/archive/records-of-the-summer-exhibition",
+      "https://summer.royalacademy.org.uk/",
+      "https://www.rct.uk/collection/stories/george-iii-joseph-farington-and-the-royal-academy/the-academicians-of-the-royal-academy"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -8149,7 +8238,7 @@
     "source": "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=rog&cg=rmg",
     "pass": "Girişte %50 indirim",
     "slug": "royal-observatory",
-    "detail": "Greenwich’teki Kraliyet Gözlemevi, zaman ölçümü ile denizcilik arasındaki bağı anlamak için önemli bir durak. Başlangıç meridyeniyle John Harrison’ın denizde boylam belirlemek için geliştirdiği saatler aynı sorunun iki yönünü gösteriyor. Bir gemi açık denizde doğu veya batı yönünde ne kadar yol aldığını nasıl anlayabilir?\n\nGözlemevi yenileme nedeniyle geçici olarak kapalı. Greenwich’e bu dönemde geliyorsan National Maritime Museum’daki astronomi etkinliklerine bakabilirsin. Gözlemevinin astronomları, çalışmalar sürerken ziyaretçilerle burada buluşuyor. Bu etkinlikler gözlemevi binasına giriş sağlamıyor.",
+    "detail": "Greenwich’te Thames üzerinde bekleyen bir geminin kaptanı olduğunu düşün. Limandan ayrılmadan önce gemideki saatin doğru zamanı gösterdiğinden emin olman gerekiyor. Bunun için bir zamanlar gözünü tepedeki Flamsteed House’un çatısına dikmen yeterliydi. Kraliyet Gözlemevi’nin 1833’te kullanmaya başladığı kırmızı zaman küresi, aşağıdaki gemilere ve Londralılara uzaktan görülebilen bir saat işareti veriyordu. Düzenek her gün aynı sırayla çalışıyordu. Küre saat 12.55’te direğin yarısına kadar yükseliyor, 12.58’de tepeye çıkıyor, tam 13.00’te düşmeye başlıyordu. Saati ayarlamak için kürenin hareket ettiği ilk anı yakalamak gerekiyordu. Peki gemi limandan uzaklaştıktan sonra Greenwich’te saatin kaç olduğunu bilmek kaptanın ne işine yarayacaktı? Bu sorunun cevabı, Kral II. Charles’ın 1675’te kurduğu gözlemevinde gökyüzü gözlemleriyle denizciliğin neden bu kadar yakından ilişkili olduğunu da açıklıyor.\n\nDünya kendi ekseni etrafında bir günde bir tam dönüş yapıyor. Dolayısıyla iki yerin yerel güneş saatleri arasındaki bir saatlik fark, boylamda yaklaşık 15 dereceye karşılık geliyor. Denizde Güneş’in en yüksek noktaya ulaştığı anı belirleyip hareket ettiğin limanın saatini koruyan bir saatle karşılaştırırsan ne kadar doğuya ya da batıya gittiğini hesaplayabilirsin. Asıl mesele, sallanan bir gemide haftalar boyunca doğru zamanı tutabilmekti. Saat ustası John Harrison’ın 1759’da tamamladığı H4 adlı deniz saati, 1761’de Portsmouth’tan Jamaika’ya yola çıkan HMS Deptford’da sınandı. Greenwich’in uluslararası başlangıç meridyeni olarak kabulü ise çok daha sonra, 1884’te gerçekleşti. Gözlemevinin tamamı 2 Kasım 2026’dan itibaren yenileme çalışmaları nedeniyle geçici olarak ziyarete kapandı. Bu dönemde astronomlarla buluşmalar ve gökevi gösterileri için tepenin aşağısındaki Ulusal Denizcilik Müzesi’nin The Place for Space programına bakabilirsin. Geziyi planlarken gösterinin saatini ve dilini kontrol et. Biletteki etkinlik adresi, parkın üst kısmında gördüğün tarihî gözlemevinin adresinden farklı olabilir.",
     "addr": "SE10 8XJ",
     "id": "royal-observatory-greenwich",
     "building": "1675’te II. Charles tarafından kuruldu; Flamsteed House Christopher Wren’in tasarımıdır.",
@@ -8159,7 +8248,13 @@
       "https://www.rmg.co.uk/plan-your-visit/tickets-prices",
       "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=rog&cg=rmg",
       "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx",
-      "https://www.visitlondon.com/things-to-do/place/450876-royal-observatory-and-planetarium-greenwich"
+      "https://www.visitlondon.com/things-to-do/place/450876-royal-observatory-and-planetarium-greenwich",
+      "https://www.rmg.co.uk/royal-observatory/attractions/greenwich-time-ball",
+      "https://www.rmg.co.uk/stories/time/greenwich-time-ball-one-time-all",
+      "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
+      "https://www.worldhistory.org/article/2197/harrisons-marine-chronometer/",
+      "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
+      "https://www.rmg.co.uk/royal-observatory/attractions/tours-talks-royal-observatory"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -8246,7 +8341,17 @@
     "alias": [
       "Royal College of Pharmacy Museum"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "photo": {
+      "src": "photos/royal-pharmaceutical-society-museum.jpg",
+      "alt": "Royal Pharmaceutical Society’nin Londra’daki merkez binası, 2016",
+      "width": 748,
+      "height": 561,
+      "author": "Kieran Casey-McEvoy",
+      "license": "CC BY-SA 4.0",
+      "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RPSheadquarters.jpg"
+    }
   },
   {
     "name": "Saatchi Gallery",
@@ -8743,7 +8848,7 @@
       20270117,
       "https://www.soane.org/whats-on"
     ],
-    "detail": "Mimar John Soane’un evi, antik heykelleri, mimari maketleri ve resimleri alışılmadık bir mekânsal düzen içinde birleştirir. 1833 tarihli özel parlamento yasası koleksiyonun korunmasını sağladı.\n\nResim Odası’nın hareketli panelleri Hogarth ve diğer sanatçıların eserlerine yer açar. Bodrumdaki I. Seti lahdi, üzerindeki hiyerogliflerle koleksiyonun en önemli parçalarındandır. Hogarth’ın A Rake’s Progress dizisini görmek istiyorsan kuzey duvarındaki panellerin 14.00’te açıldığını hesaba kat. Güney duvarındaki gizli bölüm ise 11.00, 15.00 ve 16.00’da gösteriliyor.",
+    "detail": "Lincoln’s Inn Fields’ın kuzeyindeki 12, 13 ve 14 numaralı evlerin önünde bir an dur. Mimar John Soane bu üç komşu yapıyı yaklaşık otuz yıl içinde sırayla yıkıp yeniden inşa etti. İlk evde çalışmaya 1792’de başladı, sonuncusunu 1824’te tamamladı. İçeride evi, mimarlık bürosunu ve koleksiyonu birbirinden ayıran sınırları bulmak bazen dışarıdaki kapı numaralarını ayırt etmekten çok daha zor. Soane, mimarlık öğrencilerinin de bu düzeni inceleyebilmesini istiyordu. 1833’te parlamentodan geçmesini sağladığı özel bir yasayla evin ve koleksiyonun geleceğini güvence altına aldı. Müzenin yöneticilerine, yapıyı Soane’un 1837’deki ölümünde bıraktığı hâline mümkün olduğunca yakın tutma görevi verildi. Resim Odası’nda bunun nasıl bir sorumluluk olduğunu anlayabilirsin. Yaklaşık dört metreye üç buçuk metrelik bir odaya 118 resim sığdıran Soane, menteşeli panelleri açıldıkça yeni yüzeyler ortaya çıkan duvarlar tasarlamıştı.\n\nPanellerin hareketini izlerken bir tablonun görünür hâle gelmesiyle hangi resmin gözden kaybolduğuna da bak. Burada William Hogarth’ın sekiz tablodan oluşan A Rake’s Progress dizisine bakarken küçük bir ayrıntıyı hesaba kat. Müzenin 2027 baharında tamamlamayı hedeflediği koruma çalışması boyunca atölyeye alınan tabloların yerine geçici olarak birebir kopyalar yerleştiriliyor. Aşağı kata indiğinde ise Mısır Firavunu I. Seti’nin yarı saydam kalsitten oyulmuş lahdiyle karşılaşacaksın. Yüzeyindeki oyuklarda bir zamanlar kullanılan mavi rengin izleri hâlâ seçilebiliyor. Lahdin kenarında çok daha yakın bir zamandan kalma başka bir yazı da var. Giovanni Battista Belzoni’nin 1817’deki bulunuşuyla 1821’de İskenderiye’den İngiltere’ye gönderilişi arasında kazıdığı düşünülen yazıda bir N harfi ters duruyor. Müze kaydı bunun nedenini bilmediğimizi açıkça söylüyor. Soane’un evine getirdiği bu lahdi kutlamak için üç gün süren bir davet düzenlediğini düşününce, bugün sessizce gezdiğin odaları bir de kalabalık konukların arasından hayal etmek ilginç olabilir.",
     "id": "sir-john-soane-s-museum",
     "story": [
       "I. Seti’nin lahdi",
@@ -8757,7 +8862,9 @@
       "https://www.soane.org/about/our-history",
       "https://www.soane.org/picture-room",
       "https://collections.soane.org/object-m470",
-      "https://www.visitlondon.com/things-to-do/place/282088-sir-john-soane-s-museum"
+      "https://www.visitlondon.com/things-to-do/place/282088-sir-john-soane-s-museum",
+      "https://www.theguardian.com/artanddesign/2017/nov/05/sir-john-soane-museum-recreates-sepulchral-chamber-of-pharaoh-seti-i",
+      "https://www.soane.org/sites/default/files/2023-06/SJSM%20Annual%20Rpeort%20and%20Accounts%202020%202021.pdf#page=7"
     ],
     "verifiedDate": "2026-12-29",
     "visitCheckedDate": "2026-12-29",
@@ -9830,7 +9937,7 @@
       20270110,
       "https://www.vam.ac.uk/south-kensington?src=google_ads_grant_brand_generic_uk"
     ],
-    "detail": "South Kensington, V&A’nın Londra’daki ana sanat ve tasarım müzesidir. Döküm salonlarında Traianus Sütunu gibi anıtların kopyaları bulunur. Young V&A çocuklara, East Museum çağdaş kültüre, East Storehouse ise koleksiyonların saklanmasına ve araştırılmasına odaklanır.",
+    "detail": "South Kensington’daki Victoria and Albert Museum’un döküm salonlarında yan yana yükselen iki silindir aslında tek bir sütuna ait. Roma’daki Traianus Sütunu’nun alçı kopyası, Cast Courts’un 1873’te açıldığı günden beri burada iki parça hâlinde duruyor. Hikâyeyi başından sonuna izlemek için ilk parçanın dibinden başlayıp gözlerini kabartmalar boyunca yukarı kaldırman, ardından ikinci parçanın dibine dönmen gerekiyor. Roma İmparatoru Traianus’un Daçyalılara karşı yürüttüğü iki seferi anlatan mermer anıtın çevresindeki kabartma şerit açılıp yere serilse uzunluğu iki yüz metreyi geçerdi. Bu şerit boyunca 155 ayrı sahne birbirini izliyor. Birkaç tanesini seçip askerlerin nasıl yürüdüğüne, yanlarında hangi hayvanların bulunduğuna ve sahneler arasındaki geçişlere bak. Bugün bir çizgi romanda çerçevelerin yaptığı işi bu kesintisiz anlatıda hangi ayrıntılar üstleniyor? Özellikle ikinci parçanın alt sıralarındaki ayrıntılara zaman ayır. Roma’da tek parça hâlinde yükselen sütunda bu sahneleri sokak seviyesinden aynı yakınlıkta görme şansın olmazdı. Bir de hikâyeyi kimin anlattığını düşün. Karşındaki anıtı, savaşı kazanan imparatorun başarılarını kutlamak için dikmişler.\n\nKopyanın da kendine ait bir yolculuğu var. Kurumun henüz South Kensington Museum adını taşıdığı 1860’larda parçalar Londra’ya geldiğinde onları bugünkü gibi iki yüksek sütun üzerine yerleştirecek alan bulunmuyordu. İlk ziyaretçiler kabartmaları daha küçük taşıyıcılar üzerinde, bölümler hâlinde gördü. Bugünkü salonlarda bir anıtı kopyalamanın ne kadar büyük bir mühendislik işi olduğunu anlamak için tavana kadar uzanan parçaların birleşim yerlerini arayabilirsin. Ardından seramik, tekstil ya da mobilya galerilerinden birini seçerek bu kez elde tutulabilecek boyuttaki bir nesnenin nasıl üretildiğini incele. South Kensington’daki ana müzenin keyfi biraz da ölçekler arasında böyle dolaşabilmekte. Çocukların kendi tasarımlarını denemesi için Bethnal Green’deki Young V&A’ya, koleksiyonun raflarda nasıl saklandığını merak ediyorsan Stratford’daki V&A East Storehouse’a ayrı bir gün ayırabilirsin.",
     "id": "victoria-and-albert-museum",
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
@@ -9839,7 +9946,8 @@
       "https://londoncityplanner.com/london-opening-hours/",
       "https://inside-london.co.uk/free-museums-in-london-to-explore-and-learn/",
       "https://www.vam.ac.uk/south-kensington/visit",
-      "https://www.visitlondon.com/things-to-do/place/209165-victoria-and-albert-museum"
+      "https://www.visitlondon.com/things-to-do/place/209165-victoria-and-albert-museum",
+      "https://www.vam.ac.uk/articles/trajans-column/"
     ],
     "building": "1852’de kurulan müze 1857’de South Kensington’a taşındı; Aston Webb tasarımı ana cephe 1909’da açıldı.",
     "visitCheckedDate": "2026-12-29",
@@ -10428,7 +10536,7 @@
     "source": "https://www.wmgallery.org.uk/visit/",
     "pass": "Mağazada %10 indirim",
     "slug": "william-morris-gallery",
-    "detail": "Walthamstow’daki bu ev, William Morris’in gençlik yıllarını geçirdiği yer. Galeride kumaşlar ve duvar kâğıtlarıyla birlikte desenlerin hazırlanışını gösteren çizimleri inceleyebilirsin. Sanatçının bitkilere duyduğu ilgiyi görmek için tek bir dalın biçimini takip etmek yeterli.\n\nBir yaprağın yanından başlayıp aynı yaprağı yeniden bulana kadar deseni gözünle izle. Tekrarlanan bölüm nerede başlıyor? Morris’in kıvrılan sapları ve üst üste binen çiçekleri, düz bir yüzeyde desenin sınırlarını bulmayı şaşırtıcı ölçüde zorlaştırıyor.",
+    "detail": "Walthamstow’daki Lloyd Park’ın içinde yer alan bu evde, William Morris’in en tanınmış kumaş desenlerinden birini küçük bir kuşun peşine düşerek okuyabilirsin. Önce evin geçmişine bak. 1740’larda inşa edilen ve Water House adıyla bilinen yapı, 1848’den 1856’ya kadar genç Morris’in ailesiyle yaşadığı yerdi. Bugün parkın adında karşılaştığın Lloyd ise evi daha sonra satın alan yayıncı Edward Lloyd. Galeri koleksiyonundaki elle renklendirilmiş eski bir aile fotoğrafı, aynı evde Morrislerden sonra yaşayan insanları gösteriyor. Bu yapıyı William Morris’e adanmış bir galeriye dönüştürme fikri 1914’te gündeme geldi. Kapıların ziyaretçilere açılması içinse yaklaşık kırk yıl geçmesi gerekti. 1950’de açılışı dönemin başbakanı Clement Attlee yaptı. Galerinin ilk ziyaretçileri arasında Kraliçe Mary de vardı.\n\nŞimdi Morris’in 1883’te tasarladığı Strawberry Thief, yani Çilek Hırsızı desenindeki kuşlara bak. Desene adını veren olayın, tasarımcının Oxfordshire’daki kır evi Kelmscott Manor’ın bahçesinde geçtiği anlatılıyor. Ardıç kuşları burada yetiştirilen çilekleri sık sık kapıp götürüyormuş. Bir kuşun gagasından başlayıp kıvrılan sapları gözünle takip et. Aynı kuşu aynı pozda yeniden bulduğunda, baskıda tekrarlanan birimin ne kadar geniş olduğunu tahmin edebilirsin. Bir adım geriye çekilip gözlerini biraz kısınca kuşların arasındaki yapraklar bu defa kendi başlarına yeni bir desen oluşturuyor. Bu kadar renkli bir yüzeyi pamuklu kumaşa aktarmak günler süren bir işti. Çivit mavisiyle boyanan kumaşın belirli bölgelerinden renk çıkarılıyor, kalıplarla yapılan baskıda kırmızı ve sarı boyalar da kullanılıyordu. Uzun üretim süreci bu kumaşı Morris & Co.’nun en pahalı pamuklularından biri hâline getirdi. Yine de desen büyük rağbet gördü. Galerinin F422a numarasıyla kaydettiği örnek, 2001’de Victoria and Albert Museum’dan devralındı. Böylece gençliğini geçirdiği evde Morris’in yıllar sonra başka bir bahçeden aldığı ilhamı görebiliyoruz.",
     "id": "william-morris-gallery",
     "building": "18. yüzyıl tarihli Water House, Morris ailesinin 1848–1856 arasındaki konutuydu; galeri 1950’de açıldı.",
     "photo": {
@@ -10447,7 +10555,11 @@
     "researchChecked": "2026-12-31",
     "researchSources": [
       "https://www.wmgallery.org.uk/visit/",
-      "https://www.artfund.org/explore/museums-and-galleries/william-morris-gallery"
+      "https://www.artfund.org/explore/museums-and-galleries/william-morris-gallery",
+      "https://wmgallery.org.uk/object/strawberry-thief/",
+      "https://wmgallery.org.uk/object/water-house-walthamstow/",
+      "https://www.vam.ac.uk/blog/creating-new-europe-1600-1800-galleries/more-strawberry-thieves",
+      "https://www.wmgallery.org.uk/about-us/our-history/"
     ],
     "access": "Galerinin 16 Aralık 2026 tarihli duyurusuna göre asansör arızalı. Onarımın ocak ortasına kadar sürmesi bekleniyor."
   },
@@ -10561,13 +10673,17 @@
     "source": "https://www.vam.ac.uk/young/visit",
     "pass": "Sergilerde %50 indirim",
     "slug": "young-v-and-a",
-    "detail": "Play, Imagine ve Design galerileri çocukların oyun, hikâye ve tasarım yoluyla yaratıcılıklarını geliştirmelerine yöneliktir. South Kensington’daki geniş tarihsel koleksiyonlardan ve East Storehouse’daki açık depo deneyiminden farklı olarak çocuklar burada başlıca hedef kitledir.",
+    "detail": "Bethnal Green’deki Young V&A’nın hikâyesi, Londra’nın bir ucundan diğerine taşınan bir binayla başlıyor. Müzenin demir iskeleti daha önce South Kensington’da kullanılmıştı. Bethnal Green’e geldiğinde dışındaki oluklu demir kaplamanın yerini kırmızı tuğla aldı. İçerideki mermer döşeme parçalarını ise Woking Hapishanesi’ndeki kadınlar hazırladı. 1872’de burada açılan müzenin bugünkü hâlini keşfetmek için çocuğunla birlikte üç İngilizce kelimenin peşine düşebilirsin. Play oyun oynamaya, Imagine hikâyeler kurmaya, Design ise bir soruna kendi çözümünü tasarlamaya ayrılmış. South Kensington’daki ana müzede bir oyuncağın ne zaman ve kim tarafından yapıldığını araştırabilirsin. Burada oyunun kurallarını değiştirmeyi de deneyebilirsin. Play galerisindeki büyük bilye parkurunun başında önce bilyenin nerede hızlanacağını, nerede yön değiştireceğini tahmin edin. Sonra ailedeki herkes sırayla kendi sığınağını tasarlasın. Küçük bir çocuğun içine saklanacağı yerle bir yetişkinin rahatça oturacağı alan arasında ne kadar fark var?\n\nImagine galerisinde oyuncak evlerden birinin penceresini seçin ve içeride yaşayan birinin sabah uyandığında ilk ne yapacağını hayal edin. Birkaç adım sonra ölçek tamamen değişiyor. War Horse oyununda kullanılan gerçek at boyutundaki Joey kuklasına bakarken cansız bir malzemenin seyirciye nasıl nefes alan bir hayvan gibi görünebildiğini konuşabilirsiniz. Biriniz yalnızca başını ve omuzlarını hareket ettirerek ürkmüş bir atı canlandırmayı denesin. Diğeri hangi hareketin bu duyguyu verdiğini söylesin. Oyunlarla daha fazla vakit geçirmek isterseniz Arcade bölümünde farklı kuşakların masa oyunlarını ve video oyunlarını karşılaştırın. Büyüklerin çocukluklarından hatırladıkları bir oyunun kurallarını bu kez çocuklar değiştirsin. Üst kattaki Design galerisinde özellikle daha büyük çocukların ilgisini çekebilecek tasarım çalışmaları var. The Shed bölümünde çağdaş bir tasarımcının ya da sanatçının çalışma biçimini inceleyebilir, Open Studio’daki tasarım etkinliklerinden birine katılabilirsiniz. Eve dönerken çocuğuna müzede oynadığı hangi oyunu evdeki malzemelerle yeniden kurmak istediğini sorabilirsin.",
     "id": "young-v-a",
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse",
-      "https://www.vam.ac.uk/young/visit"
+      "https://www.vam.ac.uk/young/visit",
+      "https://www.vam.ac.uk/info/young-va-visual-story",
+      "https://www.vam.ac.uk/__data/assets/file/0009/247869/140-anniversary-pn.pdf#page=1",
+      "https://www.visitlondon.com/things-to-do/place/465370-young-v-a",
+      "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/museum/best-london-museums-for-kids"
     ],
     "building": "1872’de Bethnal Green Museum olarak açılan yapı 2023’te Young V&A adıyla yeniden açıldı.",
     "access": "Ücretsiz, rezervasyonsuz genel giriş. Çocuklara her zaman bir yetişkin eşlik etmeli. Bethnal Green metro yaklaşık 2 dakika.",
@@ -10602,13 +10718,15 @@
       20270110,
       "https://www.vam.ac.uk/whatson?venue=east-museum"
     ],
-    "detail": "Why We Make adlı iki kalıcı galeride sanat, moda, mimarlık ve performans alanlarından 500’ü aşkın nesne çağdaş kültür üzerinden yorumlanır. Yakındaki East Storehouse koleksiyon deposunu açarken bu müze tematik sergiler sunar.",
+    "detail": "Stratford’daki V&A East Museum’un dış cephesine bakarken bir elbisenin röntgenini gördüğünü hayal et. Mimarlar O’Donnell ve Tuomey, binanın dış kabuğunu tasarlarken Balenciaga imzalı bir elbisenin röntgen görüntüsünden ilham aldı. Bir giysinin bedeni saran katları gibi, yapı da merkezindeki boşluğun çevresinde biçimleniyor. İçerideki renkler ve üst üste gelen yüzeyler içinse Doğu Londra’nın dükkân vitrinlerine, tabelalarına ve hareketli alışveriş caddelerine bakmışlar. Yakındaki V&A East Storehouse koleksiyonun nasıl saklandığını gösterirken burada sergilerin çıkış noktası insanların neden bir şeyler ürettiği sorusu. Why We Make adını taşıyan iki kalıcı galeride moda, mimarlık, tasarım, sahne sanatları ve görsel sanatlardan beş yüzü aşkın nesne on tema etrafında bir araya geliyor. Hangi konuların ele alınacağına karar verenler arasında V&A East Youth Collective üyesi, yaşları 16 ile 24 arasında değişen Doğu Londralı gençler de var.\n\nGalerilerde Molly Goddard’ın parlak pembe Daria elbisesiyle William Morris desenli Walthamstow FC formasını bulmaya çalış. Bir futbol formasının desenine bakarak takımın ait olduğu mahalle hakkında ne öğrenebiliriz? Bu soruyu aklında tutup üst kattaki See Red Women’s Workshop afişlerine geç. Tek bir bakışta uzaktan tanınması gereken bir forma ile sokaktan geçen birini durdurup düşündürmek isteyen bir afişte renklerin ne kadar farklı işler üstlendiğini görebilirsin. Dinlenmek için oturduğun bank bile bu hikâyeye dâhil. Müzenin banklarını Doğu Londra’da çalışan Andu Masebo tasarladı. Dışarıda şehrin sokaklarında arayacağın tasarım izlerinden biri tam da ayaklarının altında. Müzenin açılışı için hazırlanan Making East London programında sanatçı Carrie Mae Weems’in çektiği The Long Goodbye filmi de şehre başka bir açıdan bakıyor. Arşiv görüntülerini dans, müzik ve portrelerle birleştiren sanatçı, Atlantik’i aşan göçlerle bugün Doğu Londra’da yaşayan topluluklar arasındaki bağı suyun hareketi üzerinden anlatıyor.",
     "id": "v-a-east-museum",
     "researchSources": [
       "https://www.vam.ac.uk/visit/",
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse",
-      "https://www.vam.ac.uk/east/museum/visit"
+      "https://www.vam.ac.uk/east/museum/visit",
+      "https://www.vam.ac.uk/blog/east/making-east-london-an-interview-with-carrie-mae-weems",
+      "https://www.visitlondon.com/blog/va-east-museum"
     ],
     "building": "Stratford’daki Queen Elizabeth Olympic Park çevresinde geliştirilen çağdaş müze binası V&A’nın doğu Londra programının parçasıdır.",
     "researchChecked": "2026-12-30",
@@ -10634,7 +10752,7 @@
     "about": "V&A’in ziyaretçilere açık koleksiyon deposu ve sahne dekorları",
     "source": "https://www.vam.ac.uk/east/storehouse/visit/",
     "other": "https://www.visitlondon.com/blog/va-east-storehouse",
-    "detail": "250 binden fazla nesneye ev sahipliği yapan açık depoda Torrijos Sarayı’nın yaldızlı tavanı ve Frank Lloyd Wright’ın Kaufmann ofisi gibi büyük ölçekli eserler bulunur. East Museum tematik sergiler sunarken burada koleksiyonların korunması ve araştırılması ön plandadır.",
+    "detail": "V&A East Storehouse’da bir saray tavanını görmek için önce Doğu Londra’da bir müze deposuna girmen gerekiyor. 1490’larda İspanya’nın iç kesimlerindeki Torrijos’ta bir saray için yapılan oyma ve yaldızlı ahşap tavan, beş yüzyıl sonra Stratford’da yeniden bir araya getirildi. Henüz bina inşaat hâlindeyken ekipler yerden on metre yüksekte çalışarak yüz elliden fazla parçayı birleştirdi. Altında durduğunda önce bütün deseni gözünle takip et. Sonra birbirine benzeyen iki küçük parçanın nerede birleştiğini seçmeye çalış. Her parçanın doğru yere oturması için sökümden başlayarak nasıl bir kayıt tutulması gerektiğini düşün. Bu tavan, deponun inşası sırasında yapıya yerleştirilen altı büyük mimari parçadan biri. Frank Lloyd Wright’ın tasarladığı Kaufmann Ofisi ve Londra’daki Robin Hood Gardens toplu konutlarından bir bölüm de burada. Bir saraydan, bir işyerinden ve bir konuttan geriye kalan bu parçalar, müzelerin hangi yapıları geleceğe taşıdığı konusunda güzel bir tartışma başlatıyor.\n\n2025’te ziyarete açılan Storehouse, V&A’nın koleksiyonunu korumak ve araştırmak için kullandığı faal bir depo. Yakındaki V&A East Museum’da küratörlerin belirli bir tema etrafında seçtiği eserleri görüyorsun. Buradaysa raflarda bir avizeyle bir motosikletin ya da bir kuklayla bir bisküvi kutusunun aynı görüş alanına girmesi mümkün. Nesnelerin kendi biçimleri kadar onları taşıyan desteklere, kutulara ve rafların yüksekliğine de dikkat et. Bir günlüğüne bu deponun sorumlusu olsaydın en kırılgan parçayı komşularına zarar vermeden nasıl çıkarırdın? Bir kat yukarı çıktığında biraz önce altından geçtiğin nesneleri yeniden bulmaya çalış. Aşağıdan bakarken süslemelerini gördüğün bir parçanın taşıyıcı yapısını bu kez daha rahat seçebilirsin. Özellikle ilgilendiğin bir nesne varsa ziyaretinden önce V&A’nın çevrimiçi koleksiyonunda arayabilirsin. Order an Object hizmeti kapsamında uygun nesneler için randevu talep ederek seçtiğin parçayı yakından inceleme imkânı bulabilirsin.",
     "id": "v-a-east-storehouse",
     "building": "Diller Scofidio + Renfro ve Austin-Smith:Lord tarafından tasarlanan dört katlı mekân, 2012 Londra Olimpiyatları’nın eski medya merkezinin bir bölümünü dönüştürür.",
     "access": "Genel giriş ücretsiz, rezervasyon gerekmez. Order an Object randevusu en az iki hafta önceden alınmalıdır. Dört katın tamamına basamaksız erişim sağlanır.",
@@ -10643,7 +10761,10 @@
       "https://www.vam.ac.uk/articles/about-va-east-museum",
       "https://www.vam.ac.uk/articles/about-va-east-storehouse",
       "https://www.vam.ac.uk/east/storehouse/visit",
-      "https://www.vam.ac.uk/info/va-east-storehouse-visual-story"
+      "https://www.vam.ac.uk/info/va-east-storehouse-visual-story",
+      "https://www.vam.ac.uk/blog/east/rebuilding-palace-ceiling-east-london",
+      "https://www.artfund.org/explore/museums-and-galleries/va-east-storehouse",
+      "https://www.visitlondon.com/blog/va-east-storehouse"
     ],
     "researchChecked": "2026-12-30",
     "hoursCheckedDate": "2026-12-30",

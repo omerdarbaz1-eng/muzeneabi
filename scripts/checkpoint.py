@@ -64,6 +64,37 @@ def comparisons(audit, review, proposals):
         result[mid] = tags or ['review_manually']
     return result
 
+def review_lists(rows, queue, checks):
+    """Separate editorial coverage from visit evidence and first-pass status."""
+    if len(rows) != len(queue) or {r['id'] for r in rows} != set(queue):
+        raise ValueError('Audit and catalogue IDs differ')
+    tasks = {
+        'missing_cover': [], 'cover_needs_review': [], 'short_detail': [],
+        'long_detail': [], 'visit_sources_needed': [], 'visit_changes': [],
+    }
+    for row in rows:
+        mid = row['id']
+        photo = row.get('photo')
+        if not photo:
+            tasks['missing_cover'].append(mid)
+        elif (photo.get('src') != f'photos/{mid}.jpg'
+              or not Path(photo['src']).is_file()
+              or not all(photo.get(k) for k in
+                         ('source', 'license', 'terms', 'author', 'alt', 'width', 'height'))):
+            tasks['cover_needs_review'].append(mid)
+        words = len((row.get('detail') or '').split())
+        if words < 250:
+            tasks['short_detail'].append(mid)
+        elif words > 350:
+            tasks['long_detail'].append(mid)
+        tags = set(checks.get(mid, []))
+        if queue[mid] != 'compare_sources' or 'need_other_domain' in tags:
+            tasks['visit_sources_needed'].append(mid)
+        if tags & {'review_source_change', 'check_price_proposal'}:
+            tasks['visit_changes'].append(mid)
+    return tasks
+
+
 if __name__=='__main__':
     audit = json.loads(Path('museum-audit.json').read_text())
     queue = checkpoint(audit['records'])
@@ -75,14 +106,28 @@ if __name__=='__main__':
                        ('no_evidence','missing_primary','primary_only','compare_sources'))
     metrics += f'-proposals-{len(proposals)}'
     first_pass = audit['first_pass']
+    tasks = review_lists(json.loads(Path('data/london.json').read_text()), queue, checks)
     print(metrics)
+    print({key: len(ids) for key, ids in tasks.items()})
     if 'GITHUB_STEP_SUMMARY' in os.environ:
         with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as output:
             print(f"## Müze takibi\n\n{len(queue)} kayıt kontrol edildi. "
                   f"İlk inceleme bekleyen müze sayısı {len(first_pass)}.\n", file=output)
+            labels = {
+                'missing_cover': 'Kapak fotoğrafı eksik',
+                'cover_needs_review': 'Kapak dosyası veya künyesi kontrol edilmeli',
+                'short_detail': 'Açıklama 250 kelimeden kısa',
+                'long_detail': 'Açıklama 350 kelimeden uzun',
+                'visit_sources_needed': 'Ana kaynak veya farklı alan adından ziyaret bilgisi eksik',
+                'visit_changes': 'Kaynak değişikliği veya fiyat önerisi incelenecek',
+            }
+            print('| İnceleme konusu | Kayıt |\n|---|---:|', file=output)
+            for key, ids in tasks.items():
+                print(f'| {labels[key]} | {len(ids)} |', file=output)
+            print('\nListeler örtüşebilir. Kaynak sayısı doğruluk garantisi vermez.\n', file=output)
             for tag, count in Counter(t for tags in checks.values() for t in tags).most_common():
                 print(f"- {tag} ({count})", file=output)
-    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, first_pass=first_pass, queue=queue, checks=checks))
+    save(Path('museum-queue.json'), dict(date=audit['date'], counts=counts, first_pass=first_pass, queue=queue, checks=checks, tasks=tasks))
     if 'GITHUB_OUTPUT' in os.environ:
         with open(os.environ['GITHUB_OUTPUT'],'a') as output:
             print('metrics='+metrics,file=output)
