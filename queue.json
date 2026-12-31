@@ -889,8 +889,7 @@
     "pitzhanger-manor": [
       "review_closure",
       "source_unavailable",
-      "review_price_context",
-      "no_matching_signal"
+      "review_price_context"
     ],
     "polish-institute-and-sikorski-museum": [
       "review_closure",
@@ -1346,10 +1345,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 210,
+    "compare_sources": 211,
     "missing_primary": 46,
     "no_evidence": 16,
-    "primary_only": 24
+    "primary_only": 23
   },
   "first_pass": [],
   "queue": {
@@ -1564,7 +1563,7 @@
     "quentin-blake-centre-for-illustration": "compare_sources",
     "ragged-school-museum": "primary_only",
     "rainham-hall": "missing_primary",
-    "ranger-s-house-wernher-collection": "primary_only",
+    "ranger-s-house-wernher-collection": "compare_sources",
     "rcm-museum-of-music": "compare_sources",
     "red-house": "missing_primary",
     "red-mansion-foundation": "compare_sources",
