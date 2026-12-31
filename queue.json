@@ -163,7 +163,8 @@
       "need_other_domain"
     ],
     "handel-hendrix-house": [
-      "need_other_domain"
+      "check_price_proposal",
+      "review_hours_overlap"
     ],
     "havering-museum": [
       "review_price_context",
@@ -176,14 +177,13 @@
       "check_price_proposal"
     ],
     "hms-belfast": [
-      "review_price_context",
-      "need_other_domain"
+      "review_price_context"
     ],
     "hogarth-s-house": [
       "need_other_domain"
     ],
     "honeywood-museum": [
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "horniman-museum-and-gardens": [
       "need_other_domain"
@@ -612,10 +612,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 97,
-    "missing_primary": 22,
-    "no_evidence": 33,
-    "primary_only": 95
+    "compare_sources": 100,
+    "missing_primary": 23,
+    "no_evidence": 32,
+    "primary_only": 92
   },
   "queue": {
     "alexander-fleming-laboratory-museum": "missing_primary",
@@ -683,14 +683,14 @@
     "hall-place": "compare_sources",
     "ham-house": "no_evidence",
     "hampton-court-palace": "no_evidence",
-    "handel-hendrix-house": "primary_only",
+    "handel-hendrix-house": "compare_sources",
     "havering-museum": "compare_sources",
-    "hayward-gallery": "no_evidence",
+    "hayward-gallery": "missing_primary",
     "headstone-manor-museum": "compare_sources",
     "heath-robinson-museum": "compare_sources",
-    "hms-belfast": "primary_only",
+    "hms-belfast": "compare_sources",
     "hogarth-s-house": "compare_sources",
-    "honeywood-museum": "primary_only",
+    "honeywood-museum": "compare_sources",
     "honourable-artillery-company-museum": "no_evidence",
     "horniman-museum-and-gardens": "compare_sources",
     "house-of-dreams-museum": "primary_only",
