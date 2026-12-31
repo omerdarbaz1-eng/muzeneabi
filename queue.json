@@ -995,6 +995,7 @@
     ],
     "royal-college-of-physicians-museum": [
       "review_closure",
+      "source_unavailable",
       "need_other_domain"
     ],
     "royal-hospital-chelsea-museum": [
@@ -1146,7 +1147,7 @@
     "the-charterhouse": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "the-clockworks": [
       "source_unavailable",
@@ -1155,7 +1156,7 @@
     "the-london-archives": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "the-national-archives-kew": [
       "source_unavailable",
@@ -1164,7 +1165,7 @@
     "the-photographers-gallery": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "the-showroom": [
       "need_other_domain"
@@ -1178,7 +1179,7 @@
     "tower-bridge": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "tower-of-london": [
       "review_closure",
@@ -1272,13 +1273,15 @@
     ],
     "wellcome-collection": [
       "review_closure",
+      "source_unavailable",
       "review_free_entry_match",
       "review_hours_overlap"
     ],
     "wellington-arch": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "review_price_context",
+      "no_matching_signal"
     ],
     "wesley-s-chapel-museum-of-methodism-and-john-wesley-s-house": [
       "review_closure",
@@ -1294,7 +1297,8 @@
       "need_primary_evidence"
     ],
     "whitechapel-gallery": [
-      "review_closure"
+      "review_closure",
+      "source_unavailable"
     ],
     "whitehall-historic-house": [
       "review_closure",
@@ -1314,6 +1318,7 @@
     ],
     "william-morris-gallery": [
       "review_closure",
+      "source_unavailable",
       "review_free_entry_match"
     ],
     "wimbledon-lawn-tennis-museum": [
@@ -1323,7 +1328,7 @@
     "wimbledon-windmill-museum": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "world-rugby-museum": [
       "review_closure",
@@ -1336,10 +1341,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 206,
+    "compare_sources": 210,
     "missing_primary": 45,
     "no_evidence": 17,
-    "primary_only": 28
+    "primary_only": 24
   },
   "first_pass": [],
   "queue": {
@@ -1598,14 +1603,14 @@
     "tate-modern": "compare_sources",
     "thames-police-museum": "missing_primary",
     "the-building-centre": "compare_sources",
-    "the-charterhouse": "primary_only",
+    "the-charterhouse": "compare_sources",
     "the-clockworks": "missing_primary",
-    "the-london-archives": "primary_only",
+    "the-london-archives": "compare_sources",
     "the-national-archives-kew": "compare_sources",
     "the-photographers-gallery": "compare_sources",
     "the-showroom": "primary_only",
     "the-viktor-wynd-museum-of-curiosities-fine-art-natural-history": "compare_sources",
-    "tower-bridge": "primary_only",
+    "tower-bridge": "compare_sources",
     "tower-of-london": "missing_primary",
     "twickenham-museum": "compare_sources",
     "twinings-museum": "compare_sources",
@@ -1636,7 +1641,7 @@
     "wiener-holocaust-library": "missing_primary",
     "william-morris-gallery": "compare_sources",
     "wimbledon-lawn-tennis-museum": "missing_primary",
-    "wimbledon-windmill-museum": "primary_only",
+    "wimbledon-windmill-museum": "compare_sources",
     "world-rugby-museum": "compare_sources",
     "young-v-a": "compare_sources"
   },
@@ -1943,7 +1948,6 @@
       "tower-of-london",
       "twinings-museum",
       "twist-museum",
-      "twickenham-museum",
       "two-temple-place",
       "ucl-geology-collections",
       "upminster-tithe-barn-museum-of-nostalgia",
@@ -2075,7 +2079,6 @@
       "parasol-unit-foundation-for-contemporary-art",
       "peckham-platform",
       "petrie-museum-of-egyptian-archaeology",
-      "the-photographers-gallery",
       "pollock-s-toy-museum",
       "postal-museum",
       "pushkin-house",
@@ -2102,11 +2105,9 @@
       "somerset-house",
       "south-london-gallery",
       "sutton-house",
-      "tower-bridge",
       "tower-of-london",
       "two-temple-place",
       "vagina-museum",
-      "wellington-arch",
       "queen-s-diamond-jubilee-galleries",
       "westminster-dragoons-museum",
       "white-lodge-museum-and-ballet-resource-centre",
@@ -2114,12 +2115,9 @@
       "whitewebbs-museum-of-transport",
       "wiener-holocaust-library",
       "wimbledon-lawn-tennis-museum",
-      "wimbledon-windmill-museum",
       "young-v-a",
       "v-a-east-museum",
-      "the-charterhouse",
       "the-national-archives-kew",
-      "the-london-archives",
       "paradox-museum-london",
       "migration-museum",
       "thames-police-museum",
