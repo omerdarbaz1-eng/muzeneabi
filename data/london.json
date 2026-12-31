@@ -8660,9 +8660,9 @@
     "name": "Salvation Army International Heritage Centre",
     "area": "Denmark Hill",
     "district": "Southwark",
-    "addr": "SE5 8BQ",
+    "addr": "William Booth College, Champion Park, London SE5 8BQ",
     "price": "0",
-    "hours": "5 Ocak 2027’de yeniden açılıyor. Müze salı–cuma 09.30–16.00, randevusuz. Arşiv için hafta içi randevu gerekiyor.",
+    "hours": "Salı–cuma 09.30–16.00; geçici kapanışları kontrol edin.",
     "about": "Salvation Army’nin sosyal yardım arşivi",
     "source": "https://www.salvationarmy.org.uk/about-us/international-heritage-centre/contact-international-heritage-centre?form=FUNFJKKFJZG",
     "winter": 20270104,
@@ -8677,7 +8677,8 @@
       "https://www.salvationarmy.org.uk/about-us/international-heritage-centre/contact-international-heritage-centre?form=FUNFJKKFJZG",
       "https://www.salvationist.org.uk/faith/our-territory/territorial-directory/international-heritage-centre"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Üçüncü katta basamaksız erişim mevcut. Müze ücretsiz ve randevusuz; arşiv için önceden randevu gerekir."
   },
   {
     "name": "Science Gallery London",
@@ -8968,7 +8969,7 @@
     "name": "The Showroom",
     "area": "",
     "district": "Westminster",
-    "addr": "NW8 8PQ",
+    "addr": "63 Penfold Street, London NW8 8PQ",
     "price": "0",
     "hours": "Sergi döneminde çarşamba–cumartesi 12.00–18.00",
     "about": "Deneysel çağdaş sanat projeleri",
@@ -8982,10 +8983,11 @@
     ],
     "researchSources": [
       "https://theshowroom.org/about/visit",
-      "https://marble-arch.london/attractions/the-showroom/"
+      "https://marble-arch.london/attractions/the-showroom/",
+      "https://theshowroom.org/"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Boscobel Street girişinden galeriye basamaksız ulaşılır. Üst kattaki stüdyo için platform asansörü var."
+    "access": "Boscobel Street girişinden galeriye basamaksız ulaşılır. Üst kattaki stüdyo için platform asansörü var. Boscobel Street üzerinden basamaksız giriş ve üst kata platform asansörü mevcut. Sergi dönemlerinde açık; resmî sayfalarda başlangıç saati farklı olduğundan güncel programı kontrol edin."
   },
   {
     "name": "Sir John Soane's Museum",
@@ -9148,9 +9150,9 @@
     "name": "South London Gallery",
     "area": "Camberwell",
     "district": "Southwark",
-    "addr": "SE5 8UH",
+    "addr": "65–67 Peckham Road, London SE5 8UH",
     "price": "0",
-    "hours": "Çarşamba 12.00–21.00, perşembe–pazar 12.00–18.00. 31 Aralık 2026’da 16.00’da kapanıyor. 1 Ocak 2027 kapalı.",
+    "hours": "Çarşamba 12.00–21.00, perşembe–pazar 12.00–18.00. 1 Ocak 2027 kapalı.",
     "about": "Camberwell’de çağdaş sanat ve mahalle projeleri",
     "source": "https://www.southlondongallery.org/",
     "other": "https://www.visitlondon.com/things-to-do/place/42966-south-london-gallery",
@@ -9176,9 +9178,11 @@
     "researchSources": [
       "https://www.southlondongallery.org/",
       "https://www.southlondongallery.org/contact/",
-      "https://www.visitlondon.com/things-to-do/place/42966-south-london-gallery"
+      "https://www.visitlondon.com/things-to-do/place/42966-south-london-gallery",
+      "https://www.artfund.org/explore/museums-and-galleries/south-london-gallery"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Fire Station ek sergi binası 82 Peckham Road, SE15 5LQ adresinde."
   },
   {
     "name": "Southside House",
@@ -9759,9 +9763,9 @@
     "name": "Twinings Museum",
     "area": "Strand",
     "district": "Westminster",
-    "addr": "WC2R 1AP",
+    "addr": "216 Strand, London WC2R 1AP",
     "price": "0",
-    "hours": "Mağaza perşembe 11.30–18.30, diğer günler 11.00–18.00.",
+    "hours": "Perşembe 11.30–18.30, diğer günler 11.00–18.00; tatil saatleri teyit edilmeli.",
     "about": "Londra’nın çay ticareti",
     "source": "https://twinings.co.uk/pages/twinings-flagship-store-216-strand",
     "other": "https://www.museumslondon.org/museum/189/twinings-museum",
@@ -9785,17 +9789,19 @@
     ],
     "researchSources": [
       "https://twinings.co.uk/pages/twinings-flagship-store-216-strand",
-      "https://en.wikipedia.org/wiki/Twinings_Museum"
+      "https://en.wikipedia.org/wiki/Twinings_Museum",
+      "https://www.ianvisits.co.uk/venues/Twinings-Museum/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Bağımsız müze değil, tarihî çay mağazası içindeki küçük sergi; ücretli çay atölyeleri ayrı rezervasyonla."
   },
   {
     "name": "Twist Museum",
     "area": "Oxford Street",
     "district": "Westminster",
-    "addr": "W1C 1DH",
+    "addr": "248 Oxford Street, London W1C 1DH",
     "price": "Yetişkin £24,50’den, çocuk £20’den başlıyor. Rezervasyon ücreti ekleniyor. 0–2 yaş ücretsiz.",
-    "hours": "Ziyaret saatleri güne ve okul tatillerine göre değişiyor. Bilet takvimindeki giriş saati geçerli.",
+    "hours": "1 Ocak 10.00–20.00, 2 Ocak 09.30–21.00, 3 Ocak 09.30–20.00. Diğer tarihler için rezervasyon takvimini kontrol edin.",
     "about": "Görsel algı ve optik yanılsamalar",
     "source": "https://twistmuseum.com/plan-your-visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/49233461-twist-museum",
@@ -9809,10 +9815,11 @@
     "researchSources": [
       "https://twistmuseum.com/plan-your-visit/",
       "https://abcdad.co.uk/twist-museum-london-review",
-      "https://twistmuseum.com/book-tickets/"
+      "https://twistmuseum.com/book-tickets/",
+      "https://twistmuseum.com/faq/"
     ],
     "researchChecked": "2026-12-31",
-    "access": "15 yaşından küçükler yetişkinle girebilir. Bebek arabaları sergi dışında ayrılan alana bırakılıyor."
+    "access": "15 yaşından küçükler yetişkinle girebilir. Bebek arabaları sergi dışında ayrılan alana bırakılıyor. Tüm sergiler tek katta, tekerlekli sandalye erişimine uygun. 15 yaş altı yetişkinle gelmeli; 60–90 dakika ayırın."
   },
   {
     "name": "Twickenham Museum",
@@ -10330,9 +10337,9 @@
     "name": "Walthamstow Pumphouse Museum",
     "area": "Walthamstow",
     "district": "Waltham Forest",
-    "addr": "E17 8AX",
+    "addr": "10 South Access Road, Walthamstow, London E17 8AX",
     "price": "0",
-    "hours": "Pazar 10.30–16.00, son giriş 15.45.",
+    "hours": "Pazar 10.30–16.00, son giriş 15.45; tatil günlerini kontrol edin.",
     "about": "Walthamstow’da pompa makineleri ve ulaşım tarihi",
     "source": "https://walthamstowpumphouse.org.uk/plan-your-visit",
     "detail": "Walthamstow’da 19. yüzyılın sonlarında kurulan pompa istasyonunun görevi bölgenin atık suyunu taşımaktı. Bugün aynı yerde korunan buhar makineleri, büyüyen bir mahallenin yeraltındaki altyapısı için ne ölçekte bir güce ihtiyaç duyduğunu gösteriyor.\n\nMakinelerin yanındaki boruları ve bağlantı noktalarını takip ederek suyun binada nasıl bir yol izlediğini anlamaya çalış. Ulaşım bölümündeki araçlarla pompa istasyonunu birlikte düşününce, insanları ve suyu hareket ettirmenin Londra’nın büyümesinde oynadığı iki farklı rol ortaya çıkıyor.",
@@ -10355,17 +10362,18 @@
     "researchSources": [
       "https://walthamstowpumphouse.org.uk/plan-your-visit",
       "https://www.ianvisits.co.uk/venues/Walthamstow-Pumphouse-Museum/",
-      "https://walthamstowpumphouse.org.uk/about-us"
+      "https://walthamstowpumphouse.org.uk/about-us",
+      "https://walthamstowpumphouse.org.uk/getting-here"
     ],
-    "access": "Genel giriş ücretsiz. Bireysel ziyaret için rezervasyon gerekmiyor."
+    "access": "Genel giriş ücretsiz. Bireysel ziyaret için rezervasyon gerekmiyor. Ücretsiz, rezervasyon gerekmez. Normal pazar programında Marshall makineleri 12.00 ve 14.00'te çalıştırılır."
   },
   {
     "name": "Wandle Industrial Museum",
     "area": "Mitcham",
     "district": "Merton",
-    "addr": "SW19 3GY",
+    "addr": "Vestry Hall Annexe, London Road, Mitcham CR4 3UD",
     "price": "0",
-    "hours": "Çarşamba 13.00–16.00, pazar 14.00–17.00. Gönüllü sayısına göre pazar günleri değişebilir. Paskalya pazarı ile mayıs ve ağustos resmî tatil hafta sonlarında kapalı.",
+    "hours": "Çarşamba 13.00–16.00, pazar 14.00–17.00; gönüllü bulunamazsa pazar kapalı olabilir. Tatil programını kontrol edin.",
     "about": "Wandle Vadisi’nde tekstil baskıcılığı ve sanayi",
     "source": "https://www.wandle.org.uk/visitingus/openingtimes.html",
     "other": "https://londonist.com/london/museums-and-galleries/wandle-industrial-museum",
@@ -10389,8 +10397,10 @@
     "researchSources": [
       "https://www.wandle.org.uk/visitingus/openingtimes.html",
       "https://wandlevalleypark.co.uk/locations/merton/wandle-industrial-museum-the-vestry-annex/",
-      "https://wandle.org/index.html"
-    ]
+      "https://wandle.org/index.html",
+      "https://wandle.org/visitingus/visitingus.html"
+    ],
+    "access": "Önceki SW19 3GY kodu şirketin kayıtlı ofisine ait, ziyaret adresi değildir. Büyük motorlu sandalyeler için erişim zor olabilir; ziyaretçi tuvaleti yok."
   },
   {
     "name": "Wandsworth Museum",
@@ -10501,9 +10511,9 @@
     "name": "Wesley's Chapel, Museum of Methodism and John Wesley's House",
     "area": "",
     "district": "Islington",
-    "addr": "EC1Y 1AU",
+    "addr": "49 City Road, London EC1Y 1AU",
     "price": "Şapel ve müze ücretsiz. John Wesley’nin evi yetişkin £10, indirimli £6, 18 yaş altı ücretsiz.",
-    "hours": "5 Ocak 2027’de yeniden açılıyor. Salı–cumartesi 10.30–16.00, eve son giriş 14.45.",
+    "hours": "Salı–cumartesi 10.30–16.00; eve son giriş 14.45.",
     "about": "John Wesley’nin evi ve Metodizm tarihi",
     "source": "https://www.wesleyschapel.org.uk/visiting-us/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/wesleys-chapel-museum-of-methodism-and-john-wesleys-house",
@@ -10528,8 +10538,10 @@
     "researchSources": [
       "https://www.wesleyschapel.org.uk/visiting-us/",
       "https://www.artfund.org/explore/museums-and-galleries/wesleys-chapel-museum-of-methodism-and-john-wesleys-house",
-      "https://museumofmethodism.wordpress.com/visiting-us/"
-    ]
+      "https://museumofmethodism.wordpress.com/visiting-us/",
+      "https://wesleyschapel.org.uk/visiting-us/"
+    ],
+    "access": "Şapel ve müze ücretsiz; John Wesley'nin evi ayrı ücretli (resmî tarifede yetişkin £10, indirimli £6, 18 yaş altı ücretsiz). Müze asansörle erişilebilir; evde yalnızca giriş katı erişilebilir. Altı ve üzeri kişilik gruplar rezervasyon yapmalı."
   },
   {
     "name": "Queen’s Diamond Jubilee Galleries",
