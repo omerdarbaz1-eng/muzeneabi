@@ -7112,7 +7112,7 @@
     "pass": "Girişte %50 indirim",
     "slug": "old-royal-naval-college",
     "detail": "Greenwich’teki Painted Hall’da James Thornhill’in duvar ve tavan resimleri yapının mimarisiyle iç içe geçiyor. Uzaktan bir kabartma gibi görünen ayrıntıyı seç ve salonda ilerlerken ona farklı açılardan bak. Gerçek bir çıkıntıyla boyayla oluşturulan gölgeyi ayırt etmek düşündüğünden zor olabilir.\n\nSalondaki anlatımı takip etmek için rehber konuşmalarından veya çok dilli ziyaretçi rehberinden yararlanabilirsin. Yerleşkenin geçmişiyle ilgileniyorsan Discover Greenwich bölümüne de zaman ayır. Özel etkinlikler sırasında salonun ziyaret saatleri diğer bölümlerden farklı olabiliyor.",
-    "addr": "SE10 9NN",
+    "addr": "King William Walk, Greenwich, London SE10 9NN",
     "id": "old-royal-naval-college",
     "building": "17. yüzyıl sonunda Christopher Wren’in planlarıyla denizciler için hastane olarak geliştirildi.",
     "photo": {
@@ -7181,9 +7181,11 @@
     "researchSources": [
       "https://ornc.org/plan-a-visit/opening-times/",
       "https://ornc.org/plan-a-visit/",
-      "https://www.artfund.org/explore/exhibitions/2026/11/21/peace-doves-by-peter-walker"
+      "https://www.artfund.org/explore/exhibitions/2026/11/21/peace-doves-by-peter-walker",
+      "https://www.visitgreenwich.org.uk/things-to-do/old-royal-naval-college-p1371601"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Painted Hall genel giriş bileti Discover Greenwich müzesini de kapsar."
   },
   {
     "name": "Old Speech Room Gallery and Museum, Harrow School",
@@ -7262,7 +7264,7 @@
     "source": "https://www.nationaltrust.org.uk/visit/london/osterley-park-and-house",
     "other": "https://www.visitlondon.com/things-to-do/place/283838-national-trust-osterley-park-and-house",
     "detail": "Osterley’de 1575’e uzanan yapıyı mimar Robert Adam 18. yüzyılda Child ailesi için yeniden tasarladı. Neoklasik iç mekânları gezerken odanın bütününü görmek için önce eşikte dur. Halının desenleriyle tavandaki bezemelerin birbirine nasıl karşılık verdiğini incele.\n\nBir odadan diğerine geçerken aynı biçimin mobilyada, duvarlarda ya da kapı çevresinde yeniden ortaya çıkıp çıkmadığına bak. Bahçeye çıktığında ise evin dışarıdan ne kadar simetrik göründüğünü fark edebilirsin. Geziyi planlarken ev ve bahçe için ayrı açılış takvimleri olduğunu unutma.",
-    "addr": "TW7 4RB",
+    "addr": "Jersey Road, Isleworth, London TW7 4RB",
     "id": "osterley-park-and-house",
     "building": "Tudor kökenli malikâne 18. yüzyılda Robert Adam tarafından yeniden düzenlendi.",
     "photo": {
@@ -7282,10 +7284,11 @@
     "researchSources": [
       "https://www.nationaltrust.org.uk/visit/london/osterley-park-and-house",
       "https://www.nationaltrust.org.uk/visit/london/osterley-park-and-house/_index_",
-      "https://www.visitlondon.com/things-to-do/place/283838-national-trust-osterley-park-and-house"
+      "https://www.visitlondon.com/things-to-do/place/283838-national-trust-osterley-park-and-house",
+      "https://www.artfund.org/explore/museums-and-galleries/osterley-park-house"
     ],
     "researchChecked": "2026-12-31",
-    "access": "National Trust tarifesinde ev ve bahçe için standart yetişkin bileti £16, 5–17 yaş £8. Yalnızca bahçenin açıldığı günlerde ayrı tarife uygulanıyor."
+    "access": "National Trust tarifesinde ev ve bahçe için standart yetişkin bileti £16, 5–17 yaş £8. Yalnızca bahçenin açıldığı günlerde ayrı tarife uygulanıyor. Araç navigasyonu için TW7 4RD kullanılır. Osterley metro istasyonu yaklaşık 1,6 km uzaklıkta."
   },
   {
     "name": "Parasol unit foundation for contemporary art",
@@ -7636,12 +7639,12 @@
     "area": "Chingford",
     "district": "Waltham Forest",
     "price": "0",
-    "hours": "Salı–pazar ve resmî tatillerde 11.00–13.00 ve 14.00–15.30. Noel günü kapalı. Bakım nedeniyle 5 Ocak–7 Şubat 2027 arasında kapalı.",
+    "hours": "Salı–pazar ve resmî tatiller 11.00–13.00 ve 14.00–15.30. 5 Ocak–7 Şubat 2027 bakım nedeniyle kapalı.",
     "about": "Epping Ormanı’nda Tudor av köşkü",
     "source": "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/epping-forest/where-to-go-in-epping-forest/queen-elizabeths-hunting-lodge",
     "other": "https://www.visitlondon.com/things-to-do/place/69004-queen-elizabeth-s-hunting-lodge",
     "detail": "Epping Ormanı’ndaki bu ahşap köşkü 1543’te VIII. Henry yaptırdı. Bugünkü adını ise daha sonra yapıyı yenileten I. Elizabeth’ten alıyor. Üst katlardaki geniş açıklıklar, avın çevredeki ormanlık alanda nasıl izlenebildiğini gösteriyor.\n\nYapıyı gezerken ahşap taşıyıcıların üzerine bırakılan marangoz işaretlerini ara. Bu küçük izler, büyük parçaların inşaat sırasında nasıl bir araya getirildiğine dair ipuçları sunuyor. Tudor mutfağı canlandırmasında ise dönemin yiyeceklerini ve hazırlık seslerini keşfedebilirsin.",
-    "addr": "E4 7QH",
+    "addr": "6 Ranger's Road, Chingford, London E4 7QH",
     "id": "queen-elizabeth-s-hunting-lodge",
     "building": "1543 tarihli Tudor av köşkü, Epping Forest içindeki kraliyet av alanının mimari mirasıdır.",
     "photo": {
@@ -7659,9 +7662,12 @@
     ],
     "researchSources": [
       "https://www.cityoflondon.gov.uk/things-to-do/green-spaces/epping-forest/where-to-go-in-epping-forest/queen-elizabeths-hunting-lodge",
-      "https://www.visitlondon.com/things-to-do/place/69004-queen-elizabeth-s-hunting-lodge"
+      "https://www.visitlondon.com/things-to-do/place/69004-queen-elizabeth-s-hunting-lodge",
+      "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/queen-elizabeths-hunting-lodge",
+      "https://www.visiteppingforest.org/things-to-do/queen-elizabeths-hunting-lodge-p1763291"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Giriş katı erişilebilir, üst katlara merdivenle çıkılır."
   },
   {
     "name": "King's Gallery",
@@ -7673,7 +7679,7 @@
     "source": "https://www.rct.uk/visit/the-kings-gallery-buckingham-palace",
     "other": "https://www.visitlondon.com/things-to-do/place/448996-the-king-s-gallery",
     "detail": "Buckingham Sarayı’nın yanındaki King’s Gallery, Kraliyet Koleksiyonu’ndan seçilen eserleri değişen sergilerle sunuyor. Eski rehberlerde burayı Queen’s Gallery adıyla görebilirsin. Aynı koleksiyon, farklı sergilerde sanatçıların, sipariş verenlerin veya belirli bir dönemin hikâyesi üzerinden okunabiliyor.\n\nGaleriye gitmeden önce hangi serginin açık olduğuna bakmak önemli. Sergi değişimlerinde kapılar uzun süre kapalı kalabiliyor. Buckingham Sarayı’nın devlet salonları, kraliyet ahırları ve bu galeri farklı takvimlere ve giriş koşullarına sahip.",
-    "addr": "SW1A 1AA",
+    "addr": "Buckingham Palace Road, London SW1A 1AA",
     "id": "king-s-gallery",
     "building": "Eski saray şapelinin bulunduğu alanda 1962’de açılan galeri 2002’de genişletildi; eski adı Queen’s Gallery’dir.",
     "photo": {
@@ -7694,7 +7700,8 @@
       "https://media.rct.uk/sites/default/files/2026-11/11-11-2026%20Opening%20times%20and%20closure%20list_0.pdf#page=6",
       "https://www.visitlondon.com/things-to-do/place/448996-the-king-s-gallery"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Kraliçe II. Elizabeth'in giyim sergisi 18 Nisan 2027'ye kadar uzatıldı. Engelli ziyaretçiler için ücretsiz refakatçi bileti bulunur."
   },
   {
     "name": "Queen's House",
@@ -7706,7 +7713,7 @@
     "source": "https://www.rmg.co.uk/queens-house",
     "other": "https://www.artfund.org/explore/museums-and-galleries/queens-house",
     "detail": "Greenwich’teki Queen’s House’un Büyük Salonu’na girdiğinde önce odanın biçimini tahmin etmeyi dene. Siyah beyaz zeminin bir kenarını gözünle takip edip aynı mesafeyi duvar boyunca yukarı taşı. Salonun eni, boyu ve yüksekliği birbirine eşit. Mimar Inigo Jones’un bu küp biçimindeki mekânda kurduğu düzeni bugün başını kaldırmadan da fark edebilirsin. Tavandaki altın renkli kıvrımların nereden geldiğini anlamak içinse önce salondan ayrılıp hemen yanındaki merdivene gitmek gerekiyor. Yapıyı 1616’da Danimarkalı Kraliçe Anne sipariş etti. Evin tamamlanması ve sanat eserleriyle donatılması bir başka kraliçenin, I. Charles’ın eşi Henrietta Maria’nın dönemine kaldı. İtalyan ressam Orazio Gentileschi’nin salonun tavanı için yaptığı dokuz resim de o yıllardan kalmaydı. Bu resimler 1708’de Kraliçe Anne tarafından Marlborough Düşesi Sarah Churchill’e hediye edilince tavandan indirildi. Aynı adı taşıyan iki kraliçenin arasında neredeyse bir yüzyıl var.\n\nTulip Stairs adıyla bilinen merdivenin altından yukarı bak. Ortasında taşıyıcı bir sütun bulunmadığı için merdiven döndükçe korkuluktaki çiçeklerin çizdiği kıvrımı en üst kata kadar izleyebilirsin. Büyük Salon’un tavanına bugünkü altın varaklı desenleri yapan sanatçı Richard Wright’ın ilham kaynaklarından biri işte bu korkuluktu. Salona geri döndüğünde merdivende gördüğün biçimlerin tavanda nasıl çoğaldığını ara. Koleksiyondaki bir başka ayrıntı avı için I. Elizabeth’in ünlü Armada Portresi’ni seçebilirsin. Kraliçenin arkasındaki iki deniz manzarasında havanın birbirinden ne kadar farklı olduğuna bak. Bir tarafta sakin sular, diğer tarafta fırtınayla boğuşan İspanyol gemileri var. Elizabeth yüzünü sakin denize çevirmiş, elini de bir yerkürenin üzerine koymuş. Parmağının Amerika kıtasında Virginia’yı işaret etmesi, resmin İngiltere’nin denizaşırı topraklar üzerindeki iddialarını da izleyiciye nasıl aktardığını gösteriyor. Portreye birkaç adım uzaktan yeniden baktığında deniz manzaralarının kraliçenin yüzüne göre ne kadar küçük kaldığını fark edebilirsin.",
-    "addr": "SE10 9NF",
+    "addr": "Romney Road, Greenwich, London SE10 9NF",
     "id": "queen-s-house",
     "building": "1616’da Inigo Jones’a sipariş edilen yapı 1630’larda tamamlandı; İngiliz klasik mimarisinin öncü örneklerindendir.",
     "visitCheckedDate": "2026-12-29",
@@ -7720,7 +7727,9 @@
       "https://www.rmg.co.uk/queens-house/art-lovers-guide",
       "https://www.rmg.co.uk/stories/art-culture/symbolism-portraits-queen-elizabeth-i",
       "https://www.rmg.co.uk/collections/objects/rmgc-object-1096108",
-      "https://www.countrylife.co.uk/architecture/queens-house-greenwich-royal-villa-global-significance-housing-world-class-art-collection-166910"
+      "https://www.countrylife.co.uk/architecture/queens-house-greenwich-royal-villa-global-significance-housing-world-class-art-collection-166910",
+      "https://www.rmg.co.uk/file/21792/download?token=srAfKb3I",
+      "https://www.artfund.org/explore/museums-and-galleries/queens-house"
     ],
     "photo": {
       "src": "photos/queen-s-house.jpg",
@@ -7770,7 +7779,8 @@
     "alias": [
       "Greenwich Kraliçe Evi"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Ücretsiz giriş için önceden bilet ayırmak önerilir; son giriş 16.15."
   },
   {
     "name": "Queer Britain",
@@ -7967,9 +7977,9 @@
     "name": "Redbridge Museum",
     "area": "Ilford",
     "district": "Redbridge",
-    "addr": "IG1 1EA",
+    "addr": "2nd floor, Redbridge Central Library, Clements Road, Ilford IG1 1EA",
     "price": "0",
-    "hours": "Normalde salı–cuma 11.00–17.00. 31 Aralık 2026 saat 11.00–16.00, 1 Ocak kapalı, 2 Ocak 2027 saat 11.00–17.00. Diğer cumartesilerde saatler değişebilir.",
+    "hours": "Salı–cumartesi 11.00–17.00; tatil saatleri değişebilir.",
     "about": "Redbridge’in arkeolojik buluntuları ve yerel tarihi",
     "source": "https://visionrcl.org.uk/culture/museum/",
     "detail": "Ilford’daki Redbridge Museum, adını içinde bulunduğu semtten daha geniş bir bölgeden alıyor. Koleksiyonda tarih öncesi hayvan kalıntılarından aile fotoğraflarına kadar farklı türden kanıtlarla bugünkü Redbridge’in geçmişi anlatılıyor.\n\nEski bir sokak fotoğrafında yalnızca binalara bakma. Dükkân tabelaları, yolun genişliği ve insanların kadrajda nerede durduğu da mahallenin nasıl kullanıldığına dair ipuçları sunuyor. Çıkışta aynı ayrıntıları bugünkü Ilford sokaklarında arayabilirsin.",
@@ -7981,17 +7991,19 @@
     "researchSources": [
       "https://visionrcl.org.uk/culture/museum/",
       "https://visionrcl.org.uk/museum-christmas-hours/",
-      "https://www.ianvisits.co.uk/articles/local-museums-redbridge-museum-32365/"
+      "https://www.ianvisits.co.uk/articles/local-museums-redbridge-museum-32365/",
+      "https://www.redbridge.gov.uk/leisure-sport-and-the-arts/redbridge-museum/"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Müze kütüphanenin ikinci katındadır; arşiv bölümünün saatleri ayrıdır."
   },
   {
     "name": "RCM Museum of Music",
     "area": "South Kensington",
     "district": "Kensington and Chelsea",
-    "addr": "SW7 2BS",
+    "addr": "Prince Consort Road, South Kensington, London SW7 2BS",
     "price": "0",
-    "hours": "Salı–cuma 10.15–17.45, hafta sonu 11.00–18.00",
+    "hours": "Salı–cuma 10.15–17.45, cumartesi–pazar 11.00–18.00; pazartesi kapalı. 4 Ocak 2027 dahil tatil kapanışı.",
     "about": "Tarihî çalgılar ve müzik el yazmaları",
     "source": "https://www.rcm.ac.uk/museum/",
     "detail": "Royal College of Music’in müzesinde beş yüz yılı aşan çalgı yapım tarihi, müzisyen portreleri ve arşiv kayıtlarıyla birlikte ele alınıyor. Yaklaşık 14 bin parçalık koleksiyondan seçilen çalgılar arasında telli ve klavyeli çalgıların en eski örneklerinden biri de var.\n\nBir çalgının başında durup telin nerede titreştiğini, bu titreşimin hangi yüzeye aktarıldığını düşün. Ardından Haydn ve Farinelli gibi müzisyenlerin portrelerine bak. Böylece çalgıyı yapan ustanın emeğiyle onu sahnede kullanan kişinin dünyası arasında bağlantı kurabilirsin.",
@@ -8003,9 +8015,11 @@
     "researchSources": [
       "https://www.rcm.ac.uk/museum/",
       "https://www.rcm.ac.uk/museum/index.aspx",
-      "https://www.visitlondon.com/things-to-do/place/543878-royal-college-of-music-museum"
+      "https://www.visitlondon.com/things-to-do/place/543878-royal-college-of-music-museum",
+      "https://www.artfund.org/explore/museums-and-galleries/royal-college-of-music-museum-of-instruments"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Bireysel giriş ücretsiz ve biletsiz. 21 Aralık–4 Ocak tatil kapanışı."
   },
   {
     "name": "Riverside Gallery",
@@ -8126,9 +8140,9 @@
     "name": "Royal Academy of Music Museum",
     "area": "Regent's Park",
     "district": "Westminster",
-    "addr": "NW1 5HT",
+    "addr": "Marylebone Road, London NW1 5HT",
     "price": "0",
-    "hours": "Normalde hafta içi 11.00–18.00. 29 Ocak 2027’den itibaren yaklaşık iki yıl yenileme nedeniyle halka kapalı.",
+    "hours": "Normalde cuma 11.00–18.00; 29 Ocak 2027'den itibaren kapalı. Tatil günlerini kontrol edin.",
     "about": "Tarihî yaylı çalgılar ve piyanolar",
     "source": "https://www.ram.ac.uk/your-visit",
     "other": "https://www.artfund.org/explore/museums-and-galleries/royal-academy-of-music-museum",
@@ -8151,10 +8165,11 @@
     "researchSources": [
       "https://www.ram.ac.uk/your-visit",
       "https://collections.ram.ac.uk/",
-      "https://www.artfund.org/explore/museums-and-galleries/royal-academy-of-music-museum"
+      "https://www.artfund.org/explore/museums-and-galleries/royal-academy-of-music-museum",
+      "https://www.ram.ac.uk/museum-and-collections"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Kapanışın ardından koleksiyona erişim 19 Mart 2027’ye kadar yalnızca önceden randevuyla ve müsaitliğe göre mümkün."
+    "access": "Kapanışın ardından koleksiyona erişim 19 Mart 2027’ye kadar yalnızca önceden randevuyla ve müsaitliğe göre mümkün. 29 Ocak 2027'de yaklaşık iki yıllık tadilat kapanışı başlıyor. Koleksiyonlara 19 Mart 2027'ye kadar uygunluk durumuna göre randevuyla erişilebilecek."
   },
   {
     "name": "Royal Air Force Museum London",
@@ -8335,12 +8350,12 @@
     "area": "",
     "district": "Westminster",
     "price": "18+",
-    "hours": "2027’de 4 Mart–24 Haziran ve 1 Eylül–31 Ekim perşembe–pazartesi, 25 Haziran–31 Ağustos her gün 10.00–17.00. Son giriş 16.00. 29 Mayıs, 5 ve 12 Haziran kapalı.",
+    "hours": "4 Mart 2027'ye kadar kapalı.",
     "about": "Kraliyet arabaları, atlar ve ahırlar",
     "source": "https://www.rct.uk/visit/the-royal-mews-buckingham-palace/practical-information-for-visiting-the-royal-mews",
     "other": "https://www.visitlondon.com/things-to-do/place/478563-royal-mews",
     "detail": "Buckingham Sarayı’ndaki Royal Mews, kraliyet törenlerinde kullanılan arabaların ve onları çeken atların bulunduğu faal bir çalışma alanı. Personelin bir bölümü burada yaşıyor. Altın devlet arabasının gösterişli gövdesini incelerken aracı hareket ettirmek için gereken düzeni de düşün.\n\nBir devlet töreninin sokakta görünen birkaç dakikasının gerisinde atların bakımı, araçların hazırlanması ve ekiplerin birlikte çalışması var. Ziyaret döneminde sunulan yaklaşık 45 dakikalık rehberli geziler bu hazırlıkları anlatıyor. Rehberli tur için giriş biletine ek ücret alınmıyor.",
-    "addr": "SW1A 1AA",
+    "addr": "Buckingham Palace Road, London SW1W 0QH",
     "id": "royal-mews",
     "building": "John Nash tarafından tasarlanan Buckingham Palace ahırları 1825’te tamamlandı.",
     "photo": {
@@ -8358,22 +8373,25 @@
     ],
     "researchSources": [
       "https://www.rct.uk/visit/the-royal-mews-buckingham-palace/practical-information-for-visiting-the-royal-mews",
-      "https://media.rct.uk/sites/default/files/2026-12/08-12-2026%20Opening%20times%20and%20closure%20list.pdf#page=4"
+      "https://media.rct.uk/sites/default/files/2026-12/08-12-2026%20Opening%20times%20and%20closure%20list.pdf#page=4",
+      "https://www.rct.uk/visit/the-royal-mews-buckingham-palace",
+      "https://www.visitlondon.com/things-to-do/place/478563-royal-mews"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Müze 4 Mart 2027'ye kadar kapalıdır; yılbaşı mağazasının açık olması müzenin açık olduğu anlamına gelmez."
   },
   {
     "name": "Royal Observatory, Greenwich",
     "area": "Greenwich",
     "district": "Greenwich",
     "price": "Geçici kapanış nedeniyle ziyaret yok; yayımlanan normal yetişkin tarifesi £24.",
-    "hours": "Restorasyon nedeniyle geçici olarak kapalı.",
+    "hours": "Geçici olarak kapalı; meridyen avlusunun 2027 yazında açılması planlanıyor.",
     "about": "Başlangıç meridyeni ve denizde boylam ölçen saatler",
     "source": "https://tickets.rmg.co.uk/webstore/shop/viewitems.aspx?c=rog&cg=rmg",
     "pass": "Girişte %50 indirim",
     "slug": "royal-observatory",
     "detail": "Greenwich’te Thames üzerinde bekleyen bir geminin kaptanı olduğunu düşün. Limandan ayrılmadan önce gemideki saatin doğru zamanı gösterdiğinden emin olman gerekiyor. Bunun için bir zamanlar gözünü tepedeki Flamsteed House’un çatısına dikmen yeterliydi. Kraliyet Gözlemevi’nin 1833’te kullanmaya başladığı kırmızı zaman küresi, aşağıdaki gemilere ve Londralılara uzaktan görülebilen bir saat işareti veriyordu. Düzenek her gün aynı sırayla çalışıyordu. Küre saat 12.55’te direğin yarısına kadar yükseliyor, 12.58’de tepeye çıkıyor, tam 13.00’te düşmeye başlıyordu. Saati ayarlamak için kürenin hareket ettiği ilk anı yakalamak gerekiyordu. Peki gemi limandan uzaklaştıktan sonra Greenwich’te saatin kaç olduğunu bilmek kaptanın ne işine yarayacaktı? Bu sorunun cevabı, Kral II. Charles’ın 1675’te kurduğu gözlemevinde gökyüzü gözlemleriyle denizciliğin neden bu kadar yakından ilişkili olduğunu da açıklıyor.\n\nDünya kendi ekseni etrafında bir günde bir tam dönüş yapıyor. Dolayısıyla iki yerin yerel güneş saatleri arasındaki bir saatlik fark, boylamda yaklaşık 15 dereceye karşılık geliyor. Denizde Güneş’in en yüksek noktaya ulaştığı anı belirleyip hareket ettiğin limanın saatini koruyan bir saatle karşılaştırırsan ne kadar doğuya ya da batıya gittiğini hesaplayabilirsin. Asıl mesele, sallanan bir gemide haftalar boyunca doğru zamanı tutabilmekti. Saat ustası John Harrison’ın 1759’da tamamladığı H4 adlı deniz saati, 1761’de Portsmouth’tan Jamaika’ya yola çıkan HMS Deptford’da sınandı. Greenwich’in uluslararası başlangıç meridyeni olarak kabulü ise çok daha sonra, 1884’te gerçekleşti. Gözlemevinin tamamı 2 Kasım 2026’dan itibaren yenileme çalışmaları nedeniyle geçici olarak ziyarete kapandı. Bu dönemde astronomlarla buluşmalar ve gökevi gösterileri için tepenin aşağısındaki Ulusal Denizcilik Müzesi’nin The Place for Space programına bakabilirsin. Geziyi planlarken gösterinin saatini ve dilini kontrol et. Biletteki etkinlik adresi, parkın üst kısmında gördüğün tarihî gözlemevinin adresinden farklı olabilir.",
-    "addr": "SE10 8XJ",
+    "addr": "Blackheath Avenue, Greenwich, London SE10 8XJ",
     "id": "royal-observatory-greenwich",
     "building": "1675’te II. Charles tarafından kuruldu; Flamsteed House Christopher Wren’in tasarımıdır.",
     "researchSources": [
@@ -8388,7 +8406,9 @@
       "https://www.rmg.co.uk/collections/objects/rmgc-object-79142",
       "https://www.worldhistory.org/article/2197/harrisons-marine-chronometer/",
       "https://www.rmg.co.uk/royal-observatory/plan-your-visit/closures",
-      "https://www.rmg.co.uk/royal-observatory/attractions/tours-talks-royal-observatory"
+      "https://www.rmg.co.uk/royal-observatory/attractions/tours-talks-royal-observatory",
+      "https://www.rmg.co.uk/royal-observatory/transformation",
+      "https://www.visitgreenwich.org.uk/things-to-do/royal-observatory-greenwich-p1367241"
     ],
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -8453,7 +8473,8 @@
     "alias": [
       "Greenwich Kraliyet Gözlemevi"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "First Light yenilemesi nedeniyle kapalı. Meridyen avlusunun 2027 yazında açılması planlanıyor; astronomi etkinlikleri National Maritime Museum'da sürüyor."
   },
   {
     "name": "Royal Pharmaceutical Society Museum",
@@ -8818,7 +8839,7 @@
     "name": "Sherlock Holmes Museum",
     "area": "Regent's Park",
     "district": "Westminster",
-    "addr": "NW1 6XE",
+    "addr": "221B Baker Street, Marylebone, London NW1 6XE",
     "price": "Yetişkin £19; 6–15 yaş £14; indirimli £17; 6 yaş altı ücretsiz.",
     "hours": "Her gün 09.30–18.00; son giriş 17.30; 25 Aralık kapalı.",
     "about": "Arthur Conan Doyle’un dedektifinin kurgusal evi",
@@ -8908,7 +8929,7 @@
       "Sherlock Holmes Müzesi"
     ],
     "researchChecked": "2026-12-31",
-    "access": "Katlar arasında dar merdivenler var. Asansör yok. Tekerlekli sandalyeyle müze katlarına erişilemiyor."
+    "access": "Katlar arasında dar merdivenler var. Asansör yok. Tekerlekli sandalyeyle müze katlarına erişilemiyor. Baker Street metro istasyonundan yaklaşık bir dakika yürüyüş."
   },
   {
     "name": "Shirley Windmill",
@@ -9043,7 +9064,7 @@
     "pass": "Sergilerde %50 indirim",
     "slug": "somerset-house",
     "detail": "Thames’e bakan büyük avlulu yapı geçmişte devlet dairelerine ev sahipliği yaptı. Bugün farklı kanatlarda sergiler, tasarım etkinlikleri ve sanatçı atölyeleri bulunuyor.\n\nStrand’dan avluya geçtiğinde önce nehir yönündeki kanadı bul. Avlunun çevresindeki geçitler aynı yapı içinde farklı kurumlara ulaşıyor. Courtauld Gallery’nin kalıcı koleksiyonunu görmek istiyorsan o galerinin biletini ayrıca alman gerekiyor. Avluya girmek için sergi bileti gerekmiyor.",
-    "addr": "WC2R 1LA",
+    "addr": "Strand, London WC2R 1LA",
     "id": "somerset-house",
     "building": "William Chambers tasarımı bugünkü kompleksin inşası 1776’da başladı.",
     "photo": {
@@ -9092,9 +9113,11 @@
     ],
     "researchSources": [
       "https://www.somersethouse.org.uk/visit-us",
-      "https://www.visitlondon.com/things-to-do/place/282859-somerset-house"
+      "https://www.visitlondon.com/things-to-do/place/282859-somerset-house",
+      "https://www.somersethouse.org.uk/visit-us/getting-here"
     ],
-    "researchChecked": "2026-12-31"
+    "researchChecked": "2026-12-31",
+    "access": "Temple metro istasyonu yaklaşık 250 metre uzaklıkta. Strand, Waterloo Bridge, River Terrace ve Victoria Embankment girişleri mevcut."
   },
   {
     "name": "Soseki Museum in London",
