@@ -340,16 +340,26 @@
     "price": "Eski müze için bilet satışı yok.",
     "hours": "Tarihî izcilik müzesi kapalı.",
     "about": "İzcilik tarihine ayrılan eski sergi",
-    "source": "https://www.britainexpress.com/London/Baden_Powell_House.htm",
-    "detail": "İzciliğin kurucusu Robert Baden-Powell anısına kurulan bina bir dönem gençlere konaklama da sağlıyordu. Eski sergi artık burada gezilemiyor.\n\nEski izcilik sergisi tarihsel bir kayıttır; mevcut ziyaret edilebilir müze olarak değerlendirilmemelidir.",
-    "addr": "SW7 5JS",
+    "source": "https://www.mpw.ac.uk/queens-gate-house/",
+    "detail": "South Kensington’daki bu eski müze artık gezilemiyor. Baden-Powell House bir zamanlar Londra’ya gelen genç izcilerin uygun ücretle konaklayabildiği bir merkezdi. Binadaki küçük müze, izciliğin kurucusu Robert Baden-Powell’ın hayatına ve hareketin İngiltere’nin güneyindeki Brownsea Adası’ndan dünyanın farklı bölgelerine yayılmasına ayrılmıştı.\n\nBinanın bugünkü adı Queen’s Gate House. Günümüzde MPW London öğrencileri burada konaklıyor. Yapının bazı bölümleri de eğitim, toplantı ve konferanslar için kullanılıyor. Eski kaynaklarda karşına çıkabilecek sergi bilgileri önceki döneme ait. Burayı izcilik tarihine meraklı olanlar için Londra’daki tarihî adreslerden biri olarak düşünebilirsin.",
+    "addr": "65–67 Queen’s Gate, London SW7 5JS",
     "id": "baden-powell-house-exhibition",
-    "building": "1961’de açılan yapı izcilik hareketinin kurucusuna adanmıştı.",
+    "building": "İzcilik hareketinin kurucusu Robert Baden-Powell’ın anısına mimar Ralph Tubbs’ın tasarladığı modernist binayı 1961’de Kraliçe II. Elizabeth açtı.",
     "visitVerification": "source-checked",
     "researchSources": [
-      "https://www.britainexpress.com/London/Baden_Powell_House.htm"
+      "https://www.britainexpress.com/London/Baden_Powell_House.htm",
+      "https://www.mpw.ac.uk/queens-gate-house/",
+      "https://www.mpw.ac.uk/locations/london/boarding/",
+      "https://www.mpw.ac.uk/wp-content/uploads/2021/10/MPW_Boarding-Handbook_2024_WebReady.pdf",
+      "https://www.visitlondon.com/traveller-information/place/24206317-baden-powell-house-conference-centre"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "alias": [
+      "Baden Powell House",
+      "Queen’s Gate House",
+      "İzcilik Müzesi"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Bank of England Museum",
@@ -359,19 +369,24 @@
     "hours": "Pazartesi–cuma 10.00–17.00 (son giriş 16.30); her ayın üçüncü perşembesi 20.00’ye kadar. Hafta sonu ve resmî tatillerde kapalı. 21 Aralık 2026–15 Ocak 2027 kapalı.",
     "about": "İngiltere Merkez Bankası’nın banknotları ve altın rezervlerinin tarihi",
     "source": "https://www.bankofengland.co.uk/museum/plan-your-visit",
-    "detail": "Stock Office, bankanın iki yüzyıl önceki çalışma ortamını canlandırır. Banknot galerisinde paranın tasarımı ve sahteciliğe karşı güvenlik özellikleri anlatılır.\n\nRotunda’da gerçek bir altın külçesini kaldırmayı deneyebilirsin. Modern Economy salonu merkez bankasının fiyat istikrarı ve finans sistemi üzerindeki rolünü açıklar.",
+    "detail": "Bir kâğıt parçasını altın kadar değerli kılan ne? Bank of England Museum’da bu sorunun izini, bir zamanlar altınlarını saklamaları için kuyumculara emanet eden insanların aldığı makbuzlardan başlayarak sürebilirsin. Altını elden ele taşımak yerine makbuzu devretmek daha kolaydı. Bankanın kendi hikâyesi ise İngiltere’nin Fransa ile savaştığı 1694 yılında başlıyor. Özel yatırımcılardan topladığı parayı devlete borç vermek üzere kurulan banka, zaman içinde Birleşik Krallık’ın merkez bankasına dönüştü. Müzeye Bartholomew Lane’den girdiğinde ilk duraklardan biri, mimar John Soane’un tasarladığı Stock Office’in yeniden kurulmuş hâli. Salonun ortasında başını kaldırıp tavandaki küçük pencerelere bak. Elektrikle aydınlatmanın henüz günlük hayata girmediği bir dönemde masalara gün ışığı ulaştırmak için nasıl bir çözüm bulunduğunu görebilirsin. Buradan bankanın ilk yüzyılını anlatan bölüme geçiliyor.\n\nRotunda’da gerçek bir altın külçesini kaldırmayı deneyebilirsin. Salonun çevresindeki kadın figürlerine de zaman ayır. Mimarlıkta karyatid adı verilen bu heykeller, Soane’un eski banka binası yıkılırken kurtarılıp yeni yapıya taşınmış. Banknot galerisinde ise ilk örneklerin üzerindeki el yazısıyla günümüzde kullandığımız renkli banknotları karşılaştır. Tasarımlar defalarca değişse de bankanın hamiline ödeme yapma taahhüdü 1694’ten beri banknotların üzerinde yer alıyor. Eski bir banknotta bu ifadeyi bulup bugünkü karşılığıyla karşılaştırmak, para ile güven arasındaki ilişkiyi anlamanın güzel bir yolu. Son bölümde fiyat istikrarının gündelik hayatla bağlantısına bakabilir, bankanın bugün başka ülkelerin merkez bankaları adına da altın sakladığını öğrenebilirsin.",
     "addr": "Bartholomew Lane, EC2R 8AH",
     "winter": 20270115,
     "id": "bank-of-england-museum",
-    "access": "Ücretsiz, bireysel ziyaret için rezervasyon gerekmez. Ortalama ziyaret bir saat.",
+    "access": "Bireysel giriş ücretsiz ve rezervasyonsuz. 15 kişiyi aşan grupların önceden kayıt yaptırması gerekiyor. Akşam açılışlarında rezervasyon öneriliyor. Ana banka kapısını karşına aldığında sağ köşeyi dönerek Bartholomew Lane’deki müze girişine ulaşabilirsin. Ziyaret yaklaşık bir saat sürüyor.",
     "researchSources": [
       "https://www.bankofengland.co.uk/museum",
       "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum",
       "https://www.bankofengland.co.uk/gold",
-      "https://www.bankofengland.co.uk/museum/plan-your-visit"
+      "https://www.bankofengland.co.uk/museum/plan-your-visit",
+      "https://www.bankofengland.co.uk/museum/plan-your-visit/planned-closures",
+      "https://www.bankofengland.co.uk/museum/plan-your-visit/inside-the-museum/boe-museum-gallery-guide",
+      "https://www.visitlondon.com/things-to-do/place/611007-bank-of-england-museum",
+      "https://www.bankofengland.co.uk/museum/whats-on/",
+      "https://www.bankofengland.co.uk/-/media/boe/files/museum/discover-the-bank.pdf"
     ],
-    "researchChecked": "2026-12-29",
-    "building": "Threadneedle Street’teki banka binasının mimari gelişimi müzenin tarih bölümünde ve Building the Bank sergisinde anlatılır.",
+    "researchChecked": "2026-12-31",
+    "building": "Bankanın mimarı John Soane’un tasarladığı yapının büyük kısmı 1920’lerde yıkıldı. Dış çevre duvarı korundu. Sir Herbert Baker’ın yeniden inşa ettiği binada eski bankadan kalan heykelleri Rotunda’da görebilirsin.",
     "verifiedDate": "2026-12-29",
     "visitCheckedDate": "2026-12-29",
     "photo": {
@@ -383,7 +398,13 @@
       "license": "Public domain",
       "terms": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg"
-    }
+    },
+    "alias": [
+      "İngiltere Merkez Bankası Müzesi",
+      "Bank of England",
+      "BoE Museum"
+    ],
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Bankside Gallery",
@@ -397,7 +418,7 @@
     "other": "https://www.banksidegallery.com/about/about/",
     "pass": "Mağazada %10 indirim",
     "slug": "bankside-gallery",
-    "detail": "Suluboya ve özgün baskı sanatına odaklanan galeride iki sanat topluluğunun yaklaşık 300 sanatçısı temsil edilir. Kalıcı eser listesi yerine dönüşümlü sergiler bulunur. 28 Ocak 2027’ye kadar Mini Picture Show kapsamında küçük boyutlu özgün baskılar ve suluboyalar görülebilir.",
+    "detail": "Tate Modern’in yanı başındaki Bankside Gallery’ye girdiğinde, farklı kuşaklardan iki sanatçı topluluğunun kâğıt üzerinde neler yapılabileceğine verdiği cevaplarla karşılaşırsın. Hikâye, Londra sanat dünyasında kimin sergi açabildiği sorusuyla başlıyor. 1804’te bir grup suluboya ressamı, Royal Academy’nin kendilerine diğer sanatçılarla aynı fırsatları tanımadığını düşünerek bir araya geldi. Bugünkü Royal Watercolour Society’nin temeli böyle atıldı. 1880’de ise Francis Seymour Haden, gravürlerin ve asitle oyma baskıların sergi salonlarında yeterince yer bulamamasına karşı kendi topluluğunu kurdu. Bugün Royal Society of Printmakers adıyla çalışan bu grubun üyelerinin imzaları yanında hâlâ eski adlarından kalan RE harflerini görebilirsin. İki topluluk 1889’da Pall Mall’da aynı sergi mekânını paylaşmaya başladı. Yaklaşık bir asır sonra, 1980’de Thames’in güney kıyısındaki bu galeride kendilerine ortak bir ev kurdular.\n\nBurada ne göreceğini ziyaret ettiğin tarihteki sergi belirliyor. Bir suluboyaya önce birkaç adım uzaktan, sonra kâğıdın dokusunu seçebileceğin kadar yakından bak. Sanatçı ışığı göstermek için kâğıdın hangi bölümlerini boyamadan bırakmış? Suyun taşıdığı renk nerede yumuşak bir geçişe, nerede keskin bir sınıra dönüşmüş? Aynı soruları bir baskının önünde de sorabilirsin. Bu kez çizgilerin sıklaşıp seyrekleştiği alanları takip et. İki tekniği yan yana incelemek için küçük boyutlu işleri bir araya getiren Mini Picture Show iyi bir fırsat. Serginin 2026 seçkisi 4 Aralık’ta açıldı ve 28 Ocak 2027’ye kadar devam ediyor. Çerçeveli eserleri satın alanlar aynı gün yanlarında götürebildiği için galeride karşılaşacağın işler ziyaretler arasında değişebiliyor.",
     "building": "Galeri, 1980’de Kraliçe II. Elizabeth tarafından açıldı. İki sanat topluluğunun ortak bir sergi alanı kurması için yürütülen bağış kampanyasıyla hayata geçti.",
     "jan": true,
     "access": "Ücretsiz, rezervasyonsuz ve rampalı giriş. Köpek kabul ediliyor. Yakın metro: Blackfriars, Southwark ve London Bridge.",
@@ -411,9 +432,12 @@
     "researchSources": [
       "https://www.banksidegallery.com/about/",
       "https://www.banksidegallery.com/contact",
-      "https://www.banksidegallery.com/exhibitions/161-mini-picture-show-2026/overview/"
+      "https://www.banksidegallery.com/exhibitions/161-mini-picture-show-2026/overview/",
+      "https://www.banksidegallery.com/about/about/",
+      "https://www.banksidegallery.com/home/affordable-art-london",
+      "https://www.artfund.org/explore/museums-and-galleries/bankside-gallery"
     ],
-    "researchChecked": "2026-12-29",
+    "researchChecked": "2026-12-31",
     "photo": {
       "src": "photos/bankside-gallery.jpg",
       "alt": "Bankside Gallery · Bankside",
@@ -436,7 +460,14 @@
         "text": "Londra’da 500 sterlinin altında özgün bir eser arayanlara Tate Modern’in hemen yanındaki bu galeri önerilmiş.",
         "source": "https://www.reddit.com/comments/1qr8oq0/"
       }
-    ]
+    ],
+    "alias": [
+      "Bankside Galerisi",
+      "Royal Watercolour Society",
+      "Royal Society of Printmakers",
+      "Bankside Art Gallery"
+    ],
+    "hoursCheckedDate": "2026-12-31"
   },
   {
     "name": "Banqueting House, Whitehall",
@@ -1999,15 +2030,31 @@
     "name": "The Clockworks",
     "area": "West Norwood",
     "district": "Lambeth",
-    "price": "Tura göre",
-    "hours": "Randevuyla",
+    "price": "0",
+    "hours": "Pazartesi–cuma randevuyla. Cuma günleri 12.30’da ücretsiz küratör tanıtımı. Tatil günleri için rezervasyon takvimine bak.",
     "about": "Elektrikli saatler ve zaman ölçümü",
     "source": "https://theclockworks.org/visit-us/",
     "other": "https://www.artfund.org/explore/museums-and-galleries/the-clockworks",
-    "detail": "Elektrikli saatler ve zaman sinyalleri üzerine uzmanlaşmış koleksiyonda bir merkezden çok sayıda saatin nasıl eşitlendiği anlatılıyor.\n\nElektrikli saatler ve senkronizasyon sistemleri endüstriyel zaman ölçümünü anlatır.",
-    "addr": "SE27 0JW",
+    "detail": "Bir tren tarifesi hazırladığını düşün. Londra’dan kalkan trenin başka bir şehre kaçta varacağını yazacaksın ama her şehir saatini güneşin konumuna göre ayarlıyor. Britanya’nın iki kıyısı arasında yerel saat farkı yarım saati bulabiliyordu. 19. yüzyılda demiryolları uzak şehirleri birbirine bağladıkça ortak bir saate duyulan ihtiyaç arttı. Elektrikli telgraf ise aynı zaman bilgisini birbirinden uzaktaki noktalara iletmenin yolunu açtı. West Norwood’daki The Clockworks, bugün telefonlarımızda kendiliğinden gerçekleşmesini beklediğimiz bu eşzamanlılığın nasıl kurulduğunu anlatıyor. Tarihçi James Nye’ın bir araya getirdiği koleksiyondan doğan müzede 1840’lardan 20. yüzyılın ortalarına uzanan 150’den fazla saat ve zaman ölçüm cihazı sergileniyor.\n\nKoleksiyondaki ilginç çözümlerden biri, William Hamilton Shortt’un 1921 tarihli serbest sarkaçlı saat tasarımı. Bu sistemde elektrikle birbirine bağlı iki saat birlikte çalışıyor. Serbest sarkaç her otuz saniyede bir diğer saate zamanını ayarlaması için sinyal gönderiyor. Bir saatin ötekine ne zaman ve nasıl müdahale ettiğini müzenin çevrimiçi koleksiyon kaydındaki açıklamalar üzerinden inceleyebilirsin. Ziyaretini cuma öğlenine denk getirirsen küratörün ücretsiz tanıtımına katılabilir, bir saatin kendi başına doğru zamanı göstermesiyle birden fazla saatin birlikte doğru çalışması arasındaki farkı sorabilirsin. Saatlerin bakımı ve onarımı da ilgini çekiyorsa özel grup turlarında atölyeyi görme fırsatı var.",
+    "addr": "6 Nettlefold Place, London SE27 0JW",
     "id": "the-clockworks",
-    "building": "West Norwood’daki uzmanlık koleksiyonu elektrikli zaman ölçümüne odaklanır."
+    "building": "West Norwood’daki binada sergi alanı, saatçilik kütüphanesi ve elektrikli saatlerin bakımı için donatılmış bir atölye bir arada bulunuyor.",
+    "alias": [
+      "Clockworks Museum",
+      "Elektrikli Saatler Müzesi",
+      "The Clockworks London"
+    ],
+    "access": "Bireysel ziyaret ücretsiz. Müzenin sitesinden saat seçerek randevu alabilirsin. En az 10 kişilik özel grup turları gündüz kişi başı £10, akşam £20. West Norwood tren istasyonundan yürüyerek 3–5 dakika.",
+    "researchSources": [
+      "https://theclockworks.org/visit-us/",
+      "https://www.artfund.org/explore/museums-and-galleries/the-clockworks",
+      "https://theclockworks.org/",
+      "https://theclockworks.org/contact-us/",
+      "https://theclockworks.org/the-birth-of-synchronised-time/",
+      "https://theclockworks.org/collection-online/free-pendulum-and-subsidiary-no-47/"
+    ],
+    "researchChecked": "2026-12-31",
+    "priceCheckedDate": "2026-12-31"
   },
   {
     "name": "Courtauld Gallery",
@@ -2057,16 +2104,25 @@
     "price": "Halka açık bilet satışı yok.",
     "hours": "Genel ziyaretçilere kapalı.",
     "about": "Metropolitan Police’in adli delil koleksiyonu",
-    "source": "https://en.wikipedia.org/wiki/Crime_Museum",
-    "detail": "Metropolitan Police’in gerçek soruşturmalardan sakladığı nesneler polis eğitiminde kullanılıyor. Koleksiyonun halka açık kalıcı bir salonu yok.\n\nHalka açık kalıcı müze değildir; ziyaret edilebilir bir mekân gibi sunulmamalıdır.",
+    "source": "https://www.met.police.uk/police-forces/metropolitan-police/areas/about-us/about-the-met/met-museums-archives/exhibitions/",
+    "detail": "Londra polisinin 1875’te kurduğu Crime Museum, soruşturmaların nasıl yürütüldüğünü polis memurlarına gerçek vakalar üzerinden öğretmek için oluşturulmuş bir eğitim koleksiyonu. İlk iki küratörü 12 Nisan 1875’te göreve başladı. Soruşturmalardan saklanan nesneler ve arşiv belgeleri, suç mahallinden alınan bir bulgunun zaman içinde nasıl yorumlandığını ve adli inceleme yöntemlerinin nasıl değiştiğini gösteriyor. Koleksiyon genel ziyarete kapalı. New Scotland Yard için de halka açık bir gezi programı bulunmuyor.\n\nKoleksiyondan bazı parçaları dönemsel olarak başka bir adreste, Sidcup’taki Metropolitan Police Museum’da görmek mümkün. 8 Eylül 2026 ile 10 Eylül 2027 arasındaki sergi, Londra polisinin parmak izi bürosunun kuruluşunun 125. yılına ayrılıyor. Parmak iziyle kimlik tespitinden DNA analizine uzanan değişimi anlatan bu sergide iki müzenin koleksiyonlarından örnekler bir araya geliyor. Sidcup’a gitmeden önce yaş sınırını ve uygun tur saatlerini polisin resmî sergi sayfasından kontrol et. Serginin dijital sürümüne aynı sayfadaki Bloomberg Connects bağlantısından ulaşabilirsin.",
     "addr": "New Scotland Yard",
     "id": "crime-museum",
-    "building": "Metropolitan Police bünyesindeki koleksiyon 19. yüzyılda oluşturuldu.",
+    "building": "Koleksiyon Metropolitan Police bünyesinde tutuluyor. New Scotland Yard’da halka açık bir müze girişi bulunmuyor.",
     "researchSources": [
       "https://www.met.police.uk/police-forces/metropolitan-police/areas/about-us/about-the-met/met-museums-archives/exhibitions/",
-      "https://www.museumsassociation.org/museums-journal/reviews/2026/02/criminal-records-150-years-of-the-crime-museum/"
+      "https://www.museumsassociation.org/museums-journal/reviews/2026/02/criminal-records-150-years-of-the-crime-museum/",
+      "https://www.met.police.uk/foi-ai/metropolitan-police/disclosure-2025/april-2025/tour-of-new-scotland-yard/"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "alias": [
+      "Metropolitan Police Crime Museum",
+      "Black Museum",
+      "Scotland Yard Crime Museum",
+      "Suç Müzesi"
+    ],
+    "access": "Crime Museum halka kapalı. Sidcup’taki ayrı sergi için 16 yaşını doldurmuş olmak, yer ayırtmak ve fotoğraflı kimlik göstermek gerekiyor.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Crofton Roman Villa",
@@ -2849,18 +2905,31 @@
   },
   {
     "name": "Alexander Fleming Laboratory Museum",
-    "alias": "Fleming Museum",
+    "alias": [
+      "Fleming Museum",
+      "Alexander Fleming Müzesi",
+      "Penisilin Müzesi"
+    ],
     "area": "Paddington",
     "district": "Westminster",
-    "price": "4",
-    "hours": "Hafta içi randevuyla",
+    "price": "0",
+    "hours": "Pazartesi–perşembe 10.00–13.00 randevusuz. Hafta içi diğer saatlerde müsaitliğe göre randevuyla. Resmî tatillerde ve Noel ile yılbaşı arasında kapalı.",
     "about": "Fleming’in penisilini keşfettiği laboratuvar",
     "source": "https://www.imperial.nhs.uk/about-us/what-we-do/fleming-museum",
     "other": "https://www.ianvisits.co.uk/articles/alexander-fleming-museum-scraps-its-admission-charges-62625/",
-    "detail": "St Mary’s Hastanesi’ndeki laboratuvar, Fleming’in 1928’de bir küfün bakterilerin büyümesini engellediğini fark ettiği döneme göre düzenlenmiş.\n\nLaboratuvar düzeni ve mikrobiyoloji araçları antibiyotik araştırmalarının bağlamını gösterir.",
-    "addr": "W2 1NY",
+    "detail": "Paddington’daki St Mary’s Hastanesi’nde küçük bir oda, tıp tarihinin en bilinen keşiflerinden birinin yapıldığı yere açılıyor. Alexander Fleming 1928’de burada çalışırken bir küfün çevresinde bakterilerin çoğalmadığını fark etti. Küfün adından yola çıkarak etkili maddeye penisilin adını verdi. Ziyaret ettiğin laboratuvar, o dönemin görünümüne göre yeniden düzenlenmiş. Tezgâhın üzerindeki araçlara bakarken odanın bugünkü hâlinin 1928’de çekilmiş bir fotoğraf gibi donup kalmadığını, sonradan yapılmış bir canlandırma olduğunu akılda tutmakta fayda var.\n\nSergi ve kısa film, Fleming’in gözlemiyle başlayıp penisilinin bir tedaviye dönüşmesine uzanan süreci ele alıyor. Burada anlatılan öykünün ilginç bir ayrıntısı, Fleming’in yıllar sonra Nobel konuşmasında dile getirdiği bir gözlem. Bakterilerin birbirinin gelişimini engellemesi, dönemin uzmanlarının sık karşılaştığı bir durumdu. Fleming’e göre bu olayın böylesine tanıdık olması, taşıdığı potansiyelin bir süre gözden kaçmasına bile yol açmış olabilir. Laboratuvarı bu düşünceyle gezerken gündelik bir gözlemin hangi noktada yeni bir araştırma sorusuna dönüştüğünü hayal edebilirsin.",
+    "addr": "St Mary’s Hospital, Praed Street, London W2 1NY",
     "id": "alexander-fleming-laboratory-museum",
-    "building": "St Mary’s Hastanesi’nin tarihî laboratuvarı Fleming’in penisilin keşfine ayrılmıştır."
+    "building": "St Mary’s Hastanesi’nin tarihî laboratuvarı Fleming’in penisilin keşfine ayrılmıştır.",
+    "hoursCheckedDate": "2026-12-31",
+    "access": "Laboratuvara tekerlekli sandalyeyle erişilemiyor. Alan dar olduğu için grupların önceden randevu alması isteniyor.",
+    "researchSources": [
+      "https://www.imperial.nhs.uk/about-us/what-we-do/fleming-museum",
+      "https://medicalmuseums.org/museum/alexander-fleming-laboratory-museum/visitor",
+      "https://www.visitlondon.com/things-to-do/place/266614-alexander-fleming-laboratory-museum",
+      "https://www.nobelprize.org/uploads/2018/06/fleming-lecture.pdf"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Florence Nightingale Museum",
@@ -3193,15 +3262,15 @@
     "area": "Clerkenwell",
     "district": "Islington",
     "price": "0",
-    "hours": "Hafta içi 09.00–18.00",
+    "hours": "Pazartesi–cuma 09.00–18.00. 24 Aralık saat 13.00’ten 1 Ocak sonuna kadar kapalı. Sergi tarihleri programa göre değişir.",
     "about": "Kuyumculuk ve gümüş işçiliği",
     "source": "https://www.goldsmiths-centre.org/about-us/plan-your-visit/",
     "other": "https://www.ianvisits.co.uk/venues/the-goldsmiths-centre/",
     "winter": 20270101,
-    "detail": "Clerkenwell’deki eski okul binasında kuyumculuk eğitimiyle sergiler bir arada. Tasarım eskizinden bitmiş takıya uzanan süreci izleyebilirsin.\n\nKuyumculuk, metal işçiliği ve çağdaş takı tasarımı programın temelidir.",
-    "addr": "EC1M 5AD",
+    "detail": "Clerkenwell’deki Goldsmiths’ Centre, kuyumculuk ve gümüş işçiliği eğitimi veren, çalışan zanaatkârlara da stüdyo sağlayan bir merkez. Kurucusu Goldsmiths’ Company’nin Londra’daki meslek geleneği yaklaşık yedi yüzyıl öncesine uzanıyor. Britton Street’te yan yana duran iki yapı, merkezin nasıl çalıştığına dair bir ipucu veriyor. Viktorya döneminin eski okul binasına atölyeler için çağdaş bir yapı eklenmiş. Bugün burada zanaat eğitimi, tasarım ve üretim aynı çatı altında sürüyor.\n\nZiyaretini planlarken atriyumdaki geçici sergilere bak. Örneğin her yıl düzenlenen Shine programında kariyerinin başındaki tasarımcıların takıları ve gümüş işleri bir araya geliyor. Aralık 2026’da sona eren sergideki on üç tasarımcı, kuş tüyünün hafifliğinden Antik Mısır’daki mumyalama törenlerine kadar farklı konulardan yola çıkmıştı. Bir takıya bakarken tasarımcının metal gibi sert bir malzemeyle hafiflik hissini nasıl verdiğini düşünmek, küçük ayrıntıları fark etmeyi kolaylaştırıyor. Sergiler çoğunlukla ücretsiz, bazı konuşma ve etkinlikler ise ücretli olabiliyor.",
+    "addr": "42 Britton Street, London EC1M 5AD",
     "id": "goldsmiths-centre",
-    "building": "2012’de açılan merkez tarihî okul yapısını çağdaş eğitim alanlarıyla birleştirir.",
+    "building": "Nisan 2012’de açılan merkez, 1872 tarihli koruma altındaki okul binasını atölye ve stüdyoların yer aldığı dört katlı bir ek yapıyla birleştiriyor.",
     "photo": {
       "src": "photos/goldsmiths-centre.jpg",
       "alt": "Albion Place’in sağ köşesindeki Goldsmiths’ Centre",
@@ -3211,7 +3280,21 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Albion_Place_in_Clerkenwell_with_Goldsmiths_Centre_and_Janet_Street-Porter_House_(geograph_6029776).jpg"
-    }
+    },
+    "alias": [
+      "The Goldsmiths’ Centre",
+      "Goldsmiths Centre Farringdon",
+      "Kuyumculuk Merkezi"
+    ],
+    "hoursCheckedDate": "2026-12-31",
+    "access": "Farringdon istasyonundan yürüyerek yaklaşık üç dakika. Basamaksız giriş ve asansör var. Kurs ve etkinlik katılımcıları resepsiyonda kayıt yaptırıyor.",
+    "researchSources": [
+      "https://www.goldsmiths-centre.org/about-us/plan-your-visit/",
+      "https://www.goldsmiths-centre.org/about-us/our-story/our-history/",
+      "https://www.ianvisits.co.uk/venues/the-goldsmiths-centre/",
+      "https://www.goldsmiths-centre.org/whats-on/shine-2026-new-talent-showcase/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Golden Hinde",
@@ -3254,15 +3337,24 @@
     "about": "Tıp eğitiminde kullanılan patoloji örnekleri",
     "source": "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum/visiting-the-gordon-museum",
     "other": "https://en.wikipedia.org/wiki/Gordon_Museum_of_Pathology",
-    "detail": "Guy’s Hastanesi yerleşkesindeki patoloji örnekleri tıp eğitimi için korunuyor. Erişim mesleki ve akademik koşullara bağlı.\n\nPatoloji örnekleri ve tarihî tıp modelleri eğitim amaçlıdır; genel turistik erişim varsayılmamalıdır.",
+    "detail": "Gordon Patoloji Müzesi genel ziyarete kapalı. Guy’s Hastanesi yerleşkesindeki koleksiyon, tıp, diş hekimliği ve biyomedikal bilimler öğrencilerinin hastalıkları tanımayı öğrendiği bir eğitim ortamı. Burada saklanan böbrek, böbreküstü bezi ve lenf düğümü örnekleri, Richard Bright, Thomas Addison ve Thomas Hodgkin’in adlarıyla anılan hastalıkları tarif ederken inceledikleri özgün materyaller arasında. Bir ders kitabında karşılaşılan adların gerisinde, belirli kişilerin bedenlerine ve sağlık geçmişlerine dayanan klinik gözlemler var.\n\nKoleksiyon, hekimlerin gördüklerini başkalarına nasıl aktardıklarını da gösteriyor. Joseph Towne’un balmumu modelleri anatomik yapıları ve deri hastalıklarını üç boyutta kaydederken ressam Lam Qua’nın tabloları tümörlü hastaları ameliyat öncesinde betimliyor. Bu iki farklı anlatım biçimini karşılaştırmak, bir modelin hangi ayrıntıyı öne çıkardığını, bir portrenin ise hastanın görünüşü hakkında ne söylediğini düşünmeye imkân veriyor. Kalıcı sergideki eğitim materyallerine ek olarak müze, cerrahi uygulamaların tarihinden Joseph Lister’ın antiseptik püskürtme aygıtını da koruyor.",
     "addr": "Hodgkin Building, Guy’s Campus, London SE1 1UL",
     "id": "gordon-museum-of-pathology",
-    "building": "King’s College London bünyesindeki uzmanlık öğretim koleksiyonudur.",
+    "building": "Koleksiyon, King’s College London’ın Guy’s yerleşkesindeki Hodgkin Building’de, derslik ve eğitim alanlarıyla birlikte bulunuyor.",
     "researchSources": [
       "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum/visiting-the-gordon-museum",
+      "https://www.kcl.ac.uk/lsm/centre-for-education/museums/gordon-museum",
+      "https://www.southbankcolleges.ac.uk/about-us/our-journal/dental-trip-gordon-museum",
       "https://www.atlasobscura.com/places/gordon-museum"
     ],
-    "visitCheckedDate": "2026-12-29"
+    "visitCheckedDate": "2026-12-29",
+    "alias": [
+      "Gordon Museum",
+      "Gordon Patoloji Müzesi",
+      "Guy’s Hospital Pathology Museum"
+    ],
+    "access": "Genel ziyarete kapalı. Belirli kurumların öğrencileri ve çalışanları uygun kimlikle girebilir. Diğer uygun sağlık çalışanları, öğrenciler ve tıp tarihçileri önceden randevu almalı.",
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Grant Museum of Zoology and Comparative Anatomy",
@@ -3321,15 +3413,15 @@
   },
   {
     "name": "Guards Museum",
-    "area": "",
+    "area": "Westminster",
     "district": "Westminster",
-    "addr": "SW1E 6HQ",
+    "addr": "Wellington Barracks, Birdcage Walk, London SW1E 6HQ",
     "price": "11",
-    "hours": "Her gün 10.00–16.00",
+    "hours": "Normalde her gün 10.00–16.00, son giriş 15.30. 31 Aralık 2026, 1 Ocak, 11–15 Ocak ve 18–19 Ocak 2027 tarihlerinde kapalı.",
     "about": "Kraliyet muhafızlarının tören kıyafetleri ve askerî tarihi",
-    "source": "https://theguardsmuseum.com/your-visit/opening-hours-pricing/?attractionId=2033&month=2232-05-01",
+    "source": "https://theguardsmuseum.com/your-visit/opening-hours-pricing/",
     "other": "https://www.visitlondon.com/things-to-do/place/285549-guards-museum-and-guards-toy-soldier-centre",
-    "detail": "Beş muhafız piyade alayının üniformalarındaki düğme grupları ve başlık süsleri, törenlerde hangi birliği gördüğünü anlamana yardımcı oluyor.\n\nÜniformalar, madalyalar ve tören geleneğine ilişkin nesneler öne çıkar.",
+    "detail": "Buckingham Sarayı çevresinde gördüğün kırmızı üniformalı askerlerin hangi alaya bağlı olduğunu nasıl anlarsın? Wellington Kışlası’ndaki Guards Museum’da üniformaları yan yana inceleyerek başlayabilirsin. Düğmelerin tek tek mi yoksa gruplar hâlinde mi dizildiğine, başlıktaki süsün rengine ve konumuna bak. Birbirine çok benzeyen tören kıyafetlerindeki bu küçük farklar, Grenadier, Coldstream, Scots, Irish ve Welsh Guards adlı beş piyade muhafız alayını ayırt etmeye yardımcı oluyor.\n\nMüzenin anlattığı tarih, İngiltere’de monarşinin yeniden kurulduğu 1660’tan günümüze uzanıyor. Alayların ortak tarihinin yanında askerlerin kişisel eşyalarına, madalyalarına ve üniformalarına da yer veriliyor. Bir madalya, sahibinin hangi seferde bulunduğuna dair bir iz sunarken ailelerin bağışladığı bir eşyanın hikâyesi, aynı kişinin askerlik hayatına farklı bir açıdan bakmayı sağlayabiliyor. Müze bu yüzden bağışçılardan, nesnelerin kimlere ait olduğunu ve nasıl kullanıldığını anlatan bilgileri de topluyor.",
     "id": "guards-museum",
     "building": "Wellington Barracks yerleşkesindeki müze muhafız piyade alaylarına ayrılmıştır.",
     "photo": {
@@ -3341,7 +3433,20 @@
       "license": "CC BY 2.5",
       "terms": "https://creativecommons.org/licenses/by/2.5",
       "source": "https://commons.wikimedia.org/wiki/File:Guards_museum_armoured_car_1.jpg"
-    }
+    },
+    "alias": [
+      "The Guards Museum",
+      "Kraliyet Muhafızları Müzesi",
+      "Wellington Barracks"
+    ],
+    "access": "Çocuklara bir yetişkin eşlik etmeli. Uygun belgeyle ücretli engelli ziyaretçiye bir refakatçi ücretsiz. Ücretli biletler aynı kişiye 12 ay boyunca tekrar giriş hakkı veriyor.",
+    "pass": "National Art Pass kabul ediliyor.",
+    "researchSources": [
+      "https://theguardsmuseum.com/your-visit/opening-hours-pricing/",
+      "https://www.artfund.org/explore/museums-and-galleries/guards-museum",
+      "https://theguardsmuseum.com/collections-and-research/"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Guildhall Art Gallery",
@@ -3380,14 +3485,14 @@
     "name": "Gunnersbury Park Museum",
     "area": "Acton",
     "district": "Hounslow",
-    "addr": "W3 8LQ",
+    "addr": "Gunnersbury Park House, Popes Lane, London W5 4NH",
     "price": "0",
-    "hours": "Salı–pazar 10.00–16.30",
+    "hours": "Salı–pazar ve resmî tatile denk gelen pazartesiler 10.00–16.30. Özel etkinliklerde bazı bölümler kapanabilir.",
     "about": "Ealing ve Hounslow’un yerel tarihi",
     "source": "https://www.visitgunnersbury.org/plan-your-visit",
-    "pass": "Mağazada %10 indirim",
+    "pass": "Müze mağazasında %10 indirim. Art Fund’ın belirttiği bitiş tarihi 1 Ocak 2027.",
     "slug": "gunnersbury-park-museum",
-    "detail": "Rothschild ailesinin eski malikânesinde Ealing ve Hounslow’un geçmişi, mutfaklardan yerel ulaşım araçlarına uzanan bir koleksiyonla anlatılıyor.\n\nTarihî mutfaklar ve yerel tarih koleksiyonları öne çıkar.",
+    "detail": "Gunnersbury Park’taki malikânede bir davet akşamını iki farklı açıdan hayal edebilirsin. Önce Rothschild ailesinin konuklarını ağırladığı, yemek yediği ve dans ettiği restore edilmiş salonları gez. Ardından Butler’s Pantry bölümüne geç. Burada aynı davetin hazırlığına katılan çalışanların görevleri ve büyük bir evin gündelik işleyişinde kullanılan eşyalar anlatılıyor. Tarihî mutfakları da görmek istersen hafta sonunu seç. Hafta içi bu bölümün açılması gönüllülerin müsaitliğine bağlı.\n\n1929’da açılan müzenin koleksiyonunda yaklaşık 50 bin nesne ve arşiv belgesi bulunuyor. Malikânenin dışındaki hayatı takip etmek için People and Place galerisine uğra. Bu bölüm, bugün Ealing ve Hounslow olarak tanıdığımız bölgelerin Eski Taş Çağı’ndan günümüze nasıl değiştiğini ve bu değişimde kimlerin payı olduğunu anlatıyor. Nereden başlayacağına karar vermekte zorlanırsan Skylight Gallery, diğer bölümlerde karşılaşacağın nesne türlerini bir arada görmeni sağlıyor. Müze ve parka giriş ücretsiz. Kişi başına önerilen 5 sterlinlik bağış isteğe bağlı.",
     "id": "gunnersbury-park-museum",
     "building": "19. yüzyıl malikânesi Rothschild ailesinin mülkiyetindeydi; müze 1929’da açıldı.",
     "photo": {
@@ -3399,7 +3504,19 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0/",
       "source": "https://commons.wikimedia.org/wiki/File:The_Large_Mansion_at_Gunnersbury_ed.JPG"
-    }
+    },
+    "alias": [
+      "Gunnersbury Museum",
+      "Gunnersbury Park House",
+      "Rothschild Malikânesi"
+    ],
+    "access": "Üç kata da asansörle ve basamaksız ulaşılabiliyor. Giriş katında erişilebilir tuvalet var. Tekerlekli sandalye ve tabure ödünç alınabilir. Ana otopark için navigasyonda W3 8LQ kullan.",
+    "researchSources": [
+      "https://www.visitgunnersbury.org/plan-your-visit",
+      "https://visitgunnersbury.org/museum",
+      "https://www.artfund.org/explore/museums-and-galleries/gunnersbury-park-museum"
+    ],
+    "researchChecked": "2026-12-31"
   },
   {
     "name": "Hackney Museum",

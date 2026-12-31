@@ -19,6 +19,10 @@ class ReviewTests(unittest.TestCase):
         audit={'records':[{'id':'x','name':'X','current_price':'10','official_source':'https://museum.example/visit','sources':[]}]}
         signal={'value':'adult price mention £14','hosts':['museum.example','tourism.example'],'multiple_hosts':True}
         review={'candidates':[{'id':'x','signals':[signal]}]}
+        self.assertEqual(propose(audit,review),[])
+        audit['records'][0]['sources'] = [
+            dict(url='https://'+domain+'/visit', status='fetched', evidence=['Adult £14'])
+            for domain in signal['hosts']]
         self.assertEqual(propose(audit,review)[0]['proposed_price'],'14')
         signal['multiple_hosts']=False
         self.assertEqual(propose(audit,review),[])
