@@ -4584,8 +4584,8 @@
     "name": "Kew Gardens",
     "area": "Kew",
     "district": "Richmond upon Thames",
-    "price": "17+",
-    "hours": "Mevsime ve bilet türüne göre değişir",
+    "price": "Kasım–ocak yetişkin online £17, kapıda £20; şubat–ekim online £25, kapıda £28. 4–15 yaş online £2, kapıda £4; 4 yaş altı ücretsiz.",
+    "hours": "3 Ocak 2027’ye kadar 10.00–15.15 (son giriş 14.30); 4–31 Ocak 10.00–16.00 (son giriş 15.00); şubat 10.00–17.00; mart 10.00–18.00. Waterlily House ilkbahara kadar, Marianne North Gallery 4–22 Ocak, Princess of Wales Conservatory 4 Ocak–4 Şubat kapalı.",
     "about": "Kraliyet botanik koleksiyonları ve cam seralar",
     "source": "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets?src=BuyTicketsTwo",
     "detail": "Palm House nemli tropik iklimi, Temperate House ise daha serin bölgelerin bitki örtüsünü yansıtıyor. İki serayı peş peşe gezmek farkı belirginleştiriyor.\n\nPalm House, Temperate House ve botanik koleksiyonları bitki çeşitliliği ile sera mimarisini gösterir.",
@@ -4659,18 +4659,25 @@
           "source": "https://commons.wikimedia.org/wiki/File:Great_Pagoda_at_Kew_Gardens_2.jpg"
         }
       }
-    ]
+    ],
+    "alias": "Royal Botanic Gardens Kew; Kew Botanik Bahçeleri",
+    "researchSources": [
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/tickets",
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/opening-and-closing-times",
+      "https://www.kew.org/kew-gardens/visit-kew-gardens/planned-closures"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kew Palace",
     "area": "Kew",
     "district": "Richmond upon Thames",
     "price": "Kew Gardens biletine dâhil",
-    "hours": "Mevsimlik",
+    "hours": "Kış sezonunda kapalı; 2027 ilkbaharında açılacak, kesin tarih açıklanmadı.",
     "about": "III. George’un ailesinin kullandığı kırmızı tuğlalı saray",
     "source": "https://www.hrp.org.uk/kew-palace/visit/faqs/",
     "detail": "III. George ve ailesinin kullandığı küçük saray Kew Gardens içinde. Bahçeye girişle sarayın mevsimlik açılış tarihlerini birlikte kontrol etmek gerekiyor.\n\nKraliyet mutfakları ve aile odaları saray yaşamının daha özel yönlerini gösterir.",
-    "addr": "TW9 3AB",
+    "addr": "Royal Botanic Gardens, Kew, Richmond TW9 3AE",
     "id": "kew-palace",
     "building": "1631 tarihli Dutch House, sonradan kraliyet ailesinin kullanımına geçti.",
     "photo": {
@@ -4682,7 +4689,15 @@
       "license": "CC BY-SA 4.0",
       "terms": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Dutch_House_at_Kew_Palace.jpg"
-    }
+    },
+    "alias": "Dutch House; Kew Sarayı",
+    "access": "Yardımlı tekerlekli sandalye girişi ve asansör; dar koridorlar nedeniyle küçük sandalye gerekli.",
+    "researchSources": [
+      "https://www.hrp.org.uk/kew-palace/visit/",
+      "https://www.kew.org/kew-gardens/whats-in-the-gardens/kew-palace-and-queen-charlottes-cottage",
+      "https://www.guide-to-london.net/attractions/22-buildings-and-structures/kew-palace"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Kingston Museum",
@@ -4818,9 +4833,9 @@
     "name": "Langdon Down Museum of Learning Disability",
     "area": "Teddington",
     "district": "Richmond upon Thames",
-    "addr": "TW11 9PS",
+    "addr": "2a Langdon Park, Teddington TW11 9PS",
     "price": "0",
-    "hours": "S",
+    "hours": "Kurumun ziyaret sayfası yalnızca planlı etkinliklerde erişim bildiriyor; düzenli 2027 açılış günleri teyit edilmedi.",
     "about": "Öğrenme güçlüğü alanında bakım ve eğitim tarihi",
     "source": "https://langdondowncentre.org.uk/plan-your-visit/",
     "other": "https://www.museumslondon.org/museum/202/langdon-down-museum-of-learning-disability",
@@ -4836,7 +4851,12 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Normansfield_Hospital_-_geograph.org.uk_-_819136.jpg"
-    }
+    },
+    "alias": "Langdon Down Centre; Normansfield Theatre",
+    "researchSources": [
+      "https://langdondowncentre.org.uk/plan-your-visit/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Lethaby Gallery",
@@ -4882,7 +4902,9 @@
     "researchSources": [
       "https://www.rbkc.gov.uk/museums/history-leighton-house",
       "https://www.rbkc.gov.uk/museums/arab-hall-leighton-house",
-      "https://www.rbkc.gov.uk/museums/plan-your-visit"
+      "https://www.rbkc.gov.uk/museums/plan-your-visit",
+      "https://www.artfund.org/explore/museums-and-galleries/leighton-house-museum",
+      "https://leightonhouse.digitickets.co.uk/event-tickets/34288?catID=34420"
     ],
     "hoursCheckedDate": "2026-12-29",
     "photo": {
@@ -4910,7 +4932,10 @@
         "text": "Londra’da pek bilinmeyen, keşfetmeye değer bir ev olarak öneriliyor.",
         "source": "https://www.reddit.com/comments/1j49gdf/"
       }
-    ]
+    ],
+    "alias": "Leighton House; Lord Leighton; Leighton Evi; Arap Salonu",
+    "access": "Basamaksız giriş; bahçe 17.00’de kapanır. Önceden rezervasyon önerilir; aynı gün bilet gişeden alınabilir.",
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "Museum of Freemasonry",
@@ -4940,9 +4965,9 @@
     "name": "Little Holland House",
     "area": "Carshalton",
     "district": "Sutton",
-    "addr": "SM5 3LW",
+    "addr": "40 Beeches Avenue, Carshalton SM5 3LW",
     "price": "0",
-    "hours": "S",
+    "hours": "Ocak 2027 kapalı (Friends of Honeywood duyurusu); 7 Şubat 2027 10.30–16.30, son giriş 16.00. Sonraki tarihler açıklanacak.",
     "about": "Frank Dickinson’ın kendi elleriyle yaptığı ev ve mobilyalar",
     "source": "https://events.sutton.gov.uk/event?id=365136",
     "other": "https://www.visitlondon.com/things-to-do/place/118836-little-holland-house",
@@ -4958,13 +4983,21 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Little_Holland_House,_Carshalton_-_geograph.org.uk_-_317003.jpg"
-    }
+    },
+    "alias": "Frank Dickinson House; Little Holland Evi",
+    "access": "Zemin kat tekerlekli sandalye erişimine uygun.",
+    "researchSources": [
+      "https://suttoninformationhub.org.uk/services/little-holland-house",
+      "https://friendsofhoneywood.co.uk/little-holland-house.html",
+      "https://suttononline.co.uk/honeywood-little-holland-house-volunteers/"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "London Canal Museum",
     "area": "Kings Cross",
     "district": "Islington",
-    "addr": "N1 9RT",
+    "addr": "12–13 New Wharf Road, London N1 9RT",
     "price": "Yetişkin £7.50; çocuk £3.75; indirimli £6; aile £16; 7 yaş altı ücretsiz (Visit London tarifesi).",
     "hours": "Sal–Paz ve resmî tatil pazartesileri 10.00–16.30.",
     "about": "Eski buz deposunda kanal taşımacılığı ve tekne yaşamı",
@@ -4974,10 +5007,12 @@
     "detail": "Eski bir buz deposunda kurulan müzenin kuyuları, Norveç’ten getirilen buzun kanallar üzerinden Londra’ya nasıl dağıtıldığını anlatıyor.\n\nKanal tekneleri ve buz kuyuları su taşımacılığı ile gıda ticaretini ilişkilendirir.",
     "id": "london-canal-museum",
     "building": "1862 tarihli eski buz deposunda 1992’de müze açıldı.",
-    "visitCheckedDate": "2026-12-29",
+    "visitCheckedDate": "2026-12-31",
     "researchSources": [
       "https://www.canalmuseum.org.uk/",
-      "https://www.visitlondon.com/things-to-do/place/427286-london-canal-museum"
+      "https://www.visitlondon.com/things-to-do/place/427286-london-canal-museum",
+      "https://www.canalmuseum.org.uk/visit/",
+      "https://www.artfund.org/explore/museums-and-galleries/london-canal-museum"
     ],
     "photo": {
       "src": "photos/london-canal-museum.jpg",
@@ -4988,7 +5023,9 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:London_Canal_Museum_TQ3083.jpg"
-    }
+    },
+    "alias": "Kanal Müzesi; London Waterways Museum",
+    "access": "Müze iki katlı ve erişilebilir; normal ziyaret için rezervasyon gerekmez, tekne gezileri önceden alınmalı."
   },
   {
     "name": "London Film Museum",
@@ -5082,12 +5119,12 @@
     "name": "London Museum of Water & Steam",
     "area": "Brentford",
     "district": "Hounslow",
-    "addr": "TW8 0EN",
-    "price": "12",
-    "hours": "Perşembe–pazar 10.00–16.00, son giriş 15.00",
+    "addr": "Green Dragon Lane, Brentford TW8 0EN",
+    "price": "Yetişkin £12; öğrenci £10; 5–16 yaş £4; 5 yaş altı ücretsiz. Aile 1 yetişkin + 2 çocuk £13, 2 yetişkin + 2 çocuk £25. Özel etkinlik tarifeleri farklı.",
+    "hours": "Perşembe–pazar 10.00–16.00, son giriş 15.00. 1 Ocak kapalı; 2 ve 10 Ocak 2027 otopark kapalı.",
     "about": "Kew Bridge pompa istasyonunda buhar makineleri",
     "source": "https://waterandsteam.org.uk/plan-your-visit",
-    "pass": "Girişte %50 indirim",
+    "pass": "National Art Pass ile normal girişte %50 indirim; etkinlikler hariç.",
     "slug": "london-museum-of-water-and-steam",
     "jan": true,
     "detail": "Kew Bridge’deki eski pompa istasyonunda Londra’ya su sağlayan dev kirişli makineler korunuyor. Çalıştırma günleri normal açılışlardan farklı olabiliyor.\n\nCornish kirişli makineler ve su temini sergileri öne çıkar.",
@@ -5102,7 +5139,14 @@
       "license": "CC BY-SA 2.0",
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:The_Standpipe_Tower_(geograph_6069796).jpg"
-    }
+    },
+    "alias": "Kew Bridge Steam Museum; Su ve Buhar Müzesi",
+    "researchSources": [
+      "https://waterandsteam.org.uk/plan-your-visit",
+      "https://waterandsteam.org.uk/",
+      "https://www.artfund.org/explore/museums-and-galleries/london-museum-of-water-and-steam"
+    ],
+    "visitCheckedDate": "2026-12-31"
   },
   {
     "name": "London Sewing Machine Museum",
