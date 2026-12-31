@@ -7469,7 +7469,7 @@
     "name": "Polish Institute and Sikorski Museum",
     "area": "South Kensington",
     "district": "Westminster",
-    "addr": "SW7 1PT",
+    "addr": "20 Prince’s Gate, London SW7 1PT",
     "price": "0",
     "hours": "Salı–cuma 14.00–16.00, ayın ilk cumartesisi 10.30–16.00. 24 Aralık 2026 öğleden 4 Ocak 2027’ye kadar tatil nedeniyle kapalı.",
     "about": "Polonya’nın sürgündeki hükümeti ve savaş arşivi",
@@ -7493,7 +7493,9 @@
     ],
     "researchSources": [
       "https://pism.org.uk/sikorski-museum/",
-      "https://www.ianvisits.co.uk/venues/polish-institute-sikorski-museum/"
+      "https://www.ianvisits.co.uk/venues/polish-institute-sikorski-museum/",
+      "https://pism.org.uk/contact/",
+      "https://www.citineraries.com/destinations/europe/uk/london/london-museums/"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -8581,7 +8583,7 @@
     "name": "St Paul's Cathedral",
     "area": "Ludgate Hill",
     "district": "City of London",
-    "addr": "EC4M 8AD",
+    "addr": "St Paul’s Churchyard, London EC4M 8AD",
     "price": "Turistik ziyaret £27, ibadet ücretsiz",
     "hours": "Pazartesi–cumartesi çoğu gün 08.30’da açılır. Son turistik giriş genellikle 16.00, kapanış 16.30. Ayinlere göre değişir.",
     "about": "Christopher Wren’in kubbesi ve katedral mahzeni",
@@ -8652,7 +8654,8 @@
     ],
     "researchSources": [
       "https://www.stpauls.co.uk/planning-your-visit",
-      "https://www.visitlondon.com/things-to-do/place/284990-st-paul-s-cathedral"
+      "https://www.visitlondon.com/things-to-do/place/284990-st-paul-s-cathedral",
+      "https://www.stpauls.co.uk/how-to-find-us"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -9346,7 +9349,7 @@
     "source": "https://www.nationaltrust.org.uk/visit/london/sutton-house-and-breakers-yard/booking-your-visit-to-sutton-house",
     "other": "https://www.ianvisits.co.uk/venues/sutton-house/",
     "detail": "Hackney’deki Tudor dönemi evinde tüccarlar, okul öğrencileri ve 1980’lerde binaya yerleşen gruplar farklı izler bırakmış.\n\nRalph Sadleir’in 1535’te ailesi için yaptırdığı evin ahşap kaplamalı odalarıyla eski hurda alanına kurulan bahçesi, aynı arazinin ne kadar farklı amaçlara hizmet ettiğini gösteriyor. National Trust hem evin hem de bahçenin geçici olarak kapandığını duyurdu. Yeniden açılış tarihi belirsiz.",
-    "addr": "E9 6JQ",
+    "addr": "2 and 4 Homerton High Street, Hackney, London E9 6JQ",
     "id": "sutton-house",
     "building": "1535 dolaylarında Ralph Sadleir için inşa edilen Tudor konutudur.",
     "photo": {
@@ -9366,7 +9369,8 @@
     "researchSources": [
       "https://www.nationaltrust.org.uk/visit/london/sutton-house-and-breakers-yard/booking-your-visit-to-sutton-house",
       "https://www.nationaltrust.org.uk/visit/london/sutton-house-and-breakers-yard/visiting-sutton-house",
-      "https://museumsatlas.com/en/united-kingdom/museum/sutton-house/"
+      "https://museumsatlas.com/en/united-kingdom/museum/sutton-house/",
+      "https://www.nationaltrust.org.uk/visit/london/sutton-house-and-breakers-yard"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -9382,7 +9386,7 @@
     "pass": "Girişte %50 indirim",
     "slug": "syon-house",
     "detail": "Northumberland ailesinin konutunda Robert Adam’ın görkemli salonlarından Capability Brown’ın düzenlediği park manzarasına geçiliyor.\n\nSalonlardan birinde pencerenin önünde durup bahçenin hangi parçasının çerçeve içine alındığını incele. İçerideki simetriyle parkın kıvrımlı çizgileri yan yana görülebiliyor. Yalnızca bahçe ve serayı kapsayan biletle evin içini gezemeyeceğin için bilet türüne dikkat et.",
-    "addr": "TW8 8JF",
+    "addr": "Syon Park, Brentford TW8 8JF; araç girişi: Park Road, Isleworth TW7 6AZ",
     "id": "syon-house",
     "building": "Eski manastır alanındaki malikâne 16. yüzyılda gelişti; 18. yüzyılda Robert Adam tarafından yeniden düzenlendi.",
     "photo": {
@@ -9401,7 +9405,8 @@
     ],
     "researchSources": [
       "https://syonpark.co.uk/visit/opening-times/",
-      "https://www.artfund.org/explore/museums-and-galleries/syon-house"
+      "https://www.artfund.org/explore/museums-and-galleries/syon-house",
+      "https://syonpark.co.uk/visit/find-us/"
     ],
     "researchChecked": "2026-12-31"
   },
@@ -10089,7 +10094,7 @@
     "name": "Vestry House Museum",
     "area": "Walthamstow",
     "district": "Waltham Forest",
-    "addr": "E17 9NH",
+    "addr": "Vestry Road, Walthamstow, London E17 9NH",
     "price": "0",
     "hours": "Yenileme nedeniyle kapalı. 2027 ilkbaharında açılması planlanıyor",
     "about": "Waltham Forest’ın yerel tarih arşivi",
@@ -10117,7 +10122,8 @@
     "researchSources": [
       "https://vestryhousemuseum.org.uk/visit/",
       "https://www.artfund.org/explore/museums-and-galleries/vestry-house-museum",
-      "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/vestry-house-museum"
+      "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/arts-and-culture/vestry-house-museum",
+      "https://www.visitlondon.com/things-to-do/place/15399-vestry-house-museum"
     ]
   },
   {
@@ -10233,7 +10239,7 @@
     "name": "The Viktor Wynd Museum of Curiosities, Fine Art & Natural History",
     "area": "Hackney",
     "district": "Hackney",
-    "addr": "E8 4RP",
+    "addr": "11 Mare Street, London E8 4RP",
     "price": "12",
     "hours": "Salı–perşembe 15.00–23.00, cuma 15.00–00.00, cumartesi 12.00–00.00, pazar 12.00–22.00. 5 Ocak 2027’de 18.00’de açılıyor.",
     "about": "Doğa tarihi örnekleri ve sıra dışı nesneler",
@@ -10261,7 +10267,8 @@
     "researchSources": [
       "https://thelasttuesdaysociety.org/visiting-the-museum/",
       "https://www.artfund.org/explore/museums-and-galleries/the-viktor-wynd-museum-of-curiosities-fine-art-unnatural-history",
-      "https://www.visitlondon.com/things-to-do/place/47467162-the-viktor-wynd-museum-of-curiosities-fine-art-natural-history?tab=ratings"
+      "https://www.visitlondon.com/things-to-do/place/47467162-the-viktor-wynd-museum-of-curiosities-fine-art-natural-history?tab=ratings",
+      "https://www.travelready.org/PDF%20Files/London%20Museums.pdf"
     ],
     "access": "18 yaşından küçükler saat 17.00’den önce ebeveyn veya yasal vasi eşliğinde girebilir."
   },
