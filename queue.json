@@ -80,6 +80,7 @@
       "need_other_domain"
     ],
     "battle-of-britain-bunker": [
+      "source_unavailable",
       "review_price_context",
       "no_matching_signal"
     ],
@@ -1742,7 +1743,6 @@
       "arsenal-football-club-museum",
       "artsdepot",
       "baden-powell-house-exhibition",
-      "battle-of-britain-bunker",
       "bow-street-police-museum",
       "brent-museum",
       "british-airways-heritage-centre",
