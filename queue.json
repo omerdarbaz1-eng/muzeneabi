@@ -375,7 +375,6 @@
     ],
     "florence-nightingale-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "review_price_context",
       "no_matching_signal"
@@ -387,7 +386,6 @@
     ],
     "foundling-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "review_price_context",
       "review_adult_price_overlap"
@@ -398,7 +396,6 @@
     ],
     "freud-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -419,13 +416,11 @@
     ],
     "garden-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "review_price_context"
     ],
     "garrick-s-temple-to-shakespeare": [
       "review_closure",
-      "review_source_change",
       "no_matching_signal"
     ],
     "gasworks-gallery": [
@@ -446,7 +441,6 @@
     ],
     "grant-museum-of-zoology-and-comparative-anatomy": [
       "review_closure",
-      "review_source_change",
       "no_matching_signal"
     ],
     "guards-museum": [
@@ -456,7 +450,6 @@
     ],
     "guildhall-art-gallery": [
       "review_closure",
-      "review_source_change",
       "no_matching_signal"
     ],
     "gunnersbury-park-museum": [
@@ -465,10 +458,12 @@
     ],
     "hackney-museum": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "hall-place": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_other_domain"
     ],
@@ -486,6 +481,8 @@
       "review_hours_overlap"
     ],
     "havering-museum": [
+      "review_closure",
+      "review_source_change",
       "review_price_context",
       "need_other_domain"
     ],
@@ -501,6 +498,7 @@
     ],
     "heath-robinson-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable"
     ],
     "hms-belfast": [
@@ -510,6 +508,7 @@
     ],
     "hogarth-s-house": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_other_domain"
     ],
@@ -1990,13 +1989,11 @@
       "chelsea-fc-museum"
     ],
     "visit_changes": [
-      "florence-nightingale-museum",
-      "foundling-museum",
-      "freud-museum",
-      "garden-museum",
-      "garrick-s-temple-to-shakespeare",
-      "grant-museum-of-zoology-and-comparative-anatomy",
-      "guildhall-art-gallery"
+      "hackney-museum",
+      "hall-place",
+      "havering-museum",
+      "heath-robinson-museum",
+      "hogarth-s-house"
     ],
     "visit_sources_needed": [
       "575-wandsworth-road",
