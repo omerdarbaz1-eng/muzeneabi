@@ -96,17 +96,23 @@
     "other": "https://www.visitlondon.com/things-to-do/place/119305-18-stafford-terrace-linley-sambourne-house",
     "pass": "Girişte %50 indirim",
     "slug": "sambourne-house",
-    "detail": "Kensington’daki 18 Stafford Terrace, 1875’ten itibaren Punch dergisinin çizeri Edward Linley Sambourne ve ailesinin yaşadığı evdir. Viktorya döneminin estetik hareketini gündelik yaşam üzerinden anlamaya imkân veren evde William Morris desenleri ve farklı coğrafyalardan dekoratif nesneler bulunur. Yemek odası, sabah odası ve üst kattaki salon, evin farklı işlevlerini gösterirken çatı katındaki küçük çalışma odası sanatçının üretim ortamını tanıtır.\n\nZiyarette özellikle William Morris’in Fruit desenli duvar kâğıdına ve Sambourne’un fotoğraf makinesine dikkat edilebilir. Sanatçı fotoğrafı çizimlerine hazırlık amacıyla kullanıyordu; müzenin fotoğraf ve çizim arşivi bu iki görsel üretim biçiminin ilişkisini anlamak için önemlidir. Çatı katındaki çalışma odasının hizmetçi odasına komşu olması, dönemin ev içi çalışma düzenini de düşündürür. Yakındaki Leighton House ile birlikte ziyaret edildiğinde iki farklı Viktorya dönemi sanatçı evinin dekorasyon ve üretim anlayışlarını karşılaştırmak mümkündür.",
+    "detail": "Kensington'daki 18 Stafford Terrace, 1868 yılında Joseph Gordon Davis tarafından inşa edilen ve 1875'ten itibaren Punch dergisinin çizeri Edward Linley Sambourne ile ailesinin yaşadığı evdir. Koruma statüsü Grade II* olan yapı, Viktorya döneminin estetik hareketini gündelik yaşam üzerinden incelemek için özellikle değerli. Sanayi üretiminin yaygınlaştığı bir dönemde ev eşyalarının da sanat değeri taşıması gerektiğini savunan bu hareket, Japon baskılarından ve Orta Çağ sanatından besleniyordu. Sambourne, sanatçı arkadaşlarının daha büyük konutlarından esinlenerek kendi evinin dekorasyonunu yıllar boyunca değiştirdi. 1877 tarihli envanterde yaklaşık yedi yüz çerçeveli resmin kaydedilmesi, evin ne kadar yoğun biçimde döşendiğini gösteriyor. Ailenin sonraki kuşakları hem iç mekânları hem de kişisel belgeleri korudu. Torunu Anne Messel'in girişimleriyle 1958'de Victorian Society burada kuruldu. 2000 yılında evin yönetimi Kensington ve Chelsea belediyesine geçti.\n\nZiyarette William Morris'in Fruit desenli duvar kâğıdına, vitraylara ve yemek odasındaki boyalı ahşap büfeye dikkat edilebilir. Bu nesneler, evin yalnızca bir barınma alanı değil, sahibinin sanat anlayışını ortaya koyduğu bir ortam olduğunu gösteriyor. Sambourne'un fotoğraf makinesi ve fotoğraf arşivi ise çizimlerin nasıl hazırlandığını anlamak açısından önemli. Sanatçı başlangıçta evin ortak kullanım alanlarında çalışırken daha sonra eski çocuk odasını atölyeye dönüştürdü. Çatı katındaki çalışma odasının hizmetçi odasına komşu olması, sanat üretimiyle ev içi emeğin mekânsal ilişkisini düşündürüyor. Eşi Marion'un 1882'den ölümüne kadar tuttuğu günlükler, evin yönetimi ve çalışanların gündelik hayatı hakkında farklı bir bakış açısı sunuyor. Bu nedenle müzeyi yalnızca ünlü bir karikatüristin biyografisi üzerinden değil, Viktorya döneminde aile, sınıf ve çalışma ilişkileri üzerinden de okumak mümkün. Yakındaki Leighton House ile birlikte gezildiğinde iki sanatçının farklı ekonomik imkânlarla nasıl yaşam ve üretim alanları oluşturdukları karşılaştırılabilir.",
     "id": "sambourne-house",
     "building": "18 Stafford Terrace adresindeki Viktorya dönemi evi Sambourne ailesinin 1875’ten itibaren yaşadığı konuttur.",
     "hoursCheckedDate": "2026-12-29",
     "researchSources": [
       "https://www.rbkc.gov.uk/museums/plan-your-visit",
       "https://www.rbkc.gov.uk/museums/sambourne-house",
-      "https://www.rbkc.gov.uk/museums/filming-and-photo-shoots-sambourne-house"
+      "https://www.rbkc.gov.uk/museums/filming-and-photo-shoots-sambourne-house",
+      "https://www.rbkc.gov.uk/museums/interiors-sambourne-house",
+      "https://www.rbkc.gov.uk/museums/meet-sambournes-0",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1409861",
+      "https://www.artfund.org/explore/museums-and-galleries/sambourne-house",
+      "https://www.victoriansociety.org.uk/national-news/remembering-shirley-nicholson-1929-2026/",
+      "https://leightonhouse.digitickets.co.uk/event-tickets/34291?catID=34422"
     ],
-    "access": "Girişte yedi basamak bulunur; tekerlekli sandalye erişimi yoktur. Kişisel kullanım için flaşsız fotoğraf çekilebilir. Yakın metro: High Street Kensington.",
-    "researchChecked": "2026-12-30",
+    "access": "Girişte yedi basamak bulunur; tekerlekli sandalye erişimi yoktur. Kişisel kullanım için flaşsız fotoğraf çekilebilir. Yakın metro: High Street Kensington. Önceden bilet alınması önerilir; aynı gün gişeden de alınabilir. National Art Pass indirimi rehberli turlarda ve etkinliklerde geçerli değildir.",
+    "researchChecked": "2027-01-01",
     "photo": {
       "src": "photos/sambourne-house.jpg",
       "alt": "Sambourne House · Holland Park",
@@ -116,7 +122,8 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Linley_Sambourne_House.jpg"
-    }
+    },
+    "visitCheckedDate": "2027-01-01"
   },
   {
     "name": "575 Wandsworth Road",
@@ -162,15 +169,17 @@
     "hours": "Kilise ziyaret saatleri: pazartesi–cuma 08.00–17.00, cumartesi 10.00–17.00, pazar 12.30–17.00. Resmî tatillerde kapalı; özel ayin ve etkinliklerde geçici kapanış olabilir. Mahzen için ayrı saat yayımlanmamış.",
     "about": "Kilisenin mahzenindeki Roma ve Sakson dönemi buluntuları",
     "source": "https://ahbtt.org.uk/visit/",
-    "detail": "Tower Hill’deki All Hallows kilisesinin altındaki müze, Londra’nın farklı tarihsel katmanlarını aynı mekânda bir araya getirir. Mahzenin bir bölümü Sakson dönemindeki kiliseye aittir. Burada ikinci yüzyılın sonlarına tarihlenen bir Roma konutunun mozaik döşemesinden kalan parça, Roma ve Sakson dönemlerine ait buluntular, kilise eşyaları ve tarihî kayıtlar görülebilir. Döşeme, bugünkü şehrin altında kalan Roma Londrası’nın gündelik yaşamına ilişkin somut bir izdir.\n\nOn altıncı yüzyıla kadar uzanan kilise defterleri, William Penn’in vaftizi ve John Quincy Adams’ın evliliği gibi olayları belgeler. Talbot House maketi ise kilisenin eski din görevlisi Tubby Clayton’ın çalışmalarını anlatır. Koleksiyonun dikkat çekici bir başka parçası, Ernest Shackleton’ın son Antarktika seferinde kullandığı Quest gemisinin gözcü sepetidir. Kilisenin güney yan koridorunda sergilenen bu nesne, 2021–2022 anma sergileri için İrlanda ve Güney Georgia’ya götürüldükten sonra 2023’te geri dönmüştür. Ziyaret sırasında mahzenle birlikte kilisenin üst bölümünü de incelemek, arkeoloji, denizcilik ve toplumsal tarih arasındaki bağlantıları görmeye yardımcı olur.",
+    "detail": "Tower Hill'deki All Hallows kilisesinin altındaki müze, Londra'nın farklı tarihsel katmanlarını aynı mekânda bir araya getirir. Kilisenin kuruluşu kendi tarihçesinde 675 yılına ve Barking Manastırı'na bağlanıyor. Bugünkü yapıda Sakson döneminden kalma bir kemer görülebiliyor. Mahzendeki Roma konutuna ait mozaik döşeme parçası ise 1926 yılında ortaya çıkarılmış ve ikinci yüzyılın sonlarına tarihlenmiş. Bu buluntu, bölgenin kiliseden çok daha eski bir yerleşim geçmişine sahip olduğunu gösteriyor. Londra Kulesi'ne yakınlığı nedeniyle kilise, Tower Hill'de idam edilen bazı tarihî kişilerin geçici defin yeri olarak da kullanıldı. 1666 Büyük Londra Yangını sırasında korunan yapı, İkinci Dünya Savaşı'nda ağır hasar gördü ve yeniden inşa edilerek 1957'de tekrar ibadete açıldı. Bugün görülen mimari, dolayısıyla tek bir dönemin değil, yıkım ve yeniden yapım süreçlerinin izlerini taşıyor.\n\nMahzendeki Roma ve Sakson buluntuları, kilise eşyaları ve on altıncı yüzyıla uzanan kayıt defterleri, şehrin arkeolojik geçmişi ile toplumsal tarihini buluşturuyor. Özellikle William Penn'in vaftizine ve 1797 yılında John Quincy Adams'ın evliliğine ilişkin kayıtlar, küçük bir Londra kilisesinin Atlantik'in ötesindeki tarihsel ilişkilerini anlamaya yardımcı oluyor. Talbot House maketi, kilisenin eski din görevlisi Tubby Clayton'ın kurduğu Toc H hareketini tanıtıyor. Ernest Shackleton'ın son Antarktika seferinde kullanılan Quest gemisinin gözcü sepeti de kilisenin güney yan koridorunda yer alıyor. Mahzendeki Roma döşemesine baktıktan sonra üst kattaki Sakson kemerini incelemek, iki farklı dönemin yapı malzemelerini ve mimari anlayışlarını karşılaştırma fırsatı veriyor. Burayı ziyaret ederken müzenin bağımsız bir sergi binası değil, hâlen ibadet için kullanılan bir kilisenin parçası olduğunu unutmamak gerekiyor. Tower Hill çevresindeki diğer tarihî yapılarla birlikte düşünüldüğünde, kilisenin geçmişi Londra'nın dinî, siyasi ve denizcilik tarihine açılan bir pencere niteliğinde.",
     "id": "all-hallows-by-the-tower-crypt-museum",
     "building": "Kökeni Sakson dönemine uzanan kilise savaş hasarından sonra yeniden inşa edildi.",
     "access": "Beş kişiden büyük gruplar önceden rezervasyon yaptırmalı. Gönüllü rehberler çoğu hafta içi 10.30–13.30 ve 14.00–16.00 arasında bulunur; 15.30’dan önce gelinmesi önerilir.",
     "researchSources": [
       "https://ahbtt.org.uk/visit/",
-      "https://ahbtt.org.uk/visit/crypt/"
+      "https://ahbtt.org.uk/visit/crypt/",
+      "https://www.ahbtt.org.uk/visit/historyeducation/",
+      "https://www.britishpilgrimage.org/places/all-hallows-by-the-tower-city-of-london"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "alias": "All Hallows Crypt Museum; Tower Hill Crypt",
     "photo": {
@@ -204,11 +213,13 @@
       "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia/Opening-times",
       "https://www.artfund.org/explore/museums-and-galleries/anaesthesia-museum",
       "https://livinglondonhistory.com/a-hidden-museum-dedicated-to-the-history-of-anaesthesia/",
-      "https://medicalmuseums.org/museum/anaesthesia-heritage-centre/visitor"
+      "https://medicalmuseums.org/museum/anaesthesia-heritage-centre/visitor",
+      "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia"
     ],
-    "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30",
-    "visitCheckedDate": "2026-12-30"
+    "researchChecked": "2027-01-01",
+    "hoursCheckedDate": "2027-01-01",
+    "visitCheckedDate": "2027-01-01",
+    "pass": "Etkinliklerde %20 indirim; müze girişi herkese ücretsiz."
   },
   {
     "name": "Apsley House",
