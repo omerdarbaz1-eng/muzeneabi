@@ -1088,22 +1088,28 @@
     "other": "https://www.ianvisits.co.uk/venues/british-library/",
     "pass": "Sergilerde %50 indirim",
     "slug": "british-library",
-    "detail": "Treasures Gallery’de el yazmalarının kenar notlarına ve düzeltmelere bak. Bir eserin basılmadan önceki hâlini görmek mümkün.\n\nTreasures Gallery tarihî el yazmaları, basılı kitaplar ve müzik belgelerini dönüşümlü olarak sergiler.",
+    "detail": "St Pancras’ta British Library’ye girince önce salonun ortasındaki cam kuleye bak. Raflarda Kral III. George’un topladığı kitaplar duruyor. Tavana doğru uzanan bu kütüphane, binanın içinde nerede olduğunu anlamanın da iyi bir yolu: Üst katlara çıktığında aynı kitapları başka bir yükseklikten görürsün. Dışarıda ise avludan tuğla cepheyi ve saat kulesini birlikte görebilirsin. Saat kulesi yalnızca saati göstermiyor; bodrum katlarının havalandırılmasına da hizmet ediyor.\n\nBritish Library 1973’te bağımsız bir ulusal kütüphane olarak kuruldu. Koleksiyonlarının bir bölümü daha önce British Museum’un kütüphanesine aitti. St Pancras’taki bugünkü binanın tasarımında Colin St John Wilson ve M. J. Long çalıştı. Burada ilk okuma salonları 1997’de hizmete girdi; resmî açılış 1998’de yapıldı. Kurum, kitapların yanı sıra el yazmaları, haritalar, gazeteler ve ses kayıtları da topluyor. Kentin ortasında gördüğün bina, koleksiyonun tamamının sergilendiği bir salon değil; aynı zamanda bu malzemeyi koruyan ve araştırmacılara ulaştıran bir kütüphane.\n\nİlk ziyaret için ücretsiz Treasures Gallery iyi bir başlangıç. Resmî tanıtımda Magna Carta, Leonardo da Vinci’nin defterleri ve Shakespeare’in basılı eserleri öne çıkıyor. Hepsini tek ziyarette görmeyi planlamak yerine o gün açık olan vitrinlerden birini seç. Örneğin bir defterin kenarındaki düzeltmeyle basılı bir kitaptaki düzgün satırları karşılaştır. Bir metnin hazırlanma süreciyle okura ulaşan son hâli arasındaki farkı böyle daha kolay fark edebilirsin. Sergi etiketinde eserin ne zaman yazıldığı kadar, elindeki nüshanın ne zaman üretildiğine de bak. Bu iki tarih her zaman aynı değildir.\n\nGaleriden sonra alt giriş katındaki Sound Gallery’de seçilmiş arşiv kayıtlarını dinleyebilirsin. Kısa bir ziyaret yapacaksan cam kule, bir vitrin ve bir ses kaydı iyi bir rota oluşturur. Hazine galerisi için okur kartı gerekmez; okuma salonlarını kullanmak isteyenlerin ise ücretsiz Reader Pass alması gerekir. Geçici sergilerin bilet ve saatleri ayrıca kontrol edilmeli.",
     "event": [
       "Agatha Christie: A World of Mystery",
       20270620,
-      "https://events.bl.uk/"
+      "https://events.bl.uk/exhibitions/agathachristie"
     ],
     "id": "british-library",
-    "building": "1997’de açılan St Pancras binası Colin St John Wilson ve ekibi tarafından tasarlandı.",
+    "building": "Colin St John Wilson ve M. J. Long’un tasarladığı St Pancras binasında okuma salonları 1997’de hizmete girdi; resmî açılış 1998’de yapıldı.",
     "access": "Treasures Gallery ücretsiz, rezervasyonsuz ve basamaksız erişilebilir. Ücretli sergiler ve okuma salonları farklı koşullara tabidir.",
     "alias": "British Library Treasures Gallery; Sir John Ritblat Gallery; Britanya Kütüphanesi",
     "researchSources": [
       "https://www.bl.uk/visit",
       "https://events.bl.uk/exhibitions/treasures-of-the-british-library",
-      "https://freepass.today/london/place/british-library/"
+      "https://freepass.today/london/place/british-library/",
+      "https://www.bl.uk/visit/architecture-and-design",
+      "https://www.bl.uk/stories/blogs/posts/50-facts-about-the-british-library",
+      "https://historicengland.org.uk/images-books/photos/item/JLP01/10/60338",
+      "https://www.bl.uk/visit/free-things-to-do-british-library",
+      "https://www.bl.uk/stories/blogs/posts/a-guide-to-british-library-book-stamps",
+      "https://events.bl.uk/exhibitions/agathachristie"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/british-library.jpg",
@@ -1258,16 +1264,21 @@
     "about": "Britanya Kızılhaçı’nın insani yardım arşivi",
     "source": "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
     "other": "https://www.ianvisits.co.uk/venues/british-red-cross-museum-and-archives/",
-    "detail": "British Red Cross merkezindeki müze, gönüllü insani yardımın tarihini belgeler. Arşiv koleksiyonları iki dünya savaşında görev yapan gönüllüler, ilk yardım eğitimi, afetlere müdahale ve bağış kampanyaları hakkında araştırma olanağı sunar.\n\nLondon’s Screen Archives kataloğunda kurumun yaklaşık 500 hareketli görüntü kaydı tanımlanır. Bunlar savaş ve doğal afetlerde yardım çalışmalarını, yerel sağlık hizmetlerini ve bağış toplama faaliyetlerini kapsar. Arşiv malzemelerinin tamamı sergide değildir; araştırma için ayrıca randevu alınmalıdır.",
+    "detail": "Moorgate’teki British Red Cross merkezinde yer alan müze, yardımın gündelik işlerini anlatan küçük bir ziyaret noktası. Kurumun arşivi, savaşta yaralanan ve hastalanan insanlara yardım amacıyla 1870’te kurulan bir derneğe uzanıyor. Bugünkü koleksiyonun çekirdeği, Birinci Dünya Savaşı’ndan 1960’lara kadar kurumda çeşitli görevler üstlenen Beryl Oliver’ın topladığı malzemelerle oluştu. Koleksiyon 2004’te Londra’daki Moorfields merkezine taşındı. Dolayısıyla gezdiğin yer tarihî bir hastane değil, gönüllülerin sahada kullandığı eşyaların ve tuttuğu kayıtların bir araya geldiği bir kurum merkezi.\n\nKoleksiyondaki ilk yardım çantaları, üniformalar, fotoğraflar ve tıbbi gereçler bir gönüllünün işini daha somut hâle getiriyor. Güncel Here for humanity sergisinin tanıtımında 1960’larda Aberfan felaketinde kullanılan ilk yardım çantası, Florence Nightingale veya hemşirelerinden birine atfedilen lamba ve Doris Zinkeisen’in savaş sırasında sağlık hizmetlerini belgeleyen resimleri öne çıkıyor. Çevrimiçi katalog ve sergilerde özellikle resimli üçgen sargılara ve savaş esirlerine gönderilen bir yiyecek paketine bakabilirsin. Sargının üzerindeki çizimler, bir parçanın nasıl uygulanacağını malzemenin üstünde anlatıyor. Yiyecek paketindeki kutular ve kavanozlar ise yardımın nasıl hazırlanıp taşındığını düşünmek için iyi bir başlangıç. Bunlar koleksiyondan örnekler; ziyaret ettiğin gün hangilerinin vitrinde olacağına dair bir garanti yok.\n\nVitrinde bir fotoğraf görürsen etiketin tarih ve yer bilgisinin yanında kimlerin adını verdiğine de bak. Arşivde iki dünya savaşında görev yapan gönüllüler hakkında kayıtlar bulunuyor, ancak savaş esirlerine gönderilen yardıma ait malzeme, her esirin kişisel kaydının burada olduğu anlamına gelmiyor. Belirli bir kişi, belge veya nesne için geliyorsan, önce kuruma yazıp aradığın kaydın elde olup olmadığını sormak daha verimli.\n\nMüze ziyareti ücretsiz. 44 Moorfields’te ana girişten girip resepsiyona kayıt yaptırırsın. Müze gezisiyle arşiv araştırmasını ayır: Belgeleri veya depodaki bir nesneyi incelemek için ayrıca randevu ayarlanıyor. Gitmeden önce çevrimiçi 150 Voices sergisinden bir hikâye seçmek, kısa ziyareti daha anlamlı kılar. Orada gördüğün nesne müzede sergilenmiyor olsa bile, vitrindeki benzer bir eşyanın ne iş yaptığını daha kolay anlayabilirsin.",
     "addr": "44 Moorfields, EC2Y 9AL",
     "id": "british-red-cross-museum-and-archives",
     "building": "British Red Cross’un 1870’e uzanan kurumsal tarihini belgeleyen uzmanlık koleksiyonudur.",
     "access": "Müze ücretsiz ve rezervasyonsuz; ana girişte resepsiyona kayıt gerekir. Tekerlekli sandalye erişimi var. Okul grupları ve rehberli turlar önceden iletişime geçmeli.",
     "researchSources": [
       "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
-      "https://www.londonsscreenarchives.org.uk/browse/collections/collection/65"
+      "https://www.londonsscreenarchives.org.uk/browse/collections/collection/65",
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/historical-collections",
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/150-voices-online-exhibition",
+      "https://assets.redcross.org.uk/82b1e254-5524-0172-0612-9ce813c7824c/2e27459b-0df7-4c1d-bb9a-1fe8e5995834/red-cross-museum-collections-development-policy-2022-2025.pdf",
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/kindness-exhibition",
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/here-for-humanity-exhibition"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30"
   },
   {
@@ -1279,7 +1290,7 @@
     "about": "Brixton’ın un üretimi ve yel değirmeni",
     "source": "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
     "other": "https://www.visitlondon.com/things-to-do/place/281846-brixton-windmill",
-    "detail": "Brixton’daki değirmen, kent içinde un üretiminin geçmişini çalışan mekanizmalarıyla gösterir. Orijinal rüzgâr gücüyle çalışan taşların yanı sıra Ashby ailesinin 1902’de kurduğu, önce buharla çalışan daha küçük değirmen taşları da görülebilir. Bu ikinci sistem günümüzde elektrikle çalıştırılır ve gönüllüler tarafından un üretiminde kullanılır.\n\nRehberli turda farklı enerji kaynaklarının aynı yapıda bıraktığı izleri karşılaştırmak mümkündür. Dar merdivenleri nedeniyle üst katlara erişim sınırlıdır; eğitim merkezindeki video ve zemin kattaki panolar alternatif bir deneyim sunar.",
+    "detail": "Brixton’da, konutların arasındaki Windmill Gardens’a varınca beklemediğin bir manzarayla karşılaşırsın: Kanatlı bir tuğla kule. 1816’da inşa edilen değirmeni ertesi yıl Ashby ailesi kiraladı. O zamanlar çevresinde tahıl tarlaları vardı. Londra büyüdükçe tarlaların yerini evler aldı ve yeni yapılar değirmene ulaşan rüzgârı kesti. Aile 1862’de üretimi Wandle Nehri üzerindeki bir su değirmenine taşıdı. Brixton’daki kulenin kanatları söküldü, bina bir süre depo olarak kullanıldı. Bugün bahçeden kuleye bakarken yakın çevredeki evlerin ona ne kadar yaklaştığını görmek, bu değişimi anlamanın en kolay yolu.\n\nAshby ailesinin Brixton’a dönmesi, kulenin eski hâliyle yeniden çalışması anlamına gelmedi. 1902’de daha küçük bir taş düzeneği kurdular. Bu taşlar önce buharla, daha sonra gazla çalıştı. İşletme 1934’te kapandı. Restorasyonun ardından değirmen 2011’de ziyarete yeniden açıldı. Gönüllüler 2014’te yeniden un öğütmeye başladı. Bugün un üretiminde kullanılan düzenek elektrikle çalışıyor; kanatları görmek, unun hâlâ rüzgârla öğütüldüğü anlamına gelmiyor.\n\nTurun en iyi ayrıntısı iki farklı taş takımını karşılaştırmak. İlki, kanatlardan gelen gücün öğütme taşına nasıl ulaştığını gösteren eski düzeneğin parçası. İkinci takım, kulenin rüzgâr olmadan da üretim yapabilmesini sağlayan değişikliği anlatıyor. Rehbere taşların nasıl döndüğünü ve tahılın hangi noktadan eklendiğini sorarsan, kuleyi birkaç katlı bir bina olarak değil, baştan sona bir makine olarak görmek daha kolay.\n\nİçeri girmek için açık gün takvimine bak. Tam tur yaklaşık yarım saat sürüyor ve önceden rezervasyon gerektiriyor. Açık günlerde rezervasyonsuz kısa tur da olabiliyor, ancak yer garanti değil. Kulede dar merdivenler var; yukarı çıkmak istemeyenler yanındaki erişilebilir eğitim merkezinde değirmenin tarihini anlatan videoyu izleyebilir. İçerisi kapalıysa bahçeden kuleye ve kanatlara bakmak yine mümkün, ama taşları görmek için açık güne dönmek gerekir.",
     "addr": "Windmill Gardens, Blenheim Gardens, SW2 5DA",
     "id": "brixton-windmill",
     "building": "1816’da inşa edilen yel değirmeni Ashby ailesinin un üretimiyle ilişkilidir.",
@@ -1287,9 +1298,13 @@
     "researchSources": [
       "https://www.brixtonwindmill.org/visit/plan-your-visit/",
       "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
-      "https://www.brixtonwindmill.org/all-events/open-days/"
+      "https://www.brixtonwindmill.org/all-events/open-days/",
+      "https://www.brixtonwindmill.org/about/history/building-history/brixton-windmill-timeline/",
+      "https://www.brixtonwindmill.org/events/brixton-windmill-open-days-25/",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1080573",
+      "https://programme.openhouse.org.uk/listings/1971"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/brixton-windmill.jpg",
