@@ -1082,7 +1082,7 @@
     "district": "Camden",
     "addr": "96 Euston Road, London NW1 2DB",
     "price": "Hazine galerisi ücretsiz",
-    "hours": "Hazine galerisi pazartesi–perşembe 09.30–20.00, cuma 09.30–18.00, cumartesi 09.30–17.00, pazar 11.00–17.00. 31 Aralık 09.30–17.00; 1 Ocak ve 30–31 Ocak 2027 kapalı.",
+    "hours": "Hazine galerisi pazartesi–perşembe 09.30–20.00, cuma 09.30–18.00, cumartesi 09.30–17.00, pazar 11.00–17.00. 1 Ocak ve 30–31 Ocak 2027 kapalı; 2 Ocak normal saatler.",
     "about": "Nadir el yazmaları, haritalar ve basılı kitaplar",
     "source": "https://www.bl.uk/visit/free-things-to-do-british-library",
     "other": "https://www.ianvisits.co.uk/venues/british-library/",
@@ -1107,10 +1107,11 @@
       "https://historicengland.org.uk/images-books/photos/item/JLP01/10/60338",
       "https://www.bl.uk/visit/free-things-to-do-british-library",
       "https://www.bl.uk/stories/blogs/posts/a-guide-to-british-library-book-stamps",
-      "https://events.bl.uk/exhibitions/agathachristie"
+      "https://events.bl.uk/exhibitions/agathachristie",
+      "https://www.artfund.org/explore/museums-and-galleries/british-library"
     ],
     "researchChecked": "2027-01-01",
-    "hoursCheckedDate": "2026-12-30",
+    "hoursCheckedDate": "2027-01-01",
     "photo": {
       "src": "photos/british-library.jpg",
       "alt": "British Library · St Pancras",
@@ -1260,7 +1261,7 @@
     "area": "Moorgate",
     "district": "City of London",
     "price": "0",
-    "hours": "Pazartesi–cuma 09.00–18.00; araştırma ziyaretleri önceden randevuyla.",
+    "hours": "Pazartesi–cuma 09.00–18.00; resmî tatiller hariç. Araştırma ziyaretleri randevuyla.",
     "about": "Britanya Kızılhaçı’nın insani yardım arşivi",
     "source": "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/visiting",
     "other": "https://www.ianvisits.co.uk/venues/british-red-cross-museum-and-archives/",
@@ -1276,10 +1277,12 @@
       "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/150-voices-online-exhibition",
       "https://assets.redcross.org.uk/82b1e254-5524-0172-0612-9ce813c7824c/2e27459b-0df7-4c1d-bb9a-1fe8e5995834/red-cross-museum-collections-development-policy-2022-2025.pdf",
       "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/kindness-exhibition",
-      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/here-for-humanity-exhibition"
+      "https://www.redcross.org.uk/about-us/our-history/museum-and-archives/here-for-humanity-exhibition",
+      "https://www.ianvisits.co.uk/venues/british-red-cross-museum-and-archives/"
     ],
     "researchChecked": "2027-01-01",
-    "hoursCheckedDate": "2026-12-30"
+    "hoursCheckedDate": "2027-01-01",
+    "alias": "British Red Cross Museum; Kızılhaç Müzesi; British Red Cross Archives"
   },
   {
     "name": "Brixton Windmill",
@@ -1291,7 +1294,7 @@
     "source": "https://www.brixtonwindmill.org/product/book-brixton-windmill-tour/",
     "other": "https://www.visitlondon.com/things-to-do/place/281846-brixton-windmill",
     "detail": "Brixton’da, konutların arasındaki Windmill Gardens’a varınca beklemediğin bir manzarayla karşılaşırsın: Kanatlı bir tuğla kule. 1816’da inşa edilen değirmeni ertesi yıl Ashby ailesi kiraladı. O zamanlar çevresinde tahıl tarlaları vardı. Londra büyüdükçe tarlaların yerini evler aldı ve yeni yapılar değirmene ulaşan rüzgârı kesti. Aile 1862’de üretimi Wandle Nehri üzerindeki bir su değirmenine taşıdı. Brixton’daki kulenin kanatları söküldü, bina bir süre depo olarak kullanıldı. Bugün bahçeden kuleye bakarken yakın çevredeki evlerin ona ne kadar yaklaştığını görmek, bu değişimi anlamanın en kolay yolu.\n\nAshby ailesinin Brixton’a dönmesi, kulenin eski hâliyle yeniden çalışması anlamına gelmedi. 1902’de daha küçük bir taş düzeneği kurdular. Bu taşlar önce buharla, daha sonra gazla çalıştı. İşletme 1934’te kapandı. Restorasyonun ardından değirmen 2011’de ziyarete yeniden açıldı. Gönüllüler 2014’te yeniden un öğütmeye başladı. Bugün un üretiminde kullanılan düzenek elektrikle çalışıyor; kanatları görmek, unun hâlâ rüzgârla öğütüldüğü anlamına gelmiyor.\n\nTurun en iyi ayrıntısı iki farklı taş takımını karşılaştırmak. İlki, kanatlardan gelen gücün öğütme taşına nasıl ulaştığını gösteren eski düzeneğin parçası. İkinci takım, kulenin rüzgâr olmadan da üretim yapabilmesini sağlayan değişikliği anlatıyor. Rehbere taşların nasıl döndüğünü ve tahılın hangi noktadan eklendiğini sorarsan, kuleyi birkaç katlı bir bina olarak değil, baştan sona bir makine olarak görmek daha kolay.\n\nİçeri girmek için açık gün takvimine bak. Tam tur yaklaşık yarım saat sürüyor ve önceden rezervasyon gerektiriyor. Açık günlerde rezervasyonsuz kısa tur da olabiliyor, ancak yer garanti değil. Kulede dar merdivenler var; yukarı çıkmak istemeyenler yanındaki erişilebilir eğitim merkezinde değirmenin tarihini anlatan videoyu izleyebilir. İçerisi kapalıysa bahçeden kuleye ve kanatlara bakmak yine mümkün, ama taşları görmek için açık güne dönmek gerekir.",
-    "addr": "Windmill Gardens, Blenheim Gardens, SW2 5DA",
+    "addr": "Windmill Gardens, 100 Blenheim Gardens, Brixton Hill, London SW2 5DA",
     "id": "brixton-windmill",
     "building": "1816’da inşa edilen yel değirmeni Ashby ailesinin un üretimiyle ilişkilidir.",
     "access": "30 dakikalık tam tur £5 ve rezervasyonlu; kısa turlar açık günlerde rezervasyonsuz. Zemin kat ve eğitim merkezi tekerlekli sandalye erişimine uygun. 1,2 metreden kısa çocuklar değirmene alınmaz; 14 yaş altı yetişkin eşliğinde.",
@@ -1302,10 +1305,11 @@
       "https://www.brixtonwindmill.org/about/history/building-history/brixton-windmill-timeline/",
       "https://www.brixtonwindmill.org/events/brixton-windmill-open-days-25/",
       "https://historicengland.org.uk/listing/the-list/list-entry/1080573",
-      "https://programme.openhouse.org.uk/listings/1971"
+      "https://programme.openhouse.org.uk/listings/1971",
+      "https://www.visitlondon.com/things-to-do/place/281846-brixton-windmill"
     ],
     "researchChecked": "2027-01-01",
-    "hoursCheckedDate": "2026-12-30",
+    "hoursCheckedDate": "2027-01-01",
     "photo": {
       "src": "photos/brixton-windmill.jpg",
       "alt": "Brixton Yel Değirmeni’nin kanatları",
@@ -1315,7 +1319,8 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Brixton_Windmill_sept_07.jpg"
-    }
+    },
+    "alias": "Ashby's Mill; Brixton Yel Değirmeni; Windmill Gardens"
   },
   {
     "name": "Bromley Museum",
@@ -1324,8 +1329,8 @@
     "price": "Eski müzede bilet satışı yok.",
     "hours": "Eski müze Ekim 2015’te kapandı. Koleksiyonlar geçici depoda; arşiv randevuları askıda.",
     "about": "Bromley’nin eski yerel tarih koleksiyonu",
-    "source": "https://www.aboutbritain.com/BromleyMuseum.htm",
-    "detail": "Orpington’daki The Priory’de yer alan eski sergi kapandı. Yerel tarih araştırmaları için Bromley Historic Collections güncel başvuru noktası.\n\nEski müze kapalıdır; yerel arşiv ve koleksiyonlar ayrı değerlendirilmelidir.",
+    "source": "https://www.bromley.gov.uk/libraries/new-library-central-bromley",
+    "detail": "Orpington’daki The Priory’de faaliyet gösteren Bromley Museum Ekim 2015’te kapandı. Koleksiyonun yönetimi yerel arşiv ve kütüphane hizmetlerine devredildi; Nisan 2016’dan itibaren bu hizmetler Bromley Historic Collections adı altında birleştirildi. Koleksiyonda bölgedeki arkeolojik kazılardan gelen buluntular ve yerel sanat eserleri bulunur.\n\nEski müze binası artık ziyaret edilebilen bir müze değildir. Belediye, 145 High Street adresindeki yeni merkez kütüphanede yerel tarih nesnelerini sergilemeyi ve Orpington’da yeni bir arşiv ve koleksiyon deposu kurmayı planlıyor. Ocak 2027 itibarıyla koleksiyonlar geçici depoda; yeni kütüphanenin kesin açılış tarihi açıklanmadı. Eski müze adresine sergi görmek için gitmemelisin.",
     "addr": "The Priory, Church Hill, Orpington BR6 0HH (eski müze, kapalı)",
     "id": "bromley-museum",
     "building": "The Priory, Orpington’daki Orta Çağ kökenli tarihî yapıdır.",
@@ -1336,7 +1341,10 @@
       "https://www.bromley.gov.uk/libraries-historic-collections/historic-collections-resources",
       "https://www.bromley.gov.uk/libraries/new-library-central-bromley",
       "https://www.better.org.uk/library/london/bromley/bromley-historic-collections",
-      "https://www.aboutbritain.com/BromleyMuseum.htm"
+      "https://www.aboutbritain.com/BromleyMuseum.htm",
+      "https://www.bromley.gov.uk/libraries/new-library-central-bromley/2",
+      "https://www.bblhs.org.uk/orpington-museum-and-roman-remains",
+      "https://museumdata.uk/explore-collections/?_sf_s=Zoology+Museum&_sfm_wikidata_id=Q113369709&sf_paged=4"
     ],
     "visitCheckedDate": "2026-12-29",
     "access": "Arşiv randevuları yeni kütüphane açılana kadar askıya alındı. Yeni kütüphane 145 High Street adresinde 2027 başlarında açılacak; kesin tarih henüz açıklanmadı.",
@@ -1384,11 +1392,11 @@
     "district": "Camden",
     "addr": "SOAS, Thornhaugh Street, Russell Square, London WC1H 0XG",
     "price": "0",
-    "hours": "Sergi değişimi nedeniyle kapalı; 14 Ocak 2027 açılır. Salı–cumartesi 10.30–17.00, perşembe 20.00’ye kadar. Resmî tatillerde kapalı.",
+    "hours": "14 Ocak 2027’ye kadar sergi kurulumu nedeniyle kapalı. Salı–cumartesi 10.30–17.00, perşembe 20.00’ye kadar. Pazartesi, pazar, resmî tatiller, 24–25 ve 31 Aralık ile 1 Ocak kapalı.",
     "about": "SOAS’ta Asya, Afrika ve Orta Doğu sanatı",
     "source": "https://www.soas.ac.uk/about/news/new-chapter-brunei-gallery-soas",
     "other": "https://www.ianvisits.co.uk/venues/brunei-gallery-soas/",
-    "detail": "SOAS bünyesinde 1996’da açılan galeri, üniversitenin Asya, Afrika ve Orta Doğu üzerine yürüttüğü araştırmaları kamuoyuyla buluşturur. 2024’te eski Brunei Gallery adı yerine SOAS Gallery kullanılmaya başlandı. Geçici sergiler sanatçılar, araştırmacılar ve küratörler arasında iş birliği kurar.\n\nSergiler tarihî nesnelerden çağdaş fotoğraf, video ve yerleştirmelere kadar farklı üretim biçimlerine yer verir. Japon çatı bahçesine sergi salonlarından ulaşılır ve bahçe aynı saatlerde açıktır. 14 Ocak 2027’de başlayacak In-/Visible Spectrums II sergisi çağdaş Çin deneyimlerini kültürel ve teknolojik dönüşümler üzerinden ele alacaktır.",
+    "detail": "Russell Square yakınındaki SOAS Gallery, üniversitenin Asya, Afrika ve Orta Doğu üzerine yaptığı araştırmalarla sanat üretimini bir araya getiren bir sergi mekânıdır. 1996 yılında açılan kurum, Temmuz 2024’te Brunei Gallery adından SOAS Gallery adına geçti. Üniversiteyle ilişkisi, galerinin yalnızca sanat eserlerini göstermesine değil, bu eserlerin hangi tarihsel ve toplumsal koşullarda üretildiğini tartışmasına da olanak tanır. Açılışından bu yana iki yüzden fazla sergi ve projeye ev sahipliği yaptı. 2007 yılında kurumsal bir çerçeveye kavuşan nesne ve sanat koleksiyonu beş yüzden fazla parçayı içerir. Koleksiyonun tarihsel kapsamı on ikinci yüzyıldan günümüze uzanır. Çağdaş sanatın da önemli yer tuttuğu bu birikimde, üniversiteye bağışlanan çalışmalar bulunur. Foyle Special Collections Gallery’deki Objects of Instruction: Treasures of SOAS teşhiri, Asya ve Afrika koleksiyonlarının eğitim ve araştırmayla ilişkisini anlamak için bir başlangıç noktasıdır. Belirli bir nesneyi görmek isteyenler sergilenme durumunu kontrol etmeli veya araştırma ziyareti için galeriyle iletişime geçmelidir.\n\nGalerinin mimari açıdan en ilginç bölümlerinden biri Japon çatı bahçesidir. Peter Swift’in tasarladığı bahçe 13 Kasım 2001’de Haruhisa Handa tarafından açıldı. Granit su kabındaki Japonca karakter bağışlama kavramına gönderme yapar. Taşların, çakılların ve bitkilerin düzenlenişi, yoğun kent dokusu içinde küçük bir düşünme alanı oluşturur. Sergiler değiştiğinde bahçeye erişim de kesilebilir. Galerinin 14 Ocak 2027’de yeniden açılması planlanıyor. In-/Visible Spectrums II sergisi çağdaş Çin deneyimlerine odaklanırken, 15 Ocak’ta başlayacak Embodiments of Landscape tarihî Çin manzaralarını şiir, baskı, harita ve sanal gerçeklik aracılığıyla ele alacak. Bu iki yaklaşımı karşılaştırmak, bir kültürün hem geçmişteki hem bugünkü temsillerini düşünmeye yardımcı olabilir. Ziyaret sırasında yalnızca giriş katıyla yetinmemek, açık olan diğer salonları da kontrol etmek faydalıdır. Çatı bahçesine ulaşan asansörün mevcut arızası nedeniyle basamaksız erişim isteyen ziyaretçiler önceden bilgi almalıdır. Giriş ücretsizdir; geçici sergilerin değişim tarihleri ziyaret planını doğrudan etkiler.",
     "id": "brunei-gallery",
     "building": "1996’da açılan galeri, 2024’ten itibaren SOAS Gallery adıyla faaliyet gösterir.",
     "alias": "SOAS Gallery; Brunei Gallery; SOAS Sanat Galerisi; SOAS Brunei Galerisi",
@@ -1397,9 +1405,17 @@
       "https://www.soas.ac.uk/soas-library/soas-gallery?mod=article_inline",
       "https://www.soas.ac.uk/about/event/visible-spectrums-ii-unfinished-modernity",
       "https://www.soas.ac.uk/sites/default/files/2022-10/Access%20-%20Brunei%20Gallery.pdf#page=1",
-      "https://www.euansguide.com/venues/the-brunei-gallery-london-4580"
+      "https://www.euansguide.com/venues/the-brunei-gallery-london-4580",
+      "https://www.soas.ac.uk/soas-library/soas-gallery",
+      "https://www.soas.ac.uk/about-gallery",
+      "https://www.soas.ac.uk/research/library/soas-gallery/japanese-roof-garden",
+      "https://www.soas.ac.uk/gallery-accessibility",
+      "https://www.ianvisits.co.uk/venues/brunei-gallery-soas/",
+      "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=nqSyomXJQVQ",
+      "https://www.soas.ac.uk/visit-soas/soas-gallery/soas-object-and-artwork-collections",
+      "https://www.soas.ac.uk/about/giving-soas/library-special-collections-and-soas-gallery"
     ],
-    "researchChecked": "2026-12-31",
+    "researchChecked": "2027-01-01",
     "photo": {
       "src": "photos/brunei-gallery.jpg",
       "alt": "SOAS Brunei Gallery’nin Japon çatı bahçesi",
@@ -1410,7 +1426,8 @@
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_Roof_Garden_at_the_Brunei_Gallery,_SOAS,_University_of_London_-_geograph.org.uk_-_8048454.jpg"
     },
-    "access": "Ana giriş merdivenlerinin sağındaki rampa, doğrudan giriş holüne açılan yan kapıya çıkıyor."
+    "access": "Girişte rampa, erişilebilir tuvalet ve ödünç tekerlekli sandalye mevcut. Birinci kat ve çatı bahçesine çıkan asansör şu anda arızalı. 10 ve üzeri kişilik grupların önceden rezervasyon yapması isteniyor.",
+    "hoursCheckedDate": "2027-01-01"
   },
   {
     "name": "Brunel Museum",
