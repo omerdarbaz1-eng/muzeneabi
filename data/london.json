@@ -546,7 +546,7 @@
     "source": "https://www.barbican.org.uk/your-visit/general-info/opening-hours",
     "pass": "Sergilerde %50 indirim",
     "slug": "barbican-art-gallery",
-    "detail": "Ana galerinin yanı sıra The Curve adlı kıvrımlı sergi alanı da var. Sanatçılar burada çoğu kez mekânın biçimine özel işler üretiyor.\n\nArt Gallery ve The Curve değişen sergiler sunar; mimari, avlular ve göl çevresi de ziyaretin parçasıdır.",
+    "detail": "Barbican Centre, İkinci Dünya Savaşı bombardımanlarının ardından City of London'ın yeniden inşası sırasında ortaya çıkan büyük bir mimari projenin kültür merkezidir. Chamberlin, Powell ve Bon tarafından tasarlanan yerleşke, konutları, eğitim kurumlarını, bahçeleri ve sanat mekânlarını bir araya getirir. Kültür merkezinin inşası 1971'de başladı ve yapı Mart 1982'de açıldı. Mimarlar, çevredeki konutların arasına yerleştirdikleri merkezi büyük ölçüde yaya platformunun altına indirdiler. Böylece dışarıdan görünen kütle ile içeride karşılaşılan mekânların ölçeği arasında şaşırtıcı bir fark ortaya çıktı. Brütalist mimarinin karakteristik beton yüzeylerinde kullanılan taş dokusu, ışığın gün boyunca farklı biçimlerde yansımasına neden olur. 2001'de koruma statüsü kazanan kompleks, savaş sonrası Londra'nın nasıl bir kent tasavvur ettiğini anlamak açısından önemlidir. Konutların hâlâ kullanılıyor olması, burayı yalnızca tarihî bir mimari anıt olmaktan çıkarır. Yaya yollarının araç trafiğinden ayrılması ve farklı yüksekliklerdeki kamusal alanların birbirine bağlanması, dönemin şehircilik anlayışını gündelik hayat içinde deneyimlemeyi sağlar.\n\nBarbican Art Gallery ve The Curve, sürekli aynı eserleri gösteren bir koleksiyon müzesinden farklı olarak geçici sergilere odaklanır. The Curve'ün kıvrımlı planı, sanatçıların sergi mekânıyla doğrudan ilişki kurmasına olanak tanır. Ana galeride ise farklı disiplinlerden sanatçıların çalışmalarını karşılaştırmak mümkündür. Ziyaretin önemli bir parçası da yapının kendisidir. Göl kenarındaki teraslardan beton blokların su ve bitkilerle kurduğu ilişkiyi inceleyebilir, yükseltilmiş yaya yollarında dolaşarak yerleşkenin farklı katmanlarını keşfedebilirsin. Tiyatro, konser salonu ve kütüphane aynı kültürel bütünün parçalarıdır. Tiyatronun çevresine yerleştirilmiş sera, yoğun beton mimarinin içinde farklı bir ortam yaratır; seranın ziyaret koşulları galerilerden ayrıdır. Herbert Spencer'ın tasarladığı yönlendirme sisteminin izleri de grafik tasarım ile mimarinin ilişkisini düşünmek için ilginçtir. Mimariyi daha yakından tanımak isteyenler için kurumun rehberli mimarlık turları bulunur. Sergi programını önceden kontrol etmek, ziyaretin içeriğini belirlemek açısından özellikle önemlidir.",
     "event": [
       "Robert Ryman: The Real Thing",
       20270228,
@@ -560,9 +560,13 @@
       "https://www.barbican.org.uk/your-visit/general-info/opening-hours",
       "https://www.visitlondon.com/things-to-do/place/281325-barbican",
       "https://www.artfund.org/explore/museums-and-galleries/barbican-art-gallery",
-      "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory"
+      "https://www.barbican.org.uk/whats-on/2026/event/visit-the-conservatory",
+      "https://www.barbican.org.uk/our-story/architecture/our-building",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1352667",
+      "https://www.barbican.org.uk/s/barbicanfacts",
+      "https://www.cityoflondon.gov.uk/services/barbican-estate/barbican-estate-history"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/barbican-centre.jpg",
