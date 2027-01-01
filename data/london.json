@@ -50,7 +50,7 @@
     "other": "https://en.wikipedia.org/wiki/7_Hammersmith_Terrace",
     "pass": "Girişte %25 indirim",
     "slug": "emery-walkers-house",
-    "detail": "Hammersmith’te Thames kıyısındaki bu dar sıra ev, matbaacı ve tipografi uzmanı Emery Walker’ın 1903–1933 arasındaki konutuydu. Arts and Crafts hareketinin gündelik yaşama nasıl yansıdığını anlamak için özellikle değerli bir örnektir. Evin iç mekânları sonradan oluşturulmuş bir dönem dekoru değildir: Walker’ın yaşadığı çevrenin izleri büyük ölçüde korunmuştur. Son sakini Elizabeth de Haas’ın ölümünden sonra 1999’da vakıf evi devralmıştır.\n\nOdaların çoğunda Morris & Co’nun 1920’lerden kalma el baskısı duvar kâğıtları bulunur. Philip Webb tasarımları, eski İngiliz mobilyaları, Orta Doğu halıları ve Çin ile Fas seramikleri yan yana görülebilir. Bu çeşitlilik, Arts and Crafts estetiğinin yalnızca İngiliz tasarım geleneğiyle sınırlı olmadığını gösterir. Koridordaki özgün Morris linolyumu, dönemin zemin tasarımını kendi kullanım ortamında inceleme fırsatı sunar. William Morris’in kişisel eşyaları ve Kelmscott Press için hazırlanmış oyulmamış ahşap baskı bloğu ise Walker’ın dostluklarının ve basım dünyasıyla ilişkilerinin izlerini taşır. Rehberli ziyaret, bu küçük evde nesnelerin birbirleriyle ve sakinlerinin yaşamlarıyla ilişkisini anlamaya odaklanır.",
+    "detail": "Hammersmith’te Thames kıyısındaki bu dar sıra ev, matbaacı ve tipografi uzmanı Emery Walker’ın 1903–1933 arasındaki konutuydu. Arts and Crafts hareketinin gündelik yaşama nasıl yansıdığını anlamak için özellikle değerli bir örnektir. Evin iç mekânları sonradan oluşturulmuş bir dönem dekoru değildir: Walker’ın yaşadığı çevrenin izleri büyük ölçüde korunmuştur. Son sakini Elizabeth de Haas’ın ölümünden sonra 1999’da vakıf evi devralmıştır. Walker daha önce aynı sokaktaki üç numaralı evde yaklaşık çeyrek yüzyıl yaşamıştı. Kitapların görsel niteliğini geliştiren baskı teknikleriyle uğraşan Walker, William Morris'in Kelmscott Press girişimine teknik bilgisiyle katkıda bulundu. Morris'in ölümünün ardından cilt ustası T. J. Cobden-Sanderson ile Doves Press'i kurdu. Bu çalışmalar, yirminci yüzyılın bağımsız matbaaları için önemli bir örnek oluşturdu. Evin korunmasında ise Walker'ın kızı Dorothy ve 1963'te evi devralan Elizabeth de Haas belirleyici rol oynadı. De Haas, ölümünden kısa süre önce kurulan vakıf sayesinde koleksiyonun bulunduğu yerde korunmasını sağladı.\n\nOdaların çoğunda Morris & Co’nun 1920’lerden kalma el baskısı duvar kâğıtları bulunur. Philip Webb tasarımları, eski İngiliz mobilyaları, Orta Doğu halıları ve Çin ile Fas seramikleri yan yana görülebilir. Bu çeşitlilik, Arts and Crafts estetiğinin yalnızca İngiliz tasarım geleneğiyle sınırlı olmadığını gösterir. Koridordaki özgün Morris linolyumu, dönemin zemin tasarımını kendi kullanım ortamında inceleme fırsatı sunar. William Morris’in kişisel eşyaları ve Kelmscott Press için hazırlanmış oyulmamış ahşap baskı bloğu ise Walker’ın dostluklarının ve basım dünyasıyla ilişkilerinin izlerini taşır. Rehberli ziyaret, bu küçük evde nesnelerin birbirleriyle ve sakinlerinin yaşamlarıyla ilişkisini anlamaya odaklanır. Bahçenin nehre açılan görünümü de evin tarihini anlamaya yardımcı olur. Dorothy'nin bahçe günlüklerinden yararlanılarak sürdürülen bitkilendirme, evin içindeki tasarım anlayışıyla dış mekân arasında bağ kurar. Ziyaretin yaklaşık doksan dakika sürmesi, küçük bir konutun bile ayrıntılı biçimde incelenebileceğini gösteriyor. Dar merdivenler nedeniyle basamaksız erişim mümkün değil; fiziksel ziyaret yapamayanlar için kurumun sanal turu bulunuyor.",
     "addr": "7 Hammersmith Terrace, W6 9TS",
     "id": "7-hammersmith-terrace",
     "building": "Thames’in kuzey kıyısında 1750’lerde inşa edilen 17 sıra evden biri; Grade II* koruma statüsünde.",
@@ -58,9 +58,14 @@
     "researchSources": [
       "https://www.emerywalker.org.uk/house",
       "https://www.emerywalker.org.uk/hammersmith-terrace",
-      "https://www.artfund.org/explore/museums-and-galleries/emery-walkers-house"
+      "https://www.artfund.org/explore/museums-and-galleries/emery-walkers-house",
+      "https://www.emerywalker.org.uk/trust",
+      "https://www.emerywalker.org.uk/visit",
+      "https://programme.openhouse.org.uk/listings/668",
+      "https://www.parksandgardens.org/places/emery-walkers-house",
+      "https://secure.londongardenstrust.org/wp-content/uploads/2022/05/Historic_FINAL.pdf"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "alias": [
       "Emery Walker's House",
