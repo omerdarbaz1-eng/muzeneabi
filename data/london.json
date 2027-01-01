@@ -963,7 +963,7 @@
   },
   {
     "name": "Bow Street Police Museum",
-    "alias": "Bow Street Museum of Crime and Justice",
+    "alias": "Bow Street Museum of Crime and Justice; Bow Street Runners Museum; Bow Street Polis Müzesi",
     "area": "Covent Garden",
     "district": "Westminster",
     "price": "8",
@@ -973,7 +973,7 @@
     "other": "https://www.ianvisits.co.uk/venues/bow-street-police-museum/",
     "pass": "National Art Pass ile £4",
     "slug": "bow-street-police-museum",
-    "detail": "Eski hücrelerde, Bow Street Runners adıyla bilinen görevlilerden modern polis teşkilatına geçiş anlatılıyor.\n\nKorunan hücreler ve polislik tarihine ilişkin nesneler Londra’daki adalet kurumlarının gelişimini anlatır.",
+    "detail": "Eski hücrelerde, Bow Street Runners adıyla bilinen görevlilerden modern polis teşkilatına geçiş anlatılıyor.\n\nKorunan hücreler ve polislik tarihine ilişkin nesneler Londra’daki adalet kurumlarının gelişimini anlatır. 1881 tarihli mahkeme ve karakol binasının eski hücrelerinde çalışanların anıları ve arşiv fotoğraflarıyla Covent Garden'ın gündelik yaşamı da ele alınır.",
     "addr": "28 Bow Street, WC2E 7AW",
     "id": "bow-street-police-museum",
     "building": "Eski Bow Street polis karakolu ve mahkeme kompleksinin bir bölümünde 2021’de açıldı.",
@@ -983,7 +983,8 @@
       "https://bowstreetmuseum.org.uk/visit/plan-your-visit/",
       "https://bowstreetmuseum.org.uk/visit/facilities/",
       "https://www.westminster.gov.uk/westminster-city-save/bow-street-police-museum",
-      "https://bowstreetmuseum.org.uk/about-us/history/"
+      "https://bowstreetmuseum.org.uk/about-us/history/",
+      "https://bowstreetmuseum.org.uk/about-us/"
     ],
     "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
@@ -1007,7 +1008,7 @@
     "hours": "Pazartesi–cuma 10.30–20.00, cumartesi 10.30–17.00, pazar 12.00–17.00. Geçici sergi alanı kurulum sırasında kapanabilir. Arşiv ayrı saatlerde ve randevuyla.",
     "about": "Brent’in gündelik hayatı ve göç tarihi",
     "source": "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
-    "detail": "Willesden Green Kütüphanesi’nin ikinci katındaki müze, Brent ilçesinin çalışma hayatı, ev yaşamı ve toplumsal değişimini belgeler. Yaklaşık 1850’den günümüze uzanan on binden fazla nesne, video ve sözlü tarih kaydı yerel deneyimleri görünür kılar.\n\nGeçici sergiler depodaki nesneleri, yeni edinimleri ve ödünç eserleri bir araya getirir. Arşivde tarihî haritalar, okul kayıtları, fotoğraflar, belediye belgeleri ve 1870’e kadar uzanan yerel gazeteler bulunur. Müze ile arşivin ziyaret koşulları farklıdır.",
+    "detail": "Willesden Green Kütüphanesi’nin ikinci katındaki müze, Brent ilçesinin çalışma hayatı, ev yaşamı ve toplumsal değişimini belgeler. Yaklaşık 1850’den günümüze uzanan on binden fazla nesne, video ve sözlü tarih kaydı yerel deneyimleri görünür kılar.\n\nGeçici sergiler depodaki nesneleri, yeni edinimleri ve ödünç eserleri bir araya getirir. Arşivde tarihî haritalar, okul kayıtları, fotoğraflar, belediye belgeleri ve 1870’e kadar uzanan yerel gazeteler bulunur. Müze ile arşivin ziyaret koşulları farklıdır. Koleksiyonun temeli George Titus Barham'ın 1937'de ilçeye bıraktığı eserlerle atıldı. Orta Çağ hacı rozeti, İrlanda dansı elbisesi ve eski otobüs haritaları kurumun koleksiyon rehberinde yer alan örneklerdir; güncel teşhirleri teyit edilmemiştir.",
     "id": "brent-museum",
     "building": "Willesden Green’deki kütüphane ve kültür merkezi bünyesinde yerel tarih koleksiyonlarını sunar.",
     "access": "Sokaktan düz giriş, otomatik kapı ve asansör mevcut. Arşiv randevusu en az bir hafta önce istenmeli. Yakın metro Willesden Green (Jubilee). Kütüphanede otopark yok. Eski Grange Museum kaydı ile güncel kütüphane müzesi karıştırılmamalı.",
@@ -1015,7 +1016,8 @@
     "researchSources": [
       "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
       "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/",
-      "https://www.museumslondon.org/museum.php?id=100"
+      "https://www.museumslondon.org/museum.php?id=100",
+      "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/brent-museum"
     ],
     "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
@@ -1232,7 +1234,7 @@
     "about": "Gözlüklerin ve optik aletlerin tarihi",
     "source": "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit",
     "other": "https://www.ianvisits.co.uk/venues/british-optical-association-museum/",
-    "detail": "1901’de kurulan müze, görme sağlığı ve optometri tarihini Craven Street’teki Gürcü dönemi konutunda anlatır. Giles Room’da göz muayene araçları, lensler, göz hastalıkları ve protezler; Sutcliffe Room’da tarihî gözlükler, monokllar, dürbünler ve diğer optik araçlar bulunur.\n\nKoleksiyon, gözlüklerin tıbbi bir araç olmanın yanında moda ve tasarım nesnesi olarak gelişimini de gösterir. Genişletilmiş turda tarihî baskılar, görme testi tabloları ve meslek kurumunun toplantı odaları görülebilir; odaların erişimi kurumun çalışma programına bağlıdır.",
+    "detail": "1901’de kurulan müze, görme sağlığı ve optometri tarihini Craven Street’teki Gürcü dönemi konutunda anlatır. Giles Room’da göz muayene araçları, lensler, göz hastalıkları ve protezler; Sutcliffe Room’da tarihî gözlükler, monokllar, dürbünler ve diğer optik araçlar bulunur.\n\nKoleksiyon, gözlüklerin tıbbi bir araç olmanın yanında moda ve tasarım nesnesi olarak gelişimini de gösterir. Genişletilmiş turda tarihî baskılar, görme testi tabloları ve meslek kurumunun toplantı odaları görülebilir; odaların erişimi kurumun çalışma programına bağlıdır. Müze ve arşiv toplamda 28 binden fazla tarihî malzemeyi korur. 1895–1980 arasında faaliyet gösteren British Optical Association'ın kurumsal belgeleri, sınav kâğıtları, mesleki yazışmalar ve optik şirketlerinin ticari katalogları da koleksiyonun parçasıdır.",
     "id": "british-optical-association-museum",
     "building": "1901’de kurulan optik tarih koleksiyonu College of Optometrists bünyesindedir.",
     "access": "Standart rehberli tur ücretsiz, 50–60 dakika; 16 yaş altı yetişkin eşliğinde. Genişletilmiş toplantı odaları turu £10, 90–120 dakika; son randevu 15.00. Kurumun çalışma programına bağlı. 19 Şubat 2027 sabahı randevusuz ziyaret pilotu geçici olarak planlanmış, henüz kesinleşmemiştir.",
@@ -1241,7 +1243,8 @@
       "https://www.college-optometrists.org/the-british-optical-association-museum/visiting",
       "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit",
       "https://www.spectaclemakers.com/british-optical-association-museum",
-      "https://www.college-optometrists.org/news/2026/december/british-optical-association-museum-125-years"
+      "https://www.college-optometrists.org/news/2026/december/british-optical-association-museum-125-years",
+      "https://www.college-optometrists.org/the-british-optical-association-museum/collections"
     ],
     "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
@@ -1537,14 +1540,16 @@
     "addr": "New End Square, Hampstead, London NW3 1LT",
     "id": "burgh-house-hampstead-museum",
     "building": "1704 tarihli Queen Anne üslubundaki konut bugün kültür merkezidir.",
-    "access": "Erişilebilir tuvalet ve bebek bakım alanı ana katta. Otopark yok. Kafe saatleri müzeden farklıdır. Basamaksız giriş için New End Square tarafındaki yan kapıyı kullan.",
+    "access": "Erişilebilir tuvalet ve bebek bakım alanı ana katta. Otopark yok. Kafe saatleri müzeden farklıdır. Basamaksız giriş için New End Square tarafındaki yan kapıyı kullan. Üst kata basamaksız erişim yok.",
     "researchSources": [
       "https://www.burghhouse.org.uk/visit/visit",
       "https://www.burghhouse.org.uk/visit/how-to-find-us",
       "https://www.visitlondon.com/things-to-do/place/223791-burgh-house",
-      "https://www.burghhouse.org.uk/visit/access"
+      "https://www.burghhouse.org.uk/visit/access",
+      "https://www.artfund.org/explore/museums-and-galleries/burgh-house-and-hampstead-museum",
+      "https://programme.openhouse.org.uk/listings/2744"
     ],
-    "researchChecked": "2026-12-31",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/burgh-house-hampstead-museum.jpg",
@@ -1558,7 +1563,8 @@
     },
     "alias": [
       "Hampstead Müzesi"
-    ]
+    ],
+    "pass": "National Art Pass ile mağazada %10 indirim"
   },
   {
     "name": "Camden Arts Centre",
@@ -2352,13 +2358,14 @@
       "terms": "https://creativecommons.org/licenses/by-sa/2.0",
       "source": "https://commons.wikimedia.org/wiki/File:Crofton_Roman_Villa_-_geograph.org.uk_-_612839.jpg"
     },
-    "access": "Yenilemede erişilebilir tuvalet ve etkileşimli eğitim alanları eklendi. Ocak 2027’den itibaren okul ziyaretleri rezervasyonla yapılabilir.",
+    "access": "Erişilebilir tuvalet ve etkileşimli eğitim alanları mevcut. Ocak 2027’den itibaren okul ziyaretleri randevuyla: 90 dakika, en fazla 30 çocuk, çocuk başına £4; eşlik eden personel/yetişkin ücretsiz. culture@bromley.gov.uk.",
     "alias": "Crofton Roman Villa;Orpington Roma Villası;Roma Villası",
     "researchSources": [
       "https://www.bromley.gov.uk/local-history-heritage/crofton-roman-villa",
-      "https://www.bromleyonline.co.uk/crofton-roman-villa-reopens-january-2027/"
+      "https://www.bromleyonline.co.uk/crofton-roman-villa-reopens-january-2027/",
+      "https://www.bromley.gov.uk/news/article/1068/new-visitor-experience-unveiled-at-crofton-roman-villa"
     ],
-    "researchChecked": "2026-12-31",
+    "researchChecked": "2027-01-01",
     "visitCheckedDate": "2026-12-31"
   },
   {
