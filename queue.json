@@ -38,12 +38,14 @@
       "need_other_domain"
     ],
     "art-in-perpetuity-trust": [
-      "need_other_domain"
+      "review_closure",
+      "review_price_context",
+      "no_matching_signal"
     ],
     "artsdepot": [
       "review_closure",
       "source_unavailable",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "autograph": [
       "review_closure",
@@ -373,6 +375,7 @@
     ],
     "florence-nightingale-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_price_context",
       "no_matching_signal"
@@ -384,6 +387,7 @@
     ],
     "foundling-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_price_context",
       "review_adult_price_overlap"
@@ -394,6 +398,7 @@
     ],
     "freud-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -414,11 +419,13 @@
     ],
     "garden-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_price_context"
     ],
     "garrick-s-temple-to-shakespeare": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "gasworks-gallery": [
@@ -439,6 +446,7 @@
     ],
     "grant-museum-of-zoology-and-comparative-anatomy": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "guards-museum": [
@@ -448,6 +456,7 @@
     ],
     "guildhall-art-gallery": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "gunnersbury-park-museum": [
@@ -1356,10 +1365,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 217,
+    "compare_sources": 218,
     "missing_primary": 47,
     "no_evidence": 15,
-    "primary_only": 17
+    "primary_only": 16
   },
   "first_pass": [],
   "queue": {
@@ -1372,7 +1381,7 @@
     "apsley-house": "compare_sources",
     "arsenal-football-club-museum": "compare_sources",
     "art-in-perpetuity-trust": "compare_sources",
-    "artsdepot": "primary_only",
+    "artsdepot": "compare_sources",
     "autograph": "compare_sources",
     "baden-powell-house-exhibition": "compare_sources",
     "bank-of-england-museum": "compare_sources",
@@ -1735,14 +1744,10 @@
       "chelsea-fc-museum"
     ],
     "short_detail": [
-      "anaesthesia-heritage-centre",
       "arsenal-football-club-museum",
-      "art-in-perpetuity-trust",
       "artsdepot",
       "baden-powell-house-exhibition",
-      "banqueting-house-whitehall",
       "barbican-centre",
-      "barnet-museum",
       "battle-of-britain-bunker",
       "ben-uri-gallery-the-london-jewish-museum-of-art",
       "black-cultural-archives",
@@ -1984,12 +1989,18 @@
       "southwark-heritage-centre-and-walworth-library",
       "chelsea-fc-museum"
     ],
-    "visit_changes": [],
+    "visit_changes": [
+      "florence-nightingale-museum",
+      "foundling-museum",
+      "freud-museum",
+      "garden-museum",
+      "garrick-s-temple-to-shakespeare",
+      "grant-museum-of-zoology-and-comparative-anatomy",
+      "guildhall-art-gallery"
+    ],
     "visit_sources_needed": [
       "575-wandsworth-road",
       "arsenal-football-club-museum",
-      "art-in-perpetuity-trust",
-      "artsdepot",
       "bank-of-england-museum",
       "banqueting-house-whitehall",
       "barnet-museum",
