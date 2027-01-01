@@ -34,8 +34,9 @@
     ],
     "arsenal-football-club-museum": [
       "review_closure",
+      "source_unavailable",
       "review_price_context",
-      "need_other_domain"
+      "review_adult_price_overlap"
     ],
     "art-in-perpetuity-trust": [
       "review_closure",
@@ -131,7 +132,7 @@
     ],
     "brent-museum": [
       "review_closure",
-      "need_other_domain"
+      "no_matching_signal"
     ],
     "british-airways-heritage-centre": [
       "review_closure",
@@ -1740,7 +1741,6 @@
       "chelsea-fc-museum"
     ],
     "short_detail": [
-      "arsenal-football-club-museum",
       "artsdepot",
       "baden-powell-house-exhibition",
       "bow-street-police-museum",
@@ -1982,7 +1982,6 @@
     "visit_changes": [],
     "visit_sources_needed": [
       "575-wandsworth-road",
-      "arsenal-football-club-museum",
       "bank-of-england-museum",
       "banqueting-house-whitehall",
       "barnet-museum",
@@ -1990,7 +1989,6 @@
       "bentley-priory-museum",
       "borough-road-gallery",
       "bow-street-police-museum",
-      "brent-museum",
       "british-airways-heritage-centre",
       "british-museum",
       "brixton-windmill",
