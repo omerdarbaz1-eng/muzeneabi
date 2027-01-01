@@ -202,7 +202,7 @@
     "about": "Anestezi tarihini anlatan tıbbi aletler",
     "source": "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia/Opening-times",
     "winter": 20270103,
-    "detail": "Portland Place’deki bu uzmanlık müzesi, ameliyat sırasında ağrının kontrol altına alınmasının tıp tarihini nasıl değiştirdiğini anlatır. Koleksiyonun temeli, A. Charles King’in 1953 yılında Association of Anaesthetists’e bağışladığı tarihî cihazlara dayanır. Günümüzde yaklaşık beş bin nesnenin yanı sıra arşiv ve nadir kitap koleksiyonları bulunur. Müze, 1846’daki halka açık eter anestezisi gösterisinden günümüz uygulamalarına uzanan süreçte anestezinin cerrahi, doğum ve acil tıp açısından önemini ele alır. 18. yüzyıldan kalma koruma altındaki konutun bodrumunda yer alması, büyük hastane müzelerinden farklı, küçük ölçekli bir ziyaret deneyimi sunar.\n\nSergide erken dönem eter ve kloroform uygulamalarına ilişkin cihazlar, solunum desteği ekipmanları ve savaş döneminde kullanılan tıbbi araçlar öne çıkar. Bunlar yalnızca teknolojik gelişmeyi değil, hastaların güvenliğini artırmak için değişen mesleki uygulamaları da anlamaya yardımcı olur. Çekmeceli sergileme üniteleri ve çevrilebilir bilgi panoları, ziyaretçilerin cihazları ve meslek tarihindeki kişileri daha yakından tanımasına olanak sağlar. Kadın anestezi öncülerinden Rupa Bai Furdoonji ve Sister Mary Bernard’ın hikâyeleri de mesleğin farklı ülkelerdeki gelişimini düşünmek için bir başlangıç noktasıdır. Kalıcı serginin yanında geçici sergiler bulunur; arşiv araştırması için önceden iletişime geçilmelidir.",
+    "detail": "Portland Place’deki bu uzmanlık müzesi, ameliyat sırasında ağrının kontrol altına alınmasının tıp tarihini nasıl değiştirdiğini anlatır. Koleksiyonun temeli, A. Charles King’in 1953 yılında Association of Anaesthetists’e bağışladığı tarihî cihazlara dayanır. Günümüzde yaklaşık beş bin nesnenin yanı sıra arşiv ve nadir kitap koleksiyonları bulunur. Müze, 1846’daki halka açık eter anestezisi gösterisinden günümüz uygulamalarına uzanan süreçte anestezinin cerrahi, doğum ve acil tıp açısından önemini ele alır. 18. yüzyıldan kalma koruma altındaki konutun bodrumunda yer alması, büyük hastane müzelerinden farklı, küçük ölçekli bir ziyaret deneyimi sunar.\n\nSergide erken dönem eter ve kloroform uygulamalarına ilişkin cihazlar, solunum desteği ekipmanları ve savaş döneminde kullanılan tıbbi araçlar öne çıkar. Bunlar yalnızca teknolojik gelişmeyi değil, hastaların güvenliğini artırmak için değişen mesleki uygulamaları da anlamaya yardımcı olur. Çekmeceli sergileme üniteleri ve çevrilebilir bilgi panoları, ziyaretçilerin cihazları ve meslek tarihindeki kişileri daha yakından tanımasına olanak sağlar. Kadın anestezi öncülerinden Rupa Bai Furdoonji ve Sister Mary Bernard’ın hikâyeleri de mesleğin farklı ülkelerdeki gelişimini düşünmek için bir başlangıç noktasıdır. Kalıcı serginin yanında geçici sergiler bulunur; arşiv araştırması için önceden iletişime geçilmelidir. 1776–1780 arasında inşa edilen ve James Adam tarafından tasarlanan binanın konut geçmişi, bugünkü meslek kuruluşunun işlevinden oldukça farklıdır. 2021 yılında hazırlanan The Operating Theatre adlı etkileşimli düzenleme, ziyaretçiye bir ameliyathane ortamını ses ve ışık aracılığıyla tanıtır. Masadaki düğmelerle farklı cihazlara ilişkin anlatıları dinlemek mümkündür. Burada yalnızca ameliyatı yapan cerrahın değil, hastanın yaşamsal işlevlerini takip eden ekibin de rolü üzerinde durulur. Müzenin koleksiyonundaki 1774 tarihli canlandırma seti, modern anestezi öncesinde de solunum ve yaşam desteği konularında çalışmalar yürütüldüğünü gösterir; ziyaret günü sergide olup olmadığı ayrıca sorulmalıdır. Tıp eğitimi almamış ziyaretçiler için de bu küçük müze, gündelik hayatta çoğu zaman görünmeyen sağlık emeğini anlamak açısından değerlidir.",
     "addr": "21 Portland Place, W1B 1PY",
     "id": "anaesthesia-heritage-centre",
     "building": "James Adam tarafından tasarlanan, 1776–1780 arasında inşa edilen Grade II* koruma statüsündeki konut.",
@@ -214,7 +214,9 @@
       "https://www.artfund.org/explore/museums-and-galleries/anaesthesia-museum",
       "https://livinglondonhistory.com/a-hidden-museum-dedicated-to-the-history-of-anaesthesia/",
       "https://medicalmuseums.org/museum/anaesthesia-heritage-centre/visitor",
-      "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia"
+      "https://anaesthetists.org/language/en-US/Home/Museum-of-Anaesthesia",
+      "https://www.standandstare.com/the-operating-theatre",
+      "https://medhumanities.ca/lam/anaesthesia-heritage-centre-london-united-kingdom/"
     ],
     "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2027-01-01",
@@ -301,16 +303,19 @@
     "hours": "Sergi döneminde perşembe–pazar 12.00–17.00",
     "about": "Deptford’daki sanatçı atölyeleri ve çağdaş sanat galerisi",
     "source": "https://aptstudios.org/visitus",
-    "detail": "1995 yılında bir grup sanatçının Deptford’daki eski bir depo binasında kurduğu Art in Perpetuity Trust, sanat üretiminin sürdürülebilir çalışma alanlarına ihtiyaç duyduğu fikrinden doğdu. Bugün 42 sanatçı atölyesi, çağdaş sanat galerisi, heykel üretim avlusu ve açık hava performans alanıyla faaliyet gösterir. Resim, heykel ve disiplinlerarası çalışmalar aynı yerleşkede üretilir.\n\nGaleri, kalıcı bir müze koleksiyonu yerine küratörlü sergiler ve sanatçıların geliştirdiği projeler sunar. Bu nedenle belirli bir eseri görmek isteyen ziyaretçilerin güncel sergi programına bakması gerekir. Deptford Creek kıyısındaki endüstriyel çevre ile sanat üretiminin ilişkisi, ziyaretin önemli bir parçasıdır. Atölyelerin varlığı her zaman halka açık oldukları anlamına gelmez.",
+    "detail": "Deptford Creek kıyısındaki Art in Perpetuity Trust (APT), 1995 yılında sanatçıların kendi çalışma koşullarını güvence altına almak için kurduğu bir girişimdir. Greenwich Artists Studio Association çevresindeki sanatçılar, satışa çıkarılan Harold Works adlı eski depo için bir anlaşma yaptı. Yeni kurulan vakıf, binayı daha sonra satın alma hakkıyla kiraladı. Sanatçıların bir bölümü dönüşüm çalışmalarına bizzat katıldı; ilk atölyeler 1995 yazında kullanılmaya başlandı. Vakıf 1999 yılında mülkü satın aldı. Bu süreç, Londra'da sanat üretiminin yalnızca sergi salonlarına değil, uzun vadeli ve ulaşılabilir çalışma alanlarına da ihtiyaç duyduğunu gösteren bir örnektir. Bugün yerleşkede 42 atölye, çağdaş sanat galerisi, heykel üretim avlusu ve açık hava performans alanı bulunur. Kurumun yönetiminde atölye sahibi sanatçılar da söz sahibidir. Böylece sanatçılar yalnızca eser üreten kişiler olarak değil, üretim ortamının geleceğine ilişkin kararların katılımcıları olarak da yer alırlar.\n\nAPT'yi geleneksel bir koleksiyon müzesinden ayıran en önemli özellik, sanatın henüz üretildiği aşamaya yakın olabilmektir. Galerinin programı farklı sanatçıların ve küratörlerin geçici sergilerinden oluşur. Resim, heykel ve disiplinlerarası üretim aynı çatı altında buluşur; bu nedenle her ziyarette karşılaşacağın eserler değişebilir. Belirli bir sanatçının işini görmek istiyorsan önceden sergi takvimini incelemelisin. Yıllık açık atölye etkinliği, normalde çalışma mekânı olarak kullanılan alanları tanıma fırsatı verir; ancak bu atölyeler her gün ziyaret edilebilen sergi salonları değildir. Galeri gezisini Deptford Creek çevresindeki yürüyüşle birleştirmek, eski endüstriyel yapıların kültürel üretim için nasıl yeniden kullanıldığını gözlemlemeyi sağlar. Bir eserin müzeye nasıl ulaştığından ziyade, bir eserin hangi şartlarda ortaya çıktığını merak eden ziyaretçiler için özellikle anlamlı bir duraktır. Buradaki deneyim, sanat kurumlarının mülkiyet ve yönetim biçimlerinin de kültürel hayatı şekillendirdiğini düşünmeye davet eder.",
     "id": "art-in-perpetuity-trust",
     "building": "1995’te kurulan sanatçı girişimi Deptford’daki eski endüstriyel mekânı atölye ve galeri olarak kullanır.",
     "access": "Galeri basamaksız, erişilebilir tuvalet mevcut. Deptford Bridge DLR yaklaşık 4 dakika yürüyüş.",
     "alias": "APT Gallery; A.P.T. Gallery and Studios",
     "researchSources": [
       "https://aptstudios.org/visitus",
-      "https://aptstudios.org/"
+      "https://aptstudios.org/",
+      "https://aptstudios.org/about",
+      "https://www.all-about-london.com/2015/03/art-in-perpetuity-trust.html",
+      "https://www.julievatcherartist.co.uk/venue/apt-gallery"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/art-in-perpetuity-trust.jpg",
@@ -329,11 +334,11 @@
     "district": "Barnet",
     "addr": "5 Nether Street, Tally Ho Corner, North Finchley, N12 0GA",
     "price": "Sergiye göre",
-    "hours": "30–31 Aralık 10.00–17.00; 1 Ocak kapalı; 2 Ocak 10.00–17.00; 3 Ocak 10.00–16.30. Bunlar bina saatleridir; sergiler ve gösteriler ayrı takvime bağlıdır.",
+    "hours": "1 Ocak kapalı; 2 Ocak 10.00–17.00; 3 Ocak 10.00–16.30; 4 Ocak 08.30–20.00. Bina saatleri; sergiler ve gösteriler ayrı takvime bağlıdır.",
     "about": "North Finchley’de çağdaş sanat sergileri",
     "source": "https://www.artsdepot.co.uk/visit/",
     "other": "https://www.visitlondon.com/things-to-do/place/246488-artsdepot",
-    "detail": "Merkezdeki Apthorp Gallery, tiyatro ve dans salonlarıyla aynı binada. Sergiler değiştiği için ziyareti güncel programa göre planlamak gerekiyor.\n\nGörsel sanat sergileri, tiyatro ve performans programları birlikte değerlendirilmelidir; kalıcı koleksiyonlu klasik bir müze değildir.",
+    "detail": "North Finchley'deki artsdepot, Londra'nın merkezindeki büyük sanat kurumlarından farklı olarak bir mahalle ölçeğinde kültürel üretim ve karşılaşma alanı oluşturmak amacıyla kuruldu. Tally Ho Corner, 1937'de açılan Gaumont sineması sayesinde uzun yıllar bölgenin eğlence hayatında önemli bir yere sahipti. W. E. Trent'in tasarladığı sinema 1980'de son gösterimini yaptı. 1990'ların ikinci yarısında Barnet sakinlerinin bir sanat merkezi talep etmesi, yerel yönetimin bölgeyi canlandırma planlarıyla birleşti. Projenin 2001'de kamuoyuna tanıtılmasının ardından merkezin geleceği tartışmalı hâle geldi; 2002'de sanat merkezi yerine kütüphane yapılması önerisine karşı yerel kampanyalar düzenlendi. Sonunda 23 Ekim 2004'te artsdepot halka açıldı. İlk gün yaklaşık 2.500 kişinin katıldığı bir buluşma düzenlendi. Yapının ortaya çıkış hikâyesi, kültür kurumlarının yalnızca mimari projeler değil, yerel ihtiyaçlar ve kamusal tartışmalar sonucunda da şekillendiğini gösteriyor.\n\nBugün merkezde büyük ve küçük tiyatro salonları, görsel sanat galerisi, eğitim ve prova mekânları bir arada bulunuyor. Apthorp Gallery'de değişen sergiler düzenleniyor; kalıcı koleksiyonlu bir müzeden farklı olarak ziyaretin içeriğini güncel program belirliyor. Bir resim sergisini izledikten sonra aynı binada tiyatroya gitmek veya bir sanat atölyesine katılmak mümkün olabilir. 2025–2026 dönemindeki yirminci yıl sergisi, merkezin kendi tarihini de arşiv malzemeleri ve yerel deneyimler üzerinden ele almıştı; bu sergi artık sona erdi. Binanın ortak alanları ücretsiz kullanılabiliyor. Küçük çocuklu aileler için ücretsiz Playdepot alanı da bulunuyor. Gösteriler ve bazı etkinlikler ayrı bilet gerektirebilir. Özellikle Londra'nın merkezinden uzakta yaşayanların sanatla gündelik hayat içinde ilişki kurabilmesi bakımından değerli bir mekân. Ziyaretini planlarken bina saatleri ile galeri programının aynı şey olmadığını unutmamak gerekiyor; belirli bir sergi için önceden programı kontrol etmek en doğrusu.",
     "id": "artsdepot",
     "building": "North Finchley’de 2004’te açılan çok amaçlı sanat merkezidir.",
     "access": "Ortak alanlar ve küçük çocuklara yönelik Playdepot ücretsiz. Etkinlik biletleri çevrimiçi, telefonla veya gişeden alınabilir. Erişilebilir tuvalet ve bebek bakım alanı mevcut.",
@@ -341,10 +346,13 @@
     "researchSources": [
       "https://www.artsdepot.co.uk/visit/",
       "https://www.visitlondon.com/things-to-do/place/246488-artsdepot",
-      "https://www.barnet.gov.uk/directories/public-toilets/artsdepot-north-finchley"
+      "https://www.barnet.gov.uk/directories/public-toilets/artsdepot-north-finchley",
+      "https://www.artsdepot.co.uk/timeline/",
+      "https://www.artsdepot.co.uk/exhibition/artsdepot-20th-anniversary-exhibition/",
+      "https://open.barnet.gov.uk/download/2rpm1/v4n/008%20Barnet%20First%20magazine%20December%202003.pdf"
     ],
-    "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30",
+    "researchChecked": "2027-01-01",
+    "hoursCheckedDate": "2027-01-01",
     "photo": {
       "src": "photos/artsdepot.jpg",
       "alt": "artsdepot · Finchley",
@@ -497,11 +505,11 @@
     "area": "Whitehall",
     "district": "Westminster",
     "price": "10",
-    "hours": "Halka açık ziyaret dönemi 24 Temmuz–5 Eylül 2027; diğer tarihlerde özel programlar. Ön rezervasyon önerilir.",
+    "hours": "Halka açık ziyaret: 24 Temmuz–5 Eylül 2027, salı ve çarşamba kapalı; 10.00–16.00, son giriş 15.00. Ön rezervasyon önerilir. 28 Şubat ve 4 Nisan yalnızca Historic Royal Palaces üyelerine özel, rezervasyonlu ziyaret.",
     "about": "Rubens’in tavan resimlerini barındıran kraliyet salonu",
     "source": "https://www.hrp.org.uk/banqueting-house/visit/tickets-and-prices/",
     "other": "https://www.ianvisits.co.uk/venues/banqueting-house-whitehall/",
-    "detail": "Inigo Jones’un 1622’de I. James için tamamladığı salon, 1698 yangınında büyük ölçüde yok olan Whitehall Sarayı’nın ayakta kalan bütünlüklü yapısıdır. Klasik mimarisi ve kraliyet eğlencelerine ayrılmış geniş salonu Stuart saray kültürünü anlamaya yardımcı olur. I. Charles 1649’da yapının dışında idam edildi.\n\nPeter Paul Rubens’in 1630’larda hazırladığı dokuz tavan resmi I. James’in hükümdarlığını yüceltir. Resimler tasarlandıkları mekânda korunmaları bakımından önemlidir. Ana salonun yanı sıra tonozlu alt mekân da saray eğlencelerinin tarihini anlatır. 2026’daki yenileme çalışmalarıyla ana salona asansör erişimi sağlandı.",
+    "detail": "Whitehall'daki Banqueting House, bir zamanlar İngiliz hükümdarlarının başlıca ikametgâhlarından olan Whitehall Sarayı'nın günümüze bütün olarak ulaşan tek binasıdır. Sarayın büyük bölümü 1698 yangınında yok oldu. I. James'in isteğiyle Inigo Jones tarafından tasarlanan ve 1622'de tamamlanan salon, İngiliz mimarisinde klasik düzenlerin kullanımını anlamak için önemli bir örnektir. Dış cephesindeki düzenli sütun ve pencere dizileri, Tudor döneminin saray mimarisinden farklı bir estetik anlayış sunar. İçerideki büyük salon ise Stuart sarayının gösterişli eğlenceleri ve maskeli temsilleri için tasarlanmıştı. Yapı, monarşinin kendisini sanat ve mimari aracılığıyla nasıl temsil ettiğini gösterir. Bununla birlikte aynı mekân, kraliyet iktidarının kırılganlığının da simgesidir: I. Charles 1649'da binanın dışında idam edildi. Sonraki yüzyıllarda şapel ve müze gibi farklı işlevler üstlenen yapı bugün Historic Royal Palaces tarafından korunuyor.\n\nZiyaretin en önemli parçası, Flaman ressam Peter Paul Rubens'in I. Charles'ın siparişiyle hazırladığı dokuz tavan resmidir. 1636'da yerleştirilen resimler, kralın babası I. James'i yüceltir ve hükümdarlığın ilahi meşruiyeti fikrini görselleştirir. Bu eserleri bir sanat galerisindeki bağımsız tablolar gibi değil, tasarlandıkları mimari bütünün içinde görmek mümkündür. Tavana bakarken resimlerin yalnızca estetik özelliklerini değil, saray misafirlerine hangi siyasi mesajı ilettiğini de düşünmek gerekir. Ana salonun altındaki tonozlu Undercroft, saray eğlencelerinin daha farklı bir yönünü tanımaya imkân verir. 2026'da tamamlanan yenileme kapsamında eklenen asansör sayesinde ana salona basamaksız erişim sağlandı. Burayı ziyaret etmek, kaybolmuş bir sarayın ölçeğini zihinde canlandırmak ve sanat ile siyasi otorite arasındaki ilişkiyi yerinde incelemek için iyi bir fırsattır. Yapı yıl boyunca düzenli olarak açık değildir; 2027 yazındaki halka açık ziyaret dönemi ve özel üyelik günleri birbirinden farklıdır. Bu nedenle Whitehall yürüyüşüne eklemeden önce uygun tarih için bilet kontrolü yapmak önemlidir.",
     "addr": "Whitehall, London SW1A 2ER",
     "id": "banqueting-house-whitehall",
     "building": "Inigo Jones’un tasarladığı salon 1622’de tamamlandı.",
@@ -509,10 +517,13 @@
     "researchSources": [
       "https://www.hrp.org.uk/banqueting-house/",
       "https://www.visitlondon.com/blog/banqueting-house-london-summer-opening",
-      "https://www.hrp.org.uk/media-and-press/press-release-2026/banqueting-house-reopens-with-step-free-access-to-rubens-ceiling/"
+      "https://www.hrp.org.uk/media-and-press/press-release-2026/banqueting-house-reopens-with-step-free-access-to-rubens-ceiling/",
+      "https://www.hrp.org.uk/banqueting-house/visit/opening-and-closing-times/?noredirect=1",
+      "https://www.hrp.org.uk/banqueting-house/whats-on/members-only-days-at-banqueting-house/",
+      "https://hrp-prd-tm.trafficmanager.net/banqueting-house/whats-on/open-days/"
     ],
-    "researchChecked": "2026-12-30",
-    "hoursCheckedDate": "2026-12-30",
+    "researchChecked": "2027-01-01",
+    "hoursCheckedDate": "2027-01-01",
     "photo": {
       "src": "photos/banqueting-house-whitehall.jpg",
       "alt": "Banqueting House, Whitehall · Whitehall",
@@ -618,9 +629,9 @@
     "about": "Barnet’in yerel tarihi ve 1471 Muharebesi",
     "source": "https://www.barnetmuseum.co.uk/visit-us.html",
     "other": "https://www.visitlondon.com/things-to-do/place/239064-barnet-museum",
-    "detail": "Gönüllüler tarafından işletilen Barnet Museum, Chipping Barnet, East Barnet, New Barnet ve Hadley çevresinin tarihine odaklanır. Tunç Çağı’ndan günümüze uzanan koleksiyon, yerel yaşamın farklı dönemlerini nesneler, fotoğraflar, belgeler ve haritalarla anlatır. 1471 Barnet Muharebesi, Güller Savaşı’nın yerel tarih üzerindeki etkisini anlamak için önemli bir başlangıç noktasıdır.\n\nSergilerde iki dünya savaşı, ev yaşamı, dükkânlar, kıyafetler, çocukluk ve spor gibi temalar yer alır. Yerel ailelerden gelen bağışlarla gelişen koleksiyon, büyük ulusal müzelerde daha az görünür olan gündelik hayatı belgelemeye imkân verir. Aile tarihi araştıranlar için arşiv ayrıca değerlidir. Çocuklar için ücretsiz bilgi yarışmaları sunulur.",
+    "detail": "Chipping Barnet'teki Barnet Museum, yerel geçmişin büyük ulusal koleksiyonlardan bağımsız biçimde nasıl korunabileceğini gösteren küçük bir müzedir. 1927 yılında kurulan Barnet Record Society, çevrenin tarihine ilişkin belgeleri ve nesneleri toplamaya başladı. Biriken koleksiyonu halka sunmak amacıyla müze Mart 1938'de açıldı. Wood Street koruma bölgesindeki erken Gürcü dönemi konutunda yer alan kurum bugün gönüllüler tarafından işletiliyor. Chipping Barnet, East Barnet, New Barnet ve Hadley gibi çevre yerleşimlerin tarihini birlikte ele alması, bölgenin tek bir merkezden ibaret olmadığını hatırlatıyor. Tunç Çağı'ndan günümüze uzanan nesneler arasında yerel arkeoloji, gündelik yaşam ve toplumsal hafızaya ilişkin malzemeler bulunuyor. 1471 Barnet Muharebesi, İngiliz tahtı üzerindeki mücadelelerin bu çevrede nasıl iz bıraktığını düşünmek için önemli bir başlangıç noktasıdır. Ancak müze yalnızca savaş tarihine odaklanmaz; bölgenin sakinlerinin çalışma, eğlenme ve yaşama biçimlerine de yer verir.\n\nEv yaşamına, dükkânlara, kıyafetlere, çocukluğa ve spora ilişkin sergiler, gündelik hayatın zamanla nasıl değiştiğini anlamaya yardımcı olur. İki dünya savaşının yerel etkileri de müzenin ele aldığı konulardandır. Bu tür bir koleksiyonda sıradan bir fotoğraf ya da ev eşyası, ait olduğu aile ve mahalle hakkında bilgi taşıdığı için değer kazanır. Arşivdeki belgeler ve haritalar, özellikle aile geçmişini veya yaşadığı sokağın tarihini araştıranlar için önemlidir. Ziyaret sırasında nesneleri yalnızca eski oldukları için değil, yerel topluluğun hangi deneyimleri korumayı seçtiği açısından da değerlendirebilirsin. Müzenin üç kata yayılan sergilerine merdivenlerle ulaşılır; ziyaretçi tuvaleti bulunmaz. Çocuklar için ücretsiz bilgi yarışmaları sunulması ailelerin sergileri birlikte keşfetmesini kolaylaştırır. Grup ziyaretleri için önceden iletişime geçilebilir. Ücretsiz olan bu müze, Barnet'in tarihî sokaklarında yapılacak bir yürüyüşle birlikte düşünüldüğünde, Londra'nın dış mahallelerinin kendilerine özgü tarihlerini tanımak isteyenler için anlamlı bir duraktır.",
     "id": "barnet-museum",
-    "building": "Yerel tarih koleksiyonlarını tarihî bir konut içinde sunan müze Barnet’in geçmişine odaklanır.",
+    "building": "Wood Street koruma bölgesindeki erken Gürcü dönemi konutu; müze Mart 1938’de açıldı.",
     "access": "Ücretsiz giriş. Üç katta merdivenli sergiler, ücretsiz çocuk bilgi yarışmaları, mağaza ve araştırma arşivi. Ziyaretçi tuvaleti yok; gruplar önceden iletişime geçebilir.",
     "alias": "Barnet Local History Museum",
     "researchSources": [
@@ -628,7 +639,7 @@
       "https://www.barnetmuseum.co.uk/visit-us.html",
       "https://www.barnetmuseum.co.uk/about-barnet-museum.html"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/barnet-museum.jpg",
