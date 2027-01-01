@@ -272,16 +272,20 @@
     "hours": "Yıl boyunca haftanın yedi günü açık; Noel günü kapalı. Maç ve stadyum etkinliklerinde saatler değişebilir; ziyaret öncesi resmî takvime bakın.",
     "about": "Arsenal’in kupaları ve kulüp tarihi",
     "source": "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only",
-    "detail": "Eski Highbury stadından hatıralar, kulübün Woolwich’te başlayan tarihini günümüzdeki Emirates Stadyumu’na bağlıyor.\n\nKupalar, formalar ve futbolculara ait hatıralar kulübün sportif geçmişini belgeler.",
+    "detail": "Arsenal Football Club Museum, 1886 yılında Woolwich'teki silah fabrikasında çalışan işçilerin kurduğu futbol kulübünün tarihini anlatır. Kulübün güneydoğu Londra'dan kuzeye taşınması, futbolun sanayi mahalleleriyle ilişkisini ve zaman içinde değişen seyirci kültürünü anlamak için önemli bir başlangıç noktasıdır. Arsenal 1913 yılında Highbury'ye geçti. Müzenin ilk mekânı, Highbury stadyumunun 1993 yılında açılan North Bank tribünündeydi. Kulübün 2006 yılında Emirates Stadyumu'na taşınmasıyla müze de bugünkü Northern Triangle binasına geçti. Eski stadyumun hatıraları yeni yapıdaki sergilerde yaşatılıyor. Bu nedenle ziyaret yalnızca sportif başarıların sıralandığı bir kupa galerisi olarak düşünülmemeli. Kulübün kentle ilişkisi, taraftarların kuşaklar boyunca oluşturduğu aidiyet ve profesyonel futbolun değişen ekonomik yapısı da sergilerin arka planını oluşturuyor. Özellikle Highbury dönemine ayrılan bölüm, bir futbol sahasının çevresindeki mahalle için taşıdığı anlamı düşünmeye imkân veriyor.\n\nKoleksiyonun önemli bir kısmı eski futbolcuların bağışladığı kişisel eşyalardan oluşuyor. Charlie George'un 1971 FA Cup finalinde giydiği forma, Arsenal'in aynı sezonda hem lig hem kupa şampiyonluğu kazanmasının hatırasıdır. Michael Thomas'ın 1989 yılında Liverpool karşısında giydiği kramponlar, lig şampiyonluğunun belirlendiği karşılaşmayı hatırlatır. Jens Lehmann'ın 2003–2004 sezonunda kullandığı kaleci eldivenleri ise kulübün yenilgisiz lig şampiyonluğuna ulaşan takımının gündelik çalışma araçlarından biridir. Bu eşyaların önemi maddi değerlerinden çok, taraftarların ortak hafızasında taşıdıkları anlamdan gelir. Video salonları, fotoğraflar ve farklı dönemlere ayrılan sergiler, futbol tarihini bilmeyen ziyaretçilerin de olaylar arasında bağlantı kurmasını sağlar. Forma tasarımlarındaki değişim üzerinden spor giyiminin ve reklam kültürünün gelişimini izlemek de mümkündür. Müze tek başına gezilebilir veya stadyum turuyla birleştirilebilir. Stadyum hâlen aktif olarak kullanıldığı için maç günlerinde ziyaret koşulları değişebilir. Müze ile stadyum turunun bilet fiyatları ve erişim saatleri birbirinden farklıdır; plan yaparken bu ayrımı göz önünde bulundurmak gerekir.",
     "addr": "Emirates Stadium, N5 1GB",
     "id": "arsenal-football-club-museum",
     "building": "Emirates Stadium kompleksindeki müze kulübün Woolwich ve Highbury dönemlerini de anlatır.",
     "researchSources": [
       "https://help.arsenal.com/support/solutions/articles/101000584157-stadium-tour-and-museum-opening-hours",
-      "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only"
+      "https://help.arsenal.com/support/solutions/articles/101000584161-visiting-the-museum-only",
+      "https://www.emirates-london.com/museum",
+      "https://londonpass.com/en/things-to-do/emirates-stadium-tour-faqs",
+      "https://en.wikipedia.org/wiki/Arsenal_Football_Club_Museum",
+      "https://www.arsenal.com/sites/default/files/documents/gun__1487945159_Arsenal_FC_Access_Statement.pdf"
     ],
     "alias": "Arsenal Museum; Emirates Stadium Museum",
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/arsenal-football-club-museum.jpg",
@@ -292,7 +296,8 @@
       "license": "CC BY-SA 3.0",
       "terms": "https://creativecommons.org/licenses/by-sa/3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Museum_Arsenal_Football_Club_Museum.JPG"
-    }
+    },
+    "access": "Yalnız müze: yetişkin £10, indirimli £8, çocuk £7; bilet girişte alınabilir. Stadyum turuna müze dahil. E girişinin karşısındaki Northern Triangle Building; asansör ve erişilebilir tuvalet mevcut."
   },
   {
     "name": "Art in Perpetuity Trust",
@@ -962,7 +967,7 @@
     "area": "Covent Garden",
     "district": "Westminster",
     "price": "8",
-    "hours": "Cuma–pazar 11.00–16.30; son giriş 16.00. 29–31 Ocak 2027 sergi kurulumu nedeniyle kapalı. Bazı okul tatili perşembeleri açık.",
+    "hours": "Cuma–pazar 11.00–16.30; son giriş 16.00. 29–31 Ocak 2027 kapalı. 4 ve 18 Şubat, 1 ve 8 Nisan 2027 perşembe günleri de açık.",
     "about": "Eski karakolda polis ve adalet tarihi",
     "source": "https://bowstreetmuseum.org.uk/visit/tickets/",
     "other": "https://www.ianvisits.co.uk/venues/bow-street-police-museum/",
@@ -972,13 +977,15 @@
     "addr": "28 Bow Street, WC2E 7AW",
     "id": "bow-street-police-museum",
     "building": "Eski Bow Street polis karakolu ve mahkeme kompleksinin bir bölümünde 2021’de açıldı.",
-    "access": "Saatli giriş; yer varsa gişeden bilet alınabilir. 12 yaş altı ve refakatçiler ücretsiz ancak bilet sayısına eklenmeli. Erişilebilir tuvalet mevcut. Ortalama ziyaret 45–60 dakika.",
+    "access": "Yetişkin £8; indirimli £6; Camden/Westminster sakinleri ve National Art Pass £4; 12 yaş altı ve refakatçiler ücretsiz. Saatli giriş; yer varsa gişeden bilet alınabilir. Erişilebilir tuvalet mevcut. Ortalama 45–60 dakika.",
     "researchSources": [
       "https://bowstreetmuseum.org.uk/visit/tickets/",
       "https://bowstreetmuseum.org.uk/visit/plan-your-visit/",
-      "https://bowstreetmuseum.org.uk/visit/facilities/"
+      "https://bowstreetmuseum.org.uk/visit/facilities/",
+      "https://www.westminster.gov.uk/westminster-city-save/bow-street-police-museum",
+      "https://bowstreetmuseum.org.uk/about-us/history/"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/bow-street-police-museum.jpg",
@@ -1003,13 +1010,14 @@
     "detail": "Willesden Green Kütüphanesi’nin ikinci katındaki müze, Brent ilçesinin çalışma hayatı, ev yaşamı ve toplumsal değişimini belgeler. Yaklaşık 1850’den günümüze uzanan on binden fazla nesne, video ve sözlü tarih kaydı yerel deneyimleri görünür kılar.\n\nGeçici sergiler depodaki nesneleri, yeni edinimleri ve ödünç eserleri bir araya getirir. Arşivde tarihî haritalar, okul kayıtları, fotoğraflar, belediye belgeleri ve 1870’e kadar uzanan yerel gazeteler bulunur. Müze ile arşivin ziyaret koşulları farklıdır.",
     "id": "brent-museum",
     "building": "Willesden Green’deki kütüphane ve kültür merkezi bünyesinde yerel tarih koleksiyonlarını sunar.",
-    "access": "Sokaktan düz giriş, otomatik kapı ve asansör mevcut. Arşiv randevusu en az bir hafta önce istenmeli. Yakın metro Willesden Green.",
+    "access": "Sokaktan düz giriş, otomatik kapı ve asansör mevcut. Arşiv randevusu en az bir hafta önce istenmeli. Yakın metro Willesden Green (Jubilee). Kütüphanede otopark yok. Eski Grange Museum kaydı ile güncel kütüphane müzesi karıştırılmamalı.",
     "alias": "Brent Museum and Archives; Grange Museum",
     "researchSources": [
       "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/plan-your-visit",
-      "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/"
+      "https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/",
+      "https://www.museumslondon.org/museum.php?id=100"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/brent-museum.jpg",
@@ -1036,13 +1044,14 @@
     "id": "british-airways-heritage-centre",
     "building": "Havayolunun kurumsal mirasını koruyan uzmanlık arşivi ve koleksiyonudur.",
     "alias": "Speedbird Centre; British Airways Heritage Collection; BA Museum",
-    "access": "Önceden randevu zorunlu. 020 8562 5777 veya ba.1.museum@ba.com üzerinden iletişim kurulabilir.",
+    "access": "Önceden ziyaret düzenlenmeli. 020 8562 5777 / 5737 veya ba.1.museum@ba.com. Posta adresi ile ziyaret adresi farklıdır; ziyaret için Waterside, Speedbird Way, Harmondsworth kullanılmalı.",
     "researchSources": [
       "https://www.britishairways.com/content/information/about-ba/history-and-heritage",
       "https://www.visitlondon.com/things-to-do/place/1649778-british-airways-speedbird-centre-heritage-collection",
-      "https://www.ianvisits.co.uk/venues/british-airways-heritage-collection/"
+      "https://www.ianvisits.co.uk/venues/british-airways-heritage-collection/",
+      "https://www.britishairways.com/content/en/hr/information/about-ba/history-and-heritage"
     ],
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "British Dental Association Museum",
@@ -1053,7 +1062,7 @@
     "about": "Britanya Diş Hekimleri Birliği koleksiyonu",
     "source": "https://www.bda.org/learning/museum/",
     "other": "https://www.visitlondon.com/things-to-do/place/226936-british-dental-association-museum",
-    "detail": "British Dental Association’ın yaklaşık 30 bin parçalık koleksiyonu, 17. yüzyıldan günümüze Britanya’da diş hekimliğinin değişimini belgeler. İlk kadın diş hekimlerinden Lilian Lindsay’in 1919’daki bağışları koleksiyonun gelişiminde önemli rol oynadı. Dişçi koltukları, matkaplar, protezler ve ağız bakım ürünleri tedavi yöntemlerinin yanı sıra gündelik sağlık alışkanlıklarını anlamaya yardımcı olur.\n\nWaterloo dişleri adıyla bilinen tarihî protezler koleksiyonun dikkat çekici örneklerindendir. Bu nesneler diş tedavisinin etik ve toplumsal tarihini de gündeme getirir. Kurum koleksiyonunu korumaya devam etse de fiziksel müze ikinci duyuruya kadar kapalıdır; mevcut ziyaret planı yapılmamalıdır.",
+    "detail": "British Dental Association’ın yaklaşık 30 bin parçalık koleksiyonu, 17. yüzyıldan günümüze Britanya’da diş hekimliğinin değişimini belgeler. İlk kadın diş hekimlerinden Lilian Lindsay’in 1919’daki bağışları koleksiyonun gelişiminde önemli rol oynadı. Dişçi koltukları, matkaplar, protezler ve ağız bakım ürünleri tedavi yöntemlerinin yanı sıra gündelik sağlık alışkanlıklarını anlamaya yardımcı olur.\n\nWaterloo dişleri adıyla bilinen tarihî protezler koleksiyonun dikkat çekici örneklerindendir. Bu nesneler diş tedavisinin etik ve toplumsal tarihini de gündeme getirir. Kurum koleksiyonunu korumaya devam etse de fiziksel müze ikinci duyuruya kadar kapalıdır; mevcut ziyaret planı yapılmamalıdır. Kurumun son geçici sergisi, klarnet çalan diş hekimi Maurice Porter'ın müzisyenlerin ağız ve yüz yapısı üzerine çalışmalarını ele alıyordu. Serginin çevrimiçi sürümü, fiziksel kapanış sırasında erişilebilen bir alternatif sunuyor.",
     "addr": "64 Wimpole Street, Marylebone, London W1G 8YS",
     "id": "british-dental-association-museum",
     "building": "British Dental Association’ın meslek tarihini korumak amacıyla oluşturduğu koleksiyondur.",
@@ -1065,7 +1074,7 @@
       "https://medicalmuseums.org/museum/british-dental-museum--british-dental-association/find-us"
     ],
     "alias": "British Dental Museum; BDA Museum; Dişçilik Müzesi",
-    "researchChecked": "2026-12-30"
+    "researchChecked": "2027-01-01"
   },
   {
     "name": "British Library",
@@ -1219,13 +1228,15 @@
     "detail": "1901’de kurulan müze, görme sağlığı ve optometri tarihini Craven Street’teki Gürcü dönemi konutunda anlatır. Giles Room’da göz muayene araçları, lensler, göz hastalıkları ve protezler; Sutcliffe Room’da tarihî gözlükler, monokllar, dürbünler ve diğer optik araçlar bulunur.\n\nKoleksiyon, gözlüklerin tıbbi bir araç olmanın yanında moda ve tasarım nesnesi olarak gelişimini de gösterir. Genişletilmiş turda tarihî baskılar, görme testi tabloları ve meslek kurumunun toplantı odaları görülebilir; odaların erişimi kurumun çalışma programına bağlıdır.",
     "id": "british-optical-association-museum",
     "building": "1901’de kurulan optik tarih koleksiyonu College of Optometrists bünyesindedir.",
-    "access": "Tüm ziyaretler önceden rezervasyonlu rehberli turla. Standart tur ücretsiz, yaklaşık bir saat; toplantı odaları dahil tur £10. 16 yaş altı yetişkin eşliğinde.",
+    "access": "Standart rehberli tur ücretsiz, 50–60 dakika; 16 yaş altı yetişkin eşliğinde. Genişletilmiş toplantı odaları turu £10, 90–120 dakika; son randevu 15.00. Kurumun çalışma programına bağlı. 19 Şubat 2027 sabahı randevusuz ziyaret pilotu geçici olarak planlanmış, henüz kesinleşmemiştir.",
     "alias": "BOA Museum; MusEYEum; Optik Müzesi",
     "researchSources": [
       "https://www.college-optometrists.org/the-british-optical-association-museum/visiting",
-      "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit"
+      "https://www.college-optometrists.org/the-british-optical-association-museum/visiting/book-your-visit",
+      "https://www.spectaclemakers.com/british-optical-association-museum",
+      "https://www.college-optometrists.org/news/2026/december/british-optical-association-museum-125-years"
     ],
-    "researchChecked": "2026-12-30",
+    "researchChecked": "2027-01-01",
     "hoursCheckedDate": "2026-12-30",
     "photo": {
       "src": "photos/british-optical-association-museum.jpg",
