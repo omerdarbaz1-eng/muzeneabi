@@ -2,10 +2,11 @@
   "checks": {
     "2-willow-road": [
       "review_closure",
+      "review_source_change",
       "source_unavailable"
     ],
     "575-wandsworth-road": [
-      "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -25,7 +26,6 @@
     ],
     "anaesthesia-heritage-centre": [
       "review_closure",
-      "source_unavailable",
       "review_hours_overlap"
     ],
     "apsley-house": [
@@ -68,6 +68,7 @@
     ],
     "banqueting-house-whitehall": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -126,26 +127,29 @@
       "review_free_entry_match"
     ],
     "bow-street-police-museum": [
-      "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "brent-museum": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "british-airways-heritage-centre": [
-      "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "british-dental-association-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
     "british-library": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -156,10 +160,12 @@
     ],
     "british-optical-association-museum": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "british-red-cross-museum-and-archives": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "british-vintage-wireless-and-television-museum": [
@@ -195,11 +201,13 @@
       "need_primary_evidence"
     ],
     "burgh-house-hampstead-museum": [
+      "review_closure",
       "source_unavailable",
       "need_primary_evidence"
     ],
     "camden-arts-centre": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "camden-arts-projects": [
@@ -452,6 +460,7 @@
     ],
     "guards-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -1366,8 +1375,8 @@
   },
   "counts": {
     "compare_sources": 217,
-    "missing_primary": 45,
-    "no_evidence": 16,
+    "missing_primary": 46,
+    "no_evidence": 15,
     "primary_only": 18
   },
   "first_pass": [],
@@ -1413,7 +1422,7 @@
     "brunei-gallery": "missing_primary",
     "brunel-museum": "compare_sources",
     "buckingham-palace": "no_evidence",
-    "burgh-house-hampstead-museum": "no_evidence",
+    "burgh-house-hampstead-museum": "missing_primary",
     "camden-arts-centre": "compare_sources",
     "camden-arts-projects": "compare_sources",
     "campbell-works": "no_evidence",
@@ -1978,7 +1987,20 @@
       "southwark-heritage-centre-and-walworth-library",
       "chelsea-fc-museum"
     ],
-    "visit_changes": [],
+    "visit_changes": [
+      "2-willow-road",
+      "575-wandsworth-road",
+      "banqueting-house-whitehall",
+      "bow-street-police-museum",
+      "brent-museum",
+      "british-airways-heritage-centre",
+      "british-dental-association-museum",
+      "british-library",
+      "british-optical-association-museum",
+      "british-red-cross-museum-and-archives",
+      "camden-arts-centre",
+      "guards-museum"
+    ],
     "visit_sources_needed": [
       "575-wandsworth-road",
       "bank-of-england-museum",
