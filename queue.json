@@ -208,7 +208,6 @@
     ],
     "cartoon-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -217,7 +216,6 @@
     ],
     "charles-dickens-museum": [
       "review_closure",
-      "review_source_change",
       "source_unavailable"
     ],
     "chelsea-fc-museum": [
@@ -263,7 +261,6 @@
     ],
     "courtauld-gallery": [
       "review_closure",
-      "review_source_change",
       "source_unavailable"
     ],
     "crime-museum": [
@@ -273,7 +270,6 @@
     ],
     "crofton-roman-villa": [
       "review_closure",
-      "review_source_change",
       "source_unavailable",
       "review_adult_price_overlap"
     ],
@@ -314,6 +310,7 @@
     ],
     "discover-greenwich": [
       "review_closure",
+      "review_source_change",
       "review_price_context",
       "no_matching_signal"
     ],
@@ -323,6 +320,7 @@
     ],
     "down-house": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_other_domain"
     ],
@@ -345,6 +343,7 @@
     ],
     "eltham-palace": [
       "review_closure",
+      "review_source_change",
       "need_other_domain"
     ],
     "enfield-museum": [
@@ -353,11 +352,13 @@
     ],
     "estorick-collection-of-modern-italian-art": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_price_context"
     ],
     "fan-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_price_context"
     ],
@@ -1738,7 +1739,6 @@
       "chelsea-fc-museum"
     ],
     "short_detail": [
-      "7-hammersmith-terrace",
       "sambourne-house",
       "all-hallows-by-the-tower-crypt-museum",
       "anaesthesia-heritage-centre",
@@ -1991,10 +1991,11 @@
       "chelsea-fc-museum"
     ],
     "visit_changes": [
-      "cartoon-museum",
-      "charles-dickens-museum",
-      "courtauld-gallery",
-      "crofton-roman-villa"
+      "down-house",
+      "eltham-palace",
+      "estorick-collection-of-modern-italian-art",
+      "fan-museum",
+      "discover-greenwich"
     ],
     "visit_sources_needed": [
       "sambourne-house",
