@@ -1,3 +1,4 @@
+import socket, ssl
 import json, re, urllib.error, concurrent.futures, urllib.request, urllib.parse, urllib.robotparser, hashlib, datetime, html
 from pathlib import Path
 from html.parser import HTMLParser
@@ -17,6 +18,22 @@ def fetch(url):
     if urllib.parse.urlsplit(url).scheme != 'https': raise ValueError('HTTPS required')
     with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':AGENT}),timeout=12) as r:
         return r.read(1500000).decode(r.headers.get_content_charset() or 'utf-8',errors='replace')
+def classify_error(e):
+    if isinstance(e, urllib.error.HTTPError):
+        return 'http-' + str(e.code)
+    reason = e.reason if isinstance(e, urllib.error.URLError) else e
+    if isinstance(reason, (TimeoutError, socket.timeout)):
+        return 'timeout'
+    if isinstance(reason, socket.gaierror):
+        return 'dns-error'
+    if isinstance(reason, ssl.SSLError):
+        return 'tls-error'
+    if isinstance(reason, ConnectionError):
+        return 'connection-error'
+    if isinstance(e, ValueError):
+        return 'invalid-url'
+    return 'unavailable'
+
 def inspect(url):
     try:
         u=urllib.parse.urlsplit(url)
@@ -33,7 +50,7 @@ def inspect(url):
         pattern=r'£|opening hours|admission|free entry|last entry|closed|closure|bank holiday|christmas|new year|opening times|\b(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|daily)\b|\b\d{1,2}[:.]\d{2}\b'
         hits=[s[:300] for s in lines if re.search(pattern,s,re.I)]
         return {'status':'fetched','fingerprint':hashlib.sha256('\n'.join(hits).encode()).hexdigest(),'evidence':hits[:35]}
-    except Exception as e: return {'status':'unavailable','reason':str(e)[:200]}
+    except Exception as e: return {'status':classify_error(e),'reason':str(e)[:200]}
 
 def sources(x):
     values=[x.get('source'),x.get('other')]
