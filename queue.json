@@ -99,6 +99,7 @@
     ],
     "bethlem-museum-of-the-mind": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -518,6 +519,7 @@
     ],
     "honeywood-museum": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -575,11 +577,13 @@
     ],
     "jewel-tower": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_other_domain"
     ],
     "jewish-museum-london": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -590,11 +594,13 @@
     ],
     "kelmscott-house-museum": [
       "review_closure",
+      "review_source_change",
       "no_matching_signal"
     ],
     "kennel-club-dog-art-gallery": [
       "review_closure",
-      "need_other_domain"
+      "review_source_change",
+      "no_matching_signal"
     ],
     "kensington-palace": [
       "source_unavailable",
@@ -602,6 +608,7 @@
     ],
     "kenwood-house": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "review_free_entry_match"
     ],
@@ -611,6 +618,8 @@
       "need_primary_evidence"
     ],
     "kew-palace": [
+      "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -620,10 +629,11 @@
     ],
     "kingston-museum": [
       "review_closure",
-      "source_unavailable",
       "no_matching_signal"
     ],
     "kirkaldy-testing-museum": [
+      "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -633,6 +643,7 @@
     ],
     "lambeth-palace": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -657,6 +668,7 @@
     ],
     "little-holland-house": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -732,6 +744,7 @@
     ],
     "marble-hill-house": [
       "review_closure",
+      "review_source_change",
       "source_unavailable",
       "no_matching_signal"
     ],
@@ -825,6 +838,7 @@
       "no_matching_signal"
     ],
     "museum-of-wimbledon": [
+      "review_source_change",
       "source_unavailable",
       "need_primary_evidence"
     ],
@@ -1169,6 +1183,7 @@
     ],
     "the-building-centre": [
       "review_closure",
+      "source_unavailable",
       "no_matching_signal"
     ],
     "the-charterhouse": [
@@ -1370,10 +1385,10 @@
     ]
   },
   "counts": {
-    "compare_sources": 209,
-    "missing_primary": 54,
-    "no_evidence": 17,
-    "primary_only": 16
+    "compare_sources": 210,
+    "missing_primary": 56,
+    "no_evidence": 15,
+    "primary_only": 15
   },
   "first_pass": [],
   "queue": {
@@ -1493,7 +1508,7 @@
     "honourable-artillery-company-museum": "no_evidence",
     "horniman-museum-and-gardens": "compare_sources",
     "house-of-dreams-museum": "compare_sources",
-    "household-cavalry-museum": "primary_only",
+    "household-cavalry-museum": "compare_sources",
     "hunterian-museum": "compare_sources",
     "icando": "missing_primary",
     "imperial-war-museum-london": "missing_primary",
@@ -1510,7 +1525,7 @@
     "kensington-palace": "missing_primary",
     "kenwood-house": "compare_sources",
     "kew-gardens": "missing_primary",
-    "kew-palace": "no_evidence",
+    "kew-palace": "missing_primary",
     "king-s-gallery": "no_evidence",
     "kingston-museum": "compare_sources",
     "kirkaldy-testing-museum": "compare_sources",
@@ -1558,7 +1573,7 @@
     "museum-of-richmond": "compare_sources",
     "museum-of-the-home": "compare_sources",
     "museum-of-the-order-of-st-john": "compare_sources",
-    "museum-of-wimbledon": "no_evidence",
+    "museum-of-wimbledon": "missing_primary",
     "museum-of-youth-culture": "compare_sources",
     "musical-museum": "primary_only",
     "national-army-museum": "compare_sources",
@@ -1753,12 +1768,9 @@
       "baden-powell-house-exhibition",
       "bromley-museum",
       "buckingham-palace",
-      "the-building-centre",
       "campbell-works",
       "canada-house-gallery",
       "centre-for-recent-drawing",
-      "chelsea-physic-garden",
-      "chiswick-house",
       "city-of-london-police-museum",
       "clarence-house",
       "clink-prison-museum",
@@ -1971,7 +1983,21 @@
       "southwark-heritage-centre-and-walworth-library",
       "chelsea-fc-museum"
     ],
-    "visit_changes": [],
+    "visit_changes": [
+      "bethlem-museum-of-the-mind",
+      "honeywood-museum",
+      "jewel-tower",
+      "jewish-museum-london",
+      "kelmscott-house-museum",
+      "kennel-club-dog-art-gallery",
+      "kenwood-house",
+      "kew-palace",
+      "kirkaldy-testing-museum",
+      "lambeth-palace",
+      "little-holland-house",
+      "marble-hill-house",
+      "museum-of-wimbledon"
+    ],
     "visit_sources_needed": [
       "575-wandsworth-road",
       "bank-of-england-museum",
@@ -2023,7 +2049,6 @@
       "jack-the-ripper-museum",
       "jewel-tower",
       "jewish-museum-london",
-      "kennel-club-dog-art-gallery",
       "kensington-palace",
       "kew-gardens",
       "kew-palace",
